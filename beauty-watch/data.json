@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-11-29T16:48:00Z",
+ "updated": "2026-11-29T23:47:00Z",
  "briefing": {
   "date": "2026-11-29",
-  "hook": "Black Friday tech deals dominate, while Puig’s fragrance acquisitions reshape the niche market.",
+  "hook": "Black Friday drives beauty tech deals while Puig consolidates niche fragrance power.",
   "categories": {
-   "📈 Market": "L’Oréal Paris partners with Ariana Greenblatt to spotlight street harassment, while Givaudan, Firmenich and IFF face a €500 million fine for collusion.",
-   "💄 Brands & Retail": "Luxury retailers extend Black Friday sales and reimagine founders through creative media, while Spate’s report confirms maximalism’s persistence.",
-   "🤝 Strategy & M&A": "Puig secures a 75 % stake in Parfums de Marly and Initio for €1.2 billion, expanding its niche perfumery presence.",
-   "💡 Innovation & Regulation": "Black Friday beauty tech offers deals on Shark and Dyson tools, CurrentBody LED face masks, and other viral gadgets."
+   "📈 Market": "L’Oréal Paris partners with Ariana Greenblatt to launch a street harassment campaign during the UN’s 16 Days of Activism.",
+   "💄 Brands & Retail": "Luxury retailers extend Black Friday sales, with brands reimagining founders through creative campaigns.",
+   "🤝 Strategy & M&A": "Puig acquires 75% of Parfums de Marly and Initio for €1.2 billion, strengthening its niche perfumery presence.",
+   "💡 Innovation & Regulation": "Beauty tech products, including Shark and Dyson tools, are highlighted as top holiday splurges by Yahoo and CurrentBody offers LED face mask deals."
   }
  },
  "articles": [
+  {
+   "title": "The 2026 Beauty Tech Worth The Splurge This Holiday Season - Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUGNneFVhV1NwSVZnMXYzMnZLSEZ0OGtxdXk2LWV0RDBzelgzNXV5LXVfWi1TWGdHcmdHUGNNVGVtTi11YmU4TWlsYWV2eGppOFlQXzQwR1ZoWXBKRkJ6UndDVFJSSThYMHV1SHNDQ0l4cTA4cllncENycWJjbUpzVzFWSzZPRGkyOWpHZjhnTUNOZ2JOdS13eg?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-11-29",
+   "ai_summary": "The article highlights beauty tech products deemed worth splurging on during the 2026 holiday season, as featured by Yahoo.",
+   "excerpt": "The 2026 Beauty Tech Worth The Splurge This Holiday Season Yahoo"
+  },
   {
    "title": "Eurofragance boosts China operations with new regional hub and manager",
    "url": "https://www.premiumbeautynews.com/en/eurofragance-boosts-china,28608",
@@ -20,6 +29,15 @@
    "date": "2026-11-29",
    "ai_summary": "Eurofragance expands its presence in China by opening a new China Center in Shanghai and appointing a new regional manager.",
    "excerpt": "The Spanish fragrance house is stepping up its investment in China with the opening of its new China Center in Shanghai's Minhang District and the appointment of Carol Li Lin to lead its local operations. Present in Chin…"
+  },
+  {
+   "title": "Eric Derouin takes the helm of Faber-Castell Cosmetics as Managing Director",
+   "url": "https://www.premiumbeautynews.com/en/eric-derouin-takes-the-helm-of,28610",
+   "source": "Premium Beauty News",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-11-29",
+   "ai_summary": "Eric Derouin has been appointed Managing Director of Faber-Castell Cosmetics, starting November 1, 2026, bringing extensive international experience in beauty, cosmetics, packaging, and manufacturing.",
+   "excerpt": "Faber-Castell Cosmetics has appointed Eric Derouin as Managing Director, effective November 1, 2026. With over 30 years of international experience across the beauty, cosmetics, packaging and manufacturing industries, Er…"
   },
   {
    "title": "CurrentBody Black Friday deals are still live – save on LED face masks this weekend - Women's Health",

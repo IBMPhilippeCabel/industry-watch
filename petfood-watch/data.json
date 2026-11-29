@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-11-29T16:48:00Z",
+ "updated": "2026-11-29T23:47:00Z",
  "briefing": {
   "date": "2026-11-29",
-  "hook": "Amazon dominates pet brand sales, eclipsing TikTok Shop for most sellers.",
+  "hook": "Today’s highlights show community pushback on a local pet‑food upgrade, Amazon dominance for brands, and new training initiatives across the industry.",
   "categories": {
-   "📈 Market": "Amazon remains the primary sales channel for pet brands, with 80% earning more revenue there than on TikTok Shop, though the gap varies by seller and product category.",
-   "⚖️ Regulation": null,
-   "💡 Innovation": "Royal Canin India launches a Milestone Animal Care Assistant Training Program in partnership with PPAM and Brihad Veterinary Academy to enhance animal care skills.",
-   "🤝 M&A": "Mars Petcare is set to be reshaped under new leadership by Carlos Andres‑Luna."
+   "📈 Market": "Pet brands earn more on Amazon than TikTok, with the gap varying by seller and product category.",
+   "⚖️ Regulation": "Royal Canin India launches a Milestone Animal Care Assistant Training Program with PPAM and Brihad Veterinary Academy.",
+   "💡 Innovation": "Royal Canin India partners with PPAM and Brihad Veterinary Academy to launch a Milestone Animal Care Assistant Training Program, while brands push boundaries with bourbon‑inspired treats and luxury crystal bowls.",
+   "🤝 M&A": "Local residents oppose the Durie Hill upgrade project, and Carlos Andres‑Luna is set to redefine Mars Petcare."
   }
  },
  "articles": [
+  {
+   "title": "'We are the ones who live here': Pushback on Durie Hill upgrade project - NZ Herald",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMU5SV2FQbHMxNHZjN2NNc19zeFljNlJ1bWFtT0ZHSTlfY2FwdElETzc3S0k1bk1XNWJPWDZZVDBEX2xPSmM4SWxQbVdtcVRsQjhFSmNjcWFvU1VVRzdpcHFoSnpfUGRLOHFJWmZkbU9WcFNnR01GOHJtNDdSLUhjYUNQSDR0OEFVZTBCcExHTVlwOWt2UlRtUl8xdjlVOFFvaFVzM2Nuel94VjRhWVB0Q2FMXzdwd1dSVmdEc3A5cWZFNUxnV2ZIc3pPSl8wV3JJSmZIdDdpeFJaREZDTTMwRUxSOGFPbFBqQjU5bEZaVEdhaWhDRVVF?oc=5",
+   "source": "Mars Petcare (Google News)",
+   "category": "🤝 M&A",
+   "date": "2026-11-29",
+   "ai_summary": "The article discusses local opposition to the Durie Hill upgrade project, with residents expressing concerns about the impact on their community. It highlights the community’s sentiment that they are the primary stakeholders affected by the proposed changes.",
+   "excerpt": "'We are the ones who live here': Pushback on Durie Hill upgrade project NZ Herald"
+  },
   {
    "title": "Data: 80% of pet brands earn more on Amazon than TikTok Shop",
    "url": "https://globalpetindustry.com/news/data-80-of-pet-brands-earn-more-on-amazon-than-tiktok-shop/",
