@@ -1,17 +1,98 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/loreal/",
- "updated": "2026-11-30T06:53:00Z",
+ "updated": "2026-11-30T20:56:00Z",
  "briefing": {
   "date": "2026-11-30",
-  "hook": "L'Oréal sees strategic moves, brand launches, and tech wins amid market shifts and a new partnership campaign.",
+  "hook": "L’Oréal’s AI push keeps it ahead, while legal settlements, potential Armani stake talks and a viral Shark Tank India partnership shape the day.",
   "categories": {
-   "🤝 Strategy & M&A": "Jefferies upgrades L'Oréal to Buy, while Armani plans a 10% stake and Sony LIV’s Shark Tank India 6 boosts registrations, as the group celebrates a UNESCO Women in Science Canada ceremony and highlights attractive deals.",
-   "💄 Brands & Launches": "Highfy partners with CeraVe in Pakistan, and Maybelline launches a new mascara line inspired by a 70s icon.",
-   "💡 Beauty Tech & ESG": "Indian startup Intrinsic Foundries wins L'Oréal's 2026 Big Bang Beauty Tech Innovation Program, earning a special mention.",
-   "📈 Market": "Eric Derouin becomes MD of Faber-Castell Cosmetics, Prada Beauty teases a VIP performer for a London pop‑up, and L'Oréal Paris partners with Ariana Greenblatt in a street‑harassment campaign."
+   "🤝 Strategy & M&A": "L’Oréal’s AI investments keep it five years ahead, it settles four hair relaxer lawsuits, eyes a 15% stake in Armani with EssilorLuxottica, and sees its Paris brand surge after a Shark Tank India partnership.",
+   "💄 Brands & Launches": "L’Oréal Paris partners with Ariana Greenblatt for a street‑harassment campaign, Prada Beauty teases a London pop‑up, and Maybelline launches a new mascara line.",
+   "💡 Beauty Tech & ESG": "Jefferies upgrades L’Oréal to Buy, raises target 44% on its AI strategy, underscoring the company’s tech‑driven ESG momentum.",
+   "📈 Market": "Eric Derouin becomes Managing Director of Faber‑Castell Cosmetics, adding a new player to the market landscape."
   }
  },
  "articles": [
+  {
+   "title": "L'Oréal Is Five Years Ahead of Its Competitors Thanks to Investments in AI — Jefferies - Oninvest",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVl9rQkJMMktfcjUtWmZhU1VVa2Fua1FET1FHdnBzdHQxbWI3WXpnVkU5RkxsaXY1M2hoQWNfLTkxNlE5VmcyOVBWMXZhVGpnVC1naHA3NmlwSTNZSkpxSGZVelYzTGpzcGstZ3ZyNHRzZVRIR1hYNzMxUzZ1TlN1OEVaOXFFXzBqeG0yXzJYc2tIamgwQUdIUk9scThGWlJ0eVRoX3lrZWViOTFWVjRtb3c4MFdJUVk?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "L'Oréal is positioned five years ahead of competitors due to significant investments in artificial intelligence.",
+   "excerpt": "L'Oréal Is Five Years Ahead of Its Competitors Thanks to Investments in AI — Jefferies Oninvest"
+  },
+  {
+   "title": "L’Oréal Settles Four Hair Relaxer Cancer Lawsuits - Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMTA2Smw3MWN5azFBV2VqSjZTeHA2TUdVT0JaakQ0R3hCX3JDVjJ1cGFGM1BTWWsza2x3eVNsdkpxR0I0dEpla3RDTHdTOGdOMnZqbThEVFhYeXdleDJ4VkI1dzZoQmJBRHdFbDRhNUhYeWZNR3dUVnlWbDd3eDd4WV9R?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "L’Oréal has agreed to settle four lawsuits related to hair relaxer products and cancer claims.",
+   "excerpt": "L’Oréal Settles Four Hair Relaxer Cancer Lawsuits Yahoo"
+  },
+  {
+   "title": "2026-11 - Wits doctoral student receives L’Oréal-UNESCO For Women in Science award - Wits University",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONFJEckk4M1FZVDBvZFQ3TFRaSDd1a29JZndkMTV3dnR6VGVLUWlJLVdFUlV0NU82cEdIZVdoNnJTRUEzQ2x4U2JyOC0yVk1DTUJxTjVpTDhrT3JvbXM2YWVnb2NtQ3NjWlRkN2QzSkh2NmItMml6bnVZZm9OR0ZSSUZSWUxwRjUxbF9zZzRDTk1xUElxTDZTOUI3YmxiMHQ2MEpPTktidDRsZzA3THB0eDBFWlk5V0s0ZnFXS29rU0g5VDYxREk5TTFnaVFvbXhzRk1OeDd2QmFRMU0?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "A doctoral student from Wits University has received the L’Oréal-UNESCO For Women in Science award.",
+   "excerpt": "2026-11 - Wits doctoral student receives L’Oréal-UNESCO For Women in Science award Wits University"
+  },
+  {
+   "title": "L’Oreal’s AI Bet Puts It Years Ahead of Rivals, Jefferies Says - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY0pwQ1NaMXNFOHBFSlVFdjdPT2NjTU80Mk1jNHk4VFV0VG9MTUgzNk5LQ0lNVUdwcHQ3YVlUUFNJY3NTMXVWX3JhMHZueTVweFhKdE5mSjRuT3QteFhNa21yZnk0cHp2MXA5UmhTQ2xzbE1uMTl4MnJXWjdBMzhnUnIyOGNyVHlKTWY0LUtGeWxUQTV3RlZQQkx6R1c2d05oMnpYUTRhenAwYllJWGpueXd3?oc=5",
+   "source": "L'Oréal Beauty Tech & ESG (Google News)",
+   "category": "💡 Beauty Tech & ESG",
+   "date": "2026-11-30",
+   "ai_summary": "L'Oréal's investment in AI is said to place it years ahead of rivals, according to Jefferies.",
+   "excerpt": "L’Oreal’s AI Bet Puts It Years Ahead of Rivals, Jefferies Says Bloomberg.com"
+  },
+  {
+   "title": "L'Oréal rises again, Jefferies bullish on AI - www.marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYXV6S0V5OTRvMkVhSVV1b2tWams5RW84My1RQWRsX0xianRsZy1nd3ZpaDBPTVF0WEM0U3A1LVpUOF9za3Ntb19vRVhrWnBfdjdHeWlQcThRbkJWZTBBSWM0U0FsVVlPOVhYYnl6UTk0OXpFdDVUbXl2aEhiZEt3U0h2aTdMWWthaUdYRGcyT0NtREdNdnNSSWdvLWo?oc=5",
+   "source": "L'Oréal Beauty Tech & ESG (Google News)",
+   "category": "💡 Beauty Tech & ESG",
+   "date": "2026-11-30",
+   "ai_summary": "L'Oréal rises again, Jefferies bullish on AI – L'Oréal rises again, Jefferies bullish on AI.",
+   "excerpt": "L'Oréal rises again, Jefferies bullish on AI www.marketscreener.com"
+  },
+  {
+   "title": "Armani heirs consider buying slice of 15% stake alongside L'Oréal and EssilorLuxottica - TheIndustry.fashion",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbS1Qa2xqMWdsSzZuUHZCd3NNazloSjF3Q09EUWY1cXlhbHhqbjBtbVlZX0J2Sm5aX29MdGZsUTFXME5nMW1Xcmx4MUZSUGZJZmhuYmttVDdFcXE0eWd6TVhTeVlLdXlXUFdIdENvLTl1Ni1nd1NqQWRwMFpuZjhrUk5Oejd2bFdTSDRZb2pZQUdOTmFReVFBazBRMURkRUJBUktQWWpHYnE5ZlJxalRYVVh0dE5vU0R6?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "Armani heirs are considering purchasing a 15% stake alongside L'Oréal and EssilorLuxottica.",
+   "excerpt": "Armani heirs consider buying slice of 15% stake alongside L'Oréal and EssilorLuxottica TheIndustry.fashion"
+  },
+  {
+   "title": "Jefferies upgrades L’Oreal to Buy, raises price target 44% on AI outlook - Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNHM0eFdPMnVubjJOZS1mbHJzbmlDVXZFX0tBMElIX0p0SjNJdzJOclpTS2dCQUpZVzllZXM5QUpJODhoMFhtTUVtSTVVeU8tZXN5QXFzbTZNNFU2Q2ozZzF2LTVTTmlPV3pPcFZieGpWWnBYaUxBUnNJZ1hYb0oxX2tiSEN0UjRmTGRhZ0VaSGxFSEFON3lZN1lYbHc1S2VySllJM1N5UnhJZW5HbmFJY3h0S3dFU3loQXhrWGpSSHg0aUZO?oc=5",
+   "source": "L'Oréal Beauty Tech & ESG (Google News)",
+   "category": "💡 Beauty Tech & ESG",
+   "date": "2026-11-30",
+   "ai_summary": "Jefferies upgrades L’Oreal to Buy, raises price target 44% on AI outlook – Jefferies upgrades L’Oreal to Buy, raises price target 44% on AI outlook.",
+   "excerpt": "Jefferies upgrades L’Oreal to Buy, raises price target 44% on AI outlook Investing.com"
+  },
+  {
+   "title": "L'Oréal and EssilorLuxottica in talks to take stakes in Armani - marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXZDSzd4WFU3eWgzZ3ZMOXVDemV2X2R6ZVZUcUpEa0lERmRCUFNKYVFITXVsMm9CM0toM0doRXUzekVuaWxTNnhBTDJ3OXhvS2lvV2xZU3BkcG5GelplWkd3OGVmQ01lbEdiTGRqdXh1RC1kcEo5bEZUdmQtaDFwTmFNYjV1NXZ5S2pkWEMwbHRKNUtRZmFlYzVjdG51OU9aNEZQTmFqb0tCS1pvcVoxZFZScnJjZw?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "L'Oréal and EssilorLuxottica are discussing potential stakes in the Armani brand.",
+   "excerpt": "L'Oréal and EssilorLuxottica in talks to take stakes in Armani marketscreener.com"
+  },
+  {
+   "title": "Jefferies upgrades L’Oreal stock to Buy on AI strategy, lifts price target to €520 - Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNVRxSVp2UXE0dllHTnY4bnlLSUx0VlFqWV9IM2x3LWluU21IU096ZlQxSjBjSllyeExoOU1NWUQ3ZjB6Yl9sekZSanc0dVE4S0RRRzhWMXltYmE5aFdOSXJNXzRYbFVOTXlMVWFrZFpxemhCZ3RNVVFUZTM2ZmU5TGZZT2VNR3NZSWp0ZTYyMWw1SU9GeEhRSW1KSUdaNVk3UW9aRzh2WEI5SmdxMFhTcjhFaURyejJsa25jX3dnWUtBSnVLT0JJZWdyajRPYXFlc2RYYmdB?oc=5",
+   "source": "L'Oréal Beauty Tech & ESG (Google News)",
+   "category": "💡 Beauty Tech & ESG",
+   "date": "2026-11-30",
+   "ai_summary": "Jefferies upgrades L’Oreal stock to Buy on AI strategy, lifts price target to €520 – Jefferies upgrades L’Oreal stock to Buy on AI strategy, lifts price target to €520.",
+   "excerpt": "Jefferies upgrades L’Oreal stock to Buy on AI strategy, lifts price target to €520 Investing.com"
+  },
   {
    "title": "Sony LIV and L’Oréal Paris record eightfold rise in women’s registrations for Shark Tank India 6 - MediaNews4U",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ3Z2WTV6MjlNSld2ZDJCaTM2U3RkajdiOFh0czVfVEM4TmdiSEpxeERpeUJ4VVR1eUdhR0doTWUxQXRUUHh0T2Y0aGlZcUFDWURUN3FyRWZJakttd3BWOUdOTkEybGxEY1JoZGNpTG5oM1VhTGZMSmMtcG9yeEkxNE1adHZBdGZxZE0ySXpzbm9xYjBWZlJqUVhPT2djNktlVGxJV0pzSVJTb19CX01kN3NaNC1sd21fT29jdzdwTng?oc=5",

@@ -1,18 +1,108 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-11-30T06:53:00Z",
+ "updated": "2026-11-30T20:56:00Z",
  "briefing": {
   "date": "2026-11-30",
-  "hook": "Heineken and Pernod Ricard spotlight shifting premium tastes and Gen Z trends in India.",
+  "hook": "New tax plans and strategic moves shape the global beverage landscape today.",
   "categories": {
-   "🤝 Strategy & M&A": "Heineken launches Worlds Apart to engage premium beer consumers, while Pernod Ricard India notes Gen Z shifting from whisky at weddings to tequila on dates.",
-   "📈 Market": null,
-   "🍸 Spirits & Premium": "Pernod Ricard India highlights Gen Z moving from whisky at weddings to tequila on dates, reflecting broader cultural shifts.",
-   "🍺 Beer & Brewing": "Heineken's Worlds Apart campaign targets conversation-led brand communication in the premium beer market.",
-   "💡 Innovation & No-Low": null
+   "🤝 Strategy & M&A": "Heineken expands its footprint by partnering with Italian football club Bologna and boosting US presence, while Tiger Brands shifts to acquisition growth.",
+   "📈 Market": "Germany approves a sugary drink tax and higher alcohol levy, while a court dismisses early termination requests in Amber Beverage’s reorganisation.",
+   "🍸 Spirits & Premium": "Sir Idris Elba acquires a stake in Burnt Faith brandy, and Sir Edmond Gin opens an online bidding round for a new owner.",
+   "🍺 Beer & Brewing": "Mack & Schühle acquires La Versa sparkling wine, and Bitburger increases its US presence amid Heineken’s expansion in Haiti.",
+   "💡 Innovation & No-Low": "Venetian Resort hosted events during the Formula 1 Heineken Las Vegas Grand Prix."
   }
  },
  "articles": [
+  {
+   "title": "German Bundestag passes tax plans on sugary drinks, alcohol",
+   "url": "https://www.just-drinks.com/news/germany-bundestag-passes-sugar-tax-drinks-alcohol-rtds/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-11-30",
+   "ai_summary": "The German Bundestag has approved plans for a tax on sugary drinks, an increased levy on alcohol and a move to widen the charge on alcopops.",
+   "excerpt": "The German Bundestag has approved plans for a tax on sugary drinks, an increased levy on alcohol and a move to widen the charge on alcopops."
+  },
+  {
+   "title": "Heineken turns sofa sitters into pub-goers - https://marketingreport.one/",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUG1fbHBTQ1pQR0kxUEVGZzJtQ1FHVjBSNVQxakxtMnJzWVAxWld0dmxKOWRmblo2c3RKdGNDOTdObFA0RnduTTl5aXluT3J4RGtGTTFrVVVIZUd6STJ3VHZTb3AyOEtFOExaS1BZelR6LTNUUmdfaUpnVThGRTAwYWQzbEJOaFBLTzhBWA?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "Heineken turns sofa sitters into pub-goers, encouraging fans to visit pubs instead of staying home.",
+   "excerpt": "Heineken turns sofa sitters into pub-goers https://marketingreport.one/"
+  },
+  {
+   "title": "Venetian Resort hosted an array of events during the Formula 1 Heineken Las Vegas Grand Prix - CDC Gaming",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdmJFNi1QdjI2S1JZSElXSmVpbzdUd1MzTHNPSGFpMXl6M0RfQzJJYXRVZWdMY24wRXdkTjI3Zm03dkxRTUV6V1NEUGp5LWllZkpNdlNKUnFsWXU2UUFrRnVHUUF3UkxNekZlRmtwS04td19kS3NNSUtWVUx4el9QY0poZG9GNmRrV2xwanNsajRSQUw2cktMaDBFXy1TYTByRm85YlpIYUdDME9ITjhwc2s0Y2MtUQ?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "💡 Innovation & No-Low",
+   "date": "2026-11-30",
+   "ai_summary": "Venetian Resort hosted an array of events during the Formula 1 Heineken Las Vegas Grand Prix.",
+   "excerpt": "Venetian Resort hosted an array of events during the Formula 1 Heineken Las Vegas Grand Prix CDC Gaming"
+  },
+  {
+   "title": "Sir Idris Elba buys stake in UK’s Burnt Faith brandy",
+   "url": "https://www.just-drinks.com/news/idris-elba-takes-burnt-faith-stake/",
+   "source": "Just Drinks",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "Sir Idris Elba buys stake in UK’s Burnt Faith brandy, acquiring an ownership stake in the brandy producer.",
+   "excerpt": "Actor Sir Idris Elba has acquired an ownership stake in UK brandy producer Burnt Faith."
+  },
+  {
+   "title": "Tiger Brands signals shift into acquisition drive from disposals",
+   "url": "https://www.just-drinks.com/news/tiger-brands-signals-shift-into-acquisition-drive-from-portfolio-trimming/",
+   "source": "Just Drinks",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "Tiger Brands signals shift into acquisition drive from disposals, moving toward M&A for growth.",
+   "excerpt": "Tiger Brands is shifting from a portfolio trimming phase to one where M&A will potentially play a role in driving growth."
+  },
+  {
+   "title": "Mack & Schühle acquires Italian sparkling wine brand La Versa",
+   "url": "https://www.just-drinks.com/news/mack-schuhle-acquires-italian-sparkling-wine-brand-la-versa/",
+   "source": "Just Drinks",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "Mack & Schühle has acquired La Versa, a sparkling wine producer in Italy's Oltrepò Pavese region through its local subsidiary.",
+   "excerpt": "Mack & Schühle has acquired La Versa, a sparkling wine producer in Italy's Oltrepò Pavese region through its local subsidiary."
+  },
+  {
+   "title": "Amber Beverage Group gets court backing over reorganisation",
+   "url": "https://www.just-drinks.com/news/amber-beverage-court-backing-reorganisation/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-11-30",
+   "ai_summary": "A court has dismissed creditor applications seeking the early termination of Amber Beverage’s judicial reorganisation proceedings.",
+   "excerpt": "A court has dismissed creditor applications seeking the early termination of Amber Beverage’s judicial reorganisation proceedings."
+  },
+  {
+   "title": "HEINEKEN® BECOMES BOLOGNA’S NEW OFFICIAL BEER SUPPLIER - Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWUVkbnB1TkJ5VGpHQUd3cmdxaEhDSFZBNUVvNUFmYUU1dVJrOFFwTkJBNHRMMXNOT0NkTmZxTVVpQjFndHp1blZnTThjZHE4TVFJLW5laGo1QzU2Z1h2UHl5UExRNUZVUGJ0OGJfclJlZkdTaThkdXVFcG9odXNOZHlMV1lPTHNyQ214UlVxbUFNNTdsUTBpcWN6MlBQdlJyTFIxYVBn?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "HEINEKEN® becomes Bologna’s new official beer supplier, partnering with the Italian football club.",
+   "excerpt": "HEINEKEN® BECOMES BOLOGNA’S NEW OFFICIAL BEER SUPPLIER Yahoo Sports"
+  },
+  {
+   "title": "Quick Hits: Bitburger Ups Its US Presence / Heineken In Haiti / Liquid Intrusion Saves Maryland’s Black Flag Brewing - American Craft Beer",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTUZic0g0WG53dEFYLTNWcUlVem00UDdLUzlCS0RwUHhwR2JsMTZHcnRKSnNmYU9EY0xSbUlKc1F3Y3NTMWNfTFlqNUVtdldCWnN2ZngzdkVxMGJNMmRWNFlSQTJTZUJidG84RENLa2VMa1oxcFhMbDEwZm91T09OcUNMUU1HcEFycjA3eFVBa2lYRTRDQy1SNW80LWtzcUZYeUVYSXl5bkxsZ2YtQVBEdHdpZ05wU0FpLXA4eVlJcDd5cTJNZF8xa082ckVseFlpMzFwVU44bUZSOWZLUkpTckJoRUp2UktfQmloOE95QTA?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "Quick Hits: Bitburger ups its US presence, Heineken expands in Haiti, and Liquid Intrusion saves Maryland’s Black Flag Brewing.",
+   "excerpt": "Quick Hits: Bitburger Ups Its US Presence / Heineken In Haiti / Liquid Intrusion Saves Maryland’s Black Flag Brewing American Craft Beer"
+  },
+  {
+   "title": "Sir Edmond Gin seeks new owner and opens online bidding round from €250,000",
+   "url": "https://www.just-drinks.com/sponsored/sir-edmond-gin-seeks-new-owner-and-opens-online-bidding-round-from-e250000/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-11-30",
+   "ai_summary": "Sir Edmond Gin seeks new owner and opens online bidding round from €250,000.",
+   "excerpt": ""
+  },
   {
    "title": "Heineken's \"Worlds Apart\": Conversation-Led Brand Communication in a Premium Beer Market - MarkHub24",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYjg1UDVJOE5feUgtMGhKdW5qbVR4WTVtYmRJQ2t3SS1Kdk1ZaTVYc2NZV3l2Nzh5S2xpTTNCak5VQzU3T194eWFXR2xvQ2FGQTdRb0JCVEJyRFl1aDItZ0NiNjZ1WEFrMDRjSVhEeGNnMkZ4OG5hMkRCY0pDWnNzT2ZMZGFOZ3lMRmdkdkFwVWhscEY1MWNicWJHZEFWOHg4M3J4aExDT0oxWmpLMm16a0RocFhEMlk?oc=5",
@@ -66,6 +156,15 @@
    "date": "2026-11-27",
    "ai_summary": "Man cleared in Jameson's pub manager's death drops claims against Santa Monica. The case was reported by Patch.",
    "excerpt": "Man Cleared In Jameson's Pub Manager's Death Drops Claims Against Santa Monica Patch"
+  },
+  {
+   "title": "Nestlé starts “voluntary departures” process at waters site in France",
+   "url": "https://www.just-drinks.com/news/nestle-starts-voluntary-departures-process-at-waters-site-in-france/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-11-27",
+   "ai_summary": "Nestlé has started a \"voluntary departures\" process at its Vosges site in France as part of a \"plan to transform the organisation\" of the facility.",
+   "excerpt": "Nestlé has started a \"voluntary departures\" process at its Vosges site in France as part of a \"plan to transform the organisation\" of the facility."
   },
   {
    "title": "Jameson Williams Foundation hosts Thanksgiving dinner - FOX 2 Detroit",

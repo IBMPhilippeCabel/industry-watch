@@ -1,17 +1,143 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-11-30T06:53:00Z",
+ "updated": "2026-11-30T20:56:00Z",
  "briefing": {
   "date": "2026-11-30",
-  "hook": "Puig expands niche fragrance reach while beauty tech trends and cautious M&A shape the market.",
+  "hook": "TikTok sales surge, Puig expands fragrance portfolio, and safety training launches amid rising M&A caution.",
   "categories": {
-   "📈 Market": "L’Oréal Paris partners with Ariana Greenblatt to launch a street harassment campaign during the UN’s 16 Days of Activism Against Gender-Based Violence.",
-   "💄 Brands & Retail": "E.l.f. continues its Twitch strategy, broadcasting live makeup sessions five days a week to engage viewers.",
-   "🤝 Strategy & M&A": "Puig acquires a 75% stake in Parfums de Marly and Initio for 1.2 billion euros, reinforcing its niche perfumery presence amid cautious M&A activity.",
-   "💡 Innovation & Regulation": "Beauty brands in 2026 employ inventive campaigns and clean beauty innovations, while tech products like Shark and Dyson tools feature prominently in holiday deals."
+   "📈 Market": "Sephora and Kiko Milano are opening new physical stores in 2026, while Henkel partners with WWF Germany to advance packaging circularity.",
+   "💄 Brands & Retail": "TikTok Shop drove $438 million in beauty sales, and E.l.f. continues its daily Twitch livestreams, while luxury retailers extend Black Friday sales into November.",
+   "🤝 Strategy & M&A": "Puig is acquiring stakes in Parfums de Marly, Initio and Artessence to broaden its niche fragrance lineup, while Estée Lauder outlines a long‑term growth strategy and the market sees more cautious deals for 2027.",
+   "💡 Innovation & Regulation": "Cosmetics Consultants Europe launches a 2027 safety training program, the UK and EU emphasize the role of Responsible Persons, and Afyren raises €12.5 million to support plant ramp‑up."
   }
  },
  "articles": [
+  {
+   "title": "The 10 Beauty Brands That Won Black Friday on TikTok Shop",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/tiktok-shop-sale-holiday-2026-beauty-medicube-top-brands-1239469943/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-11-30",
+   "ai_summary": "The 10 Beauty Brands That Won Black Friday on TikTok Shop — Beauty sales on the platform exceeded $438 million from Nov. 11 to Nov. 27, growing more than 70 percent versus the year prior.",
+   "excerpt": "Beauty sales on the platform exceeded $438 million from Nov. 11 to Nov. 27, growing more than 70 percent versus the year prior."
+  },
+  {
+   "title": "What Is Driving Estée Lauder Long-Term Growth Strategy? - Kalkine Media",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeEJpTzEzZVlRMC16SnNwWHI4SlByOG1tLW01QW1nclU2NzBuUVdWdHBHS2p5dUhGem1vdTJ5TkI5eGdMcnBFTTJPZkpFQ1dhUHQ2czhfWTBWUWdVNldUYXgxRHFOeTFaazBKWXgyNGdlWm9MdzBYNU5mNGRYZVYtY1psaTdRaVJFdWJHZl9JWW9FOWlHWW5xOXRpZWNMYW8?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "What Is Driving Estée Lauder Long-Term Growth Strategy? - Kalkine Media — What Is Driving Estée Lauder Long-Term Growth Strategy? Kalkine Media",
+   "excerpt": "What Is Driving Estée Lauder Long-Term Growth Strategy? Kalkine Media"
+  },
+  {
+   "title": "Celebrity hairstylist Alicia Igess shows us the latest beauty tech gadgets - WJTV",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ1k0a1ZETkxnUHVLRmhKbndVbzl2N2V5R1VMZ2IxUm1OZFJLbUR1NV9rMFd5ZURBUTN3YjktRThjZDl4LTZkLWVjRGJYQ3JWSm9tY1ZRV2QySy1DZzF1aW8wb0pLanNmRXMzSWx3SnJPUkdZaGhEN3JELTNJd2JUbWhQb1drWXAyTnZDOFlTaWZyU3hVSkNCVlVZZVgtSURXTFZJR1Q4WmxYWUw5dmZEZXNKdFVGYXJ1VEY40gHAAUFVX3lxTE55bElYQXNvZnVOejR2OFlFUVYzMmhram9TYW1pSVk3SnpzaTRaS1pVUkVvRUJzZWw3bmRfWWNMb3JucnZ1RkQyNnRiWDZCb0V5QWdJWFQzWjhteHc2R3czME1BajVUY3NHUEM1Z0JUT1hWazBjcjlPSWYwa0tHQS13ZnRtZnlXaFVNdjc3SVpvejg1dnhCZm5tMDRqN2NwYXRBYm5DUTNZbzcxMlA2MktIR2MwZDgzN2pnMHg0aUI3Ng?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "Celebrity hairstylist Alicia Igess showcases the newest beauty technology gadgets in a feature by WJTV. The segment highlights how these tools can enhance hairstyling techniques and client experiences.",
+   "excerpt": "Celebrity hairstylist Alicia Igess shows us the latest beauty tech gadgets WJTV"
+  },
+  {
+   "title": "Puig to acquire 75% stake in Parfums de Marly and Initio for €1.2B. - Personal Care Insights",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUXRiUUtIZ3hFWVlnQVl2cGctWVhHOFZnT1RGdHhMbXdKQ2lJZzRicjB2NU15Z1RQdmREeDZaUUVMWEdpajBPWExyeDVmRjFLTTVfMWpaakJ0cUYyY3ZocF9zdncxTGF3WEwtUE52WkVqcDFKSllXZGZrNUd3cHVMMXZtd1FwVHhWVl9qMjNaSkY3WHdU?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "Puig to acquire 75% stake in Parfums de Marly and Initio for €1.2B. - Personal Care Insights — Puig to acquire 75% stake in Parfums de Marly and Initio for €1.2B. Personal Care Insights",
+   "excerpt": "Puig to acquire 75% stake in Parfums de Marly and Initio for €1.2B. Personal Care Insights"
+  },
+  {
+   "title": "Sephora to Charlotte Tilbury: The beauty retail openings that defined 2026",
+   "url": "https://www.cosmeticsbusiness.com/sephora-to-charlotte-tilbury-the-beauty-retail-openings-2026",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-11-30",
+   "ai_summary": "Sephora and Kiko Milano are expanding physical stores in 2026, defining the beauty sector’s brick-and-mortar strategy.",
+   "excerpt": "Beauty’s major players, including LVMH-owned retailer Sephora and Italian make-up brand Kiko Milano, are doubling down on physical stores in 2026. These are the openings that defined beauty’s global bricks-and-mortar res…"
+  },
+  {
+   "title": "Puig to acquire 75% stake in Parfums de Marly and Initio Parfums Privés for €1.2 billion",
+   "url": "https://www.cosmeticsbusiness.com/puig-to-acquire-majority-stake-in-parfums-de-marly-and-initio",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "Puig is acquiring a majority stake in Artessence Group to broaden its niche fragrance portfolio.",
+   "excerpt": "Puig has signed a deal to take a majority stake in Artessence Group, the holding entity behind Parfums de Marly and Initio Parfums Privés, as it looks to expand its presence in niche fragrances as part of the company’s ‘…"
+  },
+  {
+   "title": "Afyren secures capital increase of €12.5 million to support the plant’s ‘ramp-up through profitability’",
+   "url": "https://www.cosmeticsbusiness.com/afyren-secures-capital-increase-to-support-plant-ramp-up",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "Afyren is raising €12.5 million to strengthen its financial position during plant ramp‑up.",
+   "excerpt": "Afyren, the French green technology company that manufactures biobased, low-carbon ingredients, will use the net proceeds of the Reserved Capital Increase to strengthen its financial resources during the plant’s “ramp-up…"
+  },
+  {
+   "title": "Hollywood Trainer Jason Walsh on What It Really Takes to Get in Shape",
+   "url": "https://wwd.com/beauty-industry-news/wellness/jason-walsh-trainer-matt-damon-jessica-biel-pedro-pascal-fitness-tips-1239411775/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-11-30",
+   "ai_summary": "Hollywood Trainer Jason Walsh on What It Really Takes to Get in Shape — His clients include Matt Damon, Jessica Biel, Pedro Pascal, Brie Larson, Sebastian Stan, and more.",
+   "excerpt": "His clients include Matt Damon, Jessica Biel, Pedro Pascal, Brie Larson, Sebastian Stan, and more."
+  },
+  {
+   "title": "Henkel teams up with WWF Germany to advance packaging circularity",
+   "url": "https://www.cosmeticsbusiness.com/henkel-teams-up-with-wwf-germany",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-11-30",
+   "ai_summary": "Henkel partners with WWF Germany to support packaging circularity and meet its recyclable packaging targets.",
+   "excerpt": "The partnership complements German consumer giant Henkel’s own packaging targets, which includes aims to make 100% of its packaging recyclable, while also supporting WWF Germany’s Extended Producer Responsibility (EPR) p…"
+  },
+  {
+   "title": "Cosmetics Consultants Europe opens registration for 2027 safety training",
+   "url": "https://www.cosmeticsbusiness.com/cosmetics-consultants-europe-opens-registration-for-2027-safety",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "Cosmetics Consultants Europe launches a 2027 safety training program focused on raw material assessment and scientific evidence.",
+   "excerpt": "Beginning on 2 February, the first module in CCE’s six-part online programme will examine how assessors evaluate raw materials and use scientific evidence to assess the safety of a finished cosmetic product"
+  },
+  {
+   "title": "Opinion: What can we expect from beauty M&A in 2027?",
+   "url": "https://www.cosmeticsbusiness.com/beauty-mergers-acquisition-2027-trends-forecast",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-11-30",
+   "ai_summary": "An opinion piece predicts increased beauty M&A activity in 2027, noting that higher deal volumes will be the least interesting aspect.",
+   "excerpt": "Deal volumes will rise next year. That will be the least interesting thing about beauty M&A in 2027, argues Andrew Ross, founder of Desswood Advisors and former EVP of Strategy and M&A at The Estée Lauder Companies (ELC)"
+  },
+  {
+   "title": "Puig Sees DTC, Asia as Growth Paths for Parfums de Marly and Initio Parfums",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/puig-parfums-marly-initio-strategy-acquisition-1239468843/",
+   "source": "WWD Beauty",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "Puig Sees DTC, Asia as Growth Paths for Parfums de Marly and Initio Parfums — The Spanish fashion and fragrance firm hosted a call Monday to elaborate on its 1.2 billion-euro acquisition of fast-growing Artessence, parent of Parfums de Marly and Initio Parfums Privés.",
+   "excerpt": "The Spanish fashion and fragrance firm hosted a call Monday to elaborate on its 1.2 billion-euro acquisition of fast-growing Artessence, parent of Parfums de Marly and Initio Parfums Privés."
+  },
+  {
+   "title": "Your Responsible Person (RP) is vital for cosmetics compliance in the UK and EU – but what should brands actually expect from them?",
+   "url": "https://www.cosmeticsbusiness.com/your-responsible-person-rp-is-vital-for-cosmetics",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "Your Responsible Person (RP) is vital for cosmetics compliance in the UK and EU – but what should brands actually expect from them? — Taylored Consultancy’s Bethany Dean explains what the role entails beyond the label",
+   "excerpt": "Taylored Consultancy’s Bethany Dean explains what the role entails beyond the label"
+  },
+  {
+   "title": "What makes a beauty studio work? The practical setup behind going solo",
+   "url": "https://www.cosmeticsbusiness.com/what-makes-a-beauty-studio-work-the-practical",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-11-30",
+   "ai_summary": "What makes a beauty studio work? The practical setup behind going solo — What you don’t want is to let service quality slip before you’ve had a chance to establish yourself. Poor reviews and bad customer experiences at the very start are tricky to come back from, and could set your beauty stu…",
+   "excerpt": "What you don’t want is to let service quality slip before you’ve had a chance to establish yourself. Poor reviews and bad customer experiences at the very start are tricky to come back from, and could set your beauty stu…"
+  },
   {
    "title": "Puig to Acquire Stake in Parfums de Marly and Initio Parfums Privés - Global Cosmetics News",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzY2bzFvV2h1NHVmS2FLU0EwRmlqV3FENVBINU4xWlhvVWVDUm9NQWhNdUVwUS12UHNMNS0wSi1wZG1KTWxBaW5XZ3B6VVlQTng1cGtOWmhSWVpXaFl5RnhEMW52QU1VNmp1U0dnU3lfUGx6U3FNR0M4THBDVmRMNWUzNVZWTnlRYnlGNXBnRUJoWjlQMlVYcFl4NllOLVc4MGFRMXBndw?oc=5",
@@ -56,6 +182,42 @@
    "date": "2026-11-30",
    "ai_summary": "Detailed Clean Beauty Market Report Includes Forecasts, Innovations, and Industry Perspectives - EIN News — Detailed Clean Beauty Market Report Includes Forecasts, Innovations, and Industry Perspectives EIN News",
    "excerpt": "Detailed Clean Beauty Market Report Includes Forecasts, Innovations, and Industry Perspectives EIN News"
+  },
+  {
+   "title": "Gotha Cosmetics launches Mascarunway, a four-piece mascara collection",
+   "url": "https://www.premiumbeautynews.com/en/gotha-cosmetics-launches,28619",
+   "source": "Premium Beauty News",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "Gotha Cosmetics launches Mascarunway, a four-piece mascara collection — The Italian manufacturer has launched Mascarunway, an exclusive capsule collection comprising four mascaras designed to explore different approaches to lash definition, volume, color intensity and light effects. Each of …",
+   "excerpt": "The Italian manufacturer has launched Mascarunway, an exclusive capsule collection comprising four mascaras designed to explore different approaches to lash definition, volume, color intensity and light effects. Each of …"
+  },
+  {
+   "title": "Packaging finishing: Olivier Guélin joins Prad as CEO",
+   "url": "https://www.premiumbeautynews.com/en/packaging-finishing-olivier-guelin,28616",
+   "source": "Premium Beauty News",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "Packaging finishing: Olivier Guélin joins Prad as CEO — As part of growth and development strategy, Prad, a French company specializing in luxury glass and aluminum decoration has recruited Olivier Guélin as Managing Director. Olivier Guélin is bringing in-depth expertise to …",
+   "excerpt": "As part of growth and development strategy, Prad, a French company specializing in luxury glass and aluminum decoration has recruited Olivier Guélin as Managing Director. Olivier Guélin is bringing in-depth expertise to …"
+  },
+  {
+   "title": "Croisette calling: Beyond TFWA, why the fragrance industry rushes to Cannes?",
+   "url": "https://www.premiumbeautynews.com/en/croisette-calling-beyond-tfwa-why,28617",
+   "source": "Premium Beauty News",
+   "category": "📈 Market",
+   "date": "2026-11-30",
+   "ai_summary": "Croisette calling: Beyond TFWA, why the fragrance industry rushes to Cannes? — From September 27 to October 1, TFWA World Exhibition & Conference 2026 brought together 482 exhibiting companies, including many of the world's leading travel retail brands, and welcomed a record 8,011 visitors from 185…",
+   "excerpt": "From September 27 to October 1, TFWA World Exhibition & Conference 2026 brought together 482 exhibiting companies, including many of the world's leading travel retail brands, and welcomed a record 8,011 visitors from 185…"
+  },
+  {
+   "title": "Fragrances: Mane steps up AI push with new digital hub in Barcelona",
+   "url": "https://www.premiumbeautynews.com/en/fragrances-mane-steps-up-ai-push,28614",
+   "source": "Premium Beauty News",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "Fragrances: Mane steps up AI push with new digital hub in Barcelona — Mane is stepping up its artificial intelligence drive. The French group has inaugurated the Mane Digital House in Barcelona, Spain, a new digital innovation hub designed to accelerate the development and deployment of AI…",
+   "excerpt": "Mane is stepping up its artificial intelligence drive. The French group has inaugurated the Mane Digital House in Barcelona, Spain, a new digital innovation hub designed to accelerate the development and deployment of AI…"
   },
   {
    "title": "Long Lasting Solid Perfume Market To 2035: Travel Retail and Clean Beauty Fuel Growth - News and Statistics - IndexBox",
@@ -128,6 +290,15 @@
    "date": "2026-11-28",
    "ai_summary": "Best Black Friday beauty tech deals: Score on Shark and Dyson tools",
    "excerpt": "Best Black Friday beauty tech deals: Score on Shark and Dyson tools Mashable"
+  },
+  {
+   "title": "Puig to Acquire 75 Percent of Parfums de Marly, Initio for 1.2 Billion Euros - WWD",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1hwaVlPSWJiX3hXSWc3RXNScTNCSHZBT2l3Y1lyMjdUSExMTGhCNHdROU1TeWxiV3JGLWVvNnBGRHFacUwxVDBGU1YwZTRfeU11TkpMeDF4UVBtWG51QmpjMjEwNHFJUDg5U3MyYVJVM09QbktGSkp6dlk2Nmg5Umw5V1VILTNXT0VoNnJoT19hTUQ0a2tYMU5jb1d1VTMzMVU2RWFhNmYtVWY2b2VIMm5sbm9PUmJhSFE?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-28",
+   "ai_summary": "Puig to Acquire 75 Percent of Parfums de Marly, Initio for 1.2 Billion Euros - WWD — Puig to Acquire 75 Percent of Parfums de Marly, Initio for 1.2 Billion Euros WWD",
+   "excerpt": "Puig to Acquire 75 Percent of Parfums de Marly, Initio for 1.2 Billion Euros WWD"
   },
   {
    "title": "Puig to acquire 75% of Parfums de Marly and Initio for EUR 1.2 billion",
