@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/loreal/",
- "updated": "2026-11-29T23:47:00Z",
+ "updated": "2026-11-30T06:53:00Z",
  "briefing": {
-  "date": "2026-11-29",
-  "hook": "L’Oréal’s day blends new leadership, strategic moves, brand collaborations, and a fresh campaign spotlighting street harassment.",
+  "date": "2026-11-30",
+  "hook": "L'Oréal sees strategic moves, brand launches, and tech wins amid market shifts and a new partnership campaign.",
   "categories": {
-   "🤝 Strategy & M&A": "Jefferies lifts L’Oréal to Buy, while Armani’s Will prepares a 10% stake and several attractive deals signal a bullish M&A outlook.",
-   "💄 Brands & Launches": "Highfy partners with CeraVe as its official distributor in Pakistan.",
-   "💡 Beauty Tech & ESG": "EPR packaging rules, Clean Power initiatives, and methane reduction efforts highlight L’Oréal’s ESG focus.",
-   "📈 Market": "Eric Derouin becomes Faber-Castell Cosmetics MD, Prada Beauty teases a VIP performer for a London pop‑up, and L’Oréal Paris launches a street‑harassment campaign with Ariana Greenblatt."
+   "🤝 Strategy & M&A": "Jefferies upgrades L'Oréal to Buy, while Armani plans a 10% stake and Sony LIV’s Shark Tank India 6 boosts registrations, as the group celebrates a UNESCO Women in Science Canada ceremony and highlights attractive deals.",
+   "💄 Brands & Launches": "Highfy partners with CeraVe in Pakistan, and Maybelline launches a new mascara line inspired by a 70s icon.",
+   "💡 Beauty Tech & ESG": "Indian startup Intrinsic Foundries wins L'Oréal's 2026 Big Bang Beauty Tech Innovation Program, earning a special mention.",
+   "📈 Market": "Eric Derouin becomes MD of Faber-Castell Cosmetics, Prada Beauty teases a VIP performer for a London pop‑up, and L'Oréal Paris partners with Ariana Greenblatt in a street‑harassment campaign."
   }
  },
  "articles": [
+  {
+   "title": "Sony LIV and L’Oréal Paris record eightfold rise in women’s registrations for Shark Tank India 6 - MediaNews4U",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ3Z2WTV6MjlNSld2ZDJCaTM2U3RkajdiOFh0czVfVEM4TmdiSEpxeERpeUJ4VVR1eUdhR0doTWUxQXRUUHh0T2Y0aGlZcUFDWURUN3FyRWZJakttd3BWOUdOTkEybGxEY1JoZGNpTG5oM1VhTGZMSmMtcG9yeEkxNE1adHZBdGZxZE0ySXpzbm9xYjBWZlJqUVhPT2djNktlVGxJV0pzSVJTb19CX01kN3NaNC1sd21fT29jdzdwTng?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "Sony LIV and L’Oréal Paris record eightfold rise in women’s registrations for Shark Tank India 6",
+   "excerpt": "Sony LIV and L’Oréal Paris record eightfold rise in women’s registrations for Shark Tank India 6 MediaNews4U"
+  },
   {
    "title": "Eric Derouin takes the helm of Faber-Castell Cosmetics as Managing Director",
    "url": "https://www.premiumbeautynews.com/en/eric-derouin-takes-the-helm-of,28610",
@@ -130,6 +139,24 @@
    "excerpt": "As part of the United Nations’ (UN) 16 Days of Activism Against Gender-Based Violence, L’Oréal Paris and actress Ariana Greenblatt will spotlight the beauty brand’s Stand Up Against Street Harassment programme"
   },
   {
+   "title": "I Tested 7 Maybelline Mascaras on My Straight Lashes – And a New Launch Beat a 70s Icon - Glamour UK",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nbm4zaGFGd2pwcWh1QUxJU0NQYXROeVRQNk5qLUxoWE9MMkRtaWs0ZVRhUkZCMEF6bVI0SXVaeTlBYnBqZFFiVXYyUTBJeXRjdjUzeXV2M183a25GbWcwQ2MtOHpYdGlwLUZJTW9aUkszU3dqVUFxMW9aUkREUQ?oc=5",
+   "source": "L'Oréal Brands (Google News)",
+   "category": "💄 Brands & Launches",
+   "date": "2026-11-27",
+   "ai_summary": "I Tested 7 Maybelline Mascaras on My Straight Lashes – And a New Launch Beat a 70s Icon",
+   "excerpt": "I Tested 7 Maybelline Mascaras on My Straight Lashes – And a New Launch Beat a 70s Icon Glamour UK"
+  },
+  {
+   "title": "Baffled by Maybelline’s New Tagline? Here’s Why. - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUlJckV4dmRIdU5CZ1o4YnNfbmMyZjBhY0FYOGN3bDJNRjBpYzd6aDlVeXNQQ3UtT3lXbVd1NTM4ZlpUS2llM0pHZFNYTGVKdklUNjM2TjVDd3o2TGh6a3FEOXdlUnY4V3BtbF9MRVpHNzBqWjYwdTZuUFRJTTlkNXNBX045cW5icV9Z?oc=5",
+   "source": "L'Oréal Brands (Google News)",
+   "category": "💄 Brands & Launches",
+   "date": "2026-11-27",
+   "ai_summary": "Baffled by Maybelline’s New Tagline? Here’s Why.",
+   "excerpt": "Baffled by Maybelline’s New Tagline? Here’s Why. The New York Times"
+  },
+  {
    "title": "L'Oréal Advances Circular Economy and Clean Energy in Mexico - Mexico Business News",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWmc1Snl0Z3Y4dzZsV3lhVFFjd0VLOWhYZWJpXzRUcTNmOTNEMHZoRVg3MWp1QUR2Q3VZMVpOYjdkNXNlWjU0TFV5eFVYd0FPTXVOWkxuOUZ1Q2E1cktqUnN2azFFUkZMdy1HemVzUGZSdDJocy1LTnhSWWdsTjZqVl83NjVtVllBamFqOThVMnlFaEdlYkZsdWJBVmtmY0o1TXA4MXJiRQ?oc=5",
    "source": "L'Oréal Corporate & M&A (Google News)",
@@ -218,6 +245,15 @@
    "date": "2026-11-25",
    "ai_summary": "L’Oréal Paris partners with Ariana Greenblatt to support the Stand Up Against Street Harassment program, showcasing a commitment to social advocacy.",
    "excerpt": "L'Oréal Paris and Ariana Greenblatt team with Stand Up Against Street Harassment program Chain Drug Review"
+  },
+  {
+   "title": "Indian startup Intrinsic Foundries crowned winner of L'Oreal's 2026 Big Bang Beauty Tech Innovation Program; Hector earns Special Mention - Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNbFVHaXQzU0tBQnppMjBqSFRYRnBOa1huZ1lrbUFSM3BjV3pyM1dDNTVFTnNQRllydERzUTVRUVdGWkVxU2Y0MlpWLV9CbDN5R2s4YVlsTFdrUVdDOE5xeldad2IwMkt3X0t6LTF1MVh0dzlTSk9SVVRObmhrbHYweHU2cVU2dmY4Qk5qZU1lQ0dFdVRPYWJWaUNBcmRSU3ZhTGdnY216bDI0STZYT0d4WFFiSnRheEJEZGp6cjdmNWJfSEdzSGNSQTkzUlRVbWdRend3bXk0Mk9pckZwTzY5ZTZ3U0tmMkNTQ1l5LU1ETUsyWlpaRDd1RW1GUkZIT0JkTFJaVTNXZTd5T20ySGhiRDk0QTdrVXZKV1hVd1ZQVEhKNnY1SWNIZzQ2VWlpQ2s1eWJWSXZfWERVMDkwRGfSAcMCQVVfeXFMTjJlWTNJUGFMNGZBRXpQYzlEdGZNRWN5d3M3VEZnM3NXQWJSN2NpVnJpdHhyWTdDWlNLWmNPbWlRZmo3S09aLTFtS05aMTRzT0tRUXRsaTYwV2ROaXhFQVNSR1VEbE4tclVDZUkwMnhfTDFleXZac2JDTms3RVBpcVB2MmhLREk0cHdMVkl5Z0prelh5MWZxTG1xNmhGU0VOTFJFSk00MlNhMmNSVDBwQTVaU0RrdFlFOFFTOUZEaS1qcktZQ3F6UkZYbndlSmlkTVpjcHVOck1TUW1malZ1Z1ZqaDN5Smg2TDcyUHBlUllBZW9TTjBpMm8yamp0amwyWGxVZlZjZmhXTHdId29zdWpfbDNEclhFa3JyVTBFOWV0TkpLVjZPdFMzY1l2MU5FQ0htSHJhNHlIaldjVnZGYXVvbGM?oc=5",
+   "source": "L'Oréal Beauty Tech & ESG (Google News)",
+   "category": "💡 Beauty Tech & ESG",
+   "date": "2026-11-25",
+   "ai_summary": "Indian startup Intrinsic Foundries crowned winner of L'Oreal's 2026 Big Bang Beauty Tech Innovation Program; Hector earns Special Mention",
+   "excerpt": "Indian startup Intrinsic Foundries crowned winner of L'Oreal's 2026 Big Bang Beauty Tech Innovation Program; Hector earns Special Mention Business Standard"
   },
   {
    "title": "Indian startup Intrinsic Foundries crowned winner of L'Oréal's 2026 Big Bang Beauty Tech Innovation Program; Hector earns Special Mention - PR Newswire",
@@ -2252,60 +2288,6 @@
    "date": "2026-10-31",
    "ai_summary": "The L'Oreal Beauty Tech Innovation Program offers support to an Australian brand, highlighting its potential and worth, according to Women Love Tech.",
    "excerpt": "The L'Oreal Beauty Tech Innovation Program Giving This Aussie Brand A Chance ... Because They're Worth It Women Love Tech"
-  },
-  {
-   "title": "L’Oréal Japan Names Philippe Archambault President From November 1 - Oui Speak Fashion (OSF)",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfbGM4aUxMOV9aZjcwVzVWd1ZOam9ja0thNDZqSi0wa0lBdEgxZVlLd0FQWlRBZm1sNkNBRDNhTHBsdTllWFFDNlFONXlrcXdONXBXTjlkSWJmU0lpTncwdDBkQmhpeG1UOTEtYWJka2dTeEdpaVNaLXNYaWM?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-10-30",
-   "ai_summary": "",
-   "excerpt": "L’Oréal Japan Names Philippe Archambault President From November 1 Oui Speak Fashion (OSF)"
-  },
-  {
-   "title": "L'Oreal stock gains 1.39% as nine-month growth stays broad-based - ad-hoc-news.de",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcDBrZFhMNkRxRHoyMjBFU2dUdVRndUF3Z25BODlIeGVHVVFqaW9OdDRNZEN6VGwySDlWa1A2Vmo4OVZCVUt2OTRRZm84aDRQcmZjanpiaktZeG9MaDE3MmlqbUVVb0RUVXJSMUhhMlVFcEFLcjlQYjhUMnFrOU9QQllBcGdHOW9rNUtjSDgxaHVIT19OX1ZxWk1qV2Rkd1hESEJUaWFHa3FydjBSUHFGNm1seVJidGtmY1huUURRejdtbHJw?oc=5",
-   "source": "L'Oréal Beauty Tech & ESG (Google News)",
-   "category": "💡 Beauty Tech & ESG",
-   "date": "2026-10-30",
-   "ai_summary": "L'Oreal stock rises 1.39% as nine-month growth remains broad-based. The article reports the positive market movement without additional details.",
-   "excerpt": "L'Oreal stock gains 1.39% as nine-month growth stays broad-based ad-hoc-news.de"
-  },
-  {
-   "title": "Girou moves from L’Oréal’s VC fund to corporate role - Global Venturing",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEZwWW02VmpueVVCSnRSTXNFU204U0Vhdk1NaEdJM0ZXdmdVby10TnZBZWtFWHZtUVFDcUsxYUJ5SUp0SUVYY0FuVGh0UVZVXzRaT1dsb3I0UHJqRzFRMU5mcjZqcDVMRFlUMkJZdk03bWdXZFI5Q1dWdVFvTVVscHpRdU4zUE5zeUFFTUhSMGpnZ1VmNTNDU291OU8?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-10-30",
-   "ai_summary": "Girou transitions from L’Oréal’s venture capital fund to a corporate position within Global Venturing. This move signals a shift in focus from external investments to internal strategic initiatives.",
-   "excerpt": "Girou moves from L’Oréal’s VC fund to corporate role Global Venturing"
-  },
-  {
-   "title": "L'Oreal stock: Nine-month sales rise 7.7% on strong third quarter - ad-hoc-news.de",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQODFKcUE4M2gxOFByX0pqcEdPZG0xVWRPbVBoeVVfWTJCakV4cUhVbFVnY3RDMTBwazF1d3BBZEtiMUdqT3E3TFlDZTlhMlphNVJVZjZyOUo4bnhIdmpIUjdsRmNyRjM3R2FYYmhZaDQ5cUZuM21yWEtkY1p1VUxQdXJ0UGo0cGJvVDdPQWZWNjZsb2d0dVJHREJnUm9HZUYtOVRGb0xMQ2ZVRXlDemIxUTV2ejUtMk9RbGEwUWswbnUyTHc4?oc=5",
-   "source": "L'Oréal Beauty Tech & ESG (Google News)",
-   "category": "💡 Beauty Tech & ESG",
-   "date": "2026-10-30",
-   "ai_summary": "L'Oreal stock reports a nine-month sales increase of 7.7% driven by a strong third quarter. The news highlights the company's performance as reported by ad-hoc-news.de.",
-   "excerpt": "L'Oreal stock: Nine-month sales rise 7.7% on strong third quarter ad-hoc-news.de"
-  },
-  {
-   "title": "In Review, October 2026: Headline highlights from Boots, L’Oréal, British Beauty Council and more... - TheIndustry.beauty",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMWZWbjhWZ04tNjhka01yNHM0ZkF1YllOaFg4ek5RcFgwUEROUl9mRkhDZ1Ezajc2alFOeDFrTUhfakNZZTlMZHBSakpleGNDeVlTZUYweGcwRWNXZkxVaFYtczF2VVBtOThxRUFQMnpHTU00RVFFdTV5STZ3dk9pM3FBU28zeHZJT2txeTdseF9OdmpQWG5jMWdkNGJ2WnBQY2hONzlxQ0djazAxcWVmWGQxNlRfVWt2aElqVQ?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-10-30",
-   "ai_summary": "",
-   "excerpt": "In Review, October 2026: Headline highlights from Boots, L’Oréal, British Beauty Council and more... TheIndustry.beauty"
-  },
-  {
-   "title": "L’Oréal Paris Appoints Adria Arjona as Global Ambassador - Global Cosmetics News",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLUpXd25leXBOSUZ3bHExbVY5UVU5UUlyT2JPQmJ1QVB1Z3FJZWZkbG5JUHAydmIycXJmMGFmdHZVSWl3MnltajE0VERFSU5mdThvV0g0T25qRDEwNnFQRFo5aHV4Nmo5aHpMSjlNdi1LQjFKZ3NqbW56bGpfRVR1TnZ5ampzSUh6TVhNNGJvYnNURThYVmFJ?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-10-30",
-   "ai_summary": "L’Oréal Paris announces the appointment of Adria Arjona as its new global ambassador. The announcement highlights the brand’s focus on diverse representation and contemporary beauty standards.",
-   "excerpt": "L’Oréal Paris Appoints Adria Arjona as Global Ambassador Global Cosmetics News"
   }
  ]
 }

@@ -1,17 +1,71 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-11-29T23:47:00Z",
+ "updated": "2026-11-30T06:53:00Z",
  "briefing": {
-  "date": "2026-11-29",
-  "hook": "Black Friday drives beauty tech deals while Puig consolidates niche fragrance power.",
+  "date": "2026-11-30",
+  "hook": "Puig expands niche fragrance reach while beauty tech trends and cautious M&A shape the market.",
   "categories": {
-   "📈 Market": "L’Oréal Paris partners with Ariana Greenblatt to launch a street harassment campaign during the UN’s 16 Days of Activism.",
-   "💄 Brands & Retail": "Luxury retailers extend Black Friday sales, with brands reimagining founders through creative campaigns.",
-   "🤝 Strategy & M&A": "Puig acquires 75% of Parfums de Marly and Initio for €1.2 billion, strengthening its niche perfumery presence.",
-   "💡 Innovation & Regulation": "Beauty tech products, including Shark and Dyson tools, are highlighted as top holiday splurges by Yahoo and CurrentBody offers LED face mask deals."
+   "📈 Market": "L’Oréal Paris partners with Ariana Greenblatt to launch a street harassment campaign during the UN’s 16 Days of Activism Against Gender-Based Violence.",
+   "💄 Brands & Retail": "E.l.f. continues its Twitch strategy, broadcasting live makeup sessions five days a week to engage viewers.",
+   "🤝 Strategy & M&A": "Puig acquires a 75% stake in Parfums de Marly and Initio for 1.2 billion euros, reinforcing its niche perfumery presence amid cautious M&A activity.",
+   "💡 Innovation & Regulation": "Beauty brands in 2026 employ inventive campaigns and clean beauty innovations, while tech products like Shark and Dyson tools feature prominently in holiday deals."
   }
  },
  "articles": [
+  {
+   "title": "Puig to Acquire Stake in Parfums de Marly and Initio Parfums Privés - Global Cosmetics News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzY2bzFvV2h1NHVmS2FLU0EwRmlqV3FENVBINU4xWlhvVWVDUm9NQWhNdUVwUS12UHNMNS0wSi1wZG1KTWxBaW5XZ3B6VVlQTng1cGtOWmhSWVpXaFl5RnhEMW52QU1VNmp1U0dnU3lfUGx6U3FNR0M4THBDVmRMNWUzNVZWTnlRYnlGNXBnRUJoWjlQMlVYcFl4NllOLVc4MGFRMXBndw?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "Puig to Acquire Stake in Parfums de Marly and Initio Parfums Privés - Global Cosmetics News — Puig to Acquire Stake in Parfums de Marly and Initio Parfums Privés Global Cosmetics News",
+   "excerpt": "Puig to Acquire Stake in Parfums de Marly and Initio Parfums Privés Global Cosmetics News"
+  },
+  {
+   "title": "The Best Beauty Campaigns Of 2026, According To Industry Insiders",
+   "url": "https://www.beautyindependent.com/best-beauty-campaigns-according-to-industry-insiders/",
+   "source": "Beauty Independent",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "The Best Beauty Campaigns Of 2026, According To Industry Insiders — From Megababe tackling the discomfort women routinely tolerate with its “I’m Fine” campaign to Dove turning unfiltered Reddit reviews into advertising, beauty brands used inventive ways to connect with consumers in 2026.",
+   "excerpt": "From Megababe tackling the discomfort women routinely tolerate with its “I’m Fine” campaign to Dove turning unfiltered Reddit reviews into advertising, beauty brands used inventive ways to connect with consumers in 2026.…"
+  },
+  {
+   "title": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
+   "url": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027 — In an environment still adjusting to disruptors like Amazon and TikTok Shop, smaller, more cautious deals have outweighed splashy acquisitions.",
+   "excerpt": "In an environment still adjusting to disruptors like Amazon and TikTok Shop, smaller, more cautious deals have outweighed splashy acquisitions."
+  },
+  {
+   "title": "Inside E.l.f.’s 5-days-a-week Twitch strategy",
+   "url": "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-11-30",
+   "ai_summary": "Inside E.l.f.’s 5-days-a-week Twitch strategy — At TwitchCon, 733 people applied makeup at once while viewers voted on the look in chat. The event grew out of five years of E.l.f. programming on Twitch, where the brand now goes live five days a week.",
+   "excerpt": "At TwitchCon, 733 people applied makeup at once while viewers voted on the look in chat. The event grew out of five years of E.l.f. programming on Twitch, where the brand now goes live five days a week."
+  },
+  {
+   "title": "Detailed Clean Beauty Market Report Includes Forecasts, Innovations, and Industry Perspectives - EIN News",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ3NqOUxRelZEbjNuYW16OW1iZmdSUXB2TDBDcjlJOTdaUm1lSmZob3FjUHFWcEdLRFNVd1drVS0tTEF2TEpXTFdyYUNGZVhuYV9RNmdJTkVJb1A5cmdHOVQyY3J3dkxuV2R5MUxFNGppMlBKQXp4RzVQWGM0VHUyM2lMTXhrMmtURl9KNWE4eEpETUdBQ2NOR2NTbEE2YTJSUGNHd3JqVDAtLUZFcm5WQTJWM3lncDZZV0pwbGtpUEd6Y1ZzaG5lYl9EZURlQ1U?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "Detailed Clean Beauty Market Report Includes Forecasts, Innovations, and Industry Perspectives - EIN News — Detailed Clean Beauty Market Report Includes Forecasts, Innovations, and Industry Perspectives EIN News",
+   "excerpt": "Detailed Clean Beauty Market Report Includes Forecasts, Innovations, and Industry Perspectives EIN News"
+  },
+  {
+   "title": "Long Lasting Solid Perfume Market To 2035: Travel Retail and Clean Beauty Fuel Growth - News and Statistics - IndexBox",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbE9FT2JPYjZfaVo0ekZ2ZGZsMk9RbGZHbmdMbFJZdktFbWF1R09ZbENwTGlQN2NqVWZSblFQZTZ6RGtETnBpV2JrQS1Bc3NkenlUNG1qazYtQm9BVkJwS3ZERGNtWXFGSlBRTURMY1VWaTFEQTlGbUtUanMyZ19vbU5HemJZX2xDdjNuaEpJM2s5Z1dCb3R1OXEzZ1ZNZ3JiYXFEaF9YZTg3ZG43LTJ3OVVwb2RwYU8wTXRvVDlrUDRuUmtLYXAw?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-11-29",
+   "ai_summary": "Long lasting solid perfume market projected to 2035. Growth driven by travel retail and clean beauty.",
+   "excerpt": "Long Lasting Solid Perfume Market To 2035: Travel Retail and Clean Beauty Fuel Growth - News and Statistics IndexBox"
+  },
   {
    "title": "The 2026 Beauty Tech Worth The Splurge This Holiday Season - Yahoo",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUGNneFVhV1NwSVZnMXYzMnZLSEZ0OGtxdXk2LWV0RDBzelgzNXV5LXVfWi1TWGdHcmdHUGNNVGVtTi11YmU4TWlsYWV2eGppOFlQXzQwR1ZoWXBKRkJ6UndDVFJSSThYMHV1SHNDQ0l4cTA4cllncENycWJjbUpzVzFWSzZPRGkyOWpHZjhnTUNOZ2JOdS13eg?oc=5",
@@ -5582,213 +5636,6 @@
    "date": "2026-10-31",
    "ai_summary": "Ouai and Heaven Mayhem collaborate to create refillable fragrance necklaces that combine signature scents with vintage-inspired jewelry designs. The partnership offers a unique blend of beauty and accessory elements in a single product.",
    "excerpt": "The amulet necklaces bring together Ouai’s signature scents and Heaven Mayhem’s vintage-inspired jewelry designs."
-  },
-  {
-   "title": "Michael Kors finds a new audience on TikTok Shop ahead of Black Friday",
-   "url": "https://www.glossy.co/fashion/michael-kors-tiktok-shop-sales-gen-z/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Glossy",
-   "category": "💄 Brands & Retail",
-   "date": "2026-10-30",
-   "ai_summary": "Michael Kors finds a new audience on TikTok Shop ahead of Black Friday — Michael Kors says Gen‑Z shoppers barely knew the brand. Now, its TikTok Shop business is running at nearly four times expectations ahead of Black Friday.",
-   "excerpt": "Michael Kors says Gen-Z shoppers barely knew the brand. Now, its TikTok Shop business is running at nearly four times expectations ahead of Black Friday."
-  },
-  {
-   "title": "Ouai launches cinematic web series as long-form content trends: ‘People are craving a new version of authenticity’",
-   "url": "https://www.glossy.co/pop/ouai-launches-cinematic-web-series-as-long-form-content-trends-people-are-craving-a-new-version-of-authenticity/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Glossy",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-10-30",
-   "ai_summary": "Ouai launches cinematic web series as long‑form content trends: ‘People are craving a new version of authenticity’ — Glossy interviews Amanda Martinez, vp of brand marketing at P&G‑owned Ouai, about the brand's foray into long‑form cinematic content. For Ouai, long‑form content is the new foil to AI slop — and it's not alone. On Monday…",
-   "excerpt": "Glossy interviews Amanda Martinez, vp of brand marketing at P&G-owned Ouai, about the brand's foray into long-form cinematic content. For Ouai, long-form content is the new foil to AI slop — and it's not alone. On Monday…"
-  },
-  {
-   "title": "Estée Lauder Scheduled to Report Q1 Results Nov. 2 With $0.50 EPS Estimate - tokenpost.com",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aQXFvSDVrbnE1LWoxTGhrczFJVXRLMGJrVEVGaWFCVTdXcnhQa2dZeUN0MVhwVXN3LXdaZjh1NDZvdXFFNmFPSTVfaUcyaTI4bTJLUmZDUmI?oc=5",
-   "source": "Beauty M&A & Corporate (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-10-30",
-   "ai_summary": "Estée Lauder Scheduled to Report Q1 Results Nov. 2 With $0.50 EPS Estimate - tokenpost.com — Estée Lauder is scheduled to report Q1 results on November 2 with an EPS estimate of $0.50.",
-   "excerpt": "Estée Lauder Scheduled to Report Q1 Results Nov. 2 With $0.50 EPS Estimate tokenpost.com"
-  },
-  {
-   "title": "EXCLUSIVE: Hailey Bieber Opens Up About Women’s Health as Rhode Commits $5 Million to Research",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/hailey-bieber-rhode-womens-health-5-million-1239392562/",
-   "source": "WWD Beauty",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-10-30",
-   "ai_summary": "The Rhode founder discusses her personal connection to women's health, motherhood, her evolving role at E.l.f. Beauty and what's next for the brand.",
-   "excerpt": "The Rhode founder discusses her personal connection to women's health, motherhood, her evolving role at E.l.f. Beauty and what's next for the brand."
-  },
-  {
-   "title": "Thea Green, Founder of Nails Inc., Exits Company Following Sale to Pacific World Corp.",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/thea-green-founder-nails-inc-exits-company-following-sale-1239393014/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-10-30",
-   "ai_summary": "Green, who sold her nail salon and products company two years ago, said \"the customer has always been my number-one obsession — without them, nothing is possible.\"",
-   "excerpt": "Green, who sold her nail salon and products company two years ago, said \"the customer has always been my number-one obsession — without them, nothing is possible.\""
-  },
-  {
-   "title": "Margo Marrone Buys Back The Organic Pharmacy",
-   "url": "https://wwd.com/beauty-industry-news/skin-care/margo-marrone-buy-back-the-organic-pharmacy-1239392954/",
-   "source": "WWD Beauty",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-10-30",
-   "ai_summary": "Marrone sees an opportunity to bring the brand’s founding principles back into focus as interest in preventative wellness and longevity grows.",
-   "excerpt": "Marrone sees an opportunity to bring the brand’s founding principles back into focus as interest in preventative wellness and longevity grows."
-  },
-  {
-   "title": "Skin111’s Eva Alexandridis and Olivia de Rothschild Talk Longevity, Instinctive Entrepreneurship",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/skin111-eva-alexandridis-olivia-de-rothschild-longevity-entrepreneurship-1239387610/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-10-30",
-   "ai_summary": "At WWD x SKP Global Fashion & Beauty Summit in Wuhan, Eva Alexandridis and Olivia de Rothschild discussed the formative experiences that shaped their career and their personal understanding of longevity.",
-   "excerpt": "At WWD x SKP Global Fashion & Beauty Summit in Wuhan, Eva Alexandridis and Olivia de Rothschild discussed the formative experiences that shaped their career and their personal understanding of longevity."
-  },
-  {
-   "title": "Dr.Jart+ signs Katseye’s Yoonchae Jeung as first North America Brand Ambassador",
-   "url": "https://www.cosmeticsbusiness.com/dr-jart-signs-katseye-yoonchae-jeung-as-ambassador",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-10-30",
-   "ai_summary": "",
-   "excerpt": "South Korean singer and Katseye girl group member, Yoonchae Jeung, is the new face of Dr.Jart+’s Premium BB Cream, building on the Estée Lauder Companies-owned brand’s ‘legacy’ of collaborating with Korea’s ‘most excitin…"
-  },
-  {
-   "title": "Mercury, lead and methanol discovered in seized counterfeit cosmetics in the UK",
-   "url": "https://www.cosmeticsbusiness.com/mercury-lead-and-methanol-discovered-in-seized-counterfeit-cosmetics",
-   "source": "Cosmetics Business",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-10-30",
-   "ai_summary": "",
-   "excerpt": "An investigation by the Intellectual Property Office (IPO) found that four in ten seized counterfeit cosmetics tested failed safety checks, and the IPO is highlighting these risks via a new ‘Face the Fakes’ campaign"
-  },
-  {
-   "title": "Cosmetics Business picks: 7 new beauty launches to know this October",
-   "url": "https://www.cosmeticsbusiness.com/cosmetics-business-picks-7-new-launches-oct26",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-10-30",
-   "ai_summary": "",
-   "excerpt": "From blind-box collaborations with Hello Kitty to JVN Hair’s first foam product, a hairdryer designed for kids and a new entry into the skin care market from tech-led beauty brand ZIIP, discover this month’s biggest beau…"
-  },
-  {
-   "title": "The Organic Pharmacy reacquired by founder Margo Marrone",
-   "url": "https://www.cosmeticsbusiness.com/the-organic-pharmacy-reacquired-by-founder-margo-marrone",
-   "source": "Cosmetics Business",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-10-30",
-   "ai_summary": "",
-   "excerpt": "Margo Marrone has reacquired The Organic Pharmacy a decade after selling it to Italian pharmaceutical group Istituto Ganassini, aiming to re-bolster the brand’s ‘founding philosophy of health, detoxification and lifestyl…"
-  },
-  {
-   "title": "Selena Gomez and Demi Lovato reunite for ‘Delena’ Rare Beauty campaign",
-   "url": "https://www.cosmeticsbusiness.com/selena-gomez-and-demi-lovato-reunite-for-delena",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-10-30",
-   "ai_summary": "",
-   "excerpt": "The childhood friends have tapped into the beauty nostalgia trend with Rare Beauty’s new ‘Still Making Each Other Blush’ campaign, inspired by the pair’s film Princess Protection Program and The Demi + Selena Show YouTub…"
-  },
-  {
-   "title": "Exclusive: Glow Hub’s Tiffany Salmon-Mills is building a barrier-first lip care brand",
-   "url": "https://www.cosmeticsbusiness.com/exclusive-tiffany-salmon-mills-barrier-first-lip-care",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-10-30",
-   "ai_summary": "",
-   "excerpt": "BYORBE is the latest brand launch from Glow Hub’s Tiffany Salmon-Mills, taking lip care to new levels through a two-part treatment system built to work in tandem to repair the lip barrier while protecting from active ski…"
-  },
-  {
-   "title": "Is Kylie Jenner’s daughter Stormi planning to launch a beauty brand?",
-   "url": "https://www.cosmeticsbusiness.com/kylie-jenner-daughter-stormi-webster-beauty-brand",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-10-30",
-   "ai_summary": "",
-   "excerpt": "Stormi Webster, the daughter of make-up mogul Kylie Jenner, could be the latest celebrity offspring to enter the beauty business with their own brand, according to a recent trademark filing"
-  },
-  {
-   "title": "Retilance, elevating retinol science for multidimensional radiance",
-   "url": "https://www.cosmeticsbusiness.com/retilance-elevating-retinol-science-for-multidimensional-radiance",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-10-30",
-   "ai_summary": "Retilance™ is a next-generation active that elevates retinol science for multidimensional radiance.",
-   "excerpt": "Retilance™ is a next-generation active that elevates retinol science for multidimensional radiance"
-  },
-  {
-   "title": "EXCLUSIVE: Eredi Zucca Launches in the U.S. Via Violet Grey",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/italian-beauty-brand-eredi-zucca-violet-grey-launch-usa-market-1239391301/",
-   "source": "WWD Beauty",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-10-30",
-   "ai_summary": "Eredi Zucca launches in the U.S. via Violet Grey, marking a new distribution phase. The Milan-based grooming brand’s CEO outlines product expansion plans.",
-   "excerpt": "The Milan-based grooming brand’s CEO Fabio Cantù mapped out the next phase of distribution and product expansion."
-  },
-  {
-   "title": "K-beauty, tech in spotlight at BDA conference as global PE giants with $400 bn AUM target Korea - KED Global",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yUzZJV1ZfMXhSNjJ4UlRENlotMjk5Q2hvSDl1MGt1M04yS3daT2hBSnRGZUk1dm1MM0pwSnRLZkxuMENiNzdhY2xEZDBERVJxUWpJVXpheFR0T01fbEZRWHE3TGtRY2NNMUFKeGk3YTdNT28?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-10-30",
-   "ai_summary": "The BDA conference highlighted K‑beauty and technology, drawing attention from global private equity firms with $400 bn AUM targeting Korea.",
-   "excerpt": "K-beauty, tech in spotlight at BDA conference as global PE giants with $400 bn AUM target Korea KED Global"
-  },
-  {
-   "title": "13 Years In, Voesh Is Having A Major Retail Moment In Body Care",
-   "url": "https://www.beautyindependent.com/voesh-major-retail-moment-body-care/",
-   "source": "Beauty Independent",
-   "category": "💄 Brands & Retail",
-   "date": "2026-10-30",
-   "ai_summary": "Voesh, after thirteen years, is experiencing a significant retail breakthrough with a new brand image and expanded product line in body care.",
-   "excerpt": "Thirteen years after its founding, Voesh is having its breakout moment. Armed with a new look and a revamped lineup of products in the fast-growing body care category, the brand is making a major push into consumer retai…"
-  },
-  {
-   "title": "VMG Partners Backs Miss A At $750M Valuation As Dollar Beauty Retailer Targets $1B In Sales",
-   "url": "https://www.beautyindependent.com/vmg-partners-backs-miss-a-750m-valuation-dollar-beauty-retailer-targets-1b-sales/",
-   "source": "Beauty Independent",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-10-30",
-   "ai_summary": "VMG Partners has invested in Miss A, valuing the dollar beauty retailer at $750 million as it aims for $1 billion in sales by 2030.",
-   "excerpt": "As beauty consumers seek value, VMG Partners has acquired an undisclosed minority stake in Miss A at a roughly $750 million valuation as the dollar beauty retailer aims to generate $1 billion in annual sales by 2030. The…"
-  },
-  {
-   "title": "Can fashion be funny? How comedians became the faces of fall",
-   "url": "https://www.glossy.co/podcasts/can-fashion-be-funny-how-comedians-became-the-faces-of-fall/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Glossy",
-   "category": "💄 Brands & Retail",
-   "date": "2026-10-30",
-   "ai_summary": "Fashion brands are increasingly hiring comedians for their campaigns, moving beyond traditional celebrity partnerships to add humor to their messaging.",
-   "excerpt": "Recent fashion brand campaigns have gotten a lot funnier. Increasingly, brands are moving beyond working with athletes, musicians and influencers and are instead enlisting comedians for their campaigns."
-  },
-  {
-   "title": "EXCLUSIVE: Men’s Skin Care Brand Enhanse Makes Its Inaugural Move Into Brick-and-Mortar",
-   "url": "https://wwd.com/beauty-industry-news/skin-care/enhanse-skin-care-nordstrom-launch-1239389023/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-10-30",
-   "ai_summary": "Enhanse, a men’s skincare brand founded by Evangelo Bousis, is launching its first physical retail presence in Nordstrom stores.",
-   "excerpt": "The brand, founded by fashion veteran Evangelo Bousis, is hitting Nordstrom stores nationwide."
-  },
-  {
-   "title": "Luxury Briefing: What’s the true value of the vintage remake?",
-   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-connor-ives-vintage-coats-resale/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Glossy",
-   "category": "💄 Brands & Retail",
-   "date": "2026-10-30",
-   "ai_summary": "Luxury Briefing: What’s the true value of the vintage remake? — As vintage fashion increasingly influences luxury design, Connor Ives' coats have sparked questions about originality and the value of secondhand inspiration. Plus, the latest resale earnings, and Emilia Wickstead on the…",
-   "excerpt": "As vintage fashion increasingly influences luxury design, Connor Ives' coats have sparked questions about originality and the value of secondhand inspiration. Plus, the latest resale earnings, and Emilia Wickstead on the…"
-  },
-  {
-   "title": "Tate McRae launches namesake fragrance brand in partnership with Scent Beauty",
-   "url": "https://www.premiumbeautynews.com/en/tate-mcrae-launches-namesake,28438",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-10-30",
-   "ai_summary": "Tate McRae launches her own fragrance brand, Tate 01, in partnership with Scent Beauty. The collaboration marks her entry into the fragrance industry.",
-   "excerpt": "Canadian singer, songwriter, and dancer Tate McRae is entering into the fragrance industry with the launch of Tate 01, created in partnership with New York City-headquartered Scent Beauty, Inc. Crafted in collaboration w…"
   }
  ]
 }
