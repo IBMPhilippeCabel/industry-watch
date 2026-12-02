@@ -1,17 +1,242 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-01T10:29:00Z",
+ "updated": "2026-12-02T10:23:00Z",
  "briefing": {
-  "date": "2026-12-01",
-  "hook": "M&A buzz, market expansion, brand growth and innovation trends dominate today’s beauty landscape.",
+  "date": "2026-12-02",
+  "hook": "Day highlights strong supply gains, packaging regulation shifts, retail expansion, and AI‑driven M&A moves.",
   "categories": {
-   "📈 Market": "Sephora and Kiko Milano expand physical stores while Henkel partners with WWF Germany to boost packaging circularity.",
-   "💄 Brands & Retail": "Celebrity‑led brands top growth charts and TikTok Shop Black Friday sales surge, with Instagram Reels driving product demos.",
-   "🤝 Strategy & M&A": "Citi lifts Puig’s target price after Artessence deal, Galderma acquires ZO Skin Health, and CPL Aromas expands in Brazil.",
-   "💡 Innovation & Regulation": "Aptar Beauty launches spray solutions for ethanol‑free fragrances, Yuka adds safety ratings, and biotech advances hair science."
+   "📈 Market": "Jojoba Desert reports a record 2026 harvest, CPL Aromas showcases unconventional perfumery at Niche Show London, and Sephora and Kiko Milano expand physical stores, underscoring supply strength and retail growth.",
+   "💄 Brands & Retail": "Europerfumes pivots to incubate niche brands, Aerie opens a lower‑priced flagship on Fifth Avenue, Gisou extends its Sephora pop‑up, Artemis Patrick leads Sephora Americas, Dior Parfums launches a gingerbread‑themed shop at Selfridges, and CeraVe partners with Hollywood for media‑driven skin‑care outreach.",
+   "🤝 Strategy & M&A": "L’Oréal’s €1.5 billion AI bet positions it ahead of rivals, CPL Aromas strengthens Latin America with a Brazilian acquisition, Sonya Brown signals a new M&A cycle for science‑backed skincare, and APR Corp takes a majority stake in Brand501’s Dr. Melaxin.",
+   "💡 Innovation & Regulation": "PPWR pushes cosmetic packaging toward 2030 regulations, Shark Beauty launches a compact dual‑voltage hair dryer, Pantone designates 2027’s core shade Aqua Splash, and Estée Lauder leaders are recognized for ingredient and sustainability reforms."
   }
  },
  "articles": [
+  {
+   "title": "Jojoba Desert reports exceptional 2026 harvest",
+   "url": "https://www.cosmeticsbusiness.com/jojoba-desert-reports-exceptional-2026-harvest",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "Jojoba Desert reports exceptional 2026 harvest — Outstanding harvest quality and volume demonstrate the expertise and capabilities behind JD’s longstanding commitment to security of supply",
+   "excerpt": "Outstanding harvest quality and volume demonstrate the expertise and capabilities behind JD’s longstanding commitment to security of supply"
+  },
+  {
+   "title": "PPWR is changing cosmetic packaging: Is your portfolio ready for 2030?",
+   "url": "https://www.cosmeticsbusiness.com/ppwr-is-changing-cosmetic-packaging-is-your-portfolio",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-02",
+   "ai_summary": "PPWR is changing cosmetic packaging: Is your portfolio ready for 2030? — Recyclability, recycled content and packaging minimisation are moving from sustainability ambitions to regulatory requirements. For cosmetic brands, this changes how plastic packaging needs to be designed. And with 2030 …",
+   "excerpt": "Recyclability, recycled content and packaging minimisation are moving from sustainability ambitions to regulatory requirements. For cosmetic brands, this changes how plastic packaging needs to be designed. And with 2030 …"
+  },
+  {
+   "title": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/europerfumes-strategy-marisa-auciello-president-1239473325/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-02",
+   "ai_summary": "Europerfumes is redefining its role in the fragrance industry, moving from distributor to incubator and accelerator for niche perfume brands under its new strategy.",
+   "excerpt": "Europerfumes is looking to redefine its role in the fragrance industry, evolving from distributor to incubator and accelerator for niche perfume brands under its new strategy."
+  },
+  {
+   "title": "Wellness Briefing: Why is everyone talking about kratom? Plus, news",
+   "url": "https://www.glossy.co/beauty/wellness/why-is-everyone-talking-about-kratom-plus-news/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-02",
+   "ai_summary": "The Wellness Briefing highlights the growing discussion around kratom, while also covering trends in weighted vest sales, GTA 6’s impact on gym attendance, and a new A24-produced HBO Max docuseries.",
+   "excerpt": "For the Wellness Briefing, Glossy distills the growing conversation around the controversial supplement kratom. Additionally, weighted vest sales surge, GTA 6 slows gym attendance, and a new A24-produced HBOMax docuserie…"
+  },
+  {
+   "title": "Aerie bets on lower-priced activewear at its new Fifth Avenue flagship",
+   "url": "https://www.glossy.co/fashion/aerie-offline-flatiron-nyc-flagship/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-02",
+   "ai_summary": "Aerie’s new Fifth Avenue flagship features lower-priced activewear, including $55 leggings and a putting green, as part of its strategy to attract a broader customer base.",
+   "excerpt": "Bras downstairs, $55 leggings and a putting green upstairs. Inside Aerie’s bet on lower-priced activewear at its new Manhattan flagship."
+  },
+  {
+   "title": "EXCLUSIVE: Gisou Expands Its Gloss Shop Holiday Pop-up in Partnership With Sephora",
+   "url": "https://wwd.com/beauty-industry-news/hair/gisou-sephora-holiday-pop-up-1239470608/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-02",
+   "ai_summary": "Gisou is expanding its Gloss Shop Holiday Pop-up in partnership with Sephora, extending the immersive activation from 44 to 46 Grand Street in SoHo.",
+   "excerpt": "The immersive activation, open Thursday through Sunday, will extend from 44 to 46 Grand Street in SoHo."
+  },
+  {
+   "title": "The Double Standards Exposed By Hailey Bieber’s DealBook Interview",
+   "url": "https://www.beautyindependent.com/double-standards-exposed-hailey-bieber-dealbook-interview/",
+   "source": "Beauty Independent",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "Hailey Bieber’s interview at DealBook has sparked debate over business acumen expectations for celebrities and women in the industry.",
+   "excerpt": "Hailey Bieber’s Nov. 18 interview with Andrew Ross Sorkin at The New York Times’ DealBook Summit has sparked considerable debate about what constitutes business acumen, the expectations placed on celebrity and female fou…"
+  },
+  {
+   "title": "Norwest’s Sonya Brown On Why Beauty Is On The “Cusp Of Another Cycle Of M&A”",
+   "url": "https://www.beautyindependent.com/norwest-sonya-brown-why-beauty-cycle-ma/",
+   "source": "Beauty Independent",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "Sonya Brown discusses how beauty is poised for another M&A cycle, reflecting on past investments and the evolving attractiveness of science-backed skincare.",
+   "excerpt": "When Norwest general partner Sonya Brown spearheaded the firm’s investment in PCA Skin in 2013, science-backed skincare wasn’t the investor darling it is today. Four years later, Colgate-Palmolive struck a deal to acquir…"
+  },
+  {
+   "title": "From Makeup Chair to Clean Beauty Innovation: Lina's Vision for Modern Cosmetics - Modern Luxury",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYVhFY3N1c3Fia1JUczJSWlBDNkQxa3VhdGZ5NlN2VHUxbkx6S1dxdG9od3JNdEd0a21LVXBob1hlUnBZVlllQzBIMWdOS0ZNQnVfT09Pc2FDQ2dvOVBxYmZxc0V2MjNIdGZrM1NneW1UWllQUmtZS3hQUS1MWGtxWnR2eU1oeS01RW9MMlRDbzM2TzZ3RDJaUV9NSV9hNVAxSzVVMjZDdThxUnlo?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-01",
+   "ai_summary": "Lina shares her vision for modern cosmetics, transitioning from a makeup chair to clean beauty innovation.",
+   "excerpt": "From Makeup Chair to Clean Beauty Innovation: Lina's Vision for Modern Cosmetics Modern Luxury"
+  },
+  {
+   "title": "EXCLUSIVE: Artemis Patrick Named President and Chief Executive Officer of Sephora Americas",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/sephora-artemis-patrick-latin-america-1239473497/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-01",
+   "ai_summary": "Artemis Patrick has been named President and Chief Executive Officer of Sephora Americas, expanding her role beyond Sephora North America.",
+   "excerpt": "The appointment marks an expansion of Patrick’s role, as she currently holds the position of president and chief executive officer of Sephora North America."
+  },
+  {
+   "title": "Christian Dior Parfums Takes Over Selfridges’ Corner Shop With a Golden Gingerbread Fantasy Installation",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/dior-parfums-selfridges-corner-shop-debut-gingerbread-theme-1239466912/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-01",
+   "ai_summary": "Christian Dior Parfums has taken over Selfridges’ corner shop with a golden gingerbread fantasy installation, offering makeup and fragrance inspired by Dior’s heritage and the aroma of Christmas gingerbread.",
+   "excerpt": "Running through Jan. 3, The Sweet Atelier of Dreams offers makeup and fragrance inspired by Dior’s heritage and the alluring aroma of Christmas gingerbread."
+  },
+  {
+   "title": "CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer?",
+   "url": "https://www.glossy.co/beauty/cerave-dune-part-three-marketing-campaign-results/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-01",
+   "ai_summary": "CeraVe’s partnership with Hollywood has generated significant media impressions and social views, aiming to use entertainment-led marketing to attract new skin‑care customers.",
+   "excerpt": "CeraVe's first film partnership has generated nearly 3.5 billion earned media impressions and over 7 million organic social views in two weeks. The brand is betting that entertainment-led marketing can recruit new skin-c…"
+  },
+  {
+   "title": "CPL Aromas expands in Brazil with the acquisition of Crecência",
+   "url": "https://www.cosmeticsbusiness.com/cpl-aromas-expands-in-brazil-with-the-acquisition",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "CPL Aromas expands in Brazil with the acquisition of Crecência — CPL Aromas has acquired Brazilian fragrance manufacturer Crecência Industria E Comercio De Fragancias LTDA to strengthen its presence in Latin America, building on its 2022 acquisition of Chemarome Brasil and expanding i…",
+   "excerpt": "CPL Aromas has acquired Brazilian fragrance manufacturer Crecência Industria E Comercio De Fragancias LTDA to strengthen its presence in Latin America, building on its 2022 acquisition of Chemarome Brasil and expanding i…"
+  },
+  {
+   "title": "Mapping Beauty’s Future: From Selfie Beauty to Self Beauty",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/cosmoprof-from-selfie-beauty-to-self-beauty-1239472376/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-01",
+   "ai_summary": "WWD’s Beauty Inc executive editor Jenny B. Fine convened Fernanda Pigatto of BEAUTYSTREAMS and Francesca Maturi of COSMOPROF to discuss the beauty industry’s latest evolution.",
+   "excerpt": "WWD’s Beauty Inc executive editor Jenny B. Fine brought together Fernanda Pigatto of BEAUTYSTREAMS and Francesca Maturi of COSMOPROF to discuss the beauty industry’s latest evolution."
+  },
+  {
+   "title": "Shark Beauty Unveils Travel Hair Dryer",
+   "url": "https://wwd.com/beauty-industry-news/hair/shark-beauty-travel-hair-dryer-1239470581/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-01",
+   "ai_summary": "Shark Beauty has unveiled a travel hair dryer, a dual-voltage Shark Jet that delivers full-size power in a smartphone-sized design, launching in six colorways and two configurations.",
+   "excerpt": "The dual-voltage Shark Jet hair dryer delivers full-size power in a smartphone-sized design, launching in six colorways and two configurations."
+  },
+  {
+   "title": "L’Oréal’s €1.5 billion artificial intelligence investment puts it five years ahead of rivals",
+   "url": "https://www.cosmeticsbusiness.com/loreal-billions-artificial-intelligence-investment-puts-ahead-rivals",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "L’Oréal’s €1.5 billion artificial intelligence investment puts it five years ahead of rivals — According to analysts at investment bank Jefferies, the CeraVe and Garnier owner’s bets on artificial intelligence (AI) are expected to drive both L’Oréal’s sales and margins",
+   "excerpt": "According to analysts at investment bank Jefferies, the CeraVe and Garnier owner’s bets on artificial intelligence (AI) are expected to drive both L’Oréal’s sales and margins"
+  },
+  {
+   "title": "BLD BRO secures £2 million investment after doubling revenue in 2026",
+   "url": "https://www.cosmeticsbusiness.com/bld-bro-secures-2-million-investment-after-doubling-revenues",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "BLD BRO secures £2 million investment after doubling revenue in 2026 — The fresh funding, led by CPG venture capital firm Homegrown Ventures, will be used to accelerate the scalp and skin care brand’s presence across international markets",
+   "excerpt": "The fresh funding, led by CPG venture capital firm Homegrown Ventures, will be used to accelerate the scalp and skin care brand’s presence across international markets"
+  },
+  {
+   "title": "CPL Aromas explores the unexpected at Niche Show London 2026",
+   "url": "https://www.cosmeticsbusiness.com/cpl-aromas-explores-the-unexpected-at-niche-show",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-01",
+   "ai_summary": "CPL Aromas explores the unexpected at Niche Show London 2026 — At the Bomb Factory Art Gallery in Marylebone, London, CPL Aromas celebrated the unconventional side of perfumery at Niche Show London. As an official sponsor of the event, CPL Aromas presented an original collection cre…",
+   "excerpt": "At the Bomb Factory Art Gallery in Marylebone, London, CPL Aromas celebrated the unconventional side of perfumery at Niche Show London. As an official sponsor of the event, CPL Aromas presented an original collection cre…"
+  },
+  {
+   "title": "Pantone unveils ‘soothing’ Aqua Splash as colour of the year 2027",
+   "url": "https://www.cosmeticsbusiness.com/pantone-unveils-aqua-splash-colour-of-the-year-2027",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-01",
+   "ai_summary": "Pantone has named light blue-green hue Pantone 14-4812 Aqua Splash its core colour for 2027, and has revealed how the shade will impact make-up, hair and nails next year.",
+   "excerpt": "The global authority on colour has named light blue-green hue Pantone 14-4812 Aqua Splash its core colour for 2027, and has revealed how the shade will impact make-up, hair and nails next year"
+  },
+  {
+   "title": "Bobbi Brown issues playful response to Hailey Bieber’s Rhode x Jones Road Beauty shipping mishap",
+   "url": "https://www.cosmeticsbusiness.com/bobbi-brown-issues-playful-response-rhode-shipping-mishap",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-01",
+   "ai_summary": "Jones Road founder Bobbi Brown took to the comments section after a viral video highlighted a shipping mishap involving a customer order from Hailey Bieber’s Rhode.",
+   "excerpt": "Jones Road founder Bobbi Brown took to the comments section after a viral video highlighted a shipping mishap involving a customer order from Hailey Bieber’s Rhode"
+  },
+  {
+   "title": "Three Estée Lauder Companies leaders recognised for R&D work at 2026 CEW Innovators awards",
+   "url": "https://www.cosmeticsbusiness.com/three-est%C3%A9e-lauder-companies-leaders-recognised-cew-innovators-2026",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-01",
+   "ai_summary": "Estée Lauder Companies executives Jeanna Zguris, Winona Mold and Marianne Russo have been recognised for their work across ingredients, sustainability and packaging, with the latter being credited for the reformulation o…",
+   "excerpt": "Estée Lauder Companies executives Jeanna Zguris, Winona Mold and Marianne Russo have been recognised for their work across ingredients, sustainability and packaging, with the latter being credited for the reformulation o…"
+  },
+  {
+   "title": "Exclusive: Kayali expands Calm partnership with Mona Kattan-narrated guided experience",
+   "url": "https://www.cosmeticsbusiness.com/exclusive-kayali-expands-calm-partnership-with-mona-kattan",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-01",
+   "ai_summary": "Fragrance brand Kayali is building on its existing mental health advocacy as it expands its partnership with mental health app Calm, with founder Mona Kattan narrating a new guided audio experience inviting listeners to …",
+   "excerpt": "Fragrance brand Kayali is building on its existing mental health advocacy as it expands its partnership with mental health app Calm, with founder Mona Kattan narrating a new guided audio experience inviting listeners to …"
+  },
+  {
+   "title": "Medicube owner APR to acquire viral K-beauty brand Dr. Melaxin",
+   "url": "https://www.cosmeticsbusiness.com/medicube-owner-apr-to-acquire-dr-melaxin",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "Korean company APR Corporation has signed an acquisition agreement to take an 87.3% stake in Brand501, the parent company of derma skin care label Dr. Melaxin, for approximately KRW390 billion",
+   "excerpt": "Korean company APR Corporation has signed an acquisition agreement to take an 87.3% stake in Brand501, the parent company of derma skin care label Dr. Melaxin, for approximately KRW390 billion"
+  },
+  {
+   "title": "Cosmetics Business Innovation Awards return for 2027: Everything you need to know",
+   "url": "https://www.cosmeticsbusiness.com/cosmetics-business-innovation-awards-return-for-2027-everything",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-01",
+   "ai_summary": "The Cosmetics Business Innovation Awards has officially opened entries for its second edition. From the updated award categories to key dates, here's what's in store for 2027",
+   "excerpt": "The Cosmetics Business Innovation Awards has officially opened entries for its second edition. From the updated award categories to key dates, here's what's in store for 2027"
+  },
+  {
+   "title": "The next generation of sunscreen: Cosmewax advances innovation in sun care",
+   "url": "https://www.cosmeticsbusiness.com/the-next-generation-of-sunscreen-cosmewax-advances-innovation",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-01",
+   "ai_summary": "Cosmewax has created a new generation of sunscreen that emphasizes convenience, invisible finishes, hybrid skincare, and enhanced sensory experiences.",
+   "excerpt": "The Spanish cosmetics contract manufacturer has developed a new generation of sun protection products focused on convenience, invisible finishes, hybrid skincare and enhanced sensory experiences"
+  },
   {
    "title": "Citi raises TP for Puig, applauding Artessence acquisition - www.marketscreener.com",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZldHZGVZMEhZMGNjcEs4TlNaMXVHNFMxSHRtcnhzWVoxQS13S2hrQ3h2TFZIa2VqbFVBcTBWbjRCbktLRW0tY2ZQX1hnaDkwRHdqVXhlSVFWWUJmWXltSkJSRWdYLVFUMmV5Z3J0UkJZQjBFZFRhekpPb2pHUjdQRmx6QUFmZDNKZGJZWEJZdnFHLWFsVE55NEN5OGJKajRqRGxUZVFDUWdweVpfYkVJMWZleFVXQjhRZUY2QzAxMHc1XzN3bjctT1pNbmlHekg2TU1fTXRTSQ?oc=5",
@@ -5951,24 +6176,6 @@
    "date": "2026-11-02",
    "ai_summary": "Aros Group unveils a hinged paper makeup case with an adjustable mirror — Aros Group, formerly known as Jujin New York, received two distinctions at the 2026 Pentawards for Paper Palette, a paper-based compact built around a proprietary, patent-pending hinge that holds the lid, and its mirror,…",
    "excerpt": "Aros Group, formerly known as Jujin New York, received two distinctions at the 2026 Pentawards for Paper Palette, a paper-based compact built around a proprietary, patent-pending hinge that holds the lid, and its mirror,…"
-  },
-  {
-   "title": "CMS CONSULTING: Combining precision, quality and social responsibility in cosmetic packaging",
-   "url": "https://www.cosmeticsbusiness.com/cms-consulting-combining-precision-quality-and-social-responsibility",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-01",
-   "ai_summary": "CMS CONSULTING offers flexible, high-quality secondary packaging and assembly solutions for the cosmetics industry, combining specialist expertise with a strong commitment to sustainability and inclusive employment.",
-   "excerpt": "Czech-based CMS CONSULTING offers flexible, high-quality secondary packaging and assembly solutions for the cosmetics industry, combining specialist expertise with a strong commitment to sustainability and inclusive empl…"
-  },
-  {
-   "title": "Next generation: Paris Packaging Week unveils its 2027 Future Leaders cohort",
-   "url": "https://www.premiumbeautynews.com/en/next-generation-paris-packaging,28440",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-01",
-   "ai_summary": "Paris Packaging Week has unveiled its 2027 Future Leaders cohort, featuring ten young professionals from Europe, Africa, and North America who will be celebrated at Paris Expo Porte de Versailles.",
-   "excerpt": "Paris Packaging Week has unveiled the ten young professionals who will be celebrated on February 3-4, 2027, at Paris Expo Porte de Versailles. Representing businesses across Europe, Africa and North America, they make up…"
   }
  ]
 }

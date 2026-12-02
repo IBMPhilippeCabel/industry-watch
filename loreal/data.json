@@ -1,17 +1,125 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/loreal/",
- "updated": "2026-12-01T10:29:00Z",
+ "updated": "2026-12-02T10:23:00Z",
  "briefing": {
-  "date": "2026-12-01",
-  "hook": "L'Oréal's AI focus dominates news, with Jefferies bullish and strategic hires highlighted.",
+  "date": "2026-12-02",
+  "hook": "L'Oréal refocuses on selective acquisitions while boosting AI, drawing bullish analyst sentiment.",
   "categories": {
-   "🤝 Strategy & M&A": "L'Oréal is preparing graduate hires for AI, positioning itself five years ahead of competitors through significant AI investments.",
-   "💄 Brands & Launches": "Highfy partners with CeraVe as its official distributor in Pakistan.",
-   "💡 Beauty Tech & ESG": "Jefferies upgrades L'Oréal to Buy, raising price target 44% on its AI strategy, underscoring the company's leading position in beauty tech.",
-   "📈 Market": "Eric Derouin takes the helm of Faber-Castell Cosmetics as Managing Director."
+   "🤝 Strategy & M&A": "L'Oréal’s CFO clarified the group will not acquire all of Galderma and supports Armani’s independence ahead of a stake sale.",
+   "💄 Brands & Launches": "L'Oréal Paris launched the True Match Tinted Balm, promising instant complexion improvement for lackluster skin.",
+   "💡 Beauty Tech & ESG": "Jefferies upgraded L'Oréal to Buy, citing its AI investment that positions the group years ahead of rivals.",
+   "📈 Market": null
   }
  },
  "articles": [
+  {
+   "title": "L'Oréal Not Interested In Taking Over All Of Galderma, Says CFO - ESM Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTU94VG1TekpoVDJPMWxMaU5zMkVzcDNqdHZ2Zk9tWmRHSVI5QVBLWXM3SkVzb0ZVSHhTQVRlRV9DUFdPTzV1d1pkMnJoZE1JVmVqbk9iMUFiTWxPUjhOWXVNM2xpMnc4dE91bkd0bGRLSmNZNGR4Z1RWVWNwQzQ4ZUNaZXVpNWpGc0cwYzdrVHR0SmRVU2lyNDBnbk04M0F4MGZaaG9WRUw?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "L'Oréal CFO states the company is not interested in acquiring all of Galderma, clarifying its acquisition strategy.",
+   "excerpt": "L'Oréal Not Interested In Taking Over All Of Galderma, Says CFO ESM Magazine"
+  },
+  {
+   "title": "L'Oréal : Deutsche Bank gives a Sell rating - marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeDcydDFVV0N5eDJtclJkeVhyNTFDdFdTVlVlQkdPaWJCQWZndE1EcktPU003NXp3ZUFSWWtyaTBjeUlhU0p6LWdzVGNsY1BnRk1wWUNBLW1PQXJLRThBd0E5OU51X1hJQ1FqdG1vaWdUX0VtNWthTkxiQzFSYlpsUnBKTE1EeDVGM2pnbUFEOFBEaXJPZm1TN2hB?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "Deutsche Bank assigns a Sell rating to L'Oréal, reflecting its market assessment.",
+   "excerpt": "L'Oréal : Deutsche Bank gives a Sell rating marketscreener.com"
+  },
+  {
+   "title": "L’Oréal CFO Supports Armani’s Independence Ahead of Stake Sale - Global Cosmetics News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOTBGMFlsN3BoQ2xvRk8yYlBRaUFjZVFRdDVuclc5UldYbGVaanUyNlNzbnBVYl82THdBbFVzbDVmWHRobGc1d3lwVEhEcldNQlJCVmdGbldnNG9wVTRuVUM3OVA0VVNqR3hOOEJTREVZX01LX3lkU2kyQi1FekdXS0RNMHE4UnIteHBBenFGdVNIZDRvcUctSWo2aFk4QQ?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "L’Oréal CFO supports Armani’s independence ahead of a stake sale, indicating a strategic stance on the partnership.",
+   "excerpt": "L’Oréal CFO Supports Armani’s Independence Ahead of Stake Sale Global Cosmetics News"
+  },
+  {
+   "title": "Cosmax Wins L'Oréal's 2026 Sustainability Award - Businesskorea",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50eVRVblFsV0hoOHRLYXhYdTdLWHNfenZaUE1ZRHhWVHVQN0RNUXZ1NU5qaHdPMDU1R192SUFQWk9KdzR0VFFJRlJsc0tpdzhMc3F3S19hd1B0VVVDVlNnSGlkVC05eEpmWmdpbGxtYkxBdUNy?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "Cosmax wins L’Oréal's 2026 Sustainability Award, highlighting its commitment to sustainable practices.",
+   "excerpt": "Cosmax Wins L'Oréal's 2026 Sustainability Award Businesskorea"
+  },
+  {
+   "title": "L'Oreal Says It’s Not Buying All Of Galderma - Finimize",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LWEhWb1F5SlAtbGVGckJtQXJYQzlzeUJTMkhEMXp3a2hEcW1JeDk2YXNmUmJGbEEtb3FmaE50cE9RRUxBQU41cnN6dVMwdW92WTVRWXJiVzBBeExHZGRKajVDcjRESWM1aGNEbkhEXzJFQlhKcFFLYUNWWQ?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "L'Oreal Says It’s Not Buying All Of Galderma - Finimize",
+   "excerpt": "L'Oreal Says It’s Not Buying All Of Galderma Finimize"
+  },
+  {
+   "title": "CeraVe's 'Dune' campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer? - glossy.co",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSmZ2Y2lqZl82Qi1qOUh5cm9RX3ZpeFA0eVdMWXJXb3hMRWNuNXl2U04tNkVialBZa3U0U2x6VW9JMUs0MGJjekdNTE42ZkVaYzhzajE1YUwyazFnaDlkVHpGRlVuRTlpQk10NEdhQWZJNDdDYlotdjA2X0FyMEZES0I2a2ZPdw?oc=5",
+   "source": "L'Oréal Brands (Google News)",
+   "category": "💄 Brands & Launches",
+   "date": "2026-12-01",
+   "ai_summary": "CeraVe's 'Dune' campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer? - glossy.co",
+   "excerpt": "CeraVe's 'Dune' campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer? glossy.co"
+  },
+  {
+   "title": "CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer?",
+   "url": "https://www.glossy.co/beauty/cerave-dune-part-three-marketing-campaign-results/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "📈 Market",
+   "date": "2026-12-01",
+   "ai_summary": "CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer? — CeraVe's first film partnership has generated nearly 3.5 billion earned media impressions and over 7 million organic social views in two weeks. The brand is betting that entertainment-led marketing can recruit new skin-c…",
+   "excerpt": "CeraVe's first film partnership has generated nearly 3.5 billion earned media impressions and over 7 million organic social views in two weeks. The brand is betting that entertainment-led marketing can recruit new skin-c…"
+  },
+  {
+   "title": "If Your Complexion Has Been Looking Lackluster, the L'Oréal Paris True Match Tinted Balm Will Fix That Instantly - Who What Wear",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa0lCaEpXU2w1bnl5Z1JTZ3hLLURsakM1ZGJqT05fZWo5NFNfd2JTRERlRUFqX0FBUE41UEx6LXRuSms5TTVZbmRSdzdRTEZzeGs3OGk4a2N2cFVVMy1KVUZlaW8xRm11ODlpLVVrcU5xT2VvbTFWU3dtanJnQkpuNFMtX1JkY0NYbnRxTG1NTQ?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "The L'Oréal Paris True Match Tinted Balm promises instant complexion improvement for lackluster skin.",
+   "excerpt": "If Your Complexion Has Been Looking Lackluster, the L'Oréal Paris True Match Tinted Balm Will Fix That Instantly Who What Wear"
+  },
+  {
+   "title": "L’Oréal Paris & Ariana Greenblatt Stand Up to Harassment - Beauty Packaging",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRXZVSGFFNTlmNElaM09md2x6TUJTcFR1Yy1LS0hUZkJDMTZieUxUd2FiX212LTdVMXd1ZnBEUHN5eUpRa1JZRUh4N2pQM2llMmtNWGJSOW0zYTNFQTlxN0FHM0FGM2xSM2RsNEFyQ051QUFnTkZ6R20tNDh5RzB5QkYwX1VCQ0p1czJLaHBTd0k2U2c0MF9ib0NaTEItbmR0OXc?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "L’Oréal Paris & Ariana Greenblatt Stand Up to Harassment - Beauty Packaging",
+   "excerpt": "L’Oréal Paris & Ariana Greenblatt Stand Up to Harassment Beauty Packaging"
+  },
+  {
+   "title": "L’Oréal’s €1.5 billion artificial intelligence investment puts it five years ahead of rivals - Cosmetics Business",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWF2T2kyaGFGSU1hNDUxY2wtcWc3bmtxQTB4c2JJVHZGdm1UMGZ2X0ozNGdjei12YlNTdVY4MmZJODQtTS1tZEIyRXZ1TlVuQ3VTT21aUjhKOV9vN0N4QUhQeTlZV0JkcWpoNjQtaVVqTko5OFUyTDVrUU9hOVhKbDVYWmZCOEJsZ0Z0cE0xWWVYeTdVV2lzejBZTmFlNXM?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "L’Oréal’s €1.5 billion artificial intelligence investment puts it five years ahead of rivals - Cosmetics Business",
+   "excerpt": "L’Oréal’s €1.5 billion artificial intelligence investment puts it five years ahead of rivals Cosmetics Business"
+  },
+  {
+   "title": "L’Oréal’s €1.5 billion artificial intelligence investment puts it five years ahead of rivals",
+   "url": "https://www.cosmeticsbusiness.com/loreal-billions-artificial-intelligence-investment-puts-ahead-rivals",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "L’Oréal’s €1.5 billion artificial intelligence investment puts it five years ahead of rivals — According to analysts at investment bank Jefferies, the CeraVe and Garnier owner’s bets on artificial intelligence (AI) are expected to drive both L’Oréal’s sales and margins",
+   "excerpt": "According to analysts at investment bank Jefferies, the CeraVe and Garnier owner’s bets on artificial intelligence (AI) are expected to drive both L’Oréal’s sales and margins"
+  },
+  {
+   "title": "L’Oréal Gains Five-Year Lead With Multimillion-Dollar AI Investment - Modaes",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSzVkbHRjd1ZjUlRNR0pEWkZUR19HU0JqQm00Z1RjeE5ZUnI0bFNTWV9lYXJwTHVYb00ya3FZRUdlbXBzTGw4M3VSc1c1LUJnRjZOVXZOMU90TEswUFdnMWQ3VkF6SFVBUllmZ2Q1Yy16TGYxOFRrd0dxQkM4NW9TVDdOX3NjTkJnUDdvTDhCWl9ncFI4Yk0ySzdDT3FvbjlRTUVRS3l3TGF0U19ySUNvdGVFek1jYUpxYWdZY0RzUnJ3N0dLbW1NUjRwVFowRGYt?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "L'Oréal secures a five-year lead with a multimillion-dollar AI investment, underscoring its focus on technology advancement.",
+   "excerpt": "L’Oréal Gains Five-Year Lead With Multimillion-Dollar AI Investment Modaes"
+  },
   {
    "title": "Digital natives, but not yet AI-ready: How L’Oréal is preparing its graduate hires - HRM Asia",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQW5MYTQ4TTZodWhaSjM3VmQyV2J4SGRXNUx3ZHNZVl9rQUlPQnN4T1hQWkY3eVBQYU55QnAtV3BYSU54VnhXWEMwRWk2clc2dFdlVFoxZTZmMkpZZ2xsQmgyYlFDaW03ZHRCd1ZMdWlmeU5YaG5zbmgyb0I5em5mRWY5aFVSNlNiUDhSbGxPZkhrWm8yRG1nSEltT2JVX2Vac0E?oc=5",
@@ -2369,24 +2477,6 @@
    "date": "2026-11-02",
    "ai_summary": "Miley Cyrus launches a glamorous Maybelline campaign to kick off the Christmas season, featuring her in a festive promotional shoot.",
    "excerpt": "Miley Cyrus kicks off Christmas season with glamorous Maybelline campaign Minute Mirror"
-  },
-  {
-   "title": "L'Oréal: The World's Beauty Champion Still Isn't A Buy (LRLCY) - Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZVZ2SWVvUDd1UXlTZW1TMEpPWW43MGNqdkRJNUxLNUZWR0l1WHpDdnp4LWl1MkNUaEJ4RkoxYnRwNnlDc2xYSTJwbnhMMGVYUFBRU1VYT2dqVVAybjhkN3l6azc2UTlMVko4ZXZoNmpSajlzelp0cGRIVExETUQxRk5yYTZhQUMyd1Jv?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-01",
-   "ai_summary": "L'Oréal remains a leading beauty company but is not considered a good investment opportunity. The analysis suggests that despite its market position, the stock may not offer attractive returns.",
-   "excerpt": "L'Oréal: The World's Beauty Champion Still Isn't A Buy (LRLCY) Seeking Alpha"
-  },
-  {
-   "title": "Giorgio Armani’s Heirs Weigh LVMH, L’Oréal and EssilorLuxottica for Billionaire’s 15% Stake Sale - CEOWORLD magazine",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWWJuMU94WndVRFJ5cVNpRl9Qd0gyS3dzdlB0LXRqZm9VNmVSLXA5QjlkWi1qcWJIMW1McW9oVHNRRTc5VVFjZmlYZmliUWNfOENzZ0c5TmFUTm9PRkRzRGtJMkdqQk1UaE5lTS1LWHY5ZU41WHU5U3YwUWo1THAtbFl0a296alZiMTdJUXpwdndPUFJacE1IU2V5dzhVX2ZtcEN5N083R25fVE1BRVFWbVZMZEFDOFFuYm1WZlhJVzNyZw?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-01",
-   "ai_summary": "Giorgio Armani’s heirs are evaluating offers from LVMH, L’Oréal, and EssilorLuxottica for the sale of a 15% stake in the fashion house. The decision reflects the high value and strategic interest of these major players in the luxury sector.",
-   "excerpt": "Giorgio Armani’s Heirs Weigh LVMH, L’Oréal and EssilorLuxottica for Billionaire’s 15% Stake Sale CEOWORLD magazine"
   }
  ]
 }

@@ -1,17 +1,80 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-01T10:29:00Z",
+ "updated": "2026-12-02T10:23:00Z",
  "briefing": {
-  "date": "2026-12-01",
-  "hook": "Today’s pet‑food news highlights leadership shifts, new breed diets, and a litter‑industry acquisition.",
+  "date": "2026-12-02",
+  "hook": "Today’s pet food news highlights European brand investments, a Mars factory upgrade, and a new litter acquisition, while market data shows modest sales shifts and a focus on sustainability.",
   "categories": {
-   "📈 Market": "MONIC Group’s board reshuffle and NARA’s award to David Kirstein signal leadership focus in the pet‑food sector.",
+   "📈 Market": "Smucker’s pet food sales dipped 2% in Q2 as cat food strength offset weaker dog snacks, reflecting modest market shifts.",
    "⚖️ Regulation": null,
-   "💡 Innovation": "Royal Canin’s first new breed diet in five years, PetMD’s top cat food list, and industry rankings spotlight innovation and sustainability.",
-   "🤝 M&A": "Intersand’s purchase of Targeted Pet Care’s litter division expands its recycled and plant‑based brand portfolio."
+   "💡 Innovation": "Pet players received awards for innovation and sustainability, underscoring industry focus on eco‑friendly practices.",
+   "🤝 M&A": "Mars is upgrading factories in France and the UK to boost production efficiency and support animal health, while Intersand expands its litter portfolio with a new acquisition."
   }
  },
  "articles": [
+  {
+   "title": "European pet brands announce investments, sales growth, revamped lines",
+   "url": "https://www.petfoodindustry.com/regions/europe/article/16579624/european-pet-brands-announce-investments-sales-growth-revamped-lines",
+   "source": "Petfood Industry",
+   "category": "🤝 M&A",
+   "date": "2026-12-01",
+   "ai_summary": "European pet brands announce investments, sales growth, revamped lines — Learn the latest news from Canina, a German pet supplement maker, plus UK plant-based brand Omni and Vafo Group’s Austrian cat...",
+   "excerpt": "Learn the latest news from Canina, a German pet supplement maker, plus UK plant-based brand Omni and Vafo Group’s Austrian cat..."
+  },
+  {
+   "title": "Women in Agribusiness to host 2027 Summit in Minneapolis",
+   "url": "https://www.petfoodprocessing.net/articles/21121-women-in-agribusiness-to-host-2027-summit-in-minneapolis",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-01",
+   "ai_summary": "Women in Agribusiness to host 2027 Summit in Minneapolis — The event will deliver insights on the US and global ag markets, risk and strategic management best practices, and the impact of consumer trends.",
+   "excerpt": "The event will deliver insights on the US and global ag markets, risk and strategic management best practices, and the impact of consumer trends."
+  },
+  {
+   "title": "APPA releases 2026 Holiday Gift Guide",
+   "url": "https://www.petfoodprocessing.net/articles/21120-appa-releases-2026-holiday-gift-guide",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-01",
+   "ai_summary": "APPA releases 2026 Holiday Gift Guide — The guide is a curated roundup of more than 90 must-have holiday pet products.",
+   "excerpt": "The guide is a curated roundup of more than 90 must-have holiday pet products."
+  },
+  {
+   "title": "Primal Pet Foods celebrates 25 years",
+   "url": "https://www.petfoodprocessing.net/articles/21119-primal-pet-foods-celebrates-25-years",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-01",
+   "ai_summary": "Primal Pet Foods celebrates 25 years — The company remains focused on expanding its capabilities, supporting retailers and continuing to expand access for raw, minimally processed pet nutrition.",
+   "excerpt": "The company remains focused on expanding its capabilities, supporting retailers and continuing to expand access for raw, minimally processed pet nutrition."
+  },
+  {
+   "title": "Smucker’s pet food sales slip in Q2",
+   "url": "https://www.petfoodprocessing.net/articles/21118-smuckers-pet-food-sales-slip-in-q2",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-01",
+   "ai_summary": "Smucker’s pet food sales slip in Q2 — Cat food strength offset weakness in dog snacks as Smucker’s pet food sales dipped 2% in the second quarter of fiscal 2027.",
+   "excerpt": "Cat food strength offset weakness in dog snacks as Smucker’s pet food sales dipped 2% in the second quarter of fiscal 2027."
+  },
+  {
+   "title": "Data: Puppies and kittens find buyers faster as supply remains constrained",
+   "url": "https://globalpetindustry.com/news/data-puppies-and-kittens-find-buyers-faster-as-supply-remains-constrained/",
+   "source": "Global Pet Industry",
+   "category": "📈 Market",
+   "date": "2026-12-01",
+   "ai_summary": "Data: Puppies and kittens find buyers faster as supply remains constrained — Pets listed for sale across Pet Media Group, an operator of online marketplaces for pets and equestrian animals, were more costly in the first half (H1) of 2026 than in the same period last year. Average dog prices incre…",
+   "excerpt": "Pets listed for sale across Pet Media Group, an operator of online marketplaces for pets and equestrian animals, were more costly in the first half (H1) of 2026 than in the same period last year. Average dog prices incre…"
+  },
+  {
+   "title": "Mars invests in pet food factory upgrades in France and the UK: what we know",
+   "url": "https://globalpetindustry.com/news/mars-invests-in-pet-food-factory-upgrades-in-france-and-the-uk-what-we-know/",
+   "source": "Global Pet Industry",
+   "category": "🤝 M&A",
+   "date": "2026-12-01",
+   "ai_summary": "Mars is investing in factory upgrades in France and the UK, adding new production lines and veterinary hospitals to modernize its manufacturing footprint and boost operational capabilities in Europe. The company’s latest investment plans focus on enhancing production efficiency and supporting animal health initiatives.",
+   "excerpt": "Factory upgrades, new production lines and veterinary hospitals are among Mars’ latest investment plans, as the company looks to modernize its manufacturing footprint and boost operational capabilities in Europe. UK Mars…"
+  },
   {
    "title": "MONIC Group announces leadership changes",
    "url": "https://www.petfoodprocessing.net/articles/21117-monic-group-announces-leadership-changes",
