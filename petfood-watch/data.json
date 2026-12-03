@@ -1,14 +1,14 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-03T14:43:00Z",
+ "updated": "2026-12-03T18:35:00Z",
  "briefing": {
   "date": "2026-12-03",
-  "hook": "Today’s pet‑food news highlights new treat launches, global expansion moves, and strategic acquisitions reshaping the market.",
+  "hook": "Today’s pet food news highlights new product launches, educational initiatives, market expansion, and strategic acquisitions shaping the industry.",
   "categories": {
-   "📈 Market": "Canadian consumers trust eight pet nutrition brands, while Yumwoof partners with Independent Pet Supply to distribute its air‑dried dog food nationwide and DTC brands diversify sales channels in Europe.",
+   "📈 Market": "Canadian consumers trust eight pet nutrition brands, while Yumwoof expands nationwide distribution and European DTC brands diversify sales channels.",
    "⚖️ Regulation": null,
-   "💡 Innovation": "Milo’s Kitchen introduces a chicken‑waffle dog treat, KSU offers a virtual pet‑food formulation course, and pet brands expand internationally with new launches and services, while awards spotlight innovation and sustainability.",
-   "🤝 M&A": "Arcaplanet adds 11 stores in Italy, European brands invest and revamp lines, Mars upgrades factories in France and the UK, and Intersand acquires Targeted Pet Care’s litter division, expanding its portfolio."
+   "💡 Innovation": "New dog treats, a virtual formulation course, functional ingredients, and industry rankings underscore a focus on product innovation and sustainability.",
+   "🤝 M&A": "Arcaplanet, Mars, and Intersand are expanding through acquisitions and factory upgrades to strengthen retail presence and product lines."
   }
  },
  "articles": [
@@ -65,6 +65,15 @@
    "date": "2026-12-03",
    "ai_summary": "Arcaplanet expands presence in Northern Italy, targets growth in 2027 — Arcaplanet is expanding its retail network by adding 11 stores through the acquisition of Agri Zoo 2, a Piedmont-based pet specialty retailer founded in 1995. Financial terms of the deal were not disclosed. The new store…",
    "excerpt": "Arcaplanet is expanding its retail network by adding 11 stores through the acquisition of Agri Zoo 2, a Piedmont-based pet specialty retailer founded in 1995. Financial terms of the deal were not disclosed. The new store…"
+  },
+  {
+   "title": "When change outpaces your people, manage their capacity as you would production",
+   "url": "https://www.petfoodindustry.com/blogs-columns/pet-food-insights/article/15836769/when-change-outpaces-your-people-manage-their-capacity-as-you-would-production",
+   "source": "Petfood Industry",
+   "category": "📈 Market",
+   "date": "2026-12-03",
+   "ai_summary": "When change outpaces your people, manage their capacity as you would production — null",
+   "excerpt": "null"
   },
   {
    "title": "What’s new at Petfood Forum 2027?",
@@ -191,6 +200,15 @@
    "date": "2026-12-01",
    "ai_summary": "Mars is investing in factory upgrades in France and the UK, adding new production lines and veterinary hospitals to modernize its manufacturing footprint and boost operational capabilities in Europe. The company’s latest investment plans focus on enhancing production efficiency and supporting animal health initiatives.",
    "excerpt": "Factory upgrades, new production lines and veterinary hospitals are among Mars’ latest investment plans, as the company looks to modernize its manufacturing footprint and boost operational capabilities in Europe. UK Mars…"
+  },
+  {
+   "title": "4 functional pet food ingredients: fish oil, probiotics, glucosamine and chondroitin, and beet pulp",
+   "url": "https://www.petfoodindustry.com/nutrition/dog-and-cat-food-nutrition/article/15816112/4-functional-pet-food-ingredients-fish-oil-probiotics-glucosamine-and-chondroitin-and-beet-pulp",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-11-30",
+   "ai_summary": "4 functional pet food ingredients: fish oil, probiotics, glucosamine and chondroitin, and beet pulp — Functional ingredients such as fish oil, probiotics, glucosamine and chondroitin, and beet pulp may appeal to pet owners looking...",
+   "excerpt": "Functional ingredients such as fish oil, probiotics, glucosamine and chondroitin, and beet pulp may appeal to pet owners looking..."
   },
   {
    "title": "MONIC Group announces leadership changes",

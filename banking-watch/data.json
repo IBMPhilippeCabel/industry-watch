@@ -1,0 +1,773 @@
+{
+ "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
+ "updated": "2026-12-03T18:35:00Z",
+ "briefing": {
+  "date": "2026-12-03",
+  "hook": "Today’s highlights span fintech funding, regulatory scrutiny, cross‑border payments, branch expansion, and a banking accolade.",
+  "categories": {
+   "💡 Innovation & Fintech": "Visa’s Africa Fintech Accelerator’s sixth cohort showcases $150m in funding for 125 startups, underscoring the continent’s growing fintech momentum.",
+   "📈 Market": "USAA is expanding its physical footprint, opening four to five branches a year on military bases to serve service members.",
+   "💳 Payments & Digital": "The Federal Reserve’s new FedNow rule lets intermediaries use instant payments for cross‑border transfers, broadening the system’s reach.",
+   "⚖️ Regulation": "The UK Payment Systems Regulator has ordered Visa and Mastercard to supply detailed financial reports on their UK card operations following a review of processing fees.",
+   "🤝 Strategy & M&A": "Santander was named the world’s best bank by The Banker, highlighting its global banking performance."
+  }
+ },
+ "articles": [
+  {
+   "title": "Visa Africa Fintech Accelerator startups raise over $150m",
+   "url": "https://www.finextra.com/newsarticle/48852/visa-africa-fintech-accelerator-startups-raise-over-150m?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "Visa Africa Fintech Accelerator startups raise over $150m — Visa has brought together startups from the sixth cohort of its African fintech accelerator programme, revealing that the 125 firms that have taken part over the last three years have raised more than $150 between them s…",
+   "excerpt": "Visa has brought together startups from the sixth cohort of its African fintech accelerator programme, revealing that the 125 firms that have taken part over the last three years have raised more than $150 between them s…"
+  },
+  {
+   "title": "Warren wants OCC, FDIC, Fed to answer for Indiana bank failure",
+   "url": "https://www.bankingdive.com/news/warren-questions-occ-fed-fdic-bank-failure-united-fidelity-treasury-oig/876303/",
+   "source": "Banking Dive",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "The senator wrote the three regulators asking how workforce reductions and tailored supervision may have contributed to the collapse. She also wants Treasury to review the failure of United Fidelity Bank."
+  },
+  {
+   "title": "EBA E-mail alert 3 December, 2026",
+   "url": "https://www.eba.europa.eu/node/20323",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "EBA E-mail alert 3 December, 2026 Date 03/12/2026 Anonymous (not verified) Thu, 12/03/2026 - 17:00 News & Press ​Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security …"
+  },
+  {
+   "title": "FedNow adds cross-border option",
+   "url": "https://www.paymentsdive.com/news/fednow-adds-cross-border-option/876286/",
+   "source": "Payments Dive",
+   "category": "💳 Payments & Digital",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "The Federal Reserve finalized a new rule Tuesday letting intermediaries use the instant payments system to help move money over borders."
+  },
+  {
+   "title": "Stripe launches managed stablecoin card programme",
+   "url": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Stripe has introduced a managed stablecoin card programme designed to give businesses a faster, simpler way to offer branded virtual cards linked to their customers’ balance."
+  },
+  {
+   "title": "How PayPal is wooing merchants",
+   "url": "https://www.paymentsdive.com/news/how-paypal-is-wooing-merchants/876278/",
+   "source": "Payments Dive",
+   "category": "💳 Payments & Digital",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "The company’s outgoing chief financial and operating officer described this week how the digital payments player has reworked its approach to merchants."
+  },
+  {
+   "title": "USAA pursues physical expansion",
+   "url": "https://www.bankingdive.com/news/usaa-bank-pursues-physical-expansion-branches-military-bases/876270/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "The service member-focused bank aims to open four to five branches a year on military bases “for the foreseeable future,” an executive said."
+  },
+  {
+   "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXhlMTNaaXhCRl93T19tUmdDelFNYy1FZGRWd0xJUWpSbEV3b2F1Zm8xc0dVLVQtbWREMTBwNE8xdjdSbHNtaWF6azVDZFY1RUV3ZVZFYnlHNlJYTkZobWJNYWpjY212QVNaV2NWdmlKczVwV3JabjlFNU5hM09lUTBJZHM3ZFAtUTBINUhHZnE4cURrM3RYcTIyRHJkRFZOYXVaWA?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts WSJ"
+  },
+  {
+   "title": "US government's cryptography warning sends bitcoin crashing",
+   "url": "https://www.finextra.com/newsarticle/48850/us-governments-cryptography-warning-sends-bitcoin-crashing?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Bitcoin's price tumbled by more than 10% to a two-year low on Wednesday after US authorities and tech giants warned that frontier-AI model advances pose a threat to current cryptography."
+  },
+  {
+   "title": "N26 and Mastercard Extend Strategic Partnership to Power the Next Era of Innovation and Growth - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9NTjBUZDdLMkZ3dkdXOXkwOEZQLU1QY2p1MFkyU1NfQUw3VG5ORzFfdUtyRjhEb3d2WjFV?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "N26 and Mastercard Extend Strategic Partnership to Power the Next Era of Innovation and Growth Howl.Link"
+  },
+  {
+   "title": "Symcor returns as Headline Partner of Open Banking Expo Canada 2027 - Open Banking Expo",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZVRCcVl3S2hycXI4bVhhUEMxUUF0UWIxTTl6WFVjNnNPazZhMEthRHdjclFRYUNldmRNYmNqejBkZnpJT3VIY1R0R190NzAyNkVneGdZRzVTX2pOanVsVkJ0bmR2ZHRqOGRVRFpTY2JJMWdGdE9mZE5qbXdaWngzRXVodTNVSVhBOWM4U0U3Q2ZVZTAwbF9GOTdRRTRwbThCbFJId0ZLS0E0VVk?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Symcor returns as Headline Partner of Open Banking Expo Canada 2027 Open Banking Expo"
+  },
+  {
+   "title": "BCB Bancorp to exit cannabis business",
+   "url": "https://www.bankingdive.com/news/bcb-bancorp-exit-cannabis-business/876248/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "The New Jersey-based lender spent 12 years banking cannabis, but CEO Thomas O’Brien said it was “never able to achieve the scale needed” to make the segment “a core part” of the bank’s operation."
+  },
+  {
+   "title": "Plumery and 3 Degrees team up to simplify access to international payment and FX services",
+   "url": "https://www.finextra.com/pressarticle/111851/plumery-and-3-degrees-team-up-to-simplify-access-to-international-payment-and-fx-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Plumery, the AI development platform for banking, today announced a strategic partnership with 3 Degrees, a global payments platform, to simplify access to international payment and foreign exchange (FX) services for ban…"
+  },
+  {
+   "title": "Triple-A and OpenPayd connect stablecoin payments with local currency rails across UK and Europe",
+   "url": "https://www.finextra.com/pressarticle/111850/triple-a-and-openpayd-connect-stablecoin-payments-with-local-currency-rails-across-uk-and-europe?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Triple-A, a global stablecoin payments provider serving more than 1,000 enterprise clients, and OpenPayd, a leading financial infrastructure provider, today announced a commercial relationship focused on connecting stabl…"
+  },
+  {
+   "title": "Zema Global and FIS expand access to freight and commodity market data",
+   "url": "https://www.finextra.com/pressarticle/111849/zema-global-and-fis-expand-access-to-freight-and-commodity-market-data?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Zema Global, a leading provider of data and analytics solutions for the energy, commodities, and financial sectors, and Freight Investor Services (FIS), a specialist brokerage and service provider in freight and commodit…"
+  },
+  {
+   "title": "JPMorgan replaced an infrastructure MD that left for Citi with an ex-Citi MD - eFinancialCareers",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc3hFSGVUSXM0c3g0czUwbzN2ZWpXM2JhTENuVUJwOWtJRlkxMjU3TTFRY2llSU11SWxzN21uRWhUM20zNzdpeW1XUXZRU19ONDVQZ3EydTd5bG5ZVFZVbk4yOHZQR1VUOWk4XzhUcnl0cWNaTFRVNklpVjBDQ0lxRHVGa0dEblE2cUlJSVluekUyV29CYjQ1TEJXWDBNaXc5Tmd5bldpNEo2OE5DQUk4b3dzRGFDOU0?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "JPMorgan replaced an infrastructure MD that left for Citi with an ex-Citi MD - eFinancialCareers — JPMorgan replaced an infrastructure MD that left for Citi with an ex-Citi MD eFinancialCareers",
+   "excerpt": "JPMorgan replaced an infrastructure MD that left for Citi with an ex-Citi MD eFinancialCareers"
+  },
+  {
+   "title": "The New Fiscal-Financial Stability Nexus",
+   "url": "https://internationalbanker.com/banking/the-new-fiscal-financial-stability-nexus/",
+   "source": "International Banker",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Public debt levels are approaching multi-decade highs amid increased trading in government bonds by nonbank financial institutions and intermediation by leveraged hedge funds financed through short-term repos. This shift…"
+  },
+  {
+   "title": "It's MD day at Citi, where the new head of media was promoted to MD at HSBC two years ago - eFinancialCareers",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTHVXWk1vcFVXRGRXamQtQzhBNDM0Y043SUVubGZudWRpejViczZMa0s5eko3M3pfSXN2Y2NBcGFQaVJNOXdmWXUxWnRXY012dDBjaVgtVVE1MVc5QkNqTmF4TmtzTGpkZFBZdzVNNHRfdGwzNXVORUJnQl9fX0FraTNJay1EaXBIa3NCSlFZdEliU0puMjFidmQxU19RSjBCSmlXMzJoX3Bpdm4wbmdEZDZMZk1jRFpPUGNJX1p3?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "It's MD day at Citi, where the new head of media was promoted to MD at HSBC two years ago eFinancialCareers"
+  },
+  {
+   "title": "Interview with Mr. Marc S. Tankpinou, Director of Treasury, BIIC Bank",
+   "url": "https://internationalbanker.com/banking/interview-with-mr-marc-s-tankpinou-director-of-treasury-biic-bank/",
+   "source": "International Banker",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "BIIC Bank aims to be Benin’s leading provider of innovative, universally accessible financial services. As Marc S. Tankpinou underscores in our interview, the bank’s mission extends beyond profit. It focuses on promoting…"
+  },
+  {
+   "title": "BankThink As agentic AI meets open banking, a strong Section 1033 rule is needed - American Banker",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWFpkbmVodTFKQmhRRGF1NUdGV3pPbm5Bb3Vfb3hOUHhaWDVXQmpBektEcEV1c050M3otSDFLWkZkSTR2RUJCQkNlNVd1ZWM2c2VuTlNrYlFJREozT2YzRVZheF9MNzgxRHlSTVExd2Y0N3BacmFqNk1NdlNSVTJ6cVRGYktRZ05jTWR4MVFKSVd6alRyTHVGV2xGaEt3ZXBkT3J6UUpDbXZEWjdl?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "BankThink As agentic AI meets open banking, a strong Section 1033 rule is needed American Banker"
+  },
+  {
+   "title": "Core Banking Modernisation Ranked as Top Financial Trend for 2027 - FF News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMVVHRlozLUY2Ml8tTDd4OVI1VjlZX3VqdEpBaDNLVUNWRFhjbkg0c3dFNFFqZzVVMEt5dnMydzR0RnVTR3BGWHBGNWtmbXgtN1c4U3plY1VFVm1FR2tFdGxDQXRMYnJuQ0dlUlBVVGM3NlUxdG1iU2dBT2N0Q3ByU0FoTFJLU25wZkNjUXRQaHl6d2JzejFxZmlCelNTUXRtcVNoSkJBbzZpVFhuLVE?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Core Banking Modernisation Ranked as Top Financial Trend for 2027 FF News"
+  },
+  {
+   "title": "Santander named World’s Best Bank by The Banker - Banco Santander",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSGhFR29qQ240dU1sWmpEbmJHUThuWXdId0d2eUxXUU1jTXJ2RERBdGUxX2xzRlh6RVRZdGo4N0QxZklHWG13ZDdwaklnbVUxcUdpYmFreUhudUd3bzRaRjdWT08yUzlMVmFpMUlqOFg1R3NqWU90RFZ5TE1MQVFPVFlpZzYxd2lTeVljcEpKZ1pnTnBDYkxtTUlfUQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Santander named World’s Best Bank by The Banker Banco Santander"
+  },
+  {
+   "title": "HSBC names Laura Cao as first chief AI officer for Asia and the Middle East - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbmxCLU9jNzQ1WnVtdTFBa1ozQTc3QWNDQ3lXcG5raDFWa0U1ZnFqbXJQZnpUelhXTDk5TW1rSU13OUdJNjVqMWZxQlhucFpMSmtfeDlSRUJMMVM3X1RUTG9HN2pUdzdZanJDazlMY0ptY1BrRmdLMDF1bWQ2S0dBNnlWQzlnNXFPdEJIa3dBczN2RmwxOHdjeUxDY25iSkI5SWFMdkJOcDZmZllEazJaNkNOMTk2dVBUMGRQTmhRZzJxaXZIOFZIWVU3elhQbHM2MHdqUzBfQdIB1wFBVV95cUxOOEt4QVd3cDBjLUFvaVI0azBHaGRVV0VkcC1vRzRWM0p2dFE1S2FINlNtUHlieVBsZktnTWZnRHROTFNBNndpcU1Zc2M3NEk3czhmWURPSjg4bU9vMXdSX2tZMnNWNDZXalpYQ2Z2a0NVdUF5aXNSczZFUkN1VHZfNEZzZlB5SDlZdmZPeXp6cjRsYU9ISVp5dlE2UzgtLWVqR2lPb09mdjdUaGpfdnRMUmRtZHZERlZuMXVPTG9KTS1mSlp4VEN6ZVd5TWNGYmNjOENXZGxkcw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "HSBC names Laura Cao as first chief AI officer for Asia and the Middle East South China Morning Post"
+  },
+  {
+   "title": "PSD3 Adopted, FiDA on Ice: Open Banking's Reset Hits High Gear - FinanceX Magazine",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3FUYVVOQ0F4WVRKTThLM1FET1JEUmtOSXh3YUZ0WUY4akU4VE1veWJDekt0ZTFTOGxfQi0tWmpXd3ZYbFhtTEdpMEVlYWEwc08yaEJPMHNUZkowWGNvcjg2d25na2doMVViWUY3NGREMkRHSXhUdVZTOU5KUnJmYVNFSG53Ym1LNHhtb1pjN0h0bFhkemwxWF81VHBTSTZpbkZlNnpKSlZJcXlSMDRHVVRhNHJVRnI2ZGFEektwNnA5bWplZnR3?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "PSD3 Adopted, FiDA on Ice: Open Banking's Reset Hits High Gear FinanceX Magazine"
+  },
+  {
+   "title": "CEOs’ Point of View #5: Isabelle Loc, Head of Commercial Banking in France - Groupe BNP Paribas",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORTRFUk5kZmlUNWs3Vi1iVnFKSERScVJuOXVUZTRUUWRHX0Nsd0VjeGM5V0ZJaHVCUjRodlZrYTFxZ2U2d1VZcEhaUlRESnBrQnlrTTlKTXU4RXJxc2xVWEZ5dDRqTEQ1cGpmQ2ZZVG5vMDlNSHZxSUt2Q193dDFLbGVuWmFMWUlZTmplbFRQZWxyeFE4SnFwV3NIanRBSzM2bXFQT2RB?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "CEOs’ Point of View #5: Isabelle Loc, Head of Commercial Banking in France Groupe BNP Paribas"
+  },
+  {
+   "title": "Can BPC simplify digital banking modernisation and demonstrate commercial returns? - The Asian Banker",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWFJab2YtNGlUaUdIOWJoVmJkWVVhZWNNbHE4MFkzR2h2QWh3U1ZWQnhBMW5udUNiX0pJZVZXYkhiaVRVeGxISHNEUlIzeFctUFVzM1RjMFpfang0WFNpTFJXR3dXVmJHMEpkbURIUlE3RFBSeXBqVHVmRmpnbXB1bVBFNHZQeVc1cHB4TVdvWFhYb2luT1dhUm1DbHBURDBZamZ6aUt0RmtkUjYxeHh2a3BLcDhfUndhcjNhakZBTzhiM3FYaDB5dndwVm0wUQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Can BPC simplify digital banking modernisation and demonstrate commercial returns? The Asian Banker"
+  },
+  {
+   "title": "Maya expands digital banking with mobile check deposits - InsiderPH",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWQzNS0xcmdTSTdEZDkwMzNNR0tvaVh4V0Q5S0w2b3BZVTY1UFFTTWUtOU5sejBLeEs3UVI2dW1rS1ZfUDhHU0NIYU5zQ0lrTFBGOERWX3hvQXVWTjdPbFRpSnY3aWY3MVNmZ1BYTW5yTXNsMkVMb3ZieC1uMzQxcDNhNA?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Maya expands digital banking with mobile check deposits InsiderPH"
+  },
+  {
+   "title": "Scotland launches project to accelerate quantum innovation in financial services",
+   "url": "https://www.finextra.com/newsarticle/48848/scotland-launches-project-to-accelerate-quantum-innovation-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "FinTech Scotland is backing a new project to accelerate readiness for, and innovation in, quantum technologies in the financial services sector."
+  },
+  {
+   "title": "Narrative raises $30 Million for AI-powered compliance judgement",
+   "url": "https://www.finextra.com/newsarticle/48849/narrative-raises-30-million-for-ai-powered-compliance-judgement?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "",
+   "excerpt": "Narrative, a New York-based AI platform that provides a \"judgment layer\" for compliance and risk across regulated businesses such as banks and fintechs, has emerged from stealth with $30 million in funding led by Thresho…"
+  },
+  {
+   "title": "Pocketnest Teams Up with Nymbus to Embed Financial Wellness into Digital Banking - Finovate",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUW5DdmJLRWFsN0paWjEyeUpnNGlJRDFTOWNrZzlPeXAzRGExX3I0WmlmZk5fUExGSHJFZVhHSUtFaUFoT2xEdHNkdVBFUmQ1aVUwN3V4bWM5OWtkNzMzZzMybDAyVXh6ZEM1WUdvbEhSaWQtYXJXSmJ5VVdQeHU5X20xV1p4Y2N1LU9GQU40UmxXc3NYMGNRclpGQUphX29ZdVU0aA?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "Pocketnest Teams Up with Nymbus to Embed Financial Wellness into Digital Banking Finovate"
+  },
+  {
+   "title": "Flex steps into travel with Selfbook deal",
+   "url": "https://www.bankingdive.com/news/flex-steps-into-travel-with-selfbook-deal/876184/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "Miami-based Flex, which serves high-net-worth business owners, wants to take on “the Amex Centurions of the world,” its founder said. “This is how we do it.”"
+  },
+  {
+   "title": "Goldman Sachs Completes NEOS Acquisition - ETF Database",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWlRtSFhsalRaZTZKdHhJMm5LOWttR0ttSjBHN3g5N2VmZUhWSzVPa2FCT0JGUzBScDgxbE5LV0hsZVNQU21abm94SlhwOTR4Q0xSWk9yV1diZFl1RUtyMXc1b044c2NtS2d5blpqMkhZVXpzUzhqdUJReXlvbG1ZVXBfN3BZaDBXa0U4?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "Goldman Sachs Completes NEOS Acquisition ETF Database"
+  },
+  {
+   "title": "Coinbase swipes Peloton chief accounting officer",
+   "url": "https://www.bankingdive.com/news/coinbase-swipes-peloton-cao-baig-accounting-chief-compensation-crypto/876182/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "Saqib Baig steps into Coinbase's lead accounting role as the company seeks to broaden its strategy beyond crypto and become an “everything platform.”"
+  },
+  {
+   "title": "FDIC terminates Cross River consent order",
+   "url": "https://www.bankingdive.com/news/cross-river-fdic-terminates-2023-order-fintech-partners/876181/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "The 2023 enforcement action barred the frequent fintech partner from entering into new partnerships or offering new credit products without the agency’s approval."
+  },
+  {
+   "title": "Cloud-Native Core Banking Accelerates PSP Time-to-Market - Mexico Business News",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkQyUGRoNXItV1dyQU51SkprNVZEZWdJeGtSUGxKZVNtbVdLVFNxbVdfRXRnTmM5aHNISVN6ck9tMk9WSkxGNU5PSUVpM3NkdHhOUUVjQ292cHMwaGxtNUJsaVMyRGU0SW1leGx3V0xEdVkzM0QxT1U0dGVpeUNudTV1M2NyVmdWWEZHbzhoQnFkQnpkdE9nckln?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "Cloud-Native Core Banking Accelerates PSP Time-to-Market Mexico Business News"
+  },
+  {
+   "title": "UBS charter process to get a review - Banking Dive",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzR3SU8ycGhUWC0wV1FKLVJIQUtfQ2tIcFlha3hKREZvRGZsZTZEQTBjYWYzYTNhb2RzbWxqemQ1UEtMR2xNMDVFbXZCYXBXcUphN3drdmhydVVKQ3pTU0pOaEFLNnV0QmNHZXRTQTMxLXpqNEhXOWxHbExfckhReDhBWGtWVU53Sl9tdWIySzRvTDFvOUIxSUh0WkE?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "UBS charter process to get a review Banking Dive"
+  },
+  {
+   "title": "UBS charter process to get a review",
+   "url": "https://www.bankingdive.com/news/ubs-occ-charter-review-nazi-link-credit-suisse-grassley/876163/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "A Treasury office will look into the process by which the OCC approved a U.S. banking license for the Swiss bank, in light of a senator’s questions about Nazi links and a FinCEN fine."
+  },
+  {
+   "title": "The Hidden Reason Banking AI Falls Short of Its Promise - Harvard Business Review",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMlFwUy0yTUVsZlpBU0o5QzdnQ295UndMSkZGZ1ltU1BKdVYzLUY0SXdLNHp3UHQ2WEtrSHRZQ0hHWVlaSE9IUVBVUnc0bnJsSExKTWhjSU9nVGl2YTUtblVSVDh5SXhKZ1A1dnB6c2Qxd3QzTHhyZGxNY0pVal9vYTFCdGk2WV91SDc2UENQZDRQVTg?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "The Hidden Reason Banking AI Falls Short of Its Promise Harvard Business Review"
+  },
+  {
+   "title": "UK government backs Ofcom plan to hold Big Tech accountable for scam adverts",
+   "url": "https://www.finextra.com/newsarticle/48847/uk-government-backs-ofcom-plan-to-hold-big-tech-accountable-for-scam-adverts?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "The UK government has given its backing to new rules requiring tech companies to improve their detection and prevention of financial scams on their social media platforms."
+  },
+  {
+   "title": "EBA E-mail alert 2 December, 2026",
+   "url": "https://www.eba.europa.eu/node/20317",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "EBA E-mail alert 2 December, 2026 Date 02/12/2026 Anonymous (not verified) Wed, 12/02/2026 - 17:00 News & Press ​Latest EBA MREL dashboard shows stable requirements and continued preference for bail-in as resolution stra…"
+  },
+  {
+   "title": "Bank of Ireland partners Gimi to make learning about money fun for kids",
+   "url": "https://www.finextra.com/newsarticle/48846/bank-of-ireland-partners-gimi-to-make-learning-about-money-fun-for-kids?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "Bank of Ireland is making the Gimi financial education and money management app available free to all Smart Start customers, giving children new ways to build practical money skills through saving, spending, games and qu…"
+  },
+  {
+   "title": "Inside Block’s $1.6B legal spending",
+   "url": "https://www.paymentsdive.com/news/inside-blocks-16b-legal-spending/876142/",
+   "source": "Payments Dive",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "The Cash App parent appears keen to resolve legal issues arising from compliance issues, with three recent settlements of nearly $1.6 billion."
+  },
+  {
+   "title": "How B2B payments are evolving",
+   "url": "https://www.paymentsdive.com/news/how-b2b-payments-are-evolving/876145/",
+   "source": "Payments Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "Technology catalysts may finally help steer business-to-business payments to electronic rails, benefitting supplier-buyer transactions."
+  },
+  {
+   "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch",
+   "url": "https://www.finextra.com/newsarticle/48845/moneysupermarket-brings-financial-services-to-dots-in-chatgpt-for-uk-launch?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "OpenAI is rolling out its dots personal AI agents to ChatGPT Plus users in the UK, with comparison site MoneySuperMarket onboard as its financial services launch partner."
+  },
+  {
+   "title": "Goldman Sachs Lists $4.3 Billion ETFs on Texas Stock Exchange - Disruption Banking",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmNxWTdHWC1YWmJsLW1HWENNdmRUdS01TDdKaE1JVUtTUGs1ZkFTM2lKOXZLa0Y5TUVvdkJ6WW5rZjhrdHBmcWZfdURGUGFOajN1bDV2OGJjYkhvbHFUMVJqcHlwS1EwTTRJa05ObUlhMnpyTjE0dUdiSHpzYTRYU2hBTF9xbHVxMU1uYlJvYjQtTUkxcVF6Q0FfVmFCQWduZ3JwRE9uLUItUQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "Goldman Sachs Lists $4.3 Billion ETFs on Texas Stock Exchange Disruption Banking"
+  },
+  {
+   "title": "OCC’s Gould, FDIC’s Hill weigh in on United Fidelity failure",
+   "url": "https://www.bankingdive.com/news/united-fidelity-bank-failure-occ-gould-fdic-hill/876128/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "During Capitol Hill testimony Tuesday, the agency heads pointed to the bank’s “very poor” asset quality and declining capital ratios. “We were dealing with a bank that could not meet its obligations on a daily basis,” sa…"
+  },
+  {
+   "title": "Banco do Brasil partners Wise Platform on multi-currency accounts and international payments",
+   "url": "https://www.finextra.com/newsarticle/48844/banco-do-brasil-partners-wise-platform-on-multi-currency-accounts-and-international-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "Banco do Brasil has enlisted Wise Platform for a global multi-currency account, initially targeting the high-income segment."
+  },
+  {
+   "title": "AI minister advises Brits to open second bank account in case of cyber shutdown",
+   "url": "https://www.finextra.com/newsarticle/48843/ai-minister-advises-brits-to-open-second-bank-account-in-case-of-cyber-shutdown?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "Brits should consider opening a second bank account to help protect against the risk of artificial intelligence-powered cyber attacks, says the UK's AI minister."
+  },
+  {
+   "title": "Ally’s CMO on women’s sports and marketing that moves at the speed of bots",
+   "url": "https://www.bankingdive.com/news/allys-cmo-andrea-brimmer-womens-sports-marketing-wnba-soccer/876110/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "The digital-only bank attributes a 40% brand valuation growth over the past two years to its work around women’s sports."
+  },
+  {
+   "title": "Europe’s Banks Are More Profitable Than They Have Been in Years—Can They Stay That Way?",
+   "url": "https://internationalbanker.com/banking/europes-banks-are-more-profitable-than-they-have-been-in-years-can-they-stay-that-way/",
+   "source": "International Banker",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "European banks continue their profitability streak, with higher earnings strengthening their lending and operating capacity. But sustaining those profits isn't guaranteed; it depends largely on reducing nonperforming loa…"
+  },
+  {
+   "title": "Interview with Dr. Mahatana Ampornpisit, President, G H Bank (Government Housing Bank)",
+   "url": "https://internationalbanker.com/banking/interview-with-dr-mahatana-ampornpisit-president-g-h-bank-government-housing-bank/",
+   "source": "International Banker",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "G H Bank is the leading player in Thailand’s housing-finance sector. Its long history, public ownership, focus on residential loans, commitment to housing accessibility and participation in government housing initiatives…"
+  },
+  {
+   "title": "Why Chime took its marketing in-house – and what it has learned",
+   "url": "https://www.bankingdive.com/news/why-chime-took-its-marketing-in-house-vineet-mehra/875956/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "Chief Growth and Marketing Officer Vineet Mehra shares early results from the fintech’s in-housing push, plus broader forecasts for the industry."
+  },
+  {
+   "title": "Mastercard and Krungthai team on agentic commerce bank account payments",
+   "url": "https://www.finextra.com/newsarticle/48841/mastercard-and-krungthai-team-on-agentic-commerce-bank-account-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-02",
+   "ai_summary": "",
+   "excerpt": "Mastercard is working with Thai lender Krungthai to bring bank account payments into agentic commerce."
+  },
+  {
+   "title": "Veridox raises $6.5m to help insurers take on AI fraud",
+   "url": "https://www.finextra.com/newsarticle/48842/veridox-raises-65m-to-help-insurers-take-on-ai-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "",
+   "excerpt": "UK startup Veridox has raised $6.5 million in seed funding for its AI platform that helps organisations such as banks and insurers detect fraud and investigate suspicious evidence."
+  },
+  {
+   "title": "UK regulator tells Visa and Mastercard to provide detailed financial reports",
+   "url": "https://www.finextra.com/newsarticle/48840/uk-regulator-tells-visa-and-mastercard-to-provide-detailed-financial-reports?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-01",
+   "ai_summary": "",
+   "excerpt": "Following a review into processing fees, the Payment Systems Regulator has told Visa and Mastercard that they will be required to provide detailed financial reporting on their UK card operations."
+  },
+  {
+   "title": "UBS CEO Sergio Ermotti Wants Limits on Swiss Regulators’ Power to Intervene - Observer",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWVFTTThfRlpMMXBTVGNTdC0zX1Y0RlpONXB4YW9hX3pJbHYtWGl1NkxBUmF4dlZ3UG16bjVmNjR4bkVmOEszMi0tTU95TkhHSzNwY3hrSnB6U0c3RzBOQXd2U2d6WWdCLVJ1eGluSnNkRjdBb1M2UnlHVl83bVdsVEdHYw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-01",
+   "ai_summary": "",
+   "excerpt": "UBS CEO Sergio Ermotti Wants Limits on Swiss Regulators’ Power to Intervene Observer"
+  },
+  {
+   "title": "EBA E-mail alert 1 December, 2026",
+   "url": "https://www.eba.europa.eu/node/20314",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-01",
+   "ai_summary": "",
+   "excerpt": "EBA E-mail alert 1 December, 2026 Date 01/12/2026 Anonymous (not verified) Tue, 12/01/2026 - 17:00 News & Press ​The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scruti…"
+  },
+  {
+   "title": "Agentic fraud creeps into holidays",
+   "url": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/",
+   "source": "Payments Dive",
+   "category": "💳 Payments & Digital",
+   "date": "2026-12-01",
+   "ai_summary": "",
+   "excerpt": "For consumers eager to try agentic payments, and retailers seeking to cash in on them, fraudsters are lurking."
+  },
+  {
+   "title": "Barclays tops UBS banking picks as lending growth strengthens across Britain - Proactive financial news",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNW9KOEZscWkxQmxRM1VsZDQyVHdraFhtWnVLemxLVXlpV29TYjlSVEtuSnJIQWsyaURlWG5KNFF4cHpKNWhDTUwtUDJqME53S3M2Y0J4cmNBWS1kWXFTemFnMjI0Q3JVZHlIeHNWQ1N0cFNzcXJ4d2NxdkpHVG81U1I2MTRUWlF4WEJSMlJEakpXY0swdzdYWnJ1aGtHN2dRcWx3WHBWSTdMZWVkX3NPS3dzR0RrTFlCWmtCMW1tTFJhWGRhVWpHMFlvaGV4QVhpNnBIQzNjdWpFZWhpcFQ2WA?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "",
+   "excerpt": "Barclays tops UBS banking picks as lending growth strengthens across Britain Proactive financial news"
+  },
+  {
+   "title": "Airwallex creates chief AI post",
+   "url": "https://www.paymentsdive.com/news/airwallex-creates-chief-ai-post/875978/",
+   "source": "Payments Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-01",
+   "ai_summary": "",
+   "excerpt": "The business payments and finance firm is tasking Lance Co Ting Keh with expanding artificial intelligence capabilities across its software products."
+  },
+  {
+   "title": "Banco Santander, BBVA and CaixaBank launch FrauDfense Check to strengthen the fight against financial crime across the sector - Banco Santander",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQTG5HQm5ZSGdJcHJJWVZTdkxFc1RTbUxZeXVlbXNFNTRXT3dzZ1E0VHoxZDFxbldsOVF3Y3dfVEJwLU9VdnB6TlEtWjZ1NnhhVDJkckJxS3JZNkJVaW05Z0hTWUE5MG1qZzRGYU84eHlYaWhJcVhNa1RJd2NZelc4bFlhWngySWNHenM1UmRUWl9peGt3OW9yclM1d1NZT0RVNGVFVVlnSkJkM3RPQ2NpU0JWRFhlSUdpZEg3MG00M1prR2dUZ1VfZVkxd0UzNTJFeURMeFFBWmZHYmFGU0pZaDE0Zk1MLWo4SGVfQzgyaUgwSzFmY2tOQWFzS2xxdWQ0MWMxdkR6ZTdEeTFjaFAxaGZ3?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-01",
+   "ai_summary": "",
+   "excerpt": "Banco Santander, BBVA and CaixaBank launch FrauDfense Check to strengthen the fight against financial crime across the sector Banco Santander"
+  },
+  {
+   "title": "The Economics of Resilience",
+   "url": "https://internationalbanker.com/brokerage/the-economics-of-resilience/",
+   "source": "International Banker",
+   "category": "📈 Market",
+   "date": "2026-12-01",
+   "ai_summary": "",
+   "excerpt": "As economic and technological conditions evolve rapidly, achieving resilience is crucial, but it comes at a cost. Investors must weigh the costs and benefits of resilience—the economics of resilience—when building portfo…"
+  },
+  {
+   "title": "To Improve Financial Inclusion, AI-Powered Credit Models Must Be Transparent and Contestable",
+   "url": "https://internationalbanker.com/banking/to-improve-financial-inclusion-ai-powered-credit-models-must-be-transparent-and-contestable/",
+   "source": "International Banker",
+   "category": "📈 Market",
+   "date": "2026-12-01",
+   "ai_summary": "",
+   "excerpt": "Lenders often label prospective borrowers as \"thin file\" when their credit histories are too sparse to assess their creditworthiness accurately. Ideally, AI-driven credit models draw on alternative data to better reflect…"
+  },
+  {
+   "title": "Open Banking Expo Canada 2027 - FinTech Magazine",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nM3NWaGhBR1daMUV3VEl1NjdPajhmLVd3UHI4cEFZTzA5WlViMHozNUYyT3ZWNnoyQkFCZUMtSFhDVEMtbzc1a1F1THJ0ZXlUV1lBZF9fUlFiY0prRXFsYmZqd1JpQzJUSjVaVExjcWhRQQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-01",
+   "ai_summary": "",
+   "excerpt": "Open Banking Expo Canada 2027 FinTech Magazine"
+  },
+  {
+   "title": "Has the window for a U.S. stock rebound opened? JPMorgan technical strategy: Initial bullish signals emerge after oversold conditions and \"capitulation selling,\" with the rebound potentially extending into early 2027. - Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU1F6N29SUHQxb29WRUgxQVdEOHdnd21EOVJMVWdPUnRNM1RRN3BiWjVFSHQ0S1NsRTBPaDNSTDIwUGFtaDBuQ0ZaXzE5WTU3Y3BnZnRCQ0ZRRGg2LWlYNDVBSHEyX1RUU0o1aFdBd2czbThnM2FzWVdJeXVUcTR1QWx2NExCNVBSamJUNVFyTVp5a05oRGlIdEF0R1Npdw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "",
+   "excerpt": "Has the window for a U.S. stock rebound opened? JPMorgan technical strategy: Initial bullish signals emerge after oversold conditions and \"capitulation selling,\" with the rebound potentially extending into early 2027. Mo…"
+  },
+  {
+   "title": "This JPMorgan ETF Delivers High Income but Keeps Its Cool in Turbulent Markets - Morningstar",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLWxoM1Jqemwxc0VqTHJuVkhXSGg5OEtMUWZkUmNQdXhiLXZyaldmVWxtQm9FUmxSaTdrSU5oajg1OGRMbG1LZHVzS0JEUzZtMVp5bGxIRmFXQUtuMDBSV2F0aFNvNjJ1akhDZG5xOElSeWg5OWl3WUYzSWtGazI3azg0U0J4d3kxZ0JaZnlnbXdYd0gxdWI3ME5WUlU0QXZPUDlZX2xUS3V6MkRMd1VtbVFzNA?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "",
+   "excerpt": "This JPMorgan ETF Delivers High Income but Keeps Its Cool in Turbulent Markets Morningstar"
+  },
+  {
+   "title": "EBA E-mail alert 30 November, 2026",
+   "url": "https://www.eba.europa.eu/node/20311",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "",
+   "excerpt": "EBA E-mail alert 30 November, 2026 Date 30/11/2026 Anonymous (not verified) Mon, 11/30/2026 - 17:00 News & Press ​Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents"
+  },
+  {
+   "title": "Trump, Democrats target credit cards",
+   "url": "https://www.paymentsdive.com/news/trump-democrats-target-credit-cards-interest-rates-cap-consumer-spending/875695/",
+   "source": "Payments Dive",
+   "category": "⚖️ Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "",
+   "excerpt": "The president and Congress could agree on measures that affect interest rates and swipe fees, but which legislation has a chance of passage?"
+  },
+  {
+   "title": "Trade groups to set standards",
+   "url": "https://www.paymentsdive.com/news/trade-groups-to-set-standards/875847/",
+   "source": "Payments Dive",
+   "category": "⚖️ Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "",
+   "excerpt": "Several payments industry groups are convening fintech firms and banks to simplify the process of vetting and accessing third parties."
+  },
+  {
+   "title": "BMO and IBM Use Quantum Computing to Boost Banking AI Models - AI Magazine",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVS0tWlZfZHgxNW96SlY1VWhydHJ5eXNzSnM1NUk4WWJyVC1zeTJwMENaYlA4RWJ6dV9FNGVHdzFCTXdCRGtzY2VaVjNaamg5U2dqanA2TW1ZY3VqYVY2MkdwNXZvcjQ1bVJ6V3RleW9MNldQZWtzZWxtbFpmR25SVXllM3pxeDByZzNfTnR5eUh3dw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-11-30",
+   "ai_summary": "",
+   "excerpt": "BMO and IBM Use Quantum Computing to Boost Banking AI Models AI Magazine"
+  },
+  {
+   "title": "Card-not-present fraud is evolving. Is payment security keeping up?",
+   "url": "https://www.paymentsdive.com/spons/card-not-present-fraud-is-evolving-is-payment-security-keeping-up/875011/",
+   "source": "Payments Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-11-30",
+   "ai_summary": "",
+   "excerpt": "As AI gives old fraud tactics new power, can your payment security keep pace with the threat?"
+  },
+  {
+   "title": "When AI agents shop, the payment moment still belongs to the customer",
+   "url": "https://www.paymentsdive.com/spons/when-ai-agents-shop-the-payment-moment-still-belongs-to-the-customer/875283/",
+   "source": "Payments Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-11-30",
+   "ai_summary": "",
+   "excerpt": "Shoppers use AI to shop, but who pays? Discover why the payment moment still belongs to the customer."
+  },
+  {
+   "title": "Europe’s Banking Future: A Competitive Banking Sector for a More Competitive Europe",
+   "url": "https://internationalbanker.com/banking/europes-banking-future-a-competitive-banking-sector-for-a-more-competitive-europe/",
+   "source": "International Banker",
+   "category": "⚖️ Regulation",
+   "date": "2026-11-30",
+   "ai_summary": "",
+   "excerpt": "The European Commission identifies three challenges the EU banking sector faces: fragmentation that limits scale, an incomplete Banking Union and a complex regulatory framework. Its response rests on three pillars: integ…"
+  },
+  {
+   "title": "BBVA to roll out Finastra's Essence core banking system across CIB unit - FinTech Futures",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVm5zZlJPNzJTRlRvRFdoY0xFajhUV3lnUEY4NEl4T0t4Zlk4aXljNTN6R3NMZnJxaWdZeHQtS2FMelp4dEROWlRWblI4aVdUOUgwV29ybTdnOWNEVWRocEx1SEpsbXg5RFdyZ2RuZk9rUy13UWU1ZkZyRVRiNVZXSTgwMEtTNHFFbEtjRDktZ1l6OHdlVDZuSmItYkFLZTFIUHNYQU5MaFdyRDFCdEpJVzE0WENFVURqaHFmZkRlMHZSWlBq?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-11-30",
+   "ai_summary": "",
+   "excerpt": "BBVA to roll out Finastra's Essence core banking system across CIB unit FinTech Futures"
+  },
+  {
+   "title": "EBA E-mail alert 27 November, 2026",
+   "url": "https://www.eba.europa.eu/node/20308",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-11-27",
+   "ai_summary": "",
+   "excerpt": "EBA E-mail alert 27 November, 2026 Date 27/11/2026 Anonymous (not verified) Fri, 11/27/2026 - 17:00 Procurement Call for expression of interest – Donation of IT equipment"
+  },
+  {
+   "title": "Scaling Up European Innovation: The EU’s Capital-Market Reform to Empower Deep-Tech Startups",
+   "url": "https://internationalbanker.com/finance/scaling-up-european-innovation-the-eus-capital-market-reform-to-empower-deep-tech-startups/",
+   "source": "International Banker",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-27",
+   "ai_summary": "",
+   "excerpt": "The European Union is home to many innovative founders, but EU barriers make it relatively harder for them to scale, prompting many to move their businesses to the United States. Several EU initiatives aim to address thi…"
+  },
+  {
+   "title": "EBA E-mail alert 26 November, 2026",
+   "url": "https://www.eba.europa.eu/node/20304",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-11-26",
+   "ai_summary": "",
+   "excerpt": "EBA E-mail alert 26 November, 2026 Date 26/11/2026 Anonymous (not verified) Thu, 11/26/2026 - 17:00 News & Press The EBA follow-up review confirms high level of supervisory convergence in applying default rules across th…"
+  },
+  {
+   "title": "Why Banks Are Teaming Up With Their Private-Credit Rivals",
+   "url": "https://internationalbanker.com/banking/why-banks-are-teaming-up-with-their-private-credit-rivals/",
+   "source": "International Banker",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-26",
+   "ai_summary": "",
+   "excerpt": "Banks and private-credit firms are setting aside rivalry to partner. In exchange for fees and interest, banks provide customer access, identify investment opportunities and may arrange financing. Private-credit managers …"
+  },
+  {
+   "title": "Do Investors Need to Rethink Their Assessments of Emerging-Market Risk?",
+   "url": "https://internationalbanker.com/brokerage/do-investors-need-to-rethink-their-assessments-of-emerging-market-risk/",
+   "source": "International Banker",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-26",
+   "ai_summary": "",
+   "excerpt": "Investors are revisiting emerging markets, especially local-currency bonds, after recent strong returns. The EM label may no longer accurately reflect risk. Exploring factors such as fiscal responsibility, monetary credi…"
+  },
+  {
+   "title": "EBA E-mail alert 25 November, 2026",
+   "url": "https://www.eba.europa.eu/node/20237",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-11-25",
+   "ai_summary": "",
+   "excerpt": "EBA E-mail alert 25 November, 2026 Date 25/11/2026 Anonymous (not verified) Wed, 11/25/2026 - 17:00 News & Press The EBA examines the use of stablecoins, including EMTs, in decentralised finance ​EBA publishes hotfix for…"
+  },
+  {
+   "title": "EBA E-mail alert 20 November, 2026",
+   "url": "https://www.eba.europa.eu/node/20221",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-11-20",
+   "ai_summary": "",
+   "excerpt": "EBA E-mail alert 20 November, 2026 Date 20/11/2026 Anonymous (not verified) Fri, 11/20/2026 - 17:00 News & Press EU/EEA banks continue to display resilience amid sovereign debt pressures, borrower vulnerabilities and ris…"
+  },
+  {
+   "title": "EBA E-mail alert 18 November, 2026",
+   "url": "https://www.eba.europa.eu/node/20207",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-11-18",
+   "ai_summary": "",
+   "excerpt": "EBA E-mail alert 18 November, 2026 Date 18/11/2026 Anonymous (not verified) Wed, 11/18/2026 - 17:00 News & Press ​The EBA reports growing market share of third-country bank subsidiaries in the EU and reduced foreign curr…"
+  },
+  {
+   "title": "Global Equity Strategy Outlook: Finding Value in Growth - Goldman Sachs",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEI3WExfLVFucDloaDRUdFBCS1A0bHVlQWR5NlFpZTk5YW1QaTZHZFlLNllnQjVfXzRFUzZsV3ZGNHc4MElQczdOeklzN3JxcXpPX0d3dThpSm51SE04WF95ZTl2TGZyS2l0WWZ3MVdHYmgzd0t4c1RMVlR3RXpOVENqR3Z5azk2Q3lxS1BUb0d2MFIyWHdtMEwwMGpPM0I5c1JSVHE4Nk5HVjBpdHhDMUtxOXRrdw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-16",
+   "ai_summary": "",
+   "excerpt": "Global Equity Strategy Outlook: Finding Value in Growth Goldman Sachs"
+  },
+  {
+   "title": "A technical issue at JPMorgan Chase triggers online banking delays for major US banks - Oregon Public Broadcasting - OPB",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM0JOTXRlVWxtei15eS1Pa3BaSHl5WlJZSGtHdVlJX1ZZZ0FvVmtWQU43WFkzTi0ybUI4ejg0clIxWFQ2NDNSVVhhMk5GNjdKRW1ZQ1B2ZDhESEY3VjNwaVV5UVpWSzJWSFFkQTYta1EzRU5KSDI2VTJoRmQ1TWxIYm5QVmtheVc5R2ZaM0JrWGxPSURpOTdnZ1Yzc2x6SmFTODlaLUNBNlRxZlJ4cGRWM2RxZXV2bWFXNm9aZVVuTExxUXhHQkVz?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-16",
+   "ai_summary": "",
+   "excerpt": "A technical issue at JPMorgan Chase triggers online banking delays for major US banks Oregon Public Broadcasting - OPB"
+  }
+ ]
+}

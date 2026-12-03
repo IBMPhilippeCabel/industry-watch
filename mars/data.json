@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-03T14:43:00Z",
+ "updated": "2026-12-03T18:35:00Z",
  "briefing": {
   "date": "2026-12-03",
-  "hook": "Mars pushes snack visibility with Super Bowl return and new M&M flavor while facing ad bans and reaffirming long‑term ESG goals.",
+  "hook": "Mars focuses on a Super Bowl return for Snickers while reinforcing long‑term ESG goals and upgrading production.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Mars Wrigley faces ad bans for its Instagram and cashback campaigns while emphasizing long‑term ESG commitments.",
+   "🤝 Mars Corporate & M&A": "Mars Wrigley highlights a generational ESG focus and a Pringles factory upgrade by Siemens and Kellanova.",
    "🐾 Petcare & Royal Canin": null,
-   "🍫 Snacking & FMCG Market": "Snickers returns to the Super Bowl with a new campaign, and M&M’s launches a fresh flavor.",
+   "🍫 Snacking & FMCG Market": "Snickers is back in the Super Bowl with a new advertising campaign after a seven‑year break.",
    "⚡ Tech & Operations": null,
    "🌱 Sustainability & Sourcing": null
   }
  },
  "articles": [
+  {
+   "title": "Snickers returns to Super Bowl - Drug Store News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DTGJ0bHBBeVNIQ1NaLVVQZ2ZBTERiRUFneTY5VkVPTjd4OFVSRDBqUXNCb3RRcjNTTzNnTHZpWjNqWG4zdkswOVFaX0tUM19UUFJkaUh5OEdNcVRENDZEREJiaw?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-03",
+   "ai_summary": "Snickers returns to Super Bowl",
+   "excerpt": "Snickers returns to Super Bowl Drug Store News"
+  },
   {
    "title": "Mars announces Snickers will return to Super Bowl LXI with signature advertising campaign - WRNJ Radio",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUklucXgxaDVVX2ZhRFIyVEhmOTRTTHhwdEdyMEJ3aTVCS1I5RVBkMG1oOFdLNmpWQ01MWnI0UzExa0RxLVJHV08weklRcWpKVXZZQzZQbzdqODUxaGtjeU1qcE5IS0hsMEppU1ZUNW16NFNuYkRXcDdEcGZPcGxfS0dhM3dHczR5LW83UHFBQndTWUIzWWU5WDQtRzNqWV9LMERDM05QS0NOelkweGc5RGp3?oc=5",
@@ -21,6 +30,15 @@
    "date": "2026-12-03",
    "ai_summary": "Mars announces Snickers will return to Super Bowl LXI with signature advertising campaign WRNJ Radio",
    "excerpt": "Mars announces Snickers will return to Super Bowl LXI with signature advertising campaign WRNJ Radio"
+  },
+  {
+   "title": "Pringles factory upgrade by Siemens and Kellanova - Siemens Newsroom",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTGxkVzZ3dDZyY0d1c0RHLWo3WmdOcFdrLWdRTURvOFgzMjdDZlk1aGNDc3FKd25SNjV2SklFRXRhY2NQa0kweF84aFNibU5sZTdLd19TdG5hSlBGTnlfR2M1dUdlb19MZFd3ZFl5NlNmdWpFYmxMajhnLXNMc2VjOElR?oc=5",
+   "source": "Mars & Brands Watch (Google News)",
+   "category": "🤝 Mars Corporate & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Pringles factory upgrade by Siemens and Kellanova",
+   "excerpt": "Pringles factory upgrade by Siemens and Kellanova Siemens Newsroom"
   },
   {
    "title": "Snickers, BBDO End 7-Year Super Bowl Break With 'Hungry' Platform - DesignRush",
