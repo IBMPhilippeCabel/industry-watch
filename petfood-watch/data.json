@@ -1,17 +1,134 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-02T10:23:00Z",
+ "updated": "2026-12-03T14:43:00Z",
  "briefing": {
-  "date": "2026-12-02",
-  "hook": "Today’s pet food news highlights European brand investments, a Mars factory upgrade, and a new litter acquisition, while market data shows modest sales shifts and a focus on sustainability.",
+  "date": "2026-12-03",
+  "hook": "Today’s pet‑food news highlights new treat launches, global expansion moves, and strategic acquisitions reshaping the market.",
   "categories": {
-   "📈 Market": "Smucker’s pet food sales dipped 2% in Q2 as cat food strength offset weaker dog snacks, reflecting modest market shifts.",
+   "📈 Market": "Canadian consumers trust eight pet nutrition brands, while Yumwoof partners with Independent Pet Supply to distribute its air‑dried dog food nationwide and DTC brands diversify sales channels in Europe.",
    "⚖️ Regulation": null,
-   "💡 Innovation": "Pet players received awards for innovation and sustainability, underscoring industry focus on eco‑friendly practices.",
-   "🤝 M&A": "Mars is upgrading factories in France and the UK to boost production efficiency and support animal health, while Intersand expands its litter portfolio with a new acquisition."
+   "💡 Innovation": "Milo’s Kitchen introduces a chicken‑waffle dog treat, KSU offers a virtual pet‑food formulation course, and pet brands expand internationally with new launches and services, while awards spotlight innovation and sustainability.",
+   "🤝 M&A": "Arcaplanet adds 11 stores in Italy, European brands invest and revamp lines, Mars upgrades factories in France and the UK, and Intersand acquires Targeted Pet Care’s litter division, expanding its portfolio."
   }
  },
  "articles": [
+  {
+   "title": "Milo’s Kitchen introduces brunchtime favorite treat",
+   "url": "https://www.petfoodprocessing.net/articles/21129-milos-kitchen-introduces-brunchtime-favorite-treat",
+   "source": "Pet Food Processing",
+   "category": "💡 Innovation",
+   "date": "2026-12-03",
+   "ai_summary": "Milo’s Kitchen’s Tender Chicken & Waffles Chicken Recipe Dog Treats offer pet parents a new treat to share at lunch time.",
+   "excerpt": "Tender Chicken & Waffles Chicken Recipe Dog Treats provide pet parents with a treating occasion to share."
+  },
+  {
+   "title": "Pet nutrition companies secure Most Trusted Awards",
+   "url": "https://www.petfoodprocessing.net/articles/21128-pet-nutrition-companies-secure-most-trusted-awards",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-03",
+   "ai_summary": "Eight pet nutrition companies were recognized as Most Trusted by Canadian consumers.",
+   "excerpt": "Eight brands were recognized by Canadian consumers."
+  },
+  {
+   "title": "Yumwoof expands distribution through Independent Pet Supply",
+   "url": "https://www.petfoodprocessing.net/articles/21127-yumwoof-expands-distribution-through-independent-pet-supply",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-03",
+   "ai_summary": "Yumwoof’s partnership with Independent Pet Supply will make its air‑dried dog food available nationwide in independent stores.",
+   "excerpt": "The partnership expands accessibility of its air-dried dog food to independent pet stores nationwide."
+  },
+  {
+   "title": "eXoZymes, Notch Petcare form partnership",
+   "url": "https://www.petfoodprocessing.net/articles/21126-exozymes-notch-petcare-form-partnership",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-03",
+   "ai_summary": "eXoZymes and Notch Petcare will collaborate on developing, testing and commercializing NCT‑based animal health products.",
+   "excerpt": "The agreement targets development, testing and commercialization of NCT-based products for animal health applications."
+  },
+  {
+   "title": "Europe: DTC pet food brands diversify sales channels",
+   "url": "https://globalpetindustry.com/news/europe-dtc-pet-food-brands-diversify-sales-channels/",
+   "source": "Global Pet Industry",
+   "category": "📈 Market",
+   "date": "2026-12-03",
+   "ai_summary": "Europe: DTC pet food brands diversify sales channels — In Europe, only a third (34%) of direct-to-consumer (DTC) pet food brands sell exclusively through their own online shops, according to the second edition of Proteine Resources’ D2C Pet Food Landscape Report. Meanwhile, …",
+   "excerpt": "In Europe, only a third (34%) of direct-to-consumer (DTC) pet food brands sell exclusively through their own online shops, according to the second edition of Proteine Resources’ D2C Pet Food Landscape Report. Meanwhile, …"
+  },
+  {
+   "title": "Arcaplanet expands presence in Northern Italy, targets growth in 2027",
+   "url": "https://globalpetindustry.com/news/arcaplanet-expands-presence-in-northern-italy-targets-growth-in-2027/",
+   "source": "Global Pet Industry",
+   "category": "🤝 M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Arcaplanet expands presence in Northern Italy, targets growth in 2027 — Arcaplanet is expanding its retail network by adding 11 stores through the acquisition of Agri Zoo 2, a Piedmont-based pet specialty retailer founded in 1995. Financial terms of the deal were not disclosed. The new store…",
+   "excerpt": "Arcaplanet is expanding its retail network by adding 11 stores through the acquisition of Agri Zoo 2, a Piedmont-based pet specialty retailer founded in 1995. Financial terms of the deal were not disclosed. The new store…"
+  },
+  {
+   "title": "What’s new at Petfood Forum 2027?",
+   "url": "https://www.petfoodindustry.com/news-newsletters/petfood-forum-news/article/16579721/whats-new-at-petfood-forum-2027",
+   "source": "Petfood Industry",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "Petfood Forum 2027 will occupy the entire exhibit hall and add a second Tech Talk stage, a startup exhibitor…",
+   "excerpt": "During its 35th year, the event will occupy the entire exhibit hall as well as add a second Tech Talk stage, a startup exhibitor..."
+  },
+  {
+   "title": "November’s top 10 pet food headlines",
+   "url": "https://www.petfoodprocessing.net/articles/21125-novembers-top-10-pet-food-headlines",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "The top 10 pet food headlines of November highlight the most-read stories of the month.",
+   "excerpt": "See the most-read stories from the month."
+  },
+  {
+   "title": "Champion Petfoods expands distribution through Phillips Pet Food & Supplies",
+   "url": "https://www.petfoodprocessing.net/articles/21124-champion-petfoods-expands-distribution-through-phillips-pet-food-and-supplies",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "Champion Petfoods expands distribution through Phillips Pet Food & Supplies — The company’s ORIJEN® and ACANA® brands are now available to Phillips retailers in Colorado, Florida, South Carolina and soon Texas.",
+   "excerpt": "The company’s ORIJEN® and ACANA® brands are now available to Phillips retailers in Colorado, Florida, South Carolina and soon Texas."
+  },
+  {
+   "title": "KSU announces virtual pet food formulation course",
+   "url": "https://www.petfoodprocessing.net/articles/21123-ksu-announces-virtual-pet-food-formulation-course",
+   "source": "Pet Food Processing",
+   "category": "💡 Innovation",
+   "date": "2026-12-02",
+   "ai_summary": "KSU announces virtual pet food formulation course — The 5-day program provides a comprehensive introduction to pet food formulation.",
+   "excerpt": "The 5-day program provides a comprehensive introduction to pet food formulation."
+  },
+  {
+   "title": "Women in the Pet Industry: Meet Sydney Stewart of Phelps Pet Products",
+   "url": "https://www.petfoodprocessing.net/articles/21122-women-in-the-pet-industry-meet-sydney-stewart-of-phelps-pet-products",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "Women in the Pet Industry: Meet Sydney Stewart of Phelps Pet Products — From independent pet retail to national brand marketing, Stewart reflects on career growth, industry trends and creating products that stand out in a crowded market.",
+   "excerpt": "From independent pet retail to national brand marketing, Stewart reflects on career growth, industry trends and creating products that stand out in a crowded market."
+  },
+  {
+   "title": "Can Indonesia turn its local pet food market into an export base?",
+   "url": "https://globalpetindustry.com/news/can-indonesia-turn-its-local-pet-food-market-into-an-export-base/",
+   "source": "Global Pet Industry",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "Can Indonesia turn its local pet food market into an export base? — Indonesia’s government urged local pet food producers to keep increasing their added value and competitiveness. It has two main goals: to make domestic pet food products the primary choice amid numerous imported options …",
+   "excerpt": "Indonesia’s government urged local pet food producers to keep increasing their added value and competitiveness. It has two main goals: to make domestic pet food products the primary choice amid numerous imported options …"
+  },
+  {
+   "title": "From Qatar to Mexico: Pet brands target new markets this fall",
+   "url": "https://globalpetindustry.com/news/from-qatar-to-mexico-pet-brands-target-new-markets-this-fall/",
+   "source": "Global Pet Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-02",
+   "ai_summary": "Pet brands are expanding into new markets this fall, with recent developments showing increased international activity across the pet sector. The focus includes product launches, distribution agreements, and expanded business services as highlighted by GlobalPETS.",
+   "excerpt": "Recent developments point to growing international activity across the pet sector, spanning product launches, distribution agreements and expanded business services. GlobalPETS takes a look at the latest developments. Co…"
+  },
   {
    "title": "European pet brands announce investments, sales growth, revamped lines",
    "url": "https://www.petfoodindustry.com/regions/europe/article/16579624/european-pet-brands-announce-investments-sales-growth-revamped-lines",
@@ -1676,87 +1793,6 @@
    "date": "2026-11-03",
    "ai_summary": "Companies across Europe and North America are pursuing sponsorships and joint initiatives to strengthen local relationships, reach new audiences and promote their brands beyond traditional pet industry channels.",
    "excerpt": "Companies across Europe and North America are pursuing sponsorships and joint initiatives to strengthen local relationships, reach new audiences and promote their brands beyond traditional pet industry channels. Europe F…"
-  },
-  {
-   "title": "Pet food packaging faces new, potentially costly EU rules",
-   "url": "https://www.petfoodindustry.com/packaging/pet-food-packaging/article/16274713/pet-food-packaging-faces-new-potentially-costly-eu-rules",
-   "source": "Petfood Industry",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-02",
-   "ai_summary": "The European Union’s Packaging and Packaging Waste Regulation introduces new requirements concerning packaging design, material, and labeling for pet food products. These changes may increase costs for manufacturers and distributors in the pet food industry.",
-   "excerpt": "The European Union’s Packaging and Packaging Waste Regulation introduces new requirements concerning packaging design, material..."
-  },
-  {
-   "title": "PsiBufet, Polish pet food company, enters Slovak market",
-   "url": "https://www.petfoodindustry.com/regions/europe/article/16274662/psibufet-polish-pet-food-company-enters-slovak-market",
-   "source": "Petfood Industry",
-   "category": "🤝 M&A",
-   "date": "2026-11-02",
-   "ai_summary": "PsiBufet, a Polish pet food company, is entering the Slovak market as part of its expansion into another European country. The move follows investment in sustainability by Vafo Group’s Prima Pet, which is also involved with the company.",
-   "excerpt": "The producer, owned by Butternut Box, is expanding to another European market; plus, Vafo Group’s Prima Pet invests in sustainability..."
-  },
-  {
-   "title": "Scoular highlights sustainability efforts in annual report",
-   "url": "https://www.petfoodprocessing.net/articles/21042-scoular-highlights-sustainability-efforts-in-annual-report",
-   "source": "Pet Food Processing",
-   "category": "💡 Innovation",
-   "date": "2026-11-02",
-   "ai_summary": "Scoular highlights sustainability efforts in annual report — The company’s regenerative agriculture efforts and use of mushroom byproducts in pet food are some of the highlights.",
-   "excerpt": "The company’s regenerative agriculture efforts and use of mushroom byproducts in pet food are some of the highlights."
-  },
-  {
-   "title": "The Farmer’s Dogs partners with 5 university canine mascots",
-   "url": "https://www.petfoodprocessing.net/articles/21041-the-farmers-dogs-partners-with-5-university-canine-mascots",
-   "source": "Pet Food Processing",
-   "category": "📈 Market",
-   "date": "2026-11-02",
-   "ai_summary": "The Farmer’s Dogs partners with 5 university canine mascots — The collaboration builds upon the brand’s existing sports-related sponsorships.",
-   "excerpt": "The collaboration builds upon the brand’s existing sports-related sponsorships."
-  },
-  {
-   "title": "October’s top 10 pet food headlines",
-   "url": "https://www.petfoodprocessing.net/articles/21040-octobers-top-10-pet-food-headlines",
-   "source": "Pet Food Processing",
-   "category": "📈 Market",
-   "date": "2026-11-02",
-   "ai_summary": "October’s top 10 pet food headlines — Look back on the most read industry headlines from October 2026.",
-   "excerpt": "Look back on the most read industry headlines from October 2026."
-  },
-  {
-   "title": "Carnivore Meat Company introduces Vital Essentials Promise, announces peer-reviewed food safety research",
-   "url": "https://www.petfoodprocessing.net/articles/21039-carnivore-meat-company-introduces-vital-essentials-promise-announces-peer-reviewed-food-safety-research",
-   "source": "Pet Food Processing",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-02",
-   "ai_summary": "Carnivore Meat Company introduces Vital Essentials Promise, announces peer-reviewed food safety research — The new research aims to advance understanding of pathogen mitigation and food safety in the raw pet food category.",
-   "excerpt": "The new research aims to advance understanding of pathogen mitigation and food safety in the raw pet food category."
-  },
-  {
-   "title": "Why trace mineral source matters in pet nutrition",
-   "url": "https://www.petfoodprocessing.net/articles/21038-why-trace-mineral-source-matters-in-pet-nutrition",
-   "source": "Pet Food Processing",
-   "category": "💡 Innovation",
-   "date": "2026-11-02",
-   "ai_summary": "Trace mineral sources in pet food formulation are crucial because they influence the bioavailability of essential nutrients. The discussion highlights how changing perceptions of bioavailability are reshaping the pet nutrition conversation.",
-   "excerpt": "Trace mineral sources in pet food formulation: How bioavailability is changing the conversation"
-  },
-  {
-   "title": "i-Tail acquires US pet treat manufacturer Phelps Pet Products",
-   "url": "https://globalpetindustry.com/news/i-tail-acquires-us-pet-treat-manufacturer-phelps-pet-products/",
-   "source": "Global Pet Industry",
-   "category": "🤝 M&A",
-   "date": "2026-11-02",
-   "ai_summary": "i-Tail Corporation has acquired Phelps Pet Products, a contract manufacturer of pet treats in Illinois, for an enterprise value of $160 million. The acquisition expands i-Tail's presence in the U.S. pet food market.",
-   "excerpt": "Thai pet food manufacturer i-Tail Corporation has acquired Phelps Pet Products, an Illinois-based contract manufacturer of pet treats, for an enterprise value of $160 million (€139M). According to the company, the deal e…"
-  },
-  {
-   "title": "Brazil’s pet industry faces regulatory and trade challenges",
-   "url": "https://globalpetindustry.com/news/brazils-pet-industry-faces-regulatory-and-trade-challenges/",
-   "source": "Global Pet Industry",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-02",
-   "ai_summary": "Brazil’s pet industry faces regulatory and trade challenges — The Brazilian Sectoral Chamber for the Pet Industry Value Chain, a forum coordinated by the Ministry of Agriculture and Livestock, has recently discussed regulations impacting the pet industry. The department assists wit…",
-   "excerpt": "The Brazilian Sectoral Chamber for the Pet Industry Value Chain, a forum coordinated by the Ministry of Agriculture and Livestock, has recently discussed regulations impacting the pet industry. The department assists wit…"
   }
  ]
 }

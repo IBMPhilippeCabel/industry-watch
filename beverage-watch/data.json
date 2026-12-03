@@ -1,18 +1,180 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-02T10:23:00Z",
+ "updated": "2026-12-03T14:43:00Z",
  "briefing": {
-  "date": "2026-12-02",
-  "hook": "Pernod Ricard battles India over Scotch imports while European markets see new tax moves and fresh‑produce collaborations.",
+  "date": "2026-12-03",
+  "hook": "Pernod Ricard’s tariff lawsuit and a wave of RTD expansion moves signal a competitive shift in the global beverage arena.",
   "categories": {
-   "🤝 Strategy & M&A": "Pernod Ricard is suing India over bulk Scotch imports amid a standoff, seeking to overturn a Delhi ban on its products.",
-   "📈 Market": "Germany approved a tax on sugary drinks and alcohol, while Italy proposes a freeze on new vineyard approvals.",
-   "🍸 Spirits & Premium": "Spain’s Iberian Premium Fruits partners with xExprimir to launch a new drinks line, expanding its product portfolio.",
-   "🍺 Beer & Brewing": "No beer‑specific developments were reported today.",
-   "💡 Innovation & No-Low": "No new innovation or no‑low initiatives were highlighted beyond the Iberian partnership."
+   "🤝 Strategy & M&A": "Pernod Ricard is taking India to court over a Scotch whisky tariff dispute, highlighting regulatory tensions in the market.",
+   "📈 Market": "Amass Brands is divesting wine labels to fund electrolyte drinks, while Molson Coors and Lion are pushing RTD growth, signalling a shift toward ready‑to‑drink products.",
+   "🍸 Spirits & Premium": "Lion’s agreement to distribute Campari’s RTDs in Australia underscores the growing importance of ready‑to‑drink offerings in the spirits sector.",
+   "🍺 Beer & Brewing": "Molson Coors is eyeing RTD and non‑alcoholic expansion, and Anheuser‑Busch InBev is investing in a Houston brewery to boost Michelob Ultra output.",
+   "💡 Innovation & No-Low": "Iberian Premium Fruits partners with xExprimir on NPD, showing fresh‑produce firms entering the drinks market."
   }
  },
  "articles": [
+  {
+   "title": "Nelson-Jameson Earns Great Place to Work Certification for Fourth Straight Year - PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQlVnSDZDWkhyN3UydVhPMGJPN0l1Zk5ZcjF3bi0yaGhLeHlLSDFUSS01UzJuUTRsWXNfWjZPVzVNN2Q1Q2c4eEtGeU1JeXBLY3F4TEVXSEdxTHMtS2JfMDVSY2p5bGZGUjBSM1IyS1I5VHZxcVJEbldhdndBa2xuZ1Z2VFJWd0lFd2lwck1aTTVRMEVGLVhVZ2JQLVdhYUxMdUF2ajd5U0RBRTFQWnlTMlBTMnNKNUV3Tmk5bHNfY2g4NklleENJMVZqY20yQXE5?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Nelson-Jameson Earns Great Place to Work Certification for Fourth Straight Year - PR Newswire — Nelson-Jameson Earns Great Place to Work Certification for Fourth Straight Year PR Newswire",
+   "excerpt": "Nelson-Jameson Earns Great Place to Work Certification for Fourth Straight Year PR Newswire"
+  },
+  {
+   "title": "Amass Brands wine disposals to fund electrolyte-drinks push",
+   "url": "https://www.just-drinks.com/news/amass-wine-disposals-fund-electrolyte/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-03",
+   "ai_summary": "Amass Brands is offloading four wine labels to free up capital for its expansion into electrolyte drinks.",
+   "excerpt": "Amass Brands is offloading four wine labels to free up capital for its expansion into electrolyte drinks."
+  },
+  {
+   "title": "Coca-Cola takes over from PepsiCo as Regal cinema drinks supplier",
+   "url": "https://www.just-drinks.com/news/coca-cola-takes-over-from-pepsico-as-regal-cinema-drinks-supplier/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-03",
+   "ai_summary": "Coca-Cola has secured a supply deal with Regal Global Entertainment, unseating rival PepsiCo across the cinema operator’s theatre circuit.",
+   "excerpt": "Coca-Cola has secured a supply deal with Regal Global Entertainment, unseating rival PepsiCo across the cinema operator’s theatre circuit."
+  },
+  {
+   "title": "Pernod Ricard takes India to court over Scotch whisky tariff dispute - The Drinks Business",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1NhTmhxQWhKSVpoWkI3NjdUYUVncHBRYkJ0U0J0cEFya3lFMC0waF9va1pTZjFFc3d3VGlib05kQklDUnlsYU1vMUp2QmV3c1Zaem4tbnI4U0NDNVlRTXVZWVBvVE9aMmpLMWhHRGVfQ2RvS0o0eU1sam9FMmt6cC1KVWsxZEdOZWd1YUxvTHJranBvTHB1RjlPSnFNM0h4ekJOLXU1UVBFR3lHQ1dOTg?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Pernod Ricard takes India to court over Scotch whisky tariff dispute",
+   "excerpt": "Pernod Ricard takes India to court over Scotch whisky tariff dispute The Drinks Business"
+  },
+  {
+   "title": "Jameson man injured in Highway 6 crash west of Altamont - KTTN",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObUFYcVg1aTAyLTl6TzBWbEV6ZURPc1BjNjBzVjl5VWNROWR4ZmpzWGdRU05ickJuZXdIMFJwWkVYM3dwX29KUkV4cEgxYklPV1lERDdQRG8wUkdIZmdGQk5TdzkyNEJRYlQzQVVuZGQ5cFdKeW5IVW1iQTR4QVVyTktQUQ?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Jameson man injured in Highway 6 crash west of Altamont",
+   "excerpt": "Jameson man injured in Highway 6 crash west of Altamont KTTN"
+  },
+  {
+   "title": "Fantasy Football DvP Mismatch Report for Week 13: Start Jameson Williams Against the Falcons - FantasyLife",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjB0cHd0ZHFBV2hBeFVEdUh2aVhtMk9YVjNvcjdlUF9zNl92THlnbDFWU19VSC1DbXJ4cGxiMk8xdHR3anBpMFBZeUk5ZjREQ1VNajFIdWlJQ3ZjRzd0dVBybjBUdmZwMmZOOVJnOTNMaktNaHpYS1hmcm1GaFNYaFplTTNOcGIzbnVoNDc2UGxRMWNnLUdZYg?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Fantasy Football DvP Mismatch Report for Week 13: Start Jameson Williams Against the Falcons",
+   "excerpt": "Fantasy Football DvP Mismatch Report for Week 13: Start Jameson Williams Against the Falcons FantasyLife"
+  },
+  {
+   "title": "Heineken to Meet Expectations in FY27 Despite 'Tougher' Backdrop, UBS Says - marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNmhua0I0SG5KdEppZzdqTDNqOWg5QXkxalJOTG1rUTZNMFhNWE5lTGtIcTBTaURZa1V3OXIxYWh2LUpLMkdyUzZRQV9HLXV6TXctVlB3WHhIVFlKejF5WDUwOXViUmpJUnNuTnNkQm5kRllRbGpkYU9fVjNqZjZEbGFDMFpLNnhPLW9zdDAwLVJ3RDdMbGNTVXU2WUlPOVgtd3B6akxTUFMtd0VnbmRUNmoyLXZWR05HZmpSU1VLaVhtUQ?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Heineken to Meet Expectations in FY27 Despite 'Tougher' Backdrop, UBS Says - marketscreener.com — Heineken to Meet Expectations in FY27 Despite 'Tougher' Backdrop, UBS Says marketscreener.com",
+   "excerpt": "Heineken to Meet Expectations in FY27 Despite 'Tougher' Backdrop, UBS Says marketscreener.com"
+  },
+  {
+   "title": "Who Should I Start? Jameson Williams or Sean Tucker - Fantasy Football Calculator",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLWx5azZNWWt3SV9IRHRUTC0zeU5uTkZXc1RiWFRIVy1XN1hDZDYwZUpybXh6TTZmMVJXN2Q3VXFPWDc3dlVoZFRXOG9lemJwRTM1V18yQ1hNeXlWQXY0YnMzWFZwR0VaQWtOVmRwclBEUEo2cDRFNzhWdG1zYklWag?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Who Should I Start? Jameson Williams or Sean Tucker - Fantasy Football Calculator — Who Should I Start? Jameson Williams or Sean Tucker Fantasy Football Calculator",
+   "excerpt": "Who Should I Start? Jameson Williams or Sean Tucker Fantasy Football Calculator"
+  },
+  {
+   "title": "Tina Jameson Obituary (2026) - Fort Worth, TX - Fort Worth Funerals & Cremations - Legacy",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMTFpY3RVb0Q5NENhNnZLR2Y5b3poWC1rSE5FaTVQWmc2NHpWakRKazhLeVYxTWxzQXNja2xBQW1HTE9aZ1FPakRsOGRvWkp4aE5TaTd5UWRQcHhQSE5IanBBVjFCeDQ3dHNja2N6cU9lWFIxMmFEQmxMb0N3MUhPTA?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "Tina Jameson Obituary (2026) - Fort Worth, TX - Fort Worth Funerals & Cremations - Legacy — Tina Jameson Obituary (2026) - Fort Worth, TX - Fort Worth Funerals & Cremations Legacy",
+   "excerpt": "Tina Jameson Obituary (2026) - Fort Worth, TX - Fort Worth Funerals & Cremations Legacy"
+  },
+  {
+   "title": "Obituary: Mary Elizabeth Jameson Raney - White River Now",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcTFfSWZsMUFnTHlwQzhSZ2Nkd3FZamdEQ0N6VTNtSUFiZWtvRFB4cm5yOG5QQkJORUIyYUNybjB0cjV6bVJzYmdnRFY4N0d0Y3A4Z04xczZyazMzUTNtT3Q5a09fclZEZVM4Z1dMUzhJUF9XRVJWMkx5d0JfS01oTjlHS0tVdw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "Obituary: Mary Elizabeth Jameson Raney",
+   "excerpt": "Obituary: Mary Elizabeth Jameson Raney White River Now"
+  },
+  {
+   "title": "High school artist presents original portraits to Lions’ Jameson Williams - 9and10News.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnEtN2NPWDF4TEFvVnkySVU0dGpHdE5vT0liMnRiS200RUkwMXpHb0J6LVlpT1Y4VTVWMmZDUml4TnNRNnZXcDJEZi1YbWtvMEZjYm9FZllveVVOZDZEZUtldFBFQjBGMXVuRnI5UjRmRWJvVDh6c0g0Y3VYZ1NtWFliY1ZRbnpQN2JreGZId0RmTXoyd0Q4Mk5icjJTR1BZNldWcE9CQ2VGVkVoMHRnNQ?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "High school artist presents original portraits to Lions’ Jameson Williams",
+   "excerpt": "High school artist presents original portraits to Lions’ Jameson Williams 9and10News.com"
+  },
+  {
+   "title": "Jameson Williams vs. Tetairoa McMillan: Who's the better Week 13 start? - ESPN",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MMnRqSGNpb000dDZVbFIzaVFHRG9VY1VrN0ZaMjdGa2VWVnB3UHVhMWE0d0dET0lYOEh5ZEtFVGMzblpXMnRaajVkWXJLR3RFVnROQ0ttMXBOMWJ4S2tqdGlRU3RMVGY2dHVlVDdzcm15Smtz?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "Jameson Williams vs. Tetairoa McMillan: Who's the better Week 13 start?",
+   "excerpt": "Jameson Williams vs. Tetairoa McMillan: Who's the better Week 13 start? ESPN"
+  },
+  {
+   "title": "Heineken Celebrates Why the Warmest Welcome This Christmas Is in the Irish Pub — LBB - LBB - Little Black Book",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHdWV3dyS0lyLXBWX2pQYVpUZTFpOG1YaUZETmY5T2RIM0gyN3hFOExWV19PZEpCYS1ZSEpkRGZ6b3ZmRGFwOHZvZjRmd21YUTFaNUFTdTc4MzRFS1NpNVp2dWtOV1RGSFlTRWZCd2tRMWxqajZQNWFPZ00zcUE1ZGo2R0JBZkNjOWJvdGFvXzBBOERMVklPbmt2MjFiQTZaMDBSVnlZQUc?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-02",
+   "ai_summary": "Heineken Celebrates Why the Warmest Welcome This Christmas Is in the Irish Pub — LBB - LBB - Little Black Book — Heineken Celebrates Why the Warmest Welcome This Christmas Is in the Irish Pub — LBB LBB - Little Black Book",
+   "excerpt": "Heineken Celebrates Why the Warmest Welcome This Christmas Is in the Irish Pub — LBB LBB - Little Black Book"
+  },
+  {
+   "title": "Molson Coors needs “gaps to be filled” outside beer, CEO says",
+   "url": "https://www.just-drinks.com/news/molson-coors-needs-gaps-to-be-filled-outside-beer-ceo-says/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "Molson Coors is still looking to expand in RTDs and in non-alcoholic drinks, its CEO Rahul Goyal has suggested.",
+   "excerpt": "Molson Coors is still looking to expand in RTDs and in non-alcoholic drinks, its CEO Rahul Goyal has suggested."
+  },
+  {
+   "title": "AB InBev to invest again in Michelob Ultra brewing",
+   "url": "https://www.just-drinks.com/news/ab-inbev-michelob-ultra-brewing-investment/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "Anheuser‑Busch InBev is injecting $12m into its brewery in Houston in Texas to expand its production of Michelob Ultra.",
+   "excerpt": "Anheuser-Busch InBev is injecting $12m into its brewery in Houston in Texas to expand its production of Michelob Ultra."
+  },
+  {
+   "title": "Lion to distribute Campari RTDs in Australia",
+   "url": "https://www.just-drinks.com/news/lion-to-distribute-camparis-rtds-in-australia/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "Lion has signed an agreement with Campari Group to distribute the Italian spirits major’s RTDs in Australia.",
+   "excerpt": "Lion has signed an agreement with Campari Group to distribute the Italian spirits major’s RTDs in Australia."
+  },
+  {
+   "title": "NABCA data signals US spirits demand steadying – analyst",
+   "url": "https://www.just-drinks.com/news/nabca-data-signals-us-spirits-demand-steadying-analyst/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "Spirits sales in US control states dipped in October but the figures “suggest underlying demand is stabilising”, TD Cowen has said.",
+   "excerpt": "Spirits sales in US control states dipped in October but the figures “suggest underlying demand is stabilising”, TD Cowen has said."
+  },
+  {
+   "title": "Treasury Wine Estates appoints investor Goudet to board",
+   "url": "https://www.just-drinks.com/news/treasury-wine-estates-olivier-goudet/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-02",
+   "ai_summary": "Treasury Wine Estates appoints former JAB Holding CEO Olivier Goudet to its board. The move follows Goudet’s recent investment in the Australian wine major.",
+   "excerpt": "Treasury Wine Estates (TWE) has appointed Olivier Goudet – a former JAB Holding CEO and now shareholder in the Australian wine major – to its board."
+  },
   {
    "title": "EXCLUSIVE: Pernod takes India to court over bulk Scotch imports amid India-UK standoff - Reuters",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzBsaFBoTXhGVlhQNktLYlFKUURhTzRUVUlXa2VNQUdLcWJHUGlDdkE1dHVwMUdua0FoY3Q3dmdsQXo3YmttTlFvOFpYMm94eWx6dmJScTBHUHhPbnpWRHctQ2taSXZaLVFwUmxfRzJzUU1QM0xOLUtsUVd3R0xRZjZlYXlXMmY3dXVsbXNMLTlTSjlOWlNOeVlVM0lxVzY5NEJEVUJTcTFFbENFLTRlR0tkdzNXNkhseVppSQ?oc=5",
@@ -102,6 +264,15 @@
    "date": "2026-12-01",
    "ai_summary": "Who Should I Start? Jameson Williams or Josh Cameron - Fantasy Football Calculator",
    "excerpt": "Who Should I Start? Jameson Williams or Josh Cameron Fantasy Football Calculator"
+  },
+  {
+   "title": "Heineken Holding (ENXTAM:HEIO) Stock Looks Overvalued Relative To Its Earnings - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRkNObUZMaWFzazB1eEpWbXZNVFVFalktUzFHNy1Idnd5eXc4WkViZE9nZFc0SFIzMHk3ekxhc0YyY25lUE5UdGNJSWRtbmFYcmQzTk82S3BkLVBRcGhNS1JPOU5pVnBFYkRPOFBCWUNqQ24yQjlXV01RdHpDNmJqRGVlRW9ReE5FcURNS1Z1ZzJlSHByY3JRYURDUUZwY0Jx?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "Heineken Holding (ENXTAM:HEIO) Stock Looks Overvalued Relative To Its Earnings - Yahoo Finance — Heineken Holding (ENXTAM:HEIO) Stock Looks Overvalued Relative To Its Earnings Yahoo Finance",
+   "excerpt": "Heineken Holding (ENXTAM:HEIO) Stock Looks Overvalued Relative To Its Earnings Yahoo Finance"
   },
   {
    "title": "Highland Village teen killed in car crash while driving from University of Arkansas - Cross Timbers Gazette",
@@ -3747,168 +3918,6 @@
    "date": "2026-11-03",
    "ai_summary": "An injured boy has a surprise chat with Detroit Lions' Jameson Williams. The event is reported by the Detroit Free Press.",
    "excerpt": "Injured boy gets surprise chat with Detroit Lions' Jameson Williams Detroit Free Press"
-  },
-  {
-   "title": "Jameson Williams' emergence during crunch time shows his growth with Lions - SideLion Report",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY2xLXzhhTEtfWkFjZGlCZENKc3NwekZyMEpwU1dUU1NJRFhUdUUxZTVhX0VsNWotbmZ6M1R5U1NJeHh1WHdrSTFDM25zU1RNaDE4T1BjNFRYUE44d0JYS091WVdCaVhwY2RidE83RFUyY0pxbGxCY1dlZFMtU210NWVfQVpXOTJiSXl4YlI3VmMzQy1DalFvODdwRDNwT0F6ZmxhVXVhZ1RvcEZya0xGS1pFTQ?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-02",
-   "ai_summary": "Jameson Williams' emergence during crunch time shows his growth with Lions - SideLion Report",
-   "excerpt": "Jameson Williams' emergence during crunch time shows his growth with Lions SideLion Report"
-  },
-  {
-   "title": "Shepherd Neame to focus new brewery on own brands",
-   "url": "https://www.just-drinks.com/news/shepherd-neame-to-focus-new-brewery-on-own-brands/",
-   "source": "Just Drinks",
-   "category": "📈 Market",
-   "date": "2026-11-02",
-   "ai_summary": "Shepherd Neame to focus new brewery on own brands describes Shepherd Neame's plan to build a smaller brewery dedicated to producing its own product range as part of a strategic shift.",
-   "excerpt": "UK beer and pub group Shepherd Neame is building a smaller brewery as part of a strategy shift to focus on its own product range."
-  },
-  {
-   "title": "Heineken CIO uses AI to operationalize data-driven decisions - CIO Dive",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTzlmVEQwRl9IS3J3TnBGTHdDNndTc2FsdzZuWDlQMkM1LTB3YS1QaXc1Q1lyVTNPS2duOENoZ2hPYXhOdzBJQ1prMndTT1FHelhCSzk0VlNrVWk2NThuWWxTc281UWc0bmFGcFAxSEtqQTMyWjBDb0tvMXRoX09tckhB?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "💡 Innovation & No-Low",
-   "date": "2026-11-02",
-   "ai_summary": "Heineken CIO uses AI to operationalize data-driven decisions highlights how Heineken's chief information officer is implementing artificial intelligence to support data-driven decision-making processes.",
-   "excerpt": "Heineken CIO uses AI to operationalize data-driven decisions CIO Dive"
-  },
-  {
-   "title": "Every Jameson Whiskey Ranked: The Ones Worth Trading Up To And The Ones To Skip - The Whiskey Wash",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXNQcFdtUzE5RDNzXzVBMGpRbTlIRUlERkpYMl9RS3B6cDlQbjlpM2dKMEw0eWtHaEROcDNzODU1RVdJTmFQMDlTdWlWRk42XzluRVlNWmJxS0NTU1pDZHk1WEZVSV9PQUo5Z3JFRXRONHFBNWVRMG1qUG16UXhHYXozZnB0VXdkSzk5Tm5lTDhLVktpeXZldEZla3VkbzZSRm12Z0FMblIyUUR4R21ENFQ4bmNyRFo4R2RmQTJRLUg?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-02",
-   "ai_summary": "Every Jameson Whiskey Ranked: The Ones Worth Trading Up To And The Ones To Skip is a guide that evaluates different Jameson whiskey options for consumers considering upgrades or avoiding certain variants.",
-   "excerpt": "Every Jameson Whiskey Ranked: The Ones Worth Trading Up To And The Ones To Skip The Whiskey Wash"
-  },
-  {
-   "title": "Varun Beverages plans another factory in India",
-   "url": "https://www.just-drinks.com/news/varun-beverages-another-india-factory/",
-   "source": "Just Drinks",
-   "category": "📈 Market",
-   "date": "2026-11-02",
-   "ai_summary": "Varun Beverages plans another factory in India.",
-   "excerpt": "PepsiCo bottler Varun Beverages will set up a new food and drinks manufacturing facility in the Indian state of Maharashtra."
-  },
-  {
-   "title": "Heineken N.V. reports the progress of transactions under its current share buyback programme - Yahoo Finance UK",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRHFiREZza3Jzb0lhbkw2NllCVzRWX3hRQ3lJXzBxZEhnQm1uNUdMQ1dJUzluVnBRVWNma3ZQWUlWcld3WHFITTVUMzN6bzdpbzlGZDlSZWx6bE1aQjRTdFcya0o0NmZnUFdOa0ZoLXFfZmthSHd6Y2lqR20tejJEUDBUekM?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-02",
-   "ai_summary": "Heineken N.V. reports the progress of transactions under its current share buyback programme.",
-   "excerpt": "Heineken N.V. reports the progress of transactions under its current share buyback programme Yahoo Finance UK"
-  },
-  {
-   "title": "Industry MVP, Suburbs: Megan Mawicke Bradley, Jameson Sotheby’s International Realty - Chicago Agent Magazine",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pZlVOQkRwelVvaFU5aEVrY2xyRDBvVklpcjE3MDY4NUtDTFZkNmlicmRyWHFlSkZsM3Q0XzcyQUtBLUFBRDdoNjNjTkJHSVphdFhWNVZ0YWxvX24zVUlPeWlBSjhtUW0yMzBPaldJY2h0OTBVUFE?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-02",
-   "ai_summary": "Industry MVP, Suburbs: Megan Mawicke Bradley, Jameson Sotheby’s International Realty Chicago Agent Magazine.",
-   "excerpt": "Industry MVP, Suburbs: Megan Mawicke Bradley, Jameson Sotheby’s International Realty Chicago Agent Magazine"
-  },
-  {
-   "title": "Why India’s duty-free sugar quota may only offer limited relief",
-   "url": "https://www.just-drinks.com/analyst-comment/why-indias-duty-free-sugar-quota-may-only-offer-limited-relief/",
-   "source": "Just Drinks",
-   "category": "📈 Market",
-   "date": "2026-11-02",
-   "ai_summary": "Why India’s duty-free sugar quota may only offer limited relief.",
-   "excerpt": "India's duty-free sugar quota may provide less relief as falling domestic prices weaken import incentives and production forecasts diverge."
-  },
-  {
-   "title": "Innocent Drinks pilots edible seaweed pods",
-   "url": "https://www.just-drinks.com/news/innocent-drinks-notplas-edible-pods/",
-   "source": "Just Drinks",
-   "category": "📈 Market",
-   "date": "2026-11-02",
-   "ai_summary": "Innocent Drinks pilots edible seaweed pods.",
-   "excerpt": "Innocent Drinks has trialled its Fiery Ginger shots in Notpla’s edible, biodegradable seaweed packaging that can be consumed with the drink."
-  },
-  {
-   "title": "Sazerac reproached over ice-cream van stunt",
-   "url": "https://www.just-drinks.com/news/sazerac-reproached-ice-cream-stunt/",
-   "source": "Just Drinks",
-   "category": "📈 Market",
-   "date": "2026-11-02",
-   "ai_summary": "Sazerac was reproached for using an ice-cream van to promote alcohol, which could appeal to children. The Portman Group upheld a complaint against the company for this marketing tactic.",
-   "excerpt": "The Portman Group has upheld a complaint against Sazerac that argued its use of an ice cream van to promote alcohol could appeal to children."
-  },
-  {
-   "title": "Hogan Lovells, Fasken Martineau DuMoulin top law-firm M&A charts",
-   "url": "https://www.just-drinks.com/news/hogan-lovells-fasken-martineau-dumoulin-top-law-firm-ma-charts-2/",
-   "source": "Just Drinks",
-   "category": "📈 Market",
-   "date": "2026-11-02",
-   "ai_summary": "Hogan Lovells, Fasken Martineau DuMoulin top law-firm M&A charts reports that Hogan Lovells and Fasken Martineau DuMoulin led the consumer sector M&A activity in the first nine months of 2026.",
-   "excerpt": "Hogan Lovells and Fasken Martineau DuMoulin topped two league tables on the M&A that took place in the consumer sector in the first nine months of 2026."
-  },
-  {
-   "title": "Diageo, Pernod Ricard to Discuss Bulk Scotch Imports Tariff Cut with Indian Government - marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMk1UMUFRcW5fQjNiTlJJcENwM2ExdE5nNnVTeDh1SEdpdVRzb3FkUDZwMnZfZUJ6eEdQR2tqT1BtdVBJTWZpWG5kOFRRNU4xYzdwVDNhTFBkMUZnbGdKM1dJWnFwX3pmcTJiZlFwcDBCTzhPTDBqX0RQMGxlUldFX0t6TG5IdC1fbHRSNXM1OTBjVzRZUl84XzFoMGlFWEdvM0tJOGM0cVNfYzZ2RDE4R19TUC04ZzdUOC1OUTBLUFVzUmVWaXZ4UjZkZU9abzlYV3RkeA?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-02",
-   "ai_summary": "Diageo and Pernod Ricard plan to discuss a tariff reduction for bulk Scotch imports with the Indian government. The conversation aims to address trade conditions for Scotch whisky entering India.",
-   "excerpt": "Diageo, Pernod Ricard to Discuss Bulk Scotch Imports Tariff Cut with Indian Government marketscreener.com"
-  },
-  {
-   "title": "Jameson Williams Game-winning TD in divisional clash - Fantasy Footballers Podcast",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmlsakJrSVo4N29wV0RuMEozZ3FwZElSMUJsTWthTWZoQ1FFX0JMRmJUQzB1TGZnUUFZdy1FQkFaWlpvdms4dGxWaXU3U1BvejFaZ0pOa3hsS2RFSXJKUTNyaENneExWWkhoWXhtbEcyaEhWRF9oQnhfR3F5d0NOWFM2VUNvN0o5NzBMY3BsZElfV2FZc3dJSUFxTXJYYVdET2Nub0R3?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-02",
-   "ai_summary": "Jameson Williams Game-winning TD in divisional clash highlights his clutch play in a critical matchup.",
-   "excerpt": "Jameson Williams Game-winning TD in divisional clash Fantasy Footballers Podcast"
-  },
-  {
-   "title": "Is Jameson Williams close to shedding fantasy boom-bust tag? - Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU1pLR0hKZ3RzeFBad3NHTXIwbUdGY0ZEYlNlNXRURUIzQUllRl9EdHc1VnVVeFpvemswd2tuMlBvNXh1NkRoQW53SVltajVlVmlNS2RSelByaEtNYkpZUzB5WHh2aXNweGNZbWxBbEdCT0RaQm9hckFuNnBFZGs5Q3VwZHBLejFoN1ctM0g1cHh4UVhtUTdlMnFzMTZqYXFZVmJSRDdRZGE?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-02",
-   "ai_summary": "Is Jameson Williams close to shedding fantasy boom-bust tag? - Yahoo Sports. The article examines whether Jameson Williams can move beyond the fantasy boom-bust label.",
-   "excerpt": "Is Jameson Williams close to shedding fantasy boom-bust tag? Yahoo Sports"
-  },
-  {
-   "title": "Jameson Williams News: Game-winning TD in divisional clash - RotoWire",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTkUxQldjVWIzc19FTlFwV1A3Y1dKNHROdnc3WHFqeGVfNWZLWU9nUElHYktJUWZZLW8wd25OcS1ZeEJnTWZ2N0NTNmxkNG1Ud0hNME9sSl9Xdy1tS2lpeWc5dDhRRkV2U0ZrMkpwLXBvbUNvejNkeDBIN2N6VlFlcWlLQ2x4NjlGQVJla1ZYLXpjWTNibV9oc1ZnVW16Nm9ubTBXRFFLZ2FCcU5x?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-02",
-   "ai_summary": "Jameson Williams News: Game-winning TD in divisional clash reports his pivotal role in securing the win.",
-   "excerpt": "Jameson Williams News: Game-winning TD in divisional clash RotoWire"
-  },
-  {
-   "title": "Jameson Williams finds end zone in Week 8 win over Vikings - FantasyPros",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQzZCcGZ6aHBxQTZGN0cyMGNkZWsyeVNjUGY2LWt0ZE84V3ozR08xUWhHY2luaUxyX2tzUW1FeVVUald5bUdYOTFJb3NzaEtWSXZLLW9QRV9RSnBPblh6MFM0c1JQeWhBWWZmVnFRVUZnd2xSbXl6cmZwcWZxZS00V3N1WlRrU1FwcTJ4OGR6Q3pjOElHX1J4NGtkUGxreExOeEtZWU130gGrAUFVX3lxTE8yUDl6RE5tekdaa3FjVFJRRFMzc0tQaUNIdWc1SnU3d3VwUDBEd1RRVW8xYlA3Z1JJeElZZzBKYXZaeXdGTk9ZYXVGYjA2MlB1WUlzU1VfY1hJM2hvcTNJb2JsTEhoTTdOSDdSYXBZamtmQy1OT21QazN4QVV2MlFRYTRmLVZ0Y3Z4bkxWNXdGOWRRbGtqdlU5Y05aSUZub3RpTnRZYWpOamoyZw?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-02",
-   "ai_summary": "Jameson Williams finds end zone in Week 8 win over Vikings, contributing to the team's victory with a decisive touchdown.",
-   "excerpt": "Jameson Williams finds end zone in Week 8 win over Vikings FantasyPros"
-  },
-  {
-   "title": "Jameson Williams continues touchdown streak - Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbU85X2dmSW85OHlNNmdCVWJZS3l3SFNRZnF1Qno0TkRrRmkxaHhUNFctN0ZjOTFjX1EwZmZ0dFo1SWtmMkhlVmxEV1RmaXdPOWstNWE5QTBIbEdpOG5zUU5NVDBMSkl2MERjLUQ4UHowelM5SWJsSGFHRFNDYV9hR3lxU01EXzJzWlBBN0NxSVd6TG4tQVRn?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-02",
-   "ai_summary": "Jameson Williams continues touchdown streak, showcasing consistent performance in recent games.",
-   "excerpt": "Jameson Williams continues touchdown streak Yahoo Sports"
-  },
-  {
-   "title": "Jameson Williams continues touchdown streak - AOL.com",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkVXQ1dkaEZhU0lDUV80Rzg2LUxSWHp6U0ZjQWZPQk1YUklla194S3BralZ6N2RjSzJRaEVHUW9kV2ExbmprUGgzQUFjY0RUT0tIWFBKazFxeHBBMkV2cXZ2WFBmelNZbndOaDRsczRSV1hIS3h2TUtDVU9kU1JaZUFTdjl6RHRYa1lLQUJqMWg?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-02",
-   "ai_summary": "Jameson Williams continues touchdown streak. AOL.com reports on his ongoing streak.",
-   "excerpt": "Jameson Williams continues touchdown streak AOL.com"
   }
  ]
 }
