@@ -162,6 +162,27 @@
       "rolling_days": 30,
       "sources_file": "web_sites/loreal/sources.json",
       "data_dir": "web_sites/loreal/data"
+    },
+    {
+      "id": "banking-watch",
+      "section": "Industries & Markets",
+      "status": "live",
+      "site_name": "Banking & Financial Services",
+      "site_description": "Daily AI-assisted intelligence on global banking and financial services: retail banking, investment banking, fintech, regulation, M&A and digital transformation.",
+      "site_icon": {
+        "default": "🏦",
+        "path": "web_sites/banking_watch/icon.svg",
+        "url": "https://www.finextra.com/favicon.ico"
+      },
+      "brands": [
+        "BNP Paribas", "Crédit Agricole", "Société Générale", "Santander", "BBVA",
+        "HSBC", "Barclays", "UBS", "Deutsche Bank", "JPMorgan Chase", "Bank of America",
+        "Citigroup", "Wells Fargo", "Goldman Sachs", "Morgan Stanley", "BPCE", "ING",
+        "Intesa Sanpaolo", "UniCredit", "Standard Chartered", "Revolut"
+      ],
+      "rolling_days": 30,
+      "sources_file": "web_sites/banking_watch/sources.json",
+      "data_dir": "web_sites/banking_watch/data"
     }
   ]
 }

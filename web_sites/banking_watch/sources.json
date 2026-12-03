@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Finextra",
+    "url": "https://www.finextra.com/",
+    "rss": "https://www.finextra.com/rss/headlines.aspx",
+    "description": "Global financial technology and banking news, digital transformation, payments and regtech.",
+    "score": "9.5",
+    "default_category": "💡 Innovation & Fintech"
+  },
+  {
+    "name": "Banking Dive",
+    "url": "https://www.bankingdive.com/",
+    "rss": "https://www.bankingdive.com/feeds/news/",
+    "description": "Commercial and retail banking industry news, strategy, risk and executive leadership.",
+    "score": "9.0",
+    "default_category": "📈 Market"
+  },
+  {
+    "name": "Payments Dive",
+    "url": "https://www.paymentsdive.com/",
+    "rss": "https://www.paymentsdive.com/feeds/news/",
+    "description": "Digital payments, card networks, instant payments and payment regulations.",
+    "score": "8.5",
+    "default_category": "💳 Payments & Digital"
+  },
+  {
+    "name": "International Banker",
+    "url": "https://internationalbanker.com/",
+    "rss": "https://internationalbanker.com/feed/",
+    "description": "Global finance, capital markets, investment banking, asset and wealth management.",
+    "score": "8.5",
+    "default_category": "📈 Market"
+  },
+  {
+    "name": "European Banking Authority",
+    "url": "https://www.eba.europa.eu/",
+    "rss": "https://www.eba.europa.eu/rss.xml",
+    "description": "European banking regulation, prudential standards, stress testing and supervisory policies.",
+    "score": "9.0",
+    "default_category": "⚖️ Regulation"
+  },
+  {
+    "name": "Banking M&A & Strategy (Google News)",
+    "url": "https://news.google.com",
+    "rss": "https://news.google.com/rss/search?q=(%22BNP+Paribas%22+OR+%22Cr%C3%A9dit+Agricole%22+OR+%22Soci%C3%A9t%C3%A9+G%C3%A9n%C3%A9rale%22+OR+%22Santander%22+OR+%22HSBC%22+OR+%22UBS%22+OR+%22JPMorgan%22+OR+%22Goldman+Sachs%22)+AND+(banking+OR+acquisition+OR+results+OR+strategy)&hl=en-US&gl=US&ceid=US:en",
+    "description": "Corporate news, earnings, strategic moves and M&A across major global banking groups.",
+    "score": "9.0",
+    "default_category": "🤝 Strategy & M&A"
+  },
+  {
+    "name": "Banking Tech & AI (Google News)",
+    "url": "https://news.google.com",
+    "rss": "https://news.google.com/rss/search?q=(%22digital+banking%22+OR+%22banking+AI%22+OR+%22open+banking%22+OR+%22core+banking%22+OR+%22fintech+funding%22)&hl=en-US&gl=US&ceid=US:en",
+    "description": "Artificial intelligence in banking, cloud migration, open banking and core transformation.",
+    "score": "8.5",
+    "default_category": "💡 Innovation & Fintech"
+  }
+]

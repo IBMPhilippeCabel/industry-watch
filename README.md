@@ -12,6 +12,7 @@ Publié sur : <https://ibmphilippecabel.github.io/industry-watch/>
 | `petfood-watch` | Petfood | Industries & Markets | marché |
 | `beverage-watch` | Drinks & Spirits | Industries & Markets | marché |
 | `beauty-watch` | Beauty & Cosmetics | Industries & Markets | marché |
+| `banking-watch` | Banking & Financial Services | Industries & Markets | marché |
 | `mars` | Mars Corporation | Companies & Accounts | compte |
 | `pernod-ricard` | Pernod Ricard | Companies & Accounts | compte |
 | `loreal` | L'Oréal | Companies & Accounts | compte |
