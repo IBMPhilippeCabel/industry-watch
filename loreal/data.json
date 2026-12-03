@@ -1,14 +1,14 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/loreal/",
- "updated": "2026-12-03T18:35:00Z",
+ "updated": "2026-12-03T18:46:00Z",
  "briefing": {
   "date": "2026-12-03",
-  "hook": "L'Oréal pushes forward with AI, Gucci partnership, and new launches while steering clear of Galderma acquisition.",
+  "hook": "L’Oréal focuses on streamlining U.S. brands while advancing AI and sustainability, with Gucci Beauty’s 2027 launch looming.",
   "categories": {
-   "🤝 Strategy & M&A": "L'Oréal rules out acquiring Galderma and is targeting a 2027 launch of Gucci Beauty products.",
-   "💄 Brands & Launches": "CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions, showcasing a high‑impact entertainment partnership.",
-   "💡 Beauty Tech & ESG": "Jefferies praises L'Oréal’s AI investment, lifting its target and rating amid the firm’s leading tech strategy.",
-   "📈 Market": "L'Oréal is preparing a 2027 Gucci Beauty launch and a new fragrance, positioning itself ahead of Coty’s licensing deal."
+   "🤝 Strategy & M&A": "L’Oréal trims roles at underperforming U.S. luxury brands and competes for a 15% stake in Armani while preparing Gucci Beauty’s 2027 debut.",
+   "💄 Brands & Launches": "Gucci Beauty’s first launch under L’Oréal is slated for 2027, marking a key brand expansion.",
+   "💡 Beauty Tech & ESG": "L’Oréal’s AI investment positions it ahead of rivals and it recognizes Cosmax as its top sustainability partner in North Asia.",
+   "📈 Market": "The company’s Gucci Beauty launch and AI strategy are highlighted as pivotal market moves, with the 2027 debut drawing investor attention."
   }
  },
  "articles": [
@@ -227,6 +227,15 @@
    "date": "2026-12-02",
    "ai_summary": "L’Oréal CFO supports Armani’s independence ahead of a stake sale, indicating a strategic stance on the partnership.",
    "excerpt": "L’Oréal CFO Supports Armani’s Independence Ahead of Stake Sale Global Cosmetics News"
+  },
+  {
+   "title": "Cosmax Named L'Oreal North Asia's Top Sustainability Partner - Seoul Economic Daily",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNWdEdUlCS0xnQ0h0eWI0X3FNUmtjSEJGMTg4bHRtMDlmM2p2YnpVRlBNUVNNMU1feHY1cjR0QWF4S1lMTXBLMWYzcVZYM1NLa3lvLTZzVFlRREhrbU5KQXRaMEJGOWFFT0RVOVNMX1JiREdyVV9mNXg2dTNTbEk4bWhwM1MtcnRDelN4SXJKdVNURFFUaTdGNnZSSExueXhfeUFZ?oc=5",
+   "source": "L'Oréal Beauty Tech & ESG (Google News)",
+   "category": "💡 Beauty Tech & ESG",
+   "date": "2026-12-02",
+   "ai_summary": "Cosmax has been recognized as L'Oréal North Asia's top sustainability partner by the Seoul Economic Daily. The announcement highlights Cosmax's role in supporting L'Oréal's sustainability initiatives in the region.",
+   "excerpt": "Cosmax Named L'Oreal North Asia's Top Sustainability Partner Seoul Economic Daily"
   },
   {
    "title": "Cosmax Wins L'Oréal's 2026 Sustainability Award - Businesskorea",
