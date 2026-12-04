@@ -1,18 +1,189 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-04T08:55:00Z",
+ "updated": "2026-12-04T18:49:00Z",
  "briefing": {
   "date": "2026-12-04",
-  "hook": "Today's focus: banks modernising core systems, fintechs pushing stablecoins, regulators tightening oversight, and strategic moves reshaping the market.",
+  "hook": "Today’s focus spans AI oversight, digital euro momentum, fintech capital shifts, and cross‑border instant payments.",
   "categories": {
-   "💡 Innovation & Fintech": "Core banking modernization remains the top fintech priority for 2027, while stablecoin card programs and FedNow cross-border rules expand digital payment options.",
-   "📈 Market": "USAA expands physical branches, BCB exits cannabis, and Coinbase hires a new chief accountant as it broadens beyond crypto.",
-   "💳 Payments & Digital": "FedNow now supports cross-border transfers, PayPal revamps merchant outreach, and agentic fraud threatens holiday shoppers.",
-   "⚖️ Regulation": "Regulators face scrutiny as Warren demands answers for a bank collapse, EBA alerts focus on AI security, Block spends $1.6B on compliance, and UK rules require Visa and Mastercard to report card operations.",
-   "🤝 Strategy & M&A": "Santander will alter U.S. reporting after Webster, HSBC launches a stablecoin, and core banking modernization tops investment priorities for 2027."
+   "💡 Innovation & Fintech": "Banks prioritize core system upgrades over AI, while the OCC authorizes fintech VC investments and Thunes acquires Januar for stablecoin interoperability.",
+   "📈 Market": "Leadership reshuffles continue as Citi promotes a senior executive, U.S. Bank names a new CIO, and BCB Bancorp exits cannabis to focus on core banking.",
+   "💳 Payments & Digital": "Amex expands tap‑to‑pay into transit, BNPL spending spikes over holiday weekend, FedNow adds cross‑border capability, and PayPal revamps merchant strategy.",
+   "⚖️ Regulation": "Trade groups drop a Fed stress‑test lawsuit, NYS DFS seeks AI oversight from banks, and the ECB‑MPC MoU supports a digital euro using QR‑code standards.",
+   "🤝 Strategy & M&A": "HSBC launches RedCoin, reallocates tech staff amid cyber concerns, while Santander’s U.S. reporting changes follow its Webster acquisition."
   }
  },
  "articles": [
+  {
+   "title": "Trade groups to drop Fed stress-test lawsuit",
+   "url": "https://www.bankingdive.com/news/fed-stress-test-lawsuit-dismiss-trade-groups-bpi-aba/876451/",
+   "source": "Banking Dive",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "Trade groups to drop Fed stress-test lawsuit — Increased transparency and public input the central bank has instilled in the stress-test process should boost “accuracy and allow more thoughtful capital planning at covered banks,” the groups said.",
+   "excerpt": "Increased transparency and public input the central bank has instilled in the stress-test process should boost “accuracy and allow more thoughtful capital planning at covered banks,” the groups said."
+  },
+  {
+   "title": "Citi promotes 277 to managing director",
+   "url": "https://www.bankingdive.com/news/citi-promotes-277-to-managing-director/876448/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-04",
+   "ai_summary": "Citi promotes 277 to managing director — “We have worked hard to rebuild our credibility, strengthen our foundation and position Citi to compete with the very best,” the bank’s executive management team said.",
+   "excerpt": "“We have worked hard to rebuild our credibility, strengthen our foundation and position Citi to compete with the very best,” the bank’s executive management team said."
+  },
+  {
+   "title": "TD shifts into growth mode",
+   "url": "https://www.bankingdive.com/news/td-us-branch-expansion-ai-chief-europe-executive-aml-chun/876432/",
+   "source": "Banking Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-04",
+   "ai_summary": "TD shifts into growth mode — The Canadian lender affirmed branch-expansion plans in the U.S., hired an AI chief and revised its medium-term targets for cost savings and return on equity.",
+   "excerpt": "The Canadian lender affirmed branch-expansion plans in the U.S., hired an AI chief and revised its medium-term targets for cost savings and return on equity."
+  },
+  {
+   "title": "U.S. Bank names new chief information and tech officer",
+   "url": "https://www.bankingdive.com/news/us-bank-chief-information-tech-officer-arumugavelu-verizon/876431/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-04",
+   "ai_summary": "U.S. Bank names new chief information and tech officer — Shankar Arumugavelu, who spent 31 years at Verizon, will join the Minneapolis-based lender late this month.",
+   "excerpt": "Shankar Arumugavelu, who spent 31 years at Verizon, will join the Minneapolis-based lender late this month."
+  },
+  {
+   "title": "EBA E-mail alert 4 December, 2026",
+   "url": "https://www.eba.europa.eu/node/20328",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "EBA E-mail alert 4 December, 2026 — EBA E-mail alert 4 December, 2026 Date 04/12/2026 Anonymous (not verified) Fri, 12/04/2026 - 17:00 News & Press The EBA publishes its 2027 calendar for key EBA statistical products",
+   "excerpt": "EBA E-mail alert 4 December, 2026 Date 04/12/2026 Anonymous (not verified) Fri, 12/04/2026 - 17:00 News & Press The EBA publishes its 2027 calendar for key EBA statistical products"
+  },
+  {
+   "title": "Pocketnest partners with Nymbus - The Paypers",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV2ZPVm02NHlEUFpxbE5TMmU0NXktNEtaYkpBQ2NLQm5YZFQ2ZFpSQU9zU1pRbEF4azVHWXdjV2VEUEo5dmdQaGY4YW9mcERMdG8xekdwT2Yya21rTmhkem90a055ZnIyYWJoRVdRUUYtWFdVQ0M0Ni1EWmRDX2o2QzlQdmY0Z0paNGZxU3UyTWl3MkRDZ1VSOXp3Z0VXbTZtQU5TRg?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-04",
+   "ai_summary": "Pocketnest partners with Nymbus demonstrates a collaboration between a savings platform and a banking technology provider.",
+   "excerpt": "Pocketnest partners with Nymbus The Paypers"
+  },
+  {
+   "title": "Amex touts transit payments",
+   "url": "https://www.paymentsdive.com/news/amex-touts-transit-payments/876430/",
+   "source": "Payments Dive",
+   "category": "💳 Payments & Digital",
+   "date": "2026-12-04",
+   "ai_summary": "Amex touts transit payments — As American Express expands tap-to-pay into new markets, transit riders are using their Amex cards to pay for commutes.",
+   "excerpt": "As American Express expands tap-to-pay into new markets, transit riders are using their Amex cards to pay for commutes."
+  },
+  {
+   "title": "New York regulator seeks details of AI use in financial services",
+   "url": "https://www.finextra.com/newsarticle/48858/new-york-regulator-seeks-details-of-ai-use-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "The New York State Department of Financial Services is requesting banks, fintechs and AI developers to provide details on the use and oversight of customer-facing AI deployments.",
+   "excerpt": "The New York State Department of Financial Services is asking banks, fintechs and artificial intelligence developers for details on the use and oversight of customer-facing AI deployments."
+  },
+  {
+   "title": "HSBC RedCoin Tops 100,000 Users in First Month as Bank Keeps Payment Activity Undisclosed - Disruption Banking",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOTMydHNWZTJBYlR2THFfWXRWbUR4cXM5bjVFS2Fvc0tGUHVXeGU2TndNTkxSY1B1TE5zNm90N0E0WDJidktiUGlxZ1hHV1FBYlZqcVBSM1RDUU1udUJ1U3IxQllLdWxHeFJyUXhlY1FlcWkwbmRSQjhGZ09kSzE0RVhBSkkycmtybFZyb1ZhQnctOTZrcDFINmJKV1JieGdqN0lteXdtdW5rQ2RDZGd5ejhESU9ZU3F6U3hfOGRyOGNhdE5GZk5DX1R6c01hcjQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "HSBC RedCoin Tops 100,000 Users in First Month as Bank Keeps Payment Activity Undisclosed - Disruption Banking — HSBC RedCoin Tops 100,000 Users in First Month as Bank Keeps Payment Activity Undisclosed Disruption Banking",
+   "excerpt": "HSBC RedCoin Tops 100,000 Users in First Month as Bank Keeps Payment Activity Undisclosed Disruption Banking"
+  },
+  {
+   "title": "Thunes to buy Januar for cross-border stablecoin and fiat interoperability",
+   "url": "https://www.finextra.com/newsarticle/48857/thunes-to-buy-januar-for-cross-border-stablecoin-and-fiat-interoperability?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-04",
+   "ai_summary": "Thunes has agreed to acquire European digital asset and payment infrastructure provider Januar for cross-border stablecoin and fiat interoperability, with financial terms undisclosed.",
+   "excerpt": "Cross-border money movement company Thunes has agreed to buy European digital asset and payment infrastructure provider Januar. Financial terms were not disclosed."
+  },
+  {
+   "title": "ECB to reuse European Payments Council standards for digital euro",
+   "url": "https://www.finextra.com/newsarticle/48856/ecb-to-reuse-european-payments-council-standards-for-digital-euro?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "The European Central Bank and the European Payments Council have signed a Memorandum of Understanding to support the digital euro by reusing existing QR-code and verification of payee standards.",
+   "excerpt": "The European Central Bank and the European Payments Council have signed a Memorandum of Understanding to support the development of the digital euro by reusing existing QR-code and verification of payee (VoP) standards."
+  },
+  {
+   "title": "OCC clears banks to invest in fintech-focused VCs",
+   "url": "https://www.finextra.com/newsarticle/48855/occ-clears-banks-to-invest-in-fintech-focused-vcs?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-04",
+   "ai_summary": "The Office of the Comptroller of the Currency has authorized banks to invest in fintech-focused venture capital funds.",
+   "excerpt": "The Office of the Comptroller of the Currency has given banks the authority to invest in fintech-focused venture capital funds."
+  },
+  {
+   "title": "Turning Global Disruption into European Strength",
+   "url": "https://internationalbanker.com/finance/turning-global-disruption-into-european-strength/",
+   "source": "International Banker",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "Turning Global Disruption into European Strength — External shocks, particularly from technological advances and geopolitical tensions, are testing global economies, including the European Union, highlighting the urgent need for prompt action and presenting new opportuni…",
+   "excerpt": "External shocks, particularly from technological advances and geopolitical tensions, are testing global economies, including the European Union, highlighting the urgent need for prompt action and presenting new opportuni…"
+  },
+  {
+   "title": "BNPL use surges for holiday retail",
+   "url": "https://www.paymentsdive.com/news/bnpl-use-surges-for-holiday-retail/876380/",
+   "source": "Payments Dive",
+   "category": "💳 Payments & Digital",
+   "date": "2026-12-04",
+   "ai_summary": "BNPL use surges for holiday retail — Buy now, pay later spending increased as cash-strapped consumers turned to the financing tool over the Black Friday-Cyber Monday weekend.",
+   "excerpt": "Buy now, pay later spending increased as cash-strapped consumers turned to the financing tool over the Black Friday-Cyber Monday weekend."
+  },
+  {
+   "title": "Marbella’s Next Chapter: A Mature Market with Global Appeal",
+   "url": "https://internationalbanker.com/life-arts-travel/marbellas-next-chapter-a-mature-market-with-global-appeal/",
+   "source": "International Banker",
+   "category": "📈 Market",
+   "date": "2026-12-04",
+   "ai_summary": "Marbella’s Next Chapter: A Mature Market with Global Appeal — Marbella, Spain, is globally renowned for its sunny Mediterranean climate and luxurious lifestyle. Today, it draws property investors seeking more than a seasonal sanctuary but a reliable city to establish roots. Marbell…",
+   "excerpt": "Marbella, Spain, is globally renowned for its sunny Mediterranean climate and luxurious lifestyle. Today, it draws property investors seeking more than a seasonal sanctuary but a reliable city to establish roots. Marbell…"
+  },
+  {
+   "title": "HSBC scrambles tech staff amid fears of industry cybersecurity crisis - Sky News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVlhnTXlyaUNuUzRFSEtOTU5kNHg0R2dxZGlWY1Y5RmhIdDVxYkNhWUxDQzUzaURKRVJnOWVkSkt2Y2drWU1ZX0JnLWYyXzNKckVGbFJUR0ZIckZyUEJyVWdkVmdDOFdsRVQySEdNeUVqbTVJNzVSMjRrempOVlY3c3pPay1zbm9lMjBCTFE4LXd1SVpQWER1TzVsYVBZbGdSYnpKSjZlb2U?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "HSBC scrambles tech staff amid fears of industry cybersecurity crisis - Sky News — HSBC scrambles tech staff amid fears of industry cybersecurity crisis Sky News",
+   "excerpt": "HSBC scrambles tech staff amid fears of industry cybersecurity crisis Sky News"
+  },
+  {
+   "title": "Banks put core banking modernisation ahead of AI for 2027, research reveals - IBS Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGZTUEpKMW9IVk9OV3h4TUk3VW5YLWhGUWpXdHhvaHVYS2x0Yzl1TlFkcGZIMFM0SHZyUVNrRzdOR0tjUXVvRi1zLTRVcXBKZmNjRFNPYVh5R3RkQzN0bHNTNVNRVTc4b0d3T1ZvaHl3ZG9paFdEV2FXY2xfa3c2MnJQR3d6b2FkQjlYeVVHQkVwVmJ0d3otbkhhMTlLRzEyS3RkVzJRV0JSaDJJZTJPZ1NnZw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-04",
+   "ai_summary": "Banks put core banking modernisation ahead of AI for 2027, research reveals indicates a prioritisation of foundational system upgrades over artificial intelligence initiatives.",
+   "excerpt": "Banks put core banking modernisation ahead of AI for 2027, research reveals IBS Intelligence"
+  },
+  {
+   "title": "ICYMI fintech funding round-up: Veridox, Initiativ, Derive, and more - FinTech Futures",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRnhiODBhV00tTzlxZHhyTWVtTzNCOXFpOEs5NTF4OUEtZXR3dnRWdWRtMFV0aUpEQWx5UVMzRE1rT1pSUnZWNTRRRjNaeWNJT25RMUx5XzQ3VndlV3lHS180SG0zcG1yOExHTXdjX3V1akQ3VldJVEswc3ptWmpUYzN0ZTI4SXdFYVZQWHVLWXAxZDdTX2NCclBzVVJxWENIYmRrU2dLeE9jZjdqanJuU3o2Y0lXSkMzRHJR?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "ICYMI fintech funding round-up: Veridox, Initiativ, Derive, and more highlights recent investment activity in the fintech sector.",
+   "excerpt": "ICYMI fintech funding round-up: Veridox, Initiativ, Derive, and more FinTech Futures"
+  },
+  {
+   "title": "India's Digital Banking Boom Is Creating A New Battle To Prevent Costly Outages - NDTV",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNek1LdVhzdEV2Z2NTTHF0aFF6S09PMGl0MzVMbC1WUUUtUTdPWERvM3RpMDFvTmlBY2hlTUx0TzNxYmNUWlUxZldtSFd1SmlTcjBTYWtPeUtjaHZHekhmVHdabnBOdk13RlZFUEp0ZUN0SXdtUDRiMl9HOHl2ck03VkduaXM4YnJHZmdwUUxNS25kSWxGNkJzaEFEY3NySHh3c0RMNDFxZGttSVU2UlNmaExoQUM3YTcyaHh3dmEtTdIBxwFBVV95cUxORVdkVk1IazJuWmYzamxVYTBZYVkxSW5DWEJFR1BNTlVEeUM5UE9RZ2RONGI2TENNWml3U2ljQURMc2VrdFAxWVRqemw3ZTNUWUNITG9iTU1tTzBKZnpvaFBWMDhVWWpfRkktdlB6d3NXdm85Wjg0eGtBVzZZdVZYMUgydTM2a2VVNlQ0RG5aa19SejVlNGl0T3VmM0NQOVNRRy16NHA3RXBMUWJPdlZGT2dxS3BKOW1NUXZrbGxnem45aVhMd3Zr?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-04",
+   "ai_summary": "India's Digital Banking Boom Is Creating A New Battle To Prevent Costly Outages underscores the need for robust infrastructure to avoid service disruptions.",
+   "excerpt": "India's Digital Banking Boom Is Creating A New Battle To Prevent Costly Outages NDTV"
+  },
   {
    "title": "Santander To Change U.S. Financial Reporting After Webster Acquisition From Q4 2026 - TradingView",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeWFNT2psZUE5ZlpYR0RxX3o3MjNCT1BSMVB6Vmh4WHJuVkZ2RGlWWVpCdlNmR0E0UGhSbGFNRmhHaHA0ZW0tVWFQSkdIUWh4WHNBYjhlNy1scU02UUczS1huTmFFaTVjZUpRV1c3dDliTUVQaUxfMHE0SWh2anJUbnhLekxMbEd6NzNhYnA2MXZUbnZtcEhuUDVZWkE3LTlfeW1UX3ZqdVIyR2FNZ3pyclBKQTF0S2xKS0w2bWlYLWh3XzBJWDB0MDJ5SHltWGJ6YldTcWVISHJjMXFfNDk2THRqRlVTYUk?oc=5",
@@ -30,6 +201,15 @@
    "date": "2026-12-04",
    "ai_summary": "Botín Brings Her ‘JPMorgan of Europe’ to Fight Dimon on US Turf - Bloomberg.com — Botín Brings Her ‘JPMorgan of Europe’ to Fight Dimon on US Turf Bloomberg.com",
    "excerpt": "Botín Brings Her ‘JPMorgan of Europe’ to Fight Dimon on US Turf Bloomberg.com"
+  },
+  {
+   "title": "Core banking modernisation tops 2027 fintech priorities - CFOtech Asia",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ3l4MjIzd2VtYlgwUWRpX1NUOUgwaDlDMjk3czQyREFTUmQ1ZDdvQ1hvNm1rM3d5OTNFczh1OFFjVWU2SnBjRVZkci1nQXVKRjhLcDEwd3VmSWxyMWN3c3N6cFZCSzc3b1dPN1A3UFlHd3pXSWxIbDExdTVVNVFVU3pJYktvRFhyNkE?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-04",
+   "ai_summary": "Core banking modernisation tops 2027 fintech priorities shows that updating core banking systems is the leading focus for fintech organisations in the coming years.",
+   "excerpt": "Core banking modernisation tops 2027 fintech priorities CFOtech Asia"
   },
   {
    "title": "Core banking modernisation tops 2027 fintech priorities - Australia",
@@ -158,6 +338,15 @@
    "excerpt": "Stripe has introduced a managed stablecoin card programme designed to give businesses a faster, simpler way to offer branded virtual cards linked to their customers’ balance."
   },
   {
+   "title": "Lumin Digital adds AI agent detection capabilities",
+   "url": "https://www.finextra.com/pressarticle/111860/lumin-digital-adds-ai-agent-detection-capabilities?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "Lumin Digital adds AI agent detection capabilities — Lumin Digital, the Compounding Growth Platform for banks and credit unions, today announced that BioCatch AiRE (Agentic AI Risk Essentials) is live for every financial institution using BioCatch on the Lumin platform.",
+   "excerpt": "Lumin Digital, the Compounding Growth Platform for banks and credit unions, today announced that BioCatch AiRE (Agentic AI Risk Essentials) is live for every financial institution using BioCatch on the Lumin platform."
+  },
+  {
    "title": "How PayPal is wooing merchants",
    "url": "https://www.paymentsdive.com/news/how-paypal-is-wooing-merchants/876278/",
    "source": "Payments Dive",
@@ -174,6 +363,24 @@
    "date": "2026-12-03",
    "ai_summary": "",
    "excerpt": "The service member-focused bank aims to open four to five branches a year on military bases “for the foreseeable future,” an executive said."
+  },
+  {
+   "title": "Synechron expands AI capabilities with Mantel acquisition",
+   "url": "https://www.finextra.com/pressarticle/111859/synechron-expands-ai-capabilities-with-mantel-acquisition?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Synechron has announced its acquisition of Mantel, the largest independent AI, data, cloud, and cyber transformation consultancy in Australia and New Zealand.",
+   "excerpt": "Synechron, a global technology consulting firm, today announced it has agreed to acquire Mantel, the largest independent AI, data, cloud, and cyber transformation consultancy in Australia and New Zealand."
+  },
+  {
+   "title": "Monex Canada relocates Toronto HQ",
+   "url": "https://www.finextra.com/pressarticle/111858/monex-canada-relocates-toronto-hq?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Monex Canada Inc. has relocated its Toronto headquarters, continuing its operations as a subsidiary of the global financial services group Monex S.A.P.I. de C.V.",
+   "excerpt": "Monex Canada Inc. (\"Monex Canada\"), a subsidiary of the wider financial services group Monex S.A.P.I. de C.V. (\"Monex\"), an investment-grade global financial institution and a leader in commercial foreign exchange, today…"
   },
   {
    "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts - WSJ",
@@ -264,6 +471,15 @@
    "date": "2026-12-03",
    "ai_summary": "",
    "excerpt": "Triple-A, a global stablecoin payments provider serving more than 1,000 enterprise clients, and OpenPayd, a leading financial infrastructure provider, today announced a commercial relationship focused on connecting stabl…"
+  },
+  {
+   "title": "Mercado Pago secures digital banking licence in Argentina - Retail Banker International",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb2VUT1ZOSThxOTdzYzFOY1h3NHNSaUNMQVRnbWJkZGNRY0lnVFdsdXlOR2Z6TGozU0Z0OGMzbVZMb2hrLTlLWnh4SnliZk5WVU00QjNGSEE0T1p1RS0xbmRQaExRdzdpTzBCcG54RG1SMWZCeTRJdktGaXFZWTVvY29BcVBsRU83UWxfRnRXMlRJYnI1ZWRZaFNB?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "Mercado Pago secures digital banking licence in Argentina marks a regulatory milestone for the company’s expansion into digital banking services.",
+   "excerpt": "Mercado Pago secures digital banking licence in Argentina Retail Banker International"
   },
   {
    "title": "Zema Global and FIS expand access to freight and commodity market data",

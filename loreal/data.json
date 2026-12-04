@@ -1,17 +1,53 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/loreal/",
- "updated": "2026-12-04T08:55:00Z",
+ "updated": "2026-12-04T18:49:00Z",
  "briefing": {
   "date": "2026-12-04",
-  "hook": "L’Oréal focuses on restructuring, sustainability partnerships, and high‑profile launches amid market buzz.",
+  "hook": "L’Oréal signals workforce trimming in U.S. brands while pushing AI talent and sustainability partnerships, amid new Gucci launch plans.",
   "categories": {
-   "🤝 Strategy & M&A": "L’Oréal trims jobs at Urban Decay, Youth to the People and other U.S. brands while racing with Essilux for a 15% stake in Armani.",
-   "💄 Brands & Launches": "L’Oréal is set to launch Gucci Beauty in 2027 and CeraVe’s ‘Dune’ campaign has already generated billions of impressions.",
-   "💡 Beauty Tech & ESG": "L’Oréal highlights its sustainability partnership with Cosmax and promotes AI skills through Brandstorm 2027.",
-   "📈 Market": "The upcoming Gucci Beauty launch and CeraVe’s blockbuster ‘Dune’ campaign are driving market attention and media impressions."
+   "🤝 Strategy & M&A": "L’Oréal is trimming jobs at Urban Decay, Youth to the People and IT Cosmetics, raising concerns about operational impact.",
+   "💄 Brands & Launches": "CeraVe has launched a moisturizer tied to the DUNE film, generating massive media impressions.",
+   "💡 Beauty Tech & ESG": "L’Oréal is fostering AI skills through Brandstorm 2027 and celebrating Cosmax as its top sustainability partner in North Asia.",
+   "📈 Market": "The group’s job cuts coincide with plans to launch Gucci Beauty in 2027, reflecting a shift toward high‑margin luxury brands."
   }
  },
  "articles": [
+  {
+   "title": "L’Oréal To Cut Jobs at Urban Decay, Youth to the People and IT Cosmetics - Happi | Household And Personal Products Industry",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX1pCWE9SV19paGRIQm50MDA4SUFTOVZ4UTlMdXJEM25HWERJQ2NseGJlMHpyR2R1SDdfOExXeVBsRTgyRTVjaU11SEZfelBQbl9VWm5KY19RY1o0ZWhHM0Vpd0NHWmVMWHgxbWRqWjlVbWJYbnVvVUhubFRnbXRaRUJKRGtkRzhYa3RscmN5NjIxUUFjMm1GRUNwSjRaUGhBdEdDd3N1UWd2ZTg?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "L’Oréal To Cut Jobs at Urban Decay, Youth to the People and IT Cosmetics The piece reports on possible job reductions across these brands. It raises questions about the impact on the companies’ operations.",
+   "excerpt": "L’Oréal To Cut Jobs at Urban Decay, Youth to the People and IT Cosmetics Happi | Household And Personal Products Industry"
+  },
+  {
+   "title": "CeraVe unveils \"The Official Moisturizer of Arrakis\" to the world premiere of DUNE: PART THREE - Mass Market Retailers",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcGtlbHo0MFFVcVFCaEVmcnNEYnNBZUpQS3ppRHRZUHBnbUFnUG1TeW1CbFp6N2psMFpjb2lnVnl1endUdEhYdzE5aGJHclI0RkI1a214eVZ0OTg0ZnZHY0pKbnlKdXprcVJyUFJfVEsyblhTUWloV1JHVURtM0cta0ZRbU1LaTV4eHZ3cnBxVzcweXJRdkF2MVZNVDBSQnJnOEFyMWdabWJCN1RGWnlKb1Z0WUgwZE82QTRoQW1nbXkwZw?oc=5",
+   "source": "L'Oréal Brands (Google News)",
+   "category": "💄 Brands & Launches",
+   "date": "2026-12-04",
+   "ai_summary": "CeraVe unveils \"The Official Moisturizer of Arrakis\" to the world premiere of DUNE: PART THREE The piece announces a new product launch tied to the DUNE film. It emphasizes the collaboration between CeraVe and the movie’s premiere.",
+   "excerpt": "CeraVe unveils \"The Official Moisturizer of Arrakis\" to the world premiere of DUNE: PART THREE Mass Market Retailers"
+  },
+  {
+   "title": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People? - Cosmetics Business",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEdkdVpDYWlpd1VRbXJETmxkM0w2WUhmQXRGUFJYc3NURW13STlWSUpFMEJjVUdXb0tpc2ZzYkNQX1RUVGVwbV9remJsbV9CU2dUX21FeWxzNklBbGhubG1FOHRfY29odVlWTU5KSVk5LWVHRV9rMnNTTWhCcEZjR3c1NFhmQXg5ZTlMTkw3eEVHMVhQSXYxVkM2c3FaaTVRWlE?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People? The article questions whether the company is reducing staff at these brands. It highlights concerns about potential workforce changes within the group.",
+   "excerpt": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People? Cosmetics Business"
+  },
+  {
+   "title": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People?",
+   "url": "https://www.cosmeticsbusiness.com/is-loreal-cutting-jobs-at-urban-decay-it-cosmetics-youth-to-the-people",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-04",
+   "ai_summary": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People? The beauty giant is allegedly looking to reduce its workforce across these three brands due to underperformance, with the rumoured cuts being described as selective, according to new reports. It highlights concerns about potential workforce changes within the group.",
+   "excerpt": "The beauty giant is allegedly looking to reduce its workforce across these three brands due to underperformance, with the rumoured cuts being described as selective, according to new reports"
+  },
   {
    "title": "L’Oréal Brandstorm 2027: Building the AI skills of tomorrow’s beauty innovators - L'Oréal",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWFBWVF9VdC1TZTg2R2VNbE5SNjdxbFpRdVZZcE9LeV9KUjh0VkNFS3Y5eFYxbEp0WWVZMkc5eTZjSkV6T2ZpR3FENW9KV3ktUkd1bjFpTE1mLUhTSktIaVlaM2VVOU1vMGxmdWstcWsxQ0JTekxScVQzdlpjUmhnVlNsbENDTzN4alAwcktPQm9pTXk5b2lLdG90YUtqY0RFMWYtWnk3Y2hPN2lEYU83M0x1T21tbmVMYVdKclRBQjJPajg1MUxULXlHa2tqbnM1?oc=5",
@@ -20,6 +56,15 @@
    "date": "2026-12-03",
    "ai_summary": "L’Oréal Brandstorm 2027: Building the AI skills of tomorrow’s beauty innovators",
    "excerpt": "L’Oréal Brandstorm 2027: Building the AI skills of tomorrow’s beauty innovators L'Oréal"
+  },
+  {
+   "title": "Inside L’Oréal Paris’s Toronto Event Celebrating Beauty Innovation - 29Secrets",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0pmX1hjNmVUT2dHaDhSV01JSkpyWFh1dThPaHloTlc3NVkzRko1eF9hTGhWTkRqZ05ta2JTYUFaUzZVRmdzX0Q3czROZExvS25IcU9QMDZ2UHo4anZKeEJuUFFEMU5BLTgtcU1NYlFzMk10MnZjWmJRWm1kNi03OTMydkx6VjRZLXJJUEpydlFuTVFXMGt6RA?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Inside L’Oréal Paris’s Toronto Event Celebrating Beauty Innovation The article covers a Toronto event focused on beauty innovation. It showcases L’Oréal Paris’s engagement with new trends and technologies.",
+   "excerpt": "Inside L’Oréal Paris’s Toronto Event Celebrating Beauty Innovation 29Secrets"
   },
   {
    "title": "L’Oréal to Cut Jobs at Urban Decay, Youth to the People - The Business of Fashion",

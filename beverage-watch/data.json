@@ -1,18 +1,80 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-04T08:55:00Z",
+ "updated": "2026-12-04T18:49:00Z",
  "briefing": {
   "date": "2026-12-04",
-  "hook": "Today's focus spans M&A moves, market shifts, and fresh innovation in the drinks sector.",
+  "hook": "US spirits trade‑down signals a shift, while Pernod Ricard pushes back on India tariffs and General Mills expands RTD protein shakes.",
   "categories": {
-   "🤝 Strategy & M&A": "Browns Investments expands tea production and trade by acquiring James Finlay’s plantation operations in Argentina and its U.S. tea trading arm.",
-   "📈 Market": "Pernod is embroiled in a bulk Scotch legal battle in India, highlighting regulatory challenges for the brand.",
-   "🍸 Spirits & Premium": "Stoli is investing again in the non‑alcoholic brand The Pathfinder, signaling continued focus on alternative spirits.",
-   "🍺 Beer & Brewing": "Molson Coors is pursuing expansion into RTDs and non‑alcoholic drinks, as its CEO signals growth ambitions.",
-   "💡 Innovation & No-Low": "Iberian Premium Fruits partners with xExprimir on new product development, advancing fresh‑produce drink innovation."
+   "🤝 Strategy & M&A": "Pernod Ricard accuses India of breaching the India‑UK trade pact over bulk Scotch tariffs and seizures.",
+   "📈 Market": "Trade‑down in US spirits is not as clear as it used to be, according to Brown‑Forman CEO.",
+   "🍸 Spirits & Premium": null,
+   "🍺 Beer & Brewing": null
   }
  },
  "articles": [
+  {
+   "title": "Trade-down in US spirits “not as clear as it used to be”, Brown-Forman CEO says",
+   "url": "https://www.just-drinks.com/news/brown-forman-ceo-trading-down-us-spirits/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-04",
+   "ai_summary": "Trade-down in US spirits “not as clear as it used to be”, Brown-Forman CEO says",
+   "excerpt": "Consumer trade-down behaviour in US spirits is showing signs of fragmentation, according to Brown-Forman CEO Lawson Whiting."
+  },
+  {
+   "title": "General Mills takes Cheerios into RTD protein shakes",
+   "url": "https://www.just-drinks.com/news/general-mills-cheerios-protein-shakes/",
+   "source": "Just Drinks",
+   "category": "💡 Innovation & No-Low",
+   "date": "2026-12-04",
+   "ai_summary": "General Mills takes Cheerios into RTD protein shakes",
+   "excerpt": "General Mills is launching a range of ready-to-drink protein shakes under its Cheerios brand."
+  },
+  {
+   "title": "Whiskey group Four Walls secures investment from The Albany Distilling Company",
+   "url": "https://www.just-drinks.com/news/whiskey-group-four-walls-secures-investment-from-the-albany-distilling-company/",
+   "source": "Just Drinks",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Whiskey group Four Walls secures investment from The Albany Distilling Company",
+   "excerpt": "US whiskey distiller Four Walls has received investment from New York State-based craft spirits business The Albany Distilling Company."
+  },
+  {
+   "title": "Lord Jameson brings Love Puffs to Erewhon Market - Pet Food Processing",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXoxYTFOY2FPTnNfVHFENm9qYmxac1dRSEhOVGtzVHFwUVZqTktad29tbHNyRVZUZXBTOXFJZmVfM1lkTW9VYUhUQ0tqWHlicmFzZjN2U3lXRExzUVBtVmpjU29VaXdUM25iVFptTmphSTNJLW1QckRfUldMRjVycmlBQVZDUVB1bVBHWUJpYnZNQlh5SmxZODhTZ3BHdw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Lord Jameson brings Love Puffs to Erewhon Market Pet Food Processing",
+   "excerpt": "Lord Jameson brings Love Puffs to Erewhon Market Pet Food Processing"
+  },
+  {
+   "title": "Nestlé strikes deal with Mexico coffee growers on price",
+   "url": "https://www.just-drinks.com/news/nestle-strikes-deal-with-mexico-coffee-growers-on-price/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-04",
+   "ai_summary": "Nestlé strikes deal with Mexico coffee growers on price",
+   "excerpt": "Nestlé has agreed to raise the farmgate price it pays for coffee in the Mexican state of Chiapas following a deal with the Mexican government."
+  },
+  {
+   "title": "Nutrabolt founder to stay on after stepping down as CEO",
+   "url": "https://www.just-drinks.com/news/nutrabolt-founder-to-stay-on-after-stepping-down-as-ceo/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-04",
+   "ai_summary": "Nutrabolt founder will remain on the company after stepping down as CEO, indicating a leadership transition. The founder will no longer handle day‑to‑day management of the C4 energy drink brand.",
+   "excerpt": "C4 energy drink owner Nutrabolt is set for a leadership change as its founder prepares to step aside from day-to-day management."
+  },
+  {
+   "title": "Pernod Ricard accuses India of breaching the India-UK trade pact over bulk Scotch tariffs and seizures, according to a letter seen by Reuters - marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX3FsVU93NlN3c2luVTJ4WERvcVota0xlanlieHJQSE01V1FOMmNTbEhSZXl6N19INXpiYU1SaFB2eVJzTkE1UXdDdzdDYVVHQTUyeDEydVJjZExtUlQ0b0cwcEU3QVhqdVM1MnlRc0htQ05DaWxtdnRjc0huWW1xUktYWGFFQlVqOFI4eGZWUkNCZWVQOC1CQ25xZGFDR25SeU9NRWVVRVYtM05qZC12elUwNTE5R1dQTnE2MUlQWVU1d0dwbzA3MTFtdFZIQnhJMVFJOWhwY2Vuai1WUGtMMGJEYmFQTFZR?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Pernod Ricard accuses India of breaching the India-UK trade pact over bulk Scotch tariffs and seizures, according to a letter seen by Reuters marketscreener.com",
+   "excerpt": "Pernod Ricard accuses India of breaching the India-UK trade pact over bulk Scotch tariffs and seizures, according to a letter seen by Reuters marketscreener.com"
+  },
   {
    "title": "Jameson Petro, 2, Julie Petro and Josh Petro stare out at the Magic Tree - Columbia Missourian",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdWJLQkpuaHZzZGM1WDRhZnY3Z1N3SGZ6MlY4eENyU015aWR3bWdfUlRGb0YtTlh5SVZxT1hOUTFWRFhZdERDUUNUaEluSTVvSDBaemZTS0NvRmdrdXZqR1ZKbFUzc19QMGgtYUg5SFM5OHNwQktfc0RZaVo4N2ZKcVc2VjBqVnRNYjh4VjFWdHV4SURrQ3ZmbFhiM01PNmpXQUNoSVpCTjZzOWF5SzljbEFyMTl6b0Nqd1c0aHJQVVc2LXl2enhuZUNsLUs2aWNfN1JVODN2TnBVMjlXNW9tWG9PNThtbThDSkIwTnZqR2Z0X0RrS1Nv?oc=5",

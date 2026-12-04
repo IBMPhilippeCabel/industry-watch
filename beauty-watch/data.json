@@ -1,17 +1,116 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-04T08:55:00Z",
+ "updated": "2026-12-04T18:49:00Z",
  "briefing": {
   "date": "2026-12-04",
-  "hook": "Beauty market sees new retail partnerships, tech shifts, and strategic funding moves amid ongoing brand expansions.",
+  "hook": "Strategic moves and tech-driven trends shape the beauty market today.",
   "categories": {
-   "📈 Market": "Product Society builds an end‑to‑end manufacturing model to help beauty brands scale amid a changing landscape.",
-   "💄 Brands & Retail": "Ulta Beauty becomes the NFL’s first exclusive beauty retail partner, while Sukoshi files for bankruptcy after rapid expansion.",
-   "🤝 Strategy & M&A": "Cymbiotika secures a $50M Series A round led by Cambridge Companies SPG, and Sabadell provides Puig an additional €100M loan to support its acquisition strategy.",
-   "💡 Innovation & Regulation": "Dcypher launches a pigmented, long‑wearing Custom Blush formula featuring hyaluronic acid, marking its entry into the color cosmetics category."
+   "📈 Market": "Ulta Beauty’s Q3 sales rise on fragrance, while Shiseido shifts production to new sites.",
+   "💄 Brands & Retail": "Ulta becomes NFL’s exclusive beauty partner, boosting its retail profile.",
+   "🤝 Strategy & M&A": "Cosmoprof’s 60th anniversary and multiple acquisitions signal a focus on consolidation and niche expansion.",
+   "💡 Innovation & Regulation": "Beauty tech and Gen Z science proofs drive new product launches, while L’Oréal considers workforce cuts amid underperformance."
   }
  },
  "articles": [
+  {
+   "title": "Cosmoprof Worldwide Bologna 2027: New business opportunities for the global beauty industry",
+   "url": "https://www.cosmeticsbusiness.com/cosmoprof-worldwide-bologna-2027-new-business-opportunities-for",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Cosmoprof Worldwide Bologna 2027 will celebrate its 60th anniversary with a redesigned layout, new international market focuses, and increasingly specialised visitor itineraries, enhancing synergies across all sectors.",
+   "excerpt": "From 18 to 21 March 2027, the exhibition will celebrate its 60th anniversary with a redesigned layout, new international market focuses and increasingly specialised visitor itineraries, enhancing synergies across all sec…"
+  },
+  {
+   "title": "Beauty Tech Is Winning Gen Z Through Scientific Proof - MarkHub24",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLTFQa0NwRUFtLXJ6dVdwWnJMYTQwMm5DTWtWWFhxWlcyLW5VaUtVMHhlX3NoVVNLUEdsWUR6akhNR1JwdjdybTZsSXJwcUI1TXVCdXRXV3ZoYXlQbjBTdjJ5YVRtMEhlQkxUTGU5NHdaOFVvNU9tNWpCMkM2Z1BKYTRfX0N3NFhaeDhSYw?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "Beauty Tech Is Winning Gen Z Through Scientific Proof - MarkHub24 — Beauty Tech Is Winning Gen Z Through Scientific Proof MarkHub24",
+   "excerpt": "Beauty Tech Is Winning Gen Z Through Scientific Proof MarkHub24"
+  },
+  {
+   "title": "Glossy Pop Newsletter: Grand Theft Auto VI’s in-game fashion is sparking real-life influence. Plus, Glamzilla’s 2027 beauty picks",
+   "url": "https://www.glossy.co/fashion/glossy-pop-newsletter-grand-theft-auto-vis-in-game-fashion-is-becoming-a-real-life-influence-tool/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "The Glossy Pop Newsletter highlights how in‑game fashion from Grand Theft Auto VI is influencing real‑life style, and also previews Glamzilla’s beauty picks for 2027.",
+   "excerpt": "In the weeks since the game launched, social media has been flooded with in-game outfit pics, with users dressing the two protagonists, Jason and Lucia, in a wide array of realistic clothing. The game includes hundreds o…"
+  },
+  {
+   "title": "Kourtney Kardashian’s Lemme enters drinkable wellness subcategory with Depuff",
+   "url": "https://www.cosmeticsbusiness.com/kourtney-kardashian-lemme-enters-drinkable-wellness-subcategory",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "Kourtney Kardashian’s Lemme launches its first powdered drink mix, Lemme Depuff, in three flavours, targeting consumer interest in depuffing and entering the drinkable wellness subcategory.",
+   "excerpt": "The launch of Lemme Depuff marks Lemme’s first powdered drink mix, leaning into consumer obsession with depuffing and landing in three flavours. Lemme co-founder Simon Huck shares his insight into the ingestible wellness…"
+  },
+  {
+   "title": "How Hollywood Makeup Artists Perfect the Red Carpet Décolletage",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/red-carpet-decolletage-body-makeup-skin-care-tips-1239412268/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-04",
+   "ai_summary": "How Hollywood Makeup Artists Perfect the Red Carpet Décolletage — Celebrity makeup artists share their go-to products and techniques for glowing skin below the neck, while plastic surgeon Dr. Jason Diamond weighs in on treatments.",
+   "excerpt": "Celebrity makeup artists share their go-to products and techniques for glowing skin below the neck, while plastic surgeon Dr. Jason Diamond weighs in on treatments."
+  },
+  {
+   "title": "Ulta Beauty’s Q3 26 sales top $3 billion as fragrance demand and Space NK drive performance",
+   "url": "https://www.cosmeticsbusiness.com/ulta-beauty-s-q3-26-sales-top-3-billion",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-04",
+   "ai_summary": "Ulta Beauty reports a 7.8% increase in net sales for Q3 2026, driven by fragrance demand and Space NK, as the company aims to be the top destination for fragrance.",
+   "excerpt": "Ulta Beauty CEO Kecia Steelman reported a net sales increase of 7.8% for Ulta Beauty during its third quarter of trading in 2026, stating ‘we intend to be the number one destination for fragrance, and we are playing to w…"
+  },
+  {
+   "title": "Is L’Oréal cutting jobs at Urban Decay, IT Cosmetics and Youth to the People?",
+   "url": "https://www.cosmeticsbusiness.com/is-loreal-cutting-jobs-at-urban-decay-it-cosmetics-youth-to-the-people",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "L’Oréal is reportedly considering workforce reductions at Urban Decay, IT Cosmetics, and Youth to the People due to underperformance, with the cuts described as selective.",
+   "excerpt": "The beauty giant is allegedly looking to reduce its workforce across these three brands due to underperformance, with the rumoured cuts being described as selective, according to new reports"
+  },
+  {
+   "title": "Cosmetics Business picks: 8 of December’s biggest beauty launches so far",
+   "url": "https://www.cosmeticsbusiness.com/cosmetics-business-picks-8-launches-dec26",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "Cosmetics Business highlights eight major beauty launches in December, including a Merit reformulation, a Tarte tubing innovation, an Augustinus Bader and Moncler collaboration, and a new category from Caroline Hirons’ Skin Rock.",
+   "excerpt": "A reformulation of a Merit fan-favourite, a tubing innovation from Tarte Cosmetics, a collaboration between Augustinus Bader and fashion label Moncler and a new category launch for Caroline Hirons’ Skin Rock are amongst …"
+  },
+  {
+   "title": "P.Louise breaks TikTok Live record as Black Friday gives TikTok Shop UK its biggest day ever",
+   "url": "https://www.cosmeticsbusiness.com/plouise-breaks-tiktok-live-record-black-friday-uk-biggest-day",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "P.Louise set a TikTok Live record on Black Friday, offering new products and its first fragrance, generating $11.5 million in sales on TikTok Shop UK.",
+   "excerpt": "Paige Williams’ beauty brand P.Louise offered shoppers access to new products, including its first fragrance, over Black Friday and Cyber Monday, generating $11.5 million in sales"
+  },
+  {
+   "title": "Shiseido to end production at Shanghai, China, factory by year-end",
+   "url": "https://www.cosmeticsbusiness.com/shiseido-end-production-shanghai-china-factory",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-04",
+   "ai_summary": "Shiseido will stop production at its Shanghai factory by year‑end, moving skin‑care, make‑up and promotional manufacturing to other global sites while opening a new R&D location in the region in 2027.",
+   "excerpt": "The Japanese beauty giant’s production of skin care, make-up and promotional items for the Chinese market will take place at Shiseido’s other factories worldwide, while a new R&D site is set to open in the region in 2027"
+  },
+  {
+   "title": "Cosmetics Business Innovation Awards 2027",
+   "url": "https://www.cosmeticsbusiness.com/cosmetics-business-innovation-awards-2027",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "The Cosmetics Business Innovation Awards 2027 will be held virtually on 10 June 2027.",
+   "excerpt": "10 June 2027 | Virtual"
+  },
   {
    "title": "Sukoshi Files For Bankruptcy Protection As Its Retail Ambitions Collide With Financial Reality",
    "url": "https://www.beautyindependent.com/sukoshi-files-bankruptcy-protection/",
@@ -47,6 +146,33 @@
    "date": "2026-12-04",
    "ai_summary": "Glossy Podcast: Is holiday 2026 the tipping point for smart glasses? — On the Glossy Podcast this week, senior fashion reporter Danny Parisi, international reporter Zofia Zwieglinska and editor-in-chief Jill Manoff discuss the evolution of the smart glasses market, including why this catego…",
    "excerpt": "On the Glossy Podcast this week, senior fashion reporter Danny Parisi, international reporter Zofia Zwieglinska and editor-in-chief Jill Manoff discuss the evolution of the smart glasses market, including why this catego…"
+  },
+  {
+   "title": "Anjac acquires pharmaceutical and nutraceutical lozenges production capacity",
+   "url": "https://www.premiumbeautynews.com/en/anjac-acquires-pharmaceutical-and,28643",
+   "source": "Premium Beauty News",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Anjac Health & Beauty expands its healthcare and pharmaceutical operations by acquiring the Aignan site in France, previously run by Laboratoires Pierre Fabre.",
+   "excerpt": "Anjac Health & Beauty is strengthening its healthcare and pharmaceutical business with the acquisition of the Aignan site in the Gers region of France, previously operated by Laboratoires Pierre Fabre. The deal includes …"
+  },
+  {
+   "title": "“Packaging must deliver more with fewer options”, Rica Hakim, PPG Industries",
+   "url": "https://www.premiumbeautynews.com/en/packaging-must-deliver-more-with,28641",
+   "source": "Premium Beauty News",
+   "category": "📈 Market",
+   "date": "2026-12-04",
+   "ai_summary": "Rica Hakim, a chemical engineer from Indonesia, joined PPG Industries after completing her master’s in Germany and now works near Stuttgart.",
+   "excerpt": "Rica Hakim was born in Indonesia and studied Chemical Engineering in Germany, where she completed both a master degree. She moved near Stuttgart to join PPG Industries straight after her studies and is currently working …"
+  },
+  {
+   "title": "Olyos Group adds high-growth hair care brand Luxéol to its portfolio",
+   "url": "https://www.premiumbeautynews.com/en/olyos-group-adds-high-growth-hair,28639",
+   "source": "Premium Beauty News",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Olyos Group, a pharmaceutical company focused on natural health and cosmetics, has agreed to acquire 100% of the French hair‑care brand Luxéol from CAPZA and its founders.",
+   "excerpt": "Olyos Group, a pharmaceutical company specializing in natural health, nutrition, and cosmetics, has signed an agreement to acquire 100% of Luxéol, a French hair care brand, from investment firm CAPZA and its founders, Mi…"
   },
   {
    "title": "Ulta Beauty Surpasses Q3 Expectations, Unveils NFL Partnership",
