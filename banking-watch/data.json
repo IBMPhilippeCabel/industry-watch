@@ -1,18 +1,117 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-03T18:46:00Z",
+ "updated": "2026-12-04T08:55:00Z",
  "briefing": {
-  "date": "2026-12-03",
-  "hook": "Global fintech and banking news highlight accelerated digital payments, regulatory scrutiny, and strategic moves amid crypto volatility.",
+  "date": "2026-12-04",
+  "hook": "Today's focus: banks modernising core systems, fintechs pushing stablecoins, regulators tightening oversight, and strategic moves reshaping the market.",
   "categories": {
-   "💡 Innovation & Fintech": "Visa’s African accelerator and Stripe’s stablecoin card program signal a surge in fintech innovation, while a U.S. cryptography warning rattles Bitcoin markets.",
-   "📈 Market": "USAA expands physical branches, BCB Bancorp exits cannabis lending, and Flex targets high‑net‑worth travelers, reflecting diverse growth strategies.",
-   "💳 Payments & Digital": "FedNow’s cross‑border rule and PayPal’s merchant focus illustrate evolving instant payment and digital commerce landscapes.",
-   "⚖️ Regulation": "U.S. regulators demand detailed reporting from Visa and Mastercard, and the EBA highlights AI and quantum security trends across EU banks.",
-   "🤝 Strategy & M&A": "UBS faces scrutiny over Nazi-linked accounts, while JPMorgan’s leadership shuffle and Santander’s best‑bank accolade underscore ongoing strategic realignments."
+   "💡 Innovation & Fintech": "Core banking modernization remains the top fintech priority for 2027, while stablecoin card programs and FedNow cross-border rules expand digital payment options.",
+   "📈 Market": "USAA expands physical branches, BCB exits cannabis, and Coinbase hires a new chief accountant as it broadens beyond crypto.",
+   "💳 Payments & Digital": "FedNow now supports cross-border transfers, PayPal revamps merchant outreach, and agentic fraud threatens holiday shoppers.",
+   "⚖️ Regulation": "Regulators face scrutiny as Warren demands answers for a bank collapse, EBA alerts focus on AI security, Block spends $1.6B on compliance, and UK rules require Visa and Mastercard to report card operations.",
+   "🤝 Strategy & M&A": "Santander will alter U.S. reporting after Webster, HSBC launches a stablecoin, and core banking modernization tops investment priorities for 2027."
   }
  },
  "articles": [
+  {
+   "title": "Santander To Change U.S. Financial Reporting After Webster Acquisition From Q4 2026 - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeWFNT2psZUE5ZlpYR0RxX3o3MjNCT1BSMVB6Vmh4WHJuVkZ2RGlWWVpCdlNmR0E0UGhSbGFNRmhHaHA0ZW0tVWFQSkdIUWh4WHNBYjhlNy1scU02UUczS1huTmFFaTVjZUpRV1c3dDliTUVQaUxfMHE0SWh2anJUbnhLekxMbEd6NzNhYnA2MXZUbnZtcEhuUDVZWkE3LTlfeW1UX3ZqdVIyR2FNZ3pyclBKQTF0S2xKS0w2bWlYLWh3XzBJWDB0MDJ5SHltWGJ6YldTcWVISHJjMXFfNDk2THRqRlVTYUk?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Santander To Change U.S. Financial Reporting After Webster Acquisition From Q4 2026 TradingView",
+   "excerpt": "Santander To Change U.S. Financial Reporting After Webster Acquisition From Q4 2026 TradingView"
+  },
+  {
+   "title": "Botín Brings Her ‘JPMorgan of Europe’ to Fight Dimon on US Turf - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUxhZXJRaGxJZ0VCdnQwSUtkenk4Rkd2MWd1VnBMeEluTDR2VG9PZGhkS1lkaG9zZE5mT184eDNLOGdZTV9tSWRXSV9fd09Dd0s0SXBMeHpCd0F2UndHbUxGS0hQempJZ0Etbm1kcUdNNDk2WU53N1RqMHBJZ1lxY3VjVUtaXzNvRHpJbzNjeUhPdm5sR2JlYnRsaDdLNEZ2WDJ6RTFUcHlXYmFES1R0UDFR?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Botín Brings Her ‘JPMorgan of Europe’ to Fight Dimon on US Turf - Bloomberg.com — Botín Brings Her ‘JPMorgan of Europe’ to Fight Dimon on US Turf Bloomberg.com",
+   "excerpt": "Botín Brings Her ‘JPMorgan of Europe’ to Fight Dimon on US Turf Bloomberg.com"
+  },
+  {
+   "title": "Core banking modernisation tops 2027 fintech priorities - Australia",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ1pPNjlPQWs0NzdRZnpKeTdzWXFlZ293UFZLb201cUhETlhTSWNXY0FnM0R2S0E1Zmpka21EQ1RIc2oza0VYTjdFV2dwM1hGbHlDdzJCUFdlVEJ4WC1mUUxUODF1LXI3YzdjdEd3ZEsydkw5OGN3Z2VxdGgzUDR3eE5qcEEtZ0xpOGJwVVZ2OTJfODBI?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-04",
+   "ai_summary": "Core banking modernisation tops 2027 fintech priorities",
+   "excerpt": "Core banking modernisation tops 2027 fintech priorities Australia"
+  },
+  {
+   "title": "Wealth transfer planning gaps put $145b at risk: HSBC - Asian Banking & Finance",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbTI2UzUwSHl3NG91Q1dmaFN0OWlIdnZyZ28xeHJTendzTWh0ZmVWZVJVbEh6ci1CV2VJQ2xGakpFanBnSkdxbGQzYlpoSHBjYWFoaUxMYmpwRGxyQ01nZ3lwNkVYdEUxUkVzbWFGOE9EYnUzdzZSTDlpZEFvX05uTWZDczBQY3B4OVAtdkdtVm5RcG1DZk9LeWlIXzdHa3R0TVNjcUtMVmc1UQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Wealth transfer planning gaps put $145b at risk: HSBC Asian Banking & Finance",
+   "excerpt": "Wealth transfer planning gaps put $145b at risk: HSBC Asian Banking & Finance"
+  },
+  {
+   "title": "Tangerine Taps Oscilar to Modernize Risk Management Across Digital Banking - Fintech.ca |",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXN6YnVILV9VVVBSSlQteVJSM3FyV0o5dmVPZ2o1WkxlYzEwaXg5NHk3T1NJY3c1bWdMTlQwNHdBRENsZWpXSEhnQTNLX0ZXaDR2enFXQVcyTUo2empHalRqNXdYM0xrYlpjMDNfSlZZa054M08xTEthb3V2Mk41UFRMcEhEOTdEOUFNZ2Q5d2ZxWHltYmV5TUV6dlBXUTc4bDk3WUtEMVRBMWRCQkE?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-04",
+   "ai_summary": "Tangerine Taps Oscilar to Modernize Risk Management Across Digital Banking",
+   "excerpt": "Tangerine Taps Oscilar to Modernize Risk Management Across Digital Banking Fintech.ca |"
+  },
+  {
+   "title": "Number of billionaires hits record high, banking giant says - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyblE1R0RIYUdyWG1jTGY3ZUk4cDBuZmUyZHU4TFpMVEE0aTRQOUlsOU50SHoxbWNtd013bWxURjFJcWxzeHkyN3RnRHpxejZkalgwTWZaZF84Ylk?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Number of billionaires hits record high, banking giant says BBC",
+   "excerpt": "Number of billionaires hits record high, banking giant says BBC"
+  },
+  {
+   "title": "Core banking modernisation tops 2027 investment priorities - Asian Banking & Finance",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3l5UFNFYzdhZnBPRndkemd3MmUzdXUta0VxWUFsS2RQMTRWVVBOamU5NjVaSC1nVU5YZWl1bGgxZ05OQk1PeVUwTGRsSVFUSnhEN2ZYNmFIbzZPUmdFSkxGNkFuWXB6SFFfckhZSThJUVQ0WjB2OWduUDlWWXZlcl93amVEVktwQkVRdEZSSzFQRl8zNXh4b3Nwbzd5VU80dWhuWXlfZG0ycl90QVRfbWpscFJKM1lk?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Core banking modernisation is identified as the leading investment priority for 2027 in the Asian banking sector. This focus reflects a broader push towards upgrading legacy systems to support future growth and digital services.",
+   "excerpt": "Core banking modernisation tops 2027 investment priorities Asian Banking & Finance"
+  },
+  {
+   "title": "Fed finalises rule for FedNow cross-border payments",
+   "url": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-04",
+   "ai_summary": "Fed finalises rule for FedNow cross-border payments — The US Federal Reserve has finalised a rule that will enable participants in its FedNow real-time payments system to make cross-border transfers.",
+   "excerpt": "The US Federal Reserve has finalised a rule that will enable participants in its FedNow real-time payments system to make cross-border transfers."
+  },
+  {
+   "title": "HSBC brings digital currency to the masses with Hong Kong’s first bank-issued stablecoin - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRUJyZ1dNVmVfSHJzLVF6QmdlVl9Ea2FwZDAxX0xGSzhKWTRlU3RtVkVaN2pHQ1Z5bDN6dnAtMmpZMXRHYzR5NC1GbzdEUS1mSGxWazFIaC1zalhscl9jWTd4YUNlcXNJTEdaZ2VTOHlMdC1VRDk3OHNCYnB3cXFoQkpHNmZNdTBrNklDWFd6Vkl0dzEwNG9waUxGMGNnOV9EaUhzQWMyVmFBOWVzR2dNUmVQbFlrOUVTbFVLZjc5NFdaNkdUaC1pWXZCb3lUem1UNGlMcGZCa0JMRkw1YjRjOEJOQ0lJYU5RZmpv?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "HSBC brings digital currency to the masses with Hong Kong’s first bank-issued stablecoin South China Morning Post",
+   "excerpt": "HSBC brings digital currency to the masses with Hong Kong’s first bank-issued stablecoin South China Morning Post"
+  },
+  {
+   "title": "Symcor returns as Headline Partner of Open Banking Expo Canada 2027 - FF News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZl9yOXpmSklzd09KdEk5OHAyQzZtNmF5YzBaMTFySTQwTmQxTWFtZ25HczN2WUlOY0RiZkV5cWIzYlQtaHlnWGZNQlRoR25MclM1b1dqMmJEX2ZsTEpQRDY1Qi1KcUtvN2VhNzIzTENKQWRaNTJOc2VLc1FqUkNma2Zhd0tLX3MzWmR5UFFzQ1NVS2d1bGc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "Symcor returns as Headline Partner of Open Banking Expo Canada 2027 FF News",
+   "excerpt": "Symcor returns as Headline Partner of Open Banking Expo Canada 2027 FF News"
+  },
+  {
+   "title": "Rain expands to Europe via Dipocket acquisition",
+   "url": "https://www.finextra.com/newsarticle/48854/rain-expands-to-europe-via-dipocket-acquisition?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Rain expands to Europe via Dipocket acquisition — US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed.",
+   "excerpt": "US stablecoin payments platform Rain is targeting Europe and the UK after securing e-money institution licenses through the acquisition of Dipocket. Terms of the deal were not disclosed."
+  },
   {
    "title": "Visa Africa Fintech Accelerator startups raise over $150m",
    "url": "https://www.finextra.com/newsarticle/48852/visa-africa-fintech-accelerator-startups-raise-over-150m?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -120,6 +219,33 @@
    "date": "2026-12-03",
    "ai_summary": "",
    "excerpt": "The New Jersey-based lender spent 12 years banking cannabis, but CEO Thomas O’Brien said it was “never able to achieve the scale needed” to make the segment “a core part” of the bank’s operation."
+  },
+  {
+   "title": "OpenTrade names Dan Appleton CFO",
+   "url": "https://www.finextra.com/pressarticle/111854/opentrade-names-dan-appleton-cfo?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "OpenTrade names Dan Appleton CFO — OpenTrade, the stablecoin yield infrastructure platform, has appointed Dan Appleton as Chief Financial Officer effective immediately.",
+   "excerpt": "OpenTrade, the stablecoin yield infrastructure platform, has appointed Dan Appleton as Chief Financial Officer effective immediately."
+  },
+  {
+   "title": "Anna Money launches AI agent for SMEs",
+   "url": "https://www.finextra.com/pressarticle/111853/anna-money-launches-ai-agent-for-smes?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-03",
+   "ai_summary": "Anna Money launches AI agent for SMEs — Anna, the AI built to handle small business admin, today launches Hire Anna, an AI agent platform that takes on the everyday tasks small business owners currently struggle to do themselves.",
+   "excerpt": "Anna, the AI built to handle small business admin, today launches Hire Anna, an AI agent platform that takes on the everyday tasks small business owners currently struggle to do themselves."
+  },
+  {
+   "title": "Compare the Market introduces agentic finance protocol to set rules for AI shopping",
+   "url": "https://www.finextra.com/pressarticle/111852/compare-the-market-introduces-agentic-finance-protocol-to-set-rules-for-ai-shopping?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-03",
+   "ai_summary": "Compare the Market introduces agentic finance protocol to set rules for AI shopping — Compare the Market today announced their support for AI agents facilitating consumer shopping of financial products, with the release of the Agentic Finance Protocol (AFP). Developed by Compare the Market, the AFP is an …",
+   "excerpt": "Compare the Market today announced their support for AI agents facilitating consumer shopping of financial products, with the release of the Agentic Finance Protocol (AFP). Developed by Compare the Market, the AFP is an …"
   },
   {
    "title": "Plumery and 3 Degrees team up to simplify access to international payment and FX services",
@@ -554,6 +680,15 @@
    "excerpt": "Barclays tops UBS banking picks as lending growth strengthens across Britain Proactive financial news"
   },
   {
+   "title": "Barclays tops UBS banking picks as lending growth strengthens across Britain - Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQU5VVzRQMHZEMDVNUXYzT1RyRF9FNUF2ZF81U05kcWZ5ZnhLMnpIZTUwVXB4dGp4bzVkcWZCV1NIdVNEVU1GRWJfcEo1UFVnT18yWkg3SFJGNE01SEhIYS1HVVJwVzlZN19ZU0RlbFFlZ3ZRUHI3cWZoQk4tNlNtMVN3eWpvLTQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-01",
+   "ai_summary": "Barclays tops UBS banking picks as lending growth strengthens across Britain Yahoo Finance UK",
+   "excerpt": "Barclays tops UBS banking picks as lending growth strengthens across Britain Yahoo Finance UK"
+  },
+  {
    "title": "Airwallex creates chief AI post",
    "url": "https://www.paymentsdive.com/news/airwallex-creates-chief-ai-post/875978/",
    "source": "Payments Dive",
@@ -743,6 +878,15 @@
    "excerpt": "EBA E-mail alert 25 November, 2026 Date 25/11/2026 Anonymous (not verified) Wed, 11/25/2026 - 17:00 News & Press The EBA examines the use of stablecoins, including EMTs, in decentralised finance ​EBA publishes hotfix for…"
   },
   {
+   "title": "Open banking in Canada: Key insights into the proposed regulations - Norton Rose Fulbright",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNblMybnRKcFBDUVpnTmtib2RDalR1SmFDMU1GeDRhaEJqRE1TV0puRW1IaEx2bVhicHo4bFJVa2FkRjZZQnB5Y2RnQ3FFYWZPeWl2Mzl2aGFxN0NlT19zTXk2cS1YbE1NaXZYZ0NUcWlNSTVoT2hNcU1iamZ2TDZESWZVVUY5SXJQRTR5Y0lyc0tMSlI5ZE5tbkYtVVM4dHJCcjdsVjBndFdCeUJFb3VGcVdvX2ZmSVdRUDBxQUo2MWFjOEVxNk8wWFhrQVA4LXM?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-11-23",
+   "ai_summary": "Open banking in Canada: Key insights into the proposed regulations",
+   "excerpt": "Open banking in Canada: Key insights into the proposed regulations Norton Rose Fulbright"
+  },
+  {
    "title": "EBA E-mail alert 20 November, 2026",
    "url": "https://www.eba.europa.eu/node/20221",
    "source": "European Banking Authority",
@@ -761,6 +905,15 @@
    "excerpt": "EBA E-mail alert 18 November, 2026 Date 18/11/2026 Anonymous (not verified) Wed, 11/18/2026 - 17:00 News & Press ​The EBA reports growing market share of third-country bank subsidiaries in the EU and reduced foreign curr…"
   },
   {
+   "title": "Digital Banking Must Keep Pace With Changing Customer Expectations - Forrester",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaVJabXFNaVM1YUw2Z3c3YWR2QVBPd0lFUWF4bjJSUk5WN3lKNjg5SWdiU3dTSVJVMFBSRDk2VVFTUDFLM2JsN0doeHJGSGhSZjJkdkQ5T2ptdnBKN095dlNvems0ZmgxM2tRWTJtQTBRVnIzdzVBT2FwX0Fpa2hDNFRDVF92Ql9iY2hYN2hCdmNWSkxDVTFIS2hjdkJvM2NB?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-11-17",
+   "ai_summary": "Digital Banking Must Keep Pace With Changing Customer Expectations",
+   "excerpt": "Digital Banking Must Keep Pace With Changing Customer Expectations Forrester"
+  },
+  {
    "title": "Global Equity Strategy Outlook: Finding Value in Growth - Goldman Sachs",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEI3WExfLVFucDloaDRUdFBCS1A0bHVlQWR5NlFpZTk5YW1QaTZHZFlLNllnQjVfXzRFUzZsV3ZGNHc4MElQczdOeklzN3JxcXpPX0d3dThpSm51SE04WF95ZTl2TGZyS2l0WWZ3MVdHYmgzd0t4c1RMVlR3RXpOVENqR3Z5azk2Q3lxS1BUb0d2MFIyWHdtMEwwMGpPM0I5c1JSVHE4Nk5HVjBpdHhDMUtxOXRrdw?oc=5",
    "source": "Banking M&A & Strategy (Google News)",
@@ -777,6 +930,15 @@
    "date": "2026-11-16",
    "ai_summary": "",
    "excerpt": "A technical issue at JPMorgan Chase triggers online banking delays for major US banks Oregon Public Broadcasting - OPB"
+  },
+  {
+   "title": "Digital banking is helping women to unlock their full potential - Gates Foundation",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BclREb0JMYThmZHFjaV9xanlMTHhZUlhmLUdWSnB1aGJvcEEtd3Fkb3B5N09Ia0VOcVZRbWZaeW15ZUdXQ3pHV1V2cFl5R0xrcE8tYU13UG5IbUhLRVY5SUlMc1BYRHJHYWtRZlRYM0I?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-11-12",
+   "ai_summary": "Digital banking is helping women to unlock their full potential",
+   "excerpt": "Digital banking is helping women to unlock their full potential Gates Foundation"
   }
  ]
 }

@@ -1,17 +1,107 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-03T18:46:00Z",
+ "updated": "2026-12-04T08:55:00Z",
  "briefing": {
-  "date": "2026-12-03",
-  "hook": "New Gucci Beauty launch, Dcypher’s blush, and L’Oréal’s Galderma stake shift focus to innovation and strategic moves.",
+  "date": "2026-12-04",
+  "hook": "Beauty market sees new retail partnerships, tech shifts, and strategic funding moves amid ongoing brand expansions.",
   "categories": {
    "📈 Market": "Product Society builds an end‑to‑end manufacturing model to help beauty brands scale amid a changing landscape.",
-   "💄 Brands & Retail": "Bloomingdale’s and Bluemercury drive sales growth as higher‑income shoppers favor designer items and premium skincare and fragrance.",
-   "🤝 Strategy & M&A": "L’Oréal confirms it will not acquire Galderma outright after increasing its stake, while Sonya Brown notes a new M&A cycle is likely.",
-   "💡 Innovation & Regulation": "Dcypher launches a pigmented, long‑wearing Custom Blush with hyaluronic acid, marking its entry into color cosmetics."
+   "💄 Brands & Retail": "Ulta Beauty becomes the NFL’s first exclusive beauty retail partner, while Sukoshi files for bankruptcy after rapid expansion.",
+   "🤝 Strategy & M&A": "Cymbiotika secures a $50M Series A round led by Cambridge Companies SPG, and Sabadell provides Puig an additional €100M loan to support its acquisition strategy.",
+   "💡 Innovation & Regulation": "Dcypher launches a pigmented, long‑wearing Custom Blush formula featuring hyaluronic acid, marking its entry into the color cosmetics category."
   }
  },
  "articles": [
+  {
+   "title": "Sukoshi Files For Bankruptcy Protection As Its Retail Ambitions Collide With Financial Reality",
+   "url": "https://www.beautyindependent.com/sukoshi-files-bankruptcy-protection/",
+   "source": "Beauty Independent",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-04",
+   "ai_summary": "Sukoshi Files For Bankruptcy Protection As Its Retail Ambitions Collide With Financial Reality — Exposing the underside of the K-Beauty boom, Sukoshi has filed for bankruptcy protection after rapid expansion to capitalize on the category’s popularity left the retailer without enough money to stock its shelves. The A…",
+   "excerpt": "Exposing the underside of the K-Beauty boom, Sukoshi has filed for bankruptcy protection after rapid expansion to capitalize on the category’s popularity left the retailer without enough money to stock its shelves. The A…"
+  },
+  {
+   "title": "Kourtney Kardashian Barker’s Lemme Debuts Lymphatic Drainage Drink Mix Exclusively at Target",
+   "url": "https://wwd.com/beauty-industry-news/wellness/kourtney-kardashian-barker-lemme-lymphatic-drainage-target-1239479379/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-04",
+   "ai_summary": "Kourtney Kardashian Barker’s Lemme Debuts Lymphatic Drainage Drink Mix Exclusively at Target — Lemme Depuff launches exclusively at Target on Dec. 10.",
+   "excerpt": "Lemme Depuff launches exclusively at Target on Dec. 10."
+  },
+  {
+   "title": "Luxury Briefing: Can Dior and Chanel turn cultural hype into sales?",
+   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-dior-chanel-cultural-relevance-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-04",
+   "ai_summary": "Luxury Briefing: Can Dior and Chanel turn cultural hype into sales? — From Dior’s Dublin show to Chanel’s Métiers d’Art collection in New York, luxury brands are looking to translate cultural visibility into sales. Plus, exclusive Traackr data and Kering’s jewelry ambitions.",
+   "excerpt": "From Dior’s Dublin show to Chanel’s Métiers d’Art collection in New York, luxury brands are looking to translate cultural visibility into sales. Plus, exclusive Traackr data and Kering’s jewelry ambitions."
+  },
+  {
+   "title": "Glossy Podcast: Is holiday 2026 the tipping point for smart glasses?",
+   "url": "https://www.glossy.co/podcasts/glossy-podcast-is-holiday-2026-the-tipping-point-for-smart-glasses/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-04",
+   "ai_summary": "Glossy Podcast: Is holiday 2026 the tipping point for smart glasses? — On the Glossy Podcast this week, senior fashion reporter Danny Parisi, international reporter Zofia Zwieglinska and editor-in-chief Jill Manoff discuss the evolution of the smart glasses market, including why this catego…",
+   "excerpt": "On the Glossy Podcast this week, senior fashion reporter Danny Parisi, international reporter Zofia Zwieglinska and editor-in-chief Jill Manoff discuss the evolution of the smart glasses market, including why this catego…"
+  },
+  {
+   "title": "Ulta Beauty Surpasses Q3 Expectations, Unveils NFL Partnership",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/ulta-beauty-surpasses-q3-expectation-nfl-partnership-1239479697/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-03",
+   "ai_summary": "Ulta Beauty announced its exclusive partnership with the NFL, signaling a new collaboration at the intersection of beauty, wellness, sports and culture.",
+   "excerpt": "The beauty retailer revealed its exclusive partnership with the NFL, marking a new era of collaboration at the intersection of beauty, wellness, sports and culture."
+  },
+  {
+   "title": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
+   "url": "https://www.glossy.co/beauty/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-03",
+   "ai_summary": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner — Ulta Beauty CEO Kecia Steelman announced a partnership with the National Football League during Thursday’s earnings call to become the league’s first and exclusive beauty retail partner.",
+   "excerpt": "Ulta Beauty CEO Kecia Steelman announced a partnership with the National Football League during Thursday’s earnings call to become the league’s first and exclusive beauty retail partner."
+  },
+  {
+   "title": "Amazon’s 10 Biggest Beauty Winners During Cyber 5",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/top-beauty-brands-amazon-medicube-anua-1239478999/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-03",
+   "ai_summary": "Amazon’s Cyber 5 highlighted Medicube as the top brand, while other players shifted positions on the leaderboard.",
+   "excerpt": "While the number-one brand — Medicube — remained unchanged versus last year, several other players shook up the leaderboard, according to Navigo Marketing."
+  },
+  {
+   "title": "How Infrared Saunas Are the Ultimate Wellness Therapy This Winter",
+   "url": "https://wwd.com/beauty-industry-news/wellness/infrared-saunas-wellness-new-york-1239407930/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-03",
+   "ai_summary": "Infrared saunas are promoted as the ultimate winter wellness therapy, with experts sharing benefits and recommending spots in New York.",
+   "excerpt": "Aestheticians and dermatologists share the wellness benefits of heat therapy, plus where to warm up in New York cold-weather season."
+  },
+  {
+   "title": "Mistakes Beauty Brands Make When Choosing A Contract Manufacturer And How To Avoid Them",
+   "url": "https://www.beautyindependent.com/mistakes-beauty-brands-make-when-choosing-a-contract-manufacturer-and-how-to-avoid-them/",
+   "source": "Beauty Independent",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Mistakes Beauty Brands Make When Choosing A Contract Manufacturer And How To Avoid Them — As director of sales at Good Face Project, Joe Schrank met with some 30 brands and manufacturers weekly and onboarded thousands onto the formulation, regulatory compliance and R&D software platform. Through the process, …",
+   "excerpt": "As director of sales at Good Face Project, Joe Schrank met with some 30 brands and manufacturers weekly and onboarded thousands onto the formulation, regulatory compliance and R&D software platform. Through the process, …"
+  },
+  {
+   "title": "Sabadell lends Puig another €100M amid acquisition spree - Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWDktbVprY2N2aVRRWlZHLW9YcVF0YnU3Z3phV0hub0NWVHdTd2xmM3Z1dC1pM2NRXzliUEd1dFp5RU9xOE1udkU5aVc2d2l5U011bG5yMFRlU1YtR0dLQ1I5aGRzdzBWczBWVWV6YVlvczNzNU14SUFwbDdzakg0Q2NCM0dUd2dsVEpCQWdQZHdkVEE?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Sabadell provided Puig an additional €100M loan to support its ongoing acquisition strategy.",
+   "excerpt": "Sabadell lends Puig another €100M amid acquisition spree Dealroom"
+  },
   {
    "title": "Gucci Beauty: First launch under L’Oréal’s stewardship slated for 2027 - Luxus Plus",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON2ZyVnVfY3J3UWlyd3BvV0E3ajJad1R3LURqQk5FMHZ4cTRhdlNkd3BwR2M0YVFGUHdjV0dMYURXQTFyVGctMkhxeUZoM0FsVk14SVJNOTBRdlhxUHRPaFNRSG9Xd2RIcE40cDF4czFyUlJWd09LS1VUd1VrdjJIcFlDcWg0Y1J0YklxZHZld0dmc1lTV2JMSk53?oc=5",
@@ -218,6 +308,15 @@
    "date": "2026-12-02",
    "ai_summary": "TikTok and AI are reshaping beauty discovery, with users finding new products through creators and then researching them online.",
    "excerpt": "Leah Sallen, U.S. head of CPG and retail strategy, MiQ A twenty-something scrolls on TikTok late at night when she discovers a new beauty serum through one of her favorite creators. She screenshots it. The next day, whil…"
+  },
+  {
+   "title": "CurrentBody Black Friday deals are still live – get up to 20% off LED face masks - Women's Health",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ0RrSWtMSjZtOGhaNXJiX0pNc3RCbU5Tb1U5WDN3OXdmS3dyLVdZYkJoYS1CUXNucGlVODVKVWdxeHgwek5JVkZGZWtuQW9UejV5WUFmWHNPZjQwNG50d3ZFM2kzX1ZIMnlQUk5DNElhSklHcGZMNEF5RFhrZ1VkNERQdzhmM2x4QzFSa25TR2NPRldVTmRiUw?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-02",
+   "ai_summary": "CurrentBody’s Black Friday promotions continue, offering up to 20% off LED face masks.",
+   "excerpt": "CurrentBody Black Friday deals are still live – get up to 20% off LED face masks Women's Health"
   },
   {
    "title": "Four Celebrity Artists Deliver a Masterclass in Frosted Makeup",
@@ -5870,321 +5969,6 @@
    "date": "2026-11-04",
    "ai_summary": "British celebrity hairstylist John Frieda, known for styling prominent figures, has died at the age of 75, as announced by his salon.",
    "excerpt": "British celebrity hairstylist and beauty industry stalwart John Frieda, who tended to the locks of Jackie Kennedy and Princess Diana among others, has died aged 75, his salon announced on Tuesday, November 3. \"It is with…"
-  },
-  {
-   "title": "Focus Was The Biggest Lesson For The 2026 Bridge Mentorship Cohort Of New Beauty Brands",
-   "url": "https://www.beautyindependent.com/focus-biggest-lesson-beauty-independent-2026-bridge-mentorship-cohort-new-brands/",
-   "source": "Beauty Independent",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-03",
-   "ai_summary": "Focus Was The Biggest Lesson For The 2026 Bridge Mentorship Cohort Of New Beauty Brands — Sharpen positioning, pace product and retail launches and resist the urge to do everything at once. That was True Beauty Ventures ’ parting advice to Bridge Mentorship’s 2026 cohort brands: Académie Hair , Lenox and Sixt…",
-   "excerpt": "Sharpen positioning, pace product and retail launches and resist the urge to do everything at once. That was True Beauty Ventures ’ parting advice to Bridge Mentorship’s 2026 cohort brands: Académie Hair , Lenox and Sixt…"
-  },
-  {
-   "title": "Why True Beauty Ventures Is Increasing Its Focus On Pre-Launch Brands",
-   "url": "https://www.beautyindependent.com/why-true-beauty-ventures-focus-pre-launch-brands/",
-   "source": "Beauty Independent",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-03",
-   "ai_summary": "True Beauty Ventures is shifting its focus to pre-launch brands, betting on early-stage beauty and wellness development. The firm is expanding its capabilities to support brands from their earliest stages.",
-   "excerpt": "True Beauty Ventures is betting on where they ain’t. Six years into the investment firm’s existence, it’s focusing more than ever on the earliest stages of beauty and wellness brand development, expanding its ability to …"
-  },
-  {
-   "title": "Estée Lauder Q1 sales rise 7% as fragrance fuels turnaround. - Personal Care Insights",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11VDI3eXpZbU1ua19LbWJDdGp6Q2R0NVM2dnk5MUwzQXZLdHJCUVFBYkp5bmVmVURONmNzLUNSYmd5NzZEQzE2YmZMUkRSZTM3YXFNOFVQeFQ2MWR3V21jU3Jma1hFeEt1aXJYdVduNm1TYlpqVGdtQw?oc=5",
-   "source": "Beauty M&A & Corporate (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-03",
-   "ai_summary": "Estée Lauder Q1 sales rise 7% as fragrance fuels turnaround. - Personal Care Insights — Estée Lauder Q1 sales rise 7% as fragrance fuels turnaround. Personal Care Insights",
-   "excerpt": "Estée Lauder Q1 sales rise 7% as fragrance fuels turnaround. Personal Care Insights"
-  },
-  {
-   "title": "Kimberly-Clark completes $48.7 billion acquisition of Kenvue",
-   "url": "https://www.cosmeticsbusiness.com/kimberly-clark-completes-48-7-billion-acquisition-of-kenvue",
-   "source": "Cosmetics Business",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-03",
-   "ai_summary": "Kimberly-Clark completes $48.7 billion acquisition of Kenvue, expanding into the beauty category and bringing Kenvue’s health and beauty brands under the same umbrella as its personal care brands.",
-   "excerpt": "The acquisition marks Kimberly-Clark’s expansion into the beauty category, and will see Kenvue’s health and beauty brands Neutrogena, Aveeno, OGX and Listerine sit under the same umbrella as Kenvue’s personal care brands"
-  },
-  {
-   "title": "Estée Lauder Companies’ Senior VP & General Manager, UK & Ireland, steps down",
-   "url": "https://www.cosmeticsbusiness.com/estee-lauder-senior-vp-general-manager-uk-and-ireland-steps-down",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-03",
-   "ai_summary": "Estée Lauder Companies’ Senior VP & General Manager for UK & Ireland resigns, with Umair Ansari set to succeed him as the new Senior VP & General Manager for Travel Retail.",
-   "excerpt": "Pernilla Nyberg has resigned as Estée Lauder Companies’ Senior VP & General Manager, UK & Ireland, and will be succeeded by Umair Ansari, who is currently serving as the company’s Senior VP & General Manager, Travel Reta…"
-  },
-  {
-   "title": "As Dermocosmetics Heat Up, La Rosée Could Change Hands",
-   "url": "https://wwd.com/beauty-industry-news/skin-care/dermocosmetics-heats-up-la-rosee-could-change-hands-1239397890/",
-   "source": "WWD Beauty",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-03",
-   "ai_summary": "La Rosée, a French dermocosmetics brand, attracts interest from strategics and investment funds.",
-   "excerpt": "The French brand is luring interest from both strategics and investment funds, sources say."
-  },
-  {
-   "title": "Why beauty brands are checking into hotels",
-   "url": "https://www.cosmeticsbusiness.com/why-beauty-brands-checking-into-hotels-hospiltaity",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-03",
-   "ai_summary": "Beauty brands are entering the hospitality space, partnering with hotels to reach new audiences, offer personalized experiences, and develop new opportunities.",
-   "excerpt": "Floral Street, Skin Rocks and Merit Beauty are among the beauty brands checking into the hospitality space, with hotel partnerships offering opportunities to find new audiences, provide personalised experiences, and deve…"
-  },
-  {
-   "title": "How luxury beauty is taking off in travel retail",
-   "url": "https://www.cosmeticsbusiness.com/how-luxury-beauty-is-taking-off-in-travel-retail",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-03",
-   "ai_summary": "Luxury beauty brands such as L’Oréal and Estée Lauder are benefiting from travel retail, with airports shifting consumer shopping habits toward premium beauty products.",
-   "excerpt": "Beauty’s premium players such as L’Oréal and Estée Lauder Companies have been increasingly benefiting from travel retail, as the humble airport creates a shift in consumer shopping habits that is allowing luxury beauty t…"
-  },
-  {
-   "title": "The Beauty Tech Group (LON:TBTG) Sets New 1-Year High - Here's Why - MarketBeat",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT2tOUDRoTVhlaHNveHM5MWFvVkxfT3QzRXc2R1ZtTG5oS3U5cE14SFVaM0FUNVhJZzQ2OEg4RjZ2S3VvRG00TU00b1dpNGxDSGEyM1FZbXdYQzlyMS1sNHY5VHFTT3ZtVGVkODJpdnVXN1RRZk9JdmFkSERrNUl3QTJsN09BOW91eTliMlJhSXJnUW1hcGQwbmFSYmt4bDNqTExmMXVRcW1UN3ZjSm9tNy03RE11UXA3Tjd6SF9R?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-03",
-   "ai_summary": "The Beauty Tech Group reaches a new 1‑Year high, according to MarketBeat.",
-   "excerpt": "The Beauty Tech Group (LON:TBTG) Sets New 1-Year High - Here's Why MarketBeat"
-  },
-  {
-   "title": "Puig CEO wants the company to become a ‘global dermocosmetics champion’",
-   "url": "https://www.cosmeticsbusiness.com/puig-wants-to-become-global-dermocosmetics-champion",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-03",
-   "ai_summary": "Puig CEO Jose Manuel Albesa aims to make the company a global dermocosmetics champion by taking full ownership of Isdin and planning to double its offerings.",
-   "excerpt": "Puig CEO Jose Manuel Albesa spoke on the importance of the beauty company carving its place in the dermocosmetics category, bolstering its offering by taking full ownership of Isdin next year and planning to double the s…"
-  },
-  {
-   "title": "Ulta Beauty unveils star-studded holiday campaign with Selena Gomez and Tate McRae",
-   "url": "https://www.cosmeticsbusiness.com/ulta-beauty-unveils-star-studded-2026-holiday-campaign",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-03",
-   "ai_summary": "Ulta Beauty launches a 2026 holiday campaign featuring a star-studded cast including Selena Gomez, Tracee Ellis Ross, Jennifer Aniston, and Ice Spice.",
-   "excerpt": "Ulta Beauty’s 2026 festive campaign has arrived, featuring a star studded cast including beauty brand founders Selena Gomez, Tracee Ellis Ross, Jennifer Aniston and Ice Spice"
-  },
-  {
-   "title": "Ouai enters fragrance wearables through Heaven Mayhem jewellery collaboration",
-   "url": "https://www.cosmeticsbusiness.com/ouai-enters-fragrance-wearables-heaven-mayhem-collaboration",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-03",
-   "ai_summary": "Ouai partners with Heaven Mayhem to launch amulets that reimagine how fragrance is worn.",
-   "excerpt": "Jen Atkin’s hair and body care brand, Ouai, has partnered with accessories and lifestyle brand Heaven Mayhem to launch a collection of amulets which reimagine how fragrance is worn"
-  },
-  {
-   "title": "Nails.Inc founder Thea Green exits the business after 27 years",
-   "url": "https://www.cosmeticsbusiness.com/nails-inc-founder-thea-green-exits-business",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-03",
-   "ai_summary": "Thea Green, founder and Chairwoman of Nails.Inc, exits the business after 27 years.",
-   "excerpt": "The departure of Nails.Inc founder and Chairwoman Thea Green comes two years after the British nail care brand was sold to Pacific World Corporation"
-  },
-  {
-   "title": "The Ingredients Store and Vantage Personal Care partner to expand digital access to ingredients",
-   "url": "https://www.cosmeticsbusiness.com/the-ingredients-store-and-vantage-personal-care-partner",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-03",
-   "ai_summary": "The partnership brings Vantage’s speciality ingredients and natural oils to The Ingredients Store’s fast-growing digital platform, supporting indie brands, formulators and manufacturers seeking easier access to high-quality ingredients.",
-   "excerpt": "The partnership brings Vantage’s speciality ingredients and natural oils to The Ingredients Store’s fast-growing digital platform, supporting indie brands, formulators and manufacturers seeking easier access to high-qual…"
-  },
-  {
-   "title": "Kleonne expands men’s grooming platform with routine building and concern-led shopping",
-   "url": "https://www.cosmeticsbusiness.com/kleonne-expands-men-s-grooming-platform-with-routine-building",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-03",
-   "ai_summary": "The platform brings curated brands, practical guidance and a single checkout together, with brand bundles and customer accounts next in development.",
-   "excerpt": "The platform brings curated brands, practical guidance and a single checkout together, with brand bundles and customer accounts next in development"
-  },
-  {
-   "title": "Uniproma advances sunscreen formulation with lipid microsphere encapsulation",
-   "url": "https://www.cosmeticsbusiness.com/uniproma-advances-sunscreen-formulation-with-lipid-microsphere-encapsulation",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-03",
-   "ai_summary": "Sunsafe Fusion C4 and C5 combine multiple organic UV filters within a pre-dispersed lipid microsphere system, supporting enhanced UVA and UVB protection, stable dispersion and convenient incorporation.",
-   "excerpt": "Sunsafe Fusion C4 and C5 combine multiple organic UV filters within a pre-dispersed lipid microsphere system, supporting enhanced UVA and UVB protection, stable dispersion and convenient incorporation. Uniproma will show…"
-  },
-  {
-   "title": "Givaudan Active Beauty unveils SensoTrue DM5, a bioptimised alternative to DM5 silicone for professional hair care",
-   "url": "https://www.cosmeticsbusiness.com/givaudan-active-beauty-unveils-sensotrue-dm5-a-bioptimised",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-03",
-   "ai_summary": "Leveraging biotechnology to redefine silicone substitutes through professional performance, naturality and formulation versatility.",
-   "excerpt": "Leveraging biotechnology to redefine silicone substitutes through professional performance, naturality and formulation versatility"
-  },
-  {
-   "title": "Estée Lauder slips despite strong quarterly results and raised outlook - marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbU1DWjBNS0F2d0VhY1pmUmJMbVdBakdZZmw3aWl1MUgzd2ZBbDZkWmZPNW9ETEZqSUEtOUpXOHZTZi1tbURoSi1GdU5RN3I1Y0JxQlo1b1FJUjRveEpLcGJCZEhLdmotMUl0VUtoeFA4X1ZBN0RDUEFXLVFsbjVtUXE3MkY5WVFfWE5oRGtxSm9UMnlBNEhnMmpqaVlEbVRBdzVjVEtkSnNDbXQydTRhbVItbTdFQklmcTVHUDhJcF8?oc=5",
-   "source": "Beauty M&A & Corporate (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-03",
-   "ai_summary": "Estée Lauder shares fell even though the company reported robust quarterly earnings and an upgraded outlook. The decline reflects market concerns beyond the reported financial performance.",
-   "excerpt": "Estée Lauder slips despite strong quarterly results and raised outlook marketscreener.com"
-  },
-  {
-   "title": "CVC, Cinven and Puig Eye Parfums de Marly Acquisition - Global Cosmetics News",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVZpM0FYLUhDV0Nma1RTMlU1MmQ2cEowbFRNUzhySXJqYld4Vk05ajAzOUFkS3dzNjljTlBSNEtXYVo5bVpTZDBGRFJRcTJDcktYX0RlZzNfZ1RXOUYwM0pScmJZRXNNSmRHZ29KUVJndk1oVWctZlNwMk9hUXJpdWRxaXd0ZEJVek85bzJ2VkVESVE?oc=5",
-   "source": "Beauty M&A & Corporate (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-03",
-   "ai_summary": "CVC, Cinven and Puig Eye Parfums de Marly Acquisition Global Cosmetics News.",
-   "excerpt": "CVC, Cinven and Puig Eye Parfums de Marly Acquisition Global Cosmetics News"
-  },
-  {
-   "title": "The Financial Fine Print: How To Read The Big Numbers Beauty Brands Flaunt",
-   "url": "https://www.beautyindependent.com/beauty-brand-financial-disclosures/",
-   "source": "Beauty Independent",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-03",
-   "ai_summary": "Zuru Edge has had an impressive run in beauty. How do we know? A public relations pitch sent to Beauty Independent about Jaimee Lupton, co-founder of its beauty vertical, says, “At just 33, beauty entrepreneur Jaimee Lup…",
-   "excerpt": "Zuru Edge has had an impressive run in beauty. How do we know? A public relations pitch sent to Beauty Independent about Jaimee Lupton, co-founder of its beauty vertical, says, “At just 33, beauty entrepreneur Jaimee Lup…"
-  },
-  {
-   "title": "Fresh Founders’ Fragrance Brand The Maker Closes, But A Comeback Is Possible",
-   "url": "https://www.beautyindependent.com/fresh-founders-fragrance-brand-the-maker-closes-comeback-possible/",
-   "source": "Beauty Independent",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-03",
-   "ai_summary": "Fresh co-founders Lev Glazman and Alina Roytberg are shutting down their second beauty venture, fragrance brand The Maker , although they’re leaving open the possibility of bringing it back. Developed as an extension of …",
-   "excerpt": "Fresh co-founders Lev Glazman and Alina Roytberg are shutting down their second beauty venture, fragrance brand The Maker , although they’re leaving open the possibility of bringing it back. Developed as an extension of …"
-  },
-  {
-   "title": "EXCLUSIVE: Whoop to Enter Ulta Beauty",
-   "url": "https://wwd.com/beauty-industry-news/wellness/whoop-ulta-launch-mg-5-0-wellness-tracker-1239396456/",
-   "source": "WWD Beauty",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-03",
-   "ai_summary": "The health tech company will launch its wearable fitness trackers online and in select stores in March 2027.",
-   "excerpt": "The health tech company will launch its wearable fitness trackers online and in select stores in March 2027."
-  },
-  {
-   "title": "Phases Launches With Women-Focused Peptide Treatments",
-   "url": "https://wwd.com/beauty-industry-news/wellness/phases-launches-women-focused-peptide-treatments-1239391316/",
-   "source": "WWD Beauty",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-03",
-   "ai_summary": "Phases launches nine peptide-based treatments tailored to women’s health needs.",
-   "excerpt": "Phases, founded by husband-and-wife team Lana and Joseph Elie-Meyers, debuts with nine peptide-based treatments tailored to women’s health needs."
-  },
-  {
-   "title": "Beauty Briefing: Violet Grey’s expansion plans are taking it to Dallas and Aspen",
-   "url": "https://www.glossy.co/beauty/beauty-briefing-violet-greys-expansion-plans-are-taking-it-to-dallas-and-aspen/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Glossy",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-03",
-   "ai_summary": "This week, I checked in how Violet Grey is looking to fill the void for premium beauty retail in new markets. Additionally, buyers are eyeing niche fragrance brand Parfums de Marly, and Maybelline is embracing ChatGPT as…",
-   "excerpt": "This week, I checked in how Violet Grey is looking to fill the void for premium beauty retail in new markets. Additionally, buyers are eyeing niche fragrance brand Parfums de Marly, and Maybelline is embracing ChatGPT as…"
-  },
-  {
-   "title": "Sephora Collection Turns 30. What’s Next?",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/sephora-collection-turns-30-whatsnext-1239392859/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-03",
-   "ai_summary": "Sephora’s strategy for its eponymous beauty line is four-pronged.",
-   "excerpt": "The strategy for Sephora’s eponymous beauty line is four-pronged."
-  },
-  {
-   "title": "EXCLUSIVE: Officina Profumo-Farmaceutica di Santa Maria Novella Names CEO, General Manager",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/santa-maria-novella-ceo-roberto-pesenti-new-general-manager-1239396303/",
-   "source": "WWD Beauty",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-03",
-   "ai_summary": "Roberto Pesenti has been appointed CEO of the historic Florentine beauty brand, and will be joined by Marco Barberini in the newly created role of general manager.",
-   "excerpt": "Roberto Pesenti has been appointed CEO of the historic Florentine beauty brand, and will be joined by Marco Barberini in the newly created role of general manager."
-  },
-  {
-   "title": "Meet TikTok’s Top Creators in Makeup and Fragrance",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/tiktok-top-makeup-and-fragrance-creators-1239391151/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-03",
-   "ai_summary": "A look at the top 10 creators of all time by likes in each category, according to new data by Spate.",
-   "excerpt": "Here, a look at the top 10 creators of all time by likes in each category, according to new data by Spate."
-  },
-  {
-   "title": "EXCLUSIVE: Van Dang Fragrances Expands Its Retail Footprint",
-   "url": "https://wwd.com/beauty-industry-news/fragrance/van-dang-fragrances-saks-launch-1239392873/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-03",
-   "ai_summary": "The scent brand, cofounded by Kim‑Van Dang and her husband, Anthony Roberts, is debuting its full assortment in two Saks doors.",
-   "excerpt": "The scent brand, cofounded by Kim-Van Dang and her husband, Anthony Roberts, is debuting its full assortment in two Saks doors."
-  },
-  {
-   "title": "Coty (COTY) Q3 earnings: what to expect - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdXdfQjBIdzh0aHQ4cjlmVEFKZi1TRzdwRzJhRU5VQWx1WldoMHBrZ05vTnBPQkNIQlMxZ3F0LTMxMGFKRmVxeExIYl9wRzZueEtOajFmMi0xeWxFSlFyc2xWMWZCbS1VcEJvSXlEdFlVZVl6dzZ1aXJNNlpNb1RnV0t2Si1iNkJXQzMxM0ZtOEphaGFJQ0R3SDlpa3hiUQ?oc=5",
-   "source": "Beauty M&A & Corporate (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-03",
-   "ai_summary": "The article outlines expectations for Coty’s Q3 earnings as reported by TradingView.",
-   "excerpt": "Coty (COTY) Q3 earnings: what to expect TradingView"
-  },
-  {
-   "title": "How Estée Lauder’s ‘Beauty Reimagined’ strategy paid off - Inside Retail Australia",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjhMVzdYcndDaU03NEtIOGlBU3ZodDFNc0JXa1ZnNTRWd2ZxZGRXYU5ZazVpOHNGWjFFbDlmSHNzVXNwdUtEVHFFV09oSkdXbGRXM3JiV1YzSlRIMUJtQTR3QzVpckhqdHIxUjRLVUVZblJCaWJrcUtqUWg0NWdEMHhRazlrYk1idk1WbE5EMUxLZmZBZVhzUnRJQUtmU2xmb2FQUlJGNzBubU1FX185NmlKSTlINGlv?oc=5",
-   "source": "Beauty M&A & Corporate (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-03",
-   "ai_summary": "How Estée Lauder’s ‘Beauty Reimagined’ strategy paid off.",
-   "excerpt": "How Estée Lauder’s ‘Beauty Reimagined’ strategy paid off Inside Retail Australia"
-  },
-  {
-   "title": "Fareva in France and Chromavis in Italy join forces in high-end skincare",
-   "url": "https://www.premiumbeautynews.com/en/fareva-in-france-and-chromavis-in,28457",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-03",
-   "ai_summary": "Fareva and Chromavis are combining their scientific, formulation and creative expertise to develop new skincare concepts, bringing together advanced skin science and Italian creativity.",
-   "excerpt": "Fareva and Chromavis are combining their scientific, formulation and creative expertise to develop new skincare concepts, bringing together advanced skin science and Italian creativity. The collaboration within the Farev…"
-  },
-  {
-   "title": "Male beauty: NIQ identifies growth opportunities beyond men's products",
-   "url": "https://www.premiumbeautynews.com/en/male-beauty-niq-identifies-growth,28455",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-03",
-   "ai_summary": "Men are paying increasing attention to their appearance and ageing, but brands specifically targeting male consumers are not necessarily benefiting most from this shift.",
-   "excerpt": "Men are paying increasing attention to their appearance and ageing, but brands specifically targeting male consumers are not necessarily benefiting most from this shift. According to a new report from market research fir…"
-  },
-  {
-   "title": "Hou Juncheng: “Proya is moving closer to European suppliers and expertise”",
-   "url": "https://www.premiumbeautynews.com/en/hou-juncheng-proya-is-moving,28460",
-   "source": "Premium Beauty News",
-   "category": "📈 Market",
-   "date": "2026-11-03",
-   "ai_summary": "Hou Juncheng discusses Proya’s new 450 m² R&D lab in Suresnes, near Paris, and its team of seven scientists moving closer to European suppliers and expertise.",
-   "excerpt": "Located in Suresnes, near Paris, France, Proya's newly established 450 m² R&D laboratory already employs seven scientists. Premium Beauty News spoke with Hou Juncheng, founder and president of Proya Cosmetics, about the …"
-  },
-  {
-   "title": "Symrise appoints four new perfumers to its Paris creative hub",
-   "url": "https://www.premiumbeautynews.com/en/symrise-appoints-four-new,28464",
-   "source": "Premium Beauty News",
-   "category": "📈 Market",
-   "date": "2026-11-03",
-   "ai_summary": "Symrise Fine Fragrance strengthens its Paris Creative Center with the arrival of four perfumers: Philippe Paparella-Paris, Théo Belmas, Leslie Girard and Margaux Le Paih Guérin. “Our ambition in Paris is to bring togethe…",
-   "excerpt": "Symrise Fine Fragrance strengthens its Paris Creative Center with the arrival of four perfumers: Philippe Paparella-Paris, Théo Belmas, Leslie Girard and Margaux Le Paih Guérin. “Our ambition in Paris is to bring togethe…"
-  },
-  {
-   "title": "RoC Skincare aims to rank among France's top 3 anti-aging brands",
-   "url": "https://www.premiumbeautynews.com/en/roc-skincare-aims-to-rank-among,28462",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-03",
-   "ai_summary": "Two years after its comeback to the French market, dermocosmetics brand RoC Skincare achieved 500% sell-out growth in 2025, and is forecasting a 200% increase in 2026. This performance reflects an ambitious relaunch stra…",
-   "excerpt": "Two years after its comeback to the French market, dermocosmetics brand RoC Skincare achieved 500% sell-out growth in 2025, and is forecasting a 200% increase in 2026. This performance reflects an ambitious relaunch stra…"
   }
  ]
 }
