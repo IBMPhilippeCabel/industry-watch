@@ -1,15 +1,15 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-05T02:19:00Z",
+ "updated": "2026-12-05T13:01:00Z",
  "briefing": {
   "date": "2026-12-05",
-  "hook": "AI fears push HSBC to halt non‑essential tech work while fintech deals and regulatory moves reshape the banking landscape.",
+  "hook": "AI fears shift banking tech focus to cyber resilience while fintech funding and cross‑border payments expand.",
   "categories": {
-   "💡 Innovation & Fintech": "HSBC halts all non‑mandatory tech projects to focus on cyber‑resilience amid AI threats, while banks like TD and Thunes pursue growth and cross‑border stablecoin integration.",
-   "📈 Market": "Citi promotes a senior executive to managing director, and U.S. Bank appoints a new chief information and tech officer, signalling leadership shifts in major banks.",
-   "💳 Payments & Digital": "American Express expands tap‑to‑pay into transit, and FedNow adds a cross‑border option, while BNPL spending surges during the holiday period.",
-   "⚖️ Regulation": "The New York State Department of Financial Services requests AI deployment details from banks and fintechs, and the ECB signs an MOU to support the digital euro.",
-   "🤝 Strategy & M&A": "Thunes acquires European digital asset provider Januar to enhance stablecoin interoperability, and Santander plans a U.S. reporting change following its Webster acquisition."
+   "💡 Innovation & Fintech": "HSBC halts non‑mandatory tech work to prioritize cyber‑resilience amid AI threats, while banks now can invest in fintech VC funds and Thunes acquires Januar for stablecoin interoperability.",
+   "📈 Market": "Citi promotes a senior executive to managing director, and U.S. Bank appoints a new chief information and tech officer, signalling leadership refreshes in major banks.",
+   "💳 Payments & Digital": "FedNow adds a cross‑border option, Amex expands tap‑to‑pay into transit, and BNPL spending surges during the holiday period.",
+   "⚖️ Regulation": "The New York State Department of Financial Services requests AI deployment details from banks and fintechs, and the ECB signs a memorandum to support the digital euro using QR‑code standards.",
+   "🤝 Strategy & M&A": "HSBC’s RedCoin reaches 100,000 users, Santander plans U.S. reporting changes post-Webster acquisition, and ICYMI highlights recent fintech funding rounds."
   }
  },
  "articles": [
@@ -1157,6 +1157,15 @@
    "excerpt": "Digital Banking Must Keep Pace With Changing Customer Expectations Forrester"
   },
   {
+   "title": "JPMorgan names next CFO - Banking Dive",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFN6eHA4R21PNGxxMEt4VzBza3JacUlVMEFnMURNVVFOXzIya3EyLTlqazcxSlhSNnZzV09ITERRSkMtNjVhQXYzTGdVbzIzekhacjdzNHFRVVNnSXdCY3QzV0l3bWItRFVFSWRtdjdyX0RaZE1lWDd1c3ZqNjhmTHVjdFJVWmpNS01vTGxwT2VfdDFUWjRvODFBdDh5Ym8?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-17",
+   "ai_summary": "JPMorgan has announced the appointment of a new Chief Financial Officer, as reported by Banking Dive. The move marks a leadership change within the bank’s finance department.",
+   "excerpt": "JPMorgan names next CFO Banking Dive"
+  },
+  {
    "title": "Global Equity Strategy Outlook: Finding Value in Growth - Goldman Sachs",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEI3WExfLVFucDloaDRUdFBCS1A0bHVlQWR5NlFpZTk5YW1QaTZHZFlLNllnQjVfXzRFUzZsV3ZGNHc4MElQczdOeklzN3JxcXpPX0d3dThpSm51SE04WF95ZTl2TGZyS2l0WWZ3MVdHYmgzd0t4c1RMVlR3RXpOVENqR3Z5azk2Q3lxS1BUb0d2MFIyWHdtMEwwMGpPM0I5c1JSVHE4Nk5HVjBpdHhDMUtxOXRrdw?oc=5",
    "source": "Banking M&A & Strategy (Google News)",
@@ -1182,6 +1191,15 @@
    "date": "2026-11-16",
    "ai_summary": "A technical issue at JPMorgan Chase triggers online banking delays across major US banks - ABC11 News: A technical issue at JPMorgan Chase triggers online banking delays across major US banks ABC11 News",
    "excerpt": "A technical issue at JPMorgan Chase triggers online banking delays across major US banks ABC11 News"
+  },
+  {
+   "title": "JPMorgan says software bug slows its transactions - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmhqb0E4Q3hTMkFoVnU5d2Ffby1IUFhtMEROZ2pRZ2xva3dxZTVabklKVnJhRk9XWmxxX0hfM2ZIV1JjQ01yNXJCLXpaaXZmTmV6QkkycXcwV1pNbF91OXptLTA1QjZVM1RhOTN5WHUwTFRtRmNlbkkxc2Nod1oydmFJeV9TZkZfdjBqb1l5TWJXeUVkRVZDdjNzbW10dW80?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-16",
+   "ai_summary": "JPMorgan reports a software bug that is slowing its transaction processing, according to Reuters. The issue has impacted the bank’s operational efficiency as highlighted in the news release.",
+   "excerpt": "JPMorgan says software bug slows its transactions Reuters"
   },
   {
    "title": "Digital banking is helping women to unlock their full potential - Gates Foundation",

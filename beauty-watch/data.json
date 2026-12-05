@@ -1,12 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-05T02:19:00Z",
+ "updated": "2026-12-05T13:01:00Z",
  "briefing": {
   "date": "2026-12-05",
-  "hook": "1 new articles today — 1 💄 Brands & Retail.",
-  "categories": {}
+  "hook": "Today’s highlights show Ulta’s fragrance surge, Unilever’s new beauty chief, and L’Oréal’s workforce cuts amid a wave of brand launches.",
+  "categories": {
+   "📈 Market": "Ulta Beauty’s Q3 sales rose 7.8% on strong fragrance demand, while Shiseido shifts production to other sites and Gisou partners with Sephora for a pop‑up.",
+   "💄 Brands & Retail": "Unilever hires former Olaplex CEO Amanda Baldwin as Global Beauty & Personal Care Chief Growth & Marketing Officer, and Sukoshi files for bankruptcy after rapid K‑Beauty expansion.",
+   "🤝 Strategy & M&A": "Anjac Health & Beauty acquires Aignan’s French site, Olyos Group buys Luxéol, and Sabadell loans Puig €100 M to support its acquisition strategy.",
+   "💡 Innovation & Regulation": "L’Oréal considers workforce cuts at Urban Decay, IT Cosmetics and Youth to the People, while new launches and a TikTok Live record by P.Louise highlight the sector’s rapid product turnover."
+  }
  },
  "articles": [
+  {
+   "title": "Clémence von Mueffling’s Go-to Facialist, Caterer, Chocolatier and More",
+   "url": "https://wwd.com/beauty-industry-news/wellness/clemence-von-mueffling-black-book-top-facialist-caterer-chocolatier-1239425886/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-05",
+   "ai_summary": "Clémence von Mueffling’s Go-to Facialist, Caterer, Chocolatier and More — The New York-based beauty and wellness expert knows just where to go, whether it's the best facial massage in town or a winter-ready self care regimen.",
+   "excerpt": "The New York-based beauty and wellness expert knows just where to go, whether it's the best facial massage in town or a winter-ready self care regimen."
+  },
   {
    "title": "Amanda Baldwin Joins Unilever as Global Beauty & Personal Care Chief Growth & Marketing Officer",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/amanda-baldwin-unilever-beauty-chief-growth-marketing-1239482130/",
@@ -456,6 +470,15 @@
    "date": "2026-12-02",
    "ai_summary": "Four Celebrity Artists Deliver a Masterclass in Frosted Makeup — Alexandra French, Carolina Dalí-Trites and more craft their own icy-inspired makeup looks.",
    "excerpt": "Alexandra French, Carolina Dalí-Trites and more craft their own icy-inspired makeup looks."
+  },
+  {
+   "title": "Hallmark queen Lacey Chabert, 44, gets her glow with this clean beauty skin tint - & I love it too - HELLO!",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYkIwQ2ZoX3l4TDdhODBRUUR6TV9EQWpiRWt0eEE1TFFpNy1sdUZSbHpvZFAtcTRSSmtBeEdwMk5RLTd6SEdydVFVa1BCN2wwWHhiMWZsbXo2Y2tPZW5fcWhpdTVMaVFYZnluQnU2OW5icUREMmpqNWtndm1EQkw0azRGN3Y5Umx0TjViR3Q4VjA1UC1vaWxWZzNjeVB0WVNNdHdpMDdmYw?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-02",
+   "ai_summary": "Hallmark queen Lacey Chabert, 44, gets her glow with this clean beauty skin tint - & I love it too - HELLO! — Hallmark queen Lacey Chabert, 44, gets her glow with this clean beauty skin tint - & I love it too HELLO!",
+   "excerpt": "Hallmark queen Lacey Chabert, 44, gets her glow with this clean beauty skin tint - & I love it too HELLO!"
   },
   {
    "title": "Bloomingdale’s and Bluemercury lead the way at Macy’s, Inc. as higher-income consumers drive sales growth",
