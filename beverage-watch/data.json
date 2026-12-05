@@ -1,17 +1,45 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-04T18:49:00Z",
+ "updated": "2026-12-05T02:19:00Z",
  "briefing": {
-  "date": "2026-12-04",
-  "hook": "US spirits trade‑down signals a shift, while Pernod Ricard pushes back on India tariffs and General Mills expands RTD protein shakes.",
+  "date": "2026-12-05",
+  "hook": "Heineken and Pernod Ricard move on strategic fronts while the spirits market shows muted trade‑down signals.",
   "categories": {
-   "🤝 Strategy & M&A": "Pernod Ricard accuses India of breaching the India‑UK trade pact over bulk Scotch tariffs and seizures.",
-   "📈 Market": "Trade‑down in US spirits is not as clear as it used to be, according to Brown‑Forman CEO.",
-   "🍸 Spirits & Premium": null,
-   "🍺 Beer & Brewing": null
+   "🤝 Strategy & M&A": "Heineken USA and Lagunitas combine teams amid leadership changes, while Pernod Ricard accuses India of breaching trade terms over bulk Scotch tariffs.",
+   "📈 Market": "US spirits trade‑down remains unclear, and Pernod Ricard is embroiled in a bulk Scotch legal battle in India.",
+   "🍸 Spirits & Premium": "No new premium spirits developments reported today.",
+   "🍺 Beer & Brewing": "Heineken USA and Lagunitas are merging teams, signalling a consolidation move in the beer sector.",
+   "💡 Innovation & No-Low": "General Mills launches Cheerios‑based RTD protein shakes, marking a new product innovation."
   }
  },
  "articles": [
+  {
+   "title": "Absolut Vodka Original Vintage Pop Art Poster (1994) by Andy Warhol - For Sale - Artsy",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVk12Q0VYeDRUTVdTX2ZRMlpYQkFhSm5ld1ptb0MzSm5qUVFxOGdIRmczdmc1NXJ1OERmbDUtdFc5SXRSNkhGSHNGV000bDUzc01qZ2d6S29TbFdUZ214MlNFZ29jQzZ1cTkxRUJqbXBXZThBNWN0VTktcnFYNnppUmpjUkhjRGJYNTBXWXJuWW1OLTQ?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-05",
+   "ai_summary": "Absolut Vodka Original Vintage Pop Art Poster (1994) by Andy Warhol - For Sale - Artsy",
+   "excerpt": "Absolut Vodka Original Vintage Pop Art Poster (1994) by Andy Warhol - For Sale Artsy"
+  },
+  {
+   "title": "Why Jameson Williams is in a 'great spot' in Atlanta - Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFBZcFVkMmRGMWFvOHFxWG5CZjdLa1BIaU1OV0RlcEtJWHh4X3prb1h3U3NoVFNPUDllM1VGUjY2RWRadUMyakdJWENGcGJMb09KbWw1WldnOWxadXJnSmNJblhRUGdZaXB5X2J4b1FXa0VHOXRXczhGUV9pZGM1cTNYazNtY0lTTEV6WVRGekptT2hJb3ljbnpETXo?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Why Jameson Williams is in a 'great spot' in Atlanta - Yahoo Sports",
+   "excerpt": "Why Jameson Williams is in a 'great spot' in Atlanta Yahoo Sports"
+  },
+  {
+   "title": "Heineken USA & Lagunitas to Combine Teams: Maggie Timoney to Exit, Bernardo Spielmann Appointed CEO - Brewbound",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbnIzSmFnLWd2Qi1DOHE1REp5cDlLenktaGxLVFBaVVBwQnVubkZKM3lydjdRd1pPcHMxaFZsUFJQSkszSVNMZnV2Mm1sN3Q0QThMTFg4RGI1QUVMQVhpQndzdTJ4dXZkRG9iLWtlOUstNUxGaWM5QVIydzN2QXpBdng1RkVMdkhyVGp3RjhsR0xDZF9NT1Eza3JwX2ZGQ0dvTzJ2a3RUVEE0dzlreU1JN1V1aEt2NmVnR0hJSnc1SFNWcFJD?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Heineken USA & Lagunitas to Combine Teams: Maggie Timoney to Exit, Bernardo Spielmann Appointed CEO - Brewbound",
+   "excerpt": "Heineken USA & Lagunitas to Combine Teams: Maggie Timoney to Exit, Bernardo Spielmann Appointed CEO Brewbound"
+  },
   {
    "title": "Trade-down in US spirits “not as clear as it used to be”, Brown-Forman CEO says",
    "url": "https://www.just-drinks.com/news/brown-forman-ceo-trading-down-us-spirits/",
@@ -3809,177 +3837,6 @@
    "date": "2026-11-05",
    "ai_summary": "Taylor, Speece named to Troy chancellor's list - Lowndes Signal",
    "excerpt": "Taylor, Speece named to Troy chancellor's list Lowndes Signal"
-  },
-  {
-   "title": "Who Should I Start? Greg Dulcich or Jameson Williams - Fantasy Football Calculator",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUUx3d294NzZlR0ZUeXNrcjgzc1lVMklyNlpmc0xDckpHNDMxSml1SXFYdEhNa0F5QkFUNWxVMmIzM2tmRmQyRHJjRktSNFp0VVlBT2doUXp3eGw2OHM4VnE3UzZRbkxGV0QwcFhFamlnaVNXNVg2Z0RYTXVyZE5vUkpR?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Who Should I Start? Greg Dulcich or Jameson Williams - Fantasy Football Calculator",
-   "excerpt": "Who Should I Start? Greg Dulcich or Jameson Williams Fantasy Football Calculator"
-  },
-  {
-   "title": "Maine South’s Jameson Purcell is ready to meet the moment - Daily Herald",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ2VTbmFmS243RWQzc1lYYUJvSzI3bjkyVkNBUktmaUd6S0REQUlwM19ZM1Z6cUpfd2poNk1FRHo5M2xaQzd6MjNZaTg5OS1sNTFZQ3hUWU15b3RLdjN4cUxEWnV0UWVqUzdrR2tqcmFLNk1BWnVhN3AxemQyRXVMY3RrYnlzUGdWZ08ybG9UTGZMVGNVQ2xLbF9NdFJ2OWViLVBreWxXckhaMDU2?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Maine South’s Jameson Purcell is ready to meet the moment. Daily Herald.",
-   "excerpt": "Maine South’s Jameson Purcell is ready to meet the moment Daily Herald"
-  },
-  {
-   "title": "Week 9 Jameson Williams Fantasy Start or Sit 2026 - Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3A5NlY4OFE5SUJoT3NYWjBBeEZuVTdMMjlrY0lyYzhHOEFkX1VWWW9HbTk4dnR1YmFrV2tkSUpfU0JnSGJnYUFIVGpVLVRWWW9OWExmajdhamxyNHRkNFFHMUJjYUpnalB5akhMVFNiREpRWXdaTk5YZEhKeFhtWEkxdF8?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Week 9 Jameson Williams Fantasy Start or Sit 2026 - Yahoo Sports",
-   "excerpt": "Week 9 Jameson Williams Fantasy Start or Sit 2026 Yahoo Sports"
-  },
-  {
-   "title": "Why Dopp likes Jameson Williams as a lineup lock in Week 9 - ESPN",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOamR3a21NeDhndWxDT19YUUxxSUZhZTVsbnc5TEgtN2VPbG1sVUZzalpZVmhTOW9HaWJsV1d0aXcwUFZqV3E1Z05UWlRFWDhhZXM1OHdSSjFhZC04Tk5oeEp2ZnN1clMxdUtmUFFDVmQya2ptUHEwZU5US0R3a2FSdkNXUmdjTjJlNU9ja1lpZ1N0SWlqRDdxRHZOeFA?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Why Dopp likes Jameson Williams as a lineup lock in Week 9 - ESPN",
-   "excerpt": "Why Dopp likes Jameson Williams as a lineup lock in Week 9 ESPN"
-  },
-  {
-   "title": "Jameson Williams - Fantasy Football Risers, Breakouts for Week 9 (2026) - NFL News - RotoBaller",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYVBWV2piUW1sSjFuWE5sdHJsNGRjb0x4cllMV3ZZdldZOS1BckNWZ05aNTBvcUpncUItWUZoamVFWmp5RnpsR19hbV9XNG5iOTJCb0syRzJKaVpyaF85QlV0UTFXVVljT2hEYUVEMm5KQVg4UDdwNlpnbklSLXAybEEyMjVMeUw1SjRCaEJJbXhWUzJvbzVhdDR1MDk3ZDJ3MmhNSXF4ZmlhcVo3T3FjeTR3?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Jameson Williams - Fantasy Football Risers, Breakouts for Week 9 (2026) - NFL News RotoBaller",
-   "excerpt": "Jameson Williams - Fantasy Football Risers, Breakouts for Week 9 (2026) - NFL News RotoBaller"
-  },
-  {
-   "title": "Who Should I Start? Kenny Gainwell or Jameson Williams - Fantasy Football Calculator",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWVVvamwwZGtRV1kyQ3NHclNZSXd5VDFDY2FvZ2dnTWkza042M0otZ3Y3ZmpNVmxwRjh3ekRMU3BWaE93UWcxN2lSTEJ3VmRmb3FHb1RXclhfdXR1WTJvTDZXVFpDNURkbHFTT2VTN1YzRGZKUVNVRHJxWDYxbHQwYVQ2d2Q?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Who Should I Start? Kenny Gainwell or Jameson Williams Fantasy Football Calculator",
-   "excerpt": "Who Should I Start? Kenny Gainwell or Jameson Williams Fantasy Football Calculator"
-  },
-  {
-   "title": "Heineken takes full control of Brazil's Better Drinks, maker of Praya and Baer-Mate - Dealroom",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmhYa3NqOG5DdnJIbHJIN3RjdUdnQU9maE9meWNieFhtVEhXTnFaYmlCWmJEa0ExMVVLei1DYU1PMThVUnVOa2E1VWlMZm9McE95bVpqWGcxVDV2R2V6SlBURmF2TU1wRDFXZzZ4M0NlcHFIbXVMTnRiT0ItUkhnLVprTkZtZnV4Z21DNFhtaTgyMmZUekpqbkJKSnVvU2J5eXI0MENLR2d3NjJnSjF3YzJ4dW1XQTA?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Heineken takes full control of Brazil's Better Drinks, maker of Praya and Baer-Mate Dealroom",
-   "excerpt": "Heineken takes full control of Brazil's Better Drinks, maker of Praya and Baer-Mate Dealroom"
-  },
-  {
-   "title": "Alvin Kamara & Jameson Williams Headline These Fantasy Football Week 9 Players to Avoid - Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVnFaUUxEbjczVnQ5MTJ4SENTdjVzWEczU3Fpb3lRcy1MQ3U3SU9IRlRUUHVQRzl1Q3dCbWFRTXRmaFp0MUJ6c2dNbFhvY2xPazVqYXB5a2hGSTRmckh4cV9LWXJON1pfOEJIWmVkaXBEODRHelRJSmY5NnE0Sm1aZ2ZzdW91UXZLTnlZNlpfTGFMampQY1F2U0MzNUN5eXowaWV5TFloUk1SRTJfLVpWaFFTazloYU1VYTdxT2xLZ0NnYUczLXdBSjE1YnlqQQ?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Alvin Kamara & Jameson Williams Headline These Fantasy Football Week 9 Players to Avoid Sports Illustrated",
-   "excerpt": "Alvin Kamara & Jameson Williams Headline These Fantasy Football Week 9 Players to Avoid Sports Illustrated"
-  },
-  {
-   "title": "Former Blue Jays Jameson Taillon, Yimi García eye returns in 2027 - Blue Jays Nation",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3YwU0xWX3J1RVJCRVVGaU5teG10V1FzbEtWWVdMSHhNSV92OXMyNFpXMWYwUENNcW5NU0pfcWNnY05ySV84eFJUMnVCZGZuN25MUEdDLTBPYzUtSThzWTVxY1ZyclQyU2JDc2xSTWtOZm1LeFlDR25kcWFFSTRzemFmd2ZJYjAzQzVVbnJJdXl4RnluLVpROVRPYmplckxjZ2JHeGV0MA?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Former Blue Jays Jameson Taillon, Yimi García eye returns in 2027 Blue Jays Nation",
-   "excerpt": "Former Blue Jays Jameson Taillon, Yimi García eye returns in 2027 Blue Jays Nation"
-  },
-  {
-   "title": "Kraft Heinz offloads North America coffee arm",
-   "url": "https://www.just-drinks.com/news/kraft-heinz-offloads-north-america-coffee-arm/",
-   "source": "Just Drinks",
-   "category": "📈 Market",
-   "date": "2026-11-04",
-   "ai_summary": "Kraft Heinz offloads North America coffee arm",
-   "excerpt": "Kraft Heinz is selling control of its coffee business in North America."
-  },
-  {
-   "title": "What does a blue Texas sweep mean for Tesla, SpaceX & Elon Musk? - Electrek",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS2pqUlpoS0JWVERzUE52T1VKT3VMNllGeUJjV2hBSzZWanpna3ZHUy1nSUYwdkxKWWgzNVlKM1g5bEZhWmRWOVV1d0hKMTlTbXBPUkE0Z0tWQVN5czJCdlNSTXVoOWZidmxBZVBMVnJjOHlxWVJYdFhJQmI2VUpnZ1pDamVwVmE1SUZSR0NJMnNLSURtNGdV?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "What does a blue Texas sweep mean for Tesla, SpaceX & Elon Musk? Electrek",
-   "excerpt": "What does a blue Texas sweep mean for Tesla, SpaceX & Elon Musk? Electrek"
-  },
-  {
-   "title": "Sazerac buys US firm Full Sail Brewing",
-   "url": "https://www.just-drinks.com/news/sazerac-buys-us-firm-full-sail-brewing/",
-   "source": "Just Drinks",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Sazerac buys US firm Full Sail Brewing",
-   "excerpt": "Spirits giant Sazerac has confirmed the acquisition of US craft brewery Full Sail Brewing."
-  },
-  {
-   "title": "Chapel Down plans share offer to fund production",
-   "url": "https://www.just-drinks.com/news/chapel-down-plans-share-offer-to-fund-production/",
-   "source": "Just Drinks",
-   "category": "📈 Market",
-   "date": "2026-11-04",
-   "ai_summary": "Chapel Down plans share offer to fund production",
-   "excerpt": "English winemaker Chapel Down is looking to raise up to £6m ($8.1m) from shareholders to invest in production."
-  },
-  {
-   "title": "Why European supermarket cyberattacks mark OT watershed",
-   "url": "https://www.just-drinks.com/analyst-comment/why-european-supermarket-cyberattacks-mark-ot-watershed/",
-   "source": "Just Drinks",
-   "category": "💡 Innovation & No-Low",
-   "date": "2026-11-04",
-   "ai_summary": "Why European supermarket cyberattacks mark OT watershed",
-   "excerpt": "The cyberattacks on European supermarkets make operational technology (OT) a board-level risk, writes GlobalData’s David Bicknell."
-  },
-  {
-   "title": "Glanbia steers to more price increases as whey proteins remain elevated",
-   "url": "https://www.just-drinks.com/news/glanbia-steers-to-more-price-increases-as-whey-proteins-remain-elevated/",
-   "source": "Just Drinks",
-   "category": "📈 Market",
-   "date": "2026-11-04",
-   "ai_summary": "Glanbia is focusing on price increases as whey protein levels stay high, offering some relief to protein powder users. The company remains uncertain about pricing in the coming year.",
-   "excerpt": "Glanbia has offered some solace to protein powder users as whey has come off its highs but uncertainty remains on pricing in the new year."
-  },
-  {
-   "title": "Lord Jameson gives dogs the ‘Royal’ treatment - Pet Food Processing",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHV0MVo4UDN6eHlFRVVLOWRIeWRVTzA4RkV3VHgzeEFHMFVOazhXOVhKeU05SHhrQ1NGNmdYcHpHaFVXOVRxMGRlcmU1TVZRYWRoZExxTExxWFZrUEtTekhfQ0FWZzN0MVZNZHpFaUhUUUk4QWk2N0F2UE9XNXZEVlEweGlRQUR6czZQYXpZQVV1Tk1VcTAw?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Lord Jameson gives dogs the ‘Royal’ treatment Pet Food Processing",
-   "excerpt": "Lord Jameson gives dogs the ‘Royal’ treatment Pet Food Processing"
-  },
-  {
-   "title": "Who Should I Start? Jameson Williams or Ryan Flournoy - Fantasy Football Calculator",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVmVJc0tySHVLYTVGZHdGT0d3NjAxMTFWalhFa2ZvemdZNWlOLUJfY180bTl1OUdlR2YyVEtiaEVHX19KZE1JZ2dYX1NfdVBUX3FMNGhibUplTEhpd3ZFZEdrR0RWa1cwSk4wNmlDZnNjcDJsVUNIczZ0c0VDQ0F3SmlSYw?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Who Should I Start? Jameson Williams or Ryan Flournoy Fantasy Football Calculator",
-   "excerpt": "Who Should I Start? Jameson Williams or Ryan Flournoy Fantasy Football Calculator"
-  },
-  {
-   "title": "Coca-Cola HBC lifts sales forecast after “strong” Q3",
-   "url": "https://www.just-drinks.com/news/coca-cola-hbc-lifts-sales-forecast-after-strong-q3/",
-   "source": "Just Drinks",
-   "category": "📈 Market",
-   "date": "2026-11-04",
-   "ai_summary": "Coca-Cola HBC raises its sales forecast following a strong third quarter. The company attributes the improvement to robust performance.",
-   "excerpt": ""
-  },
-  {
-   "title": "HEINEKEN Internship 2027 in the Netherlands: Global Projects & Engineering - Global South Opportunities",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54Z1BwRnFCSTRPdUdVT3p0UnoxMGIzZlhUZXdyaTBmYWdxX1FhWXRuWGJSZFFjdnFMRFUxVmp3ZmU4bnFFUlRyVVdOVVhxR3l3QTZWVkpHci1CMnpIZ2RxNGE1OVBhQTNLNHJ5VlVVQmdHTnFjSFE?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-04",
-   "ai_summary": "HEINEKEN Internship 2027 in the Netherlands offers opportunities in Global Projects & Engineering with a focus on the Global South. The program invites applicants to engage in international projects and develop engineering skills within the company.",
-   "excerpt": "HEINEKEN Internship 2027 in the Netherlands: Global Projects & Engineering Global South Opportunities"
   }
  ]
 }

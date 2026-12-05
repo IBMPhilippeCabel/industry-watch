@@ -1,18 +1,36 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-04T18:49:00Z",
+ "updated": "2026-12-05T02:19:00Z",
  "briefing": {
-  "date": "2026-12-04",
-  "hook": "Today’s focus spans AI oversight, digital euro momentum, fintech capital shifts, and cross‑border instant payments.",
+  "date": "2026-12-05",
+  "hook": "AI fears push HSBC to halt non‑essential tech work while fintech deals and regulatory moves reshape the banking landscape.",
   "categories": {
-   "💡 Innovation & Fintech": "Banks prioritize core system upgrades over AI, while the OCC authorizes fintech VC investments and Thunes acquires Januar for stablecoin interoperability.",
-   "📈 Market": "Leadership reshuffles continue as Citi promotes a senior executive, U.S. Bank names a new CIO, and BCB Bancorp exits cannabis to focus on core banking.",
-   "💳 Payments & Digital": "Amex expands tap‑to‑pay into transit, BNPL spending spikes over holiday weekend, FedNow adds cross‑border capability, and PayPal revamps merchant strategy.",
-   "⚖️ Regulation": "Trade groups drop a Fed stress‑test lawsuit, NYS DFS seeks AI oversight from banks, and the ECB‑MPC MoU supports a digital euro using QR‑code standards.",
-   "🤝 Strategy & M&A": "HSBC launches RedCoin, reallocates tech staff amid cyber concerns, while Santander’s U.S. reporting changes follow its Webster acquisition."
+   "💡 Innovation & Fintech": "HSBC halts all non‑mandatory tech projects to focus on cyber‑resilience amid AI threats, while banks like TD and Thunes pursue growth and cross‑border stablecoin integration.",
+   "📈 Market": "Citi promotes a senior executive to managing director, and U.S. Bank appoints a new chief information and tech officer, signalling leadership shifts in major banks.",
+   "💳 Payments & Digital": "American Express expands tap‑to‑pay into transit, and FedNow adds a cross‑border option, while BNPL spending surges during the holiday period.",
+   "⚖️ Regulation": "The New York State Department of Financial Services requests AI deployment details from banks and fintechs, and the ECB signs an MOU to support the digital euro.",
+   "🤝 Strategy & M&A": "Thunes acquires European digital asset provider Januar to enhance stablecoin interoperability, and Santander plans a U.S. reporting change following its Webster acquisition."
   }
  },
  "articles": [
+  {
+   "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
+   "url": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-04",
+   "ai_summary": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News: HSBC has paused all non-mandatory technology work until the end of the year, ordering its entire tech workforce to focus on cyber-resilience amid growing concerns about the rise of AI-powered attacks and cryptographic we…",
+   "excerpt": "HSBC has paused all non-mandatory technology work until the end of the year, ordering its entire tech workforce to focus on cyber-resilience amid growing concerns about the rise of AI-powered attacks and cryptographic we…"
+  },
+  {
+   "title": "Online Banking Disruption Change The Bull Case For JPMorgan Chase (JPM)? - Simply Wall St",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmpMZWkxakdhT0FuVDA5UFhMZGJobEZLZWFCMzJIYVV5OUJBSlNlZ2NMMVpFc0hTa1ZRbnhQbW9KTWJlOUZZYmVQMGE2ZHZ2RHJsN1B0SkVGSmxrM3B1QktQd3JzT1luWXV2S2RZUEg3V04tdUxJQm5PRG1LT0lQMUtXOC1zdEh6SEpWMnhzSEtDQVM0eHRsSTRFRFhFNnNNVTRlaVl2QVdieFl5enpMMmVYaFZHV3ZxRE1pblBrYUlwN2JM0gHKAUFVX3lxTE1hVmhGRV94eXVRWjVnNThFZHVCd3hvWEU0QlFhaG9CbXNFTGdGUG9HWF8tNjRjZ1hoNmZfNHdjTzB6c0RLZVBsZjRwemdwWWU1M0F3Mi0xVDZMQi1SZEh4NmI1TXlXZ2pUbTJwOGxSZnVRT3gzZmJYXzA3LXZndUN2cUhHYURnaWlhVEF4QzNlNHdxR2EyVE54VlZndTlraGJxLW5sVkVveGtSWEtaVzNEXy1BdExMN3hmU1NVMk83by1RLWwxVWtpTmc?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-04",
+   "ai_summary": "Online Banking Disruption Change The Bull Case For JPMorgan Chase (JPM)? - Simply Wall St: Online Banking Disruption Change The Bull Case For JPMorgan Chase (JPM)? Simply Wall St",
+   "excerpt": "Online Banking Disruption Change The Bull Case For JPMorgan Chase (JPM)? Simply Wall St"
+  },
   {
    "title": "Trade groups to drop Fed stress-test lawsuit",
    "url": "https://www.bankingdive.com/news/fed-stress-test-lawsuit-dismiss-trade-groups-bpi-aba/876451/",
@@ -417,6 +435,15 @@
    "date": "2026-12-03",
    "ai_summary": "",
    "excerpt": "Symcor returns as Headline Partner of Open Banking Expo Canada 2027 Open Banking Expo"
+  },
+  {
+   "title": "Homebridge Acquired in JPMorgan-Backed Non-QM Push - National Mortgage Professional",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2VHOEZMZE9QYkliQUNEQWlSYm10M1BlY0hUbVgyZmdaZUJyRVlGQnlMS2ZWV0ptUlpCWFliZFZCMnBlT2dEcTN1OGxaTVB2T09IMGlWYjdSUUY4WWhSY1VvRXNvSDRvVG1scUQxWFFvckxhVUNkVXFuTjlwU2oybGNRcHhiWl9CcG1aWnlzXzhRQkRYdzIxTw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-03",
+   "ai_summary": "Homebridge Acquired in JPMorgan-Backed Non-QM Push - National Mortgage Professional: Homebridge Acquired in JPMorgan-Backed Non-QM Push National Mortgage Professional",
+   "excerpt": "Homebridge Acquired in JPMorgan-Backed Non-QM Push National Mortgage Professional"
   },
   {
    "title": "BCB Bancorp to exit cannabis business",
@@ -1146,6 +1173,15 @@
    "date": "2026-11-16",
    "ai_summary": "",
    "excerpt": "A technical issue at JPMorgan Chase triggers online banking delays for major US banks Oregon Public Broadcasting - OPB"
+  },
+  {
+   "title": "A technical issue at JPMorgan Chase triggers online banking delays across major US banks - ABC11 News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzJoUUxGdEoyc1RnWkpOMmRZWWFiMVdZVXUwVWt6bzlkel8zcUhzakdwcWpiakdjNmVIT2dtVmNNSTlMWGx3dDY1OUV2bnQzWklHN205OXFHcXFpWndab0RjSTFZNFVENkR4a0JPN1R2MFFRbUpMc2RSY29BcEJGTk9xbm5SQlhmNWVtXzBxbUt6d2FlTjkxX3NXYkQ3djl0MHpXVmdSSlAyeUNyOHBfcy1tTkNfUdIBuwFBVV95cUxQRms4NVNBYWJkSGJZNWUwdERJVWxiUEM1cFVpZFl5WVZ0eU1mV1pXS1lVT1hnSmRSZU02anZVNWRfeGIzY0VGTHNBdlp4a3c1QVYtNGtKdjhRcUhPbGhybk41ZUpnT1Y0cUd2TElGcFRBVkRqdmF3NFVERlZWbGNlVi12QXZhZjdwbTFhUlM2Nm9iSm9RNGVkbWhNZzhhTFh2d0stbjZzc2hzYkRCVWN0SnpjVkplOVhLNUlJ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-16",
+   "ai_summary": "A technical issue at JPMorgan Chase triggers online banking delays across major US banks - ABC11 News: A technical issue at JPMorgan Chase triggers online banking delays across major US banks ABC11 News",
+   "excerpt": "A technical issue at JPMorgan Chase triggers online banking delays across major US banks ABC11 News"
   },
   {
    "title": "Digital banking is helping women to unlock their full potential - Gates Foundation",

@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-04T18:49:00Z",
+ "updated": "2026-12-05T02:19:00Z",
  "briefing": {
-  "date": "2026-12-04",
-  "hook": "Today’s pet‑food landscape shows rising import quality, new treat offerings, and strategic expansions across markets and manufacturing.",
+  "date": "2026-12-05",
+  "hook": "Today’s pet food news highlights conservation efforts, new protein sources, and market expansion amid regulatory scrutiny.",
   "categories": {
-   "📈 Market": "Canadian consumers trust eight pet nutrition brands, while Yumwoof expands nationwide distribution and European DTC brands diversify sales channels.",
-   "⚖️ Regulation": null,
-   "💡 Innovation": "Spanish imports raise quality standards, Milo’s Kitchen introduces lunch‑time treats, KSU offers a virtual formulation course, and brands push into new markets.",
-   "🤝 M&A": "Arcaplanet opens 11 new stores in Italy, European brands invest and revamp lines, and Mars upgrades factories in France and the UK to boost production."
+   "📈 Market": "Pet Supplies Plus expands into six states by converting former Petsense stores, adding new locations in Tennessee and Arkansas.",
+   "⚖️ Regulation": "A company seeks dismissal of two counts tied to facility registration in a federal lawsuit that could halt its raw pet food production.",
+   "💡 Innovation": "Invasive carp offer pet food makers novel proteins and omega‑3 fatty acids, opening opportunities for product differentiation.",
+   "🤝 M&A": "Arcaplanet expands its retail network in Northern Italy by acquiring Agri Zoo 2, adding 11 new stores."
   }
  },
  "articles": [
+  {
+   "title": "How Sheba invites cat owners to take part in coral reef conservation",
+   "url": "https://www.petfoodindustry.com/sustainable-dog-and-cat-food/article/16580155/how-sheba-invites-cat-owners-to-take-part-in-coral-reef-conservation",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-04",
+   "ai_summary": "How Sheba invites cat owners to take part in coral reef conservation — As the Mars cat food brand expands its restoration work in the Dominican Republic, its North American marketing lead explains...",
+   "excerpt": "As the Mars cat food brand expands its restoration work in the Dominican Republic, its North American marketing lead explains..."
+  },
   {
    "title": "Invasive carp’s potential in pet food goes beyond sustainability",
    "url": "https://www.petfoodindustry.com/sustainable-dog-and-cat-food/article/16580034/invasive-carps-potential-in-pet-food-goes-beyond-sustainability",
@@ -1730,69 +1739,6 @@
    "date": "2026-11-05",
    "ai_summary": "In May, cultivated meat supplier BeneMeat partnered with pet food brand FORZA10, part of Nasta Pet Food, to bring Coolty Meat to market. The companies claim it is the first complete wet pet food product made from cultivated meat.",
    "excerpt": "In May, cultivated meat supplier BeneMeat partnered with pet food brand FORZA10, part of Nasta Pet Food, to bring Coolty Meat to market. The companies claim it is the first complete wet pet food product made from cultiva…"
-  },
-  {
-   "title": "Vitalcan shareholder could rewrite competition in Argentina pet food market",
-   "url": "https://www.petfoodindustry.com/regions/latin-america-carribean/article/16424367/vitalcan-shareholder-could-rewrite-competition-in-argentina-pet-food-market",
-   "source": "Petfood Industry",
-   "category": "🤝 M&A",
-   "date": "2026-11-04",
-   "ai_summary": "Grupo Pilar Innova’s acquisition of a 35% stake in Vitalcan could reshape competition in Argentina’s pet food market. This move may create new opportunities for market expansion for Vitalcan.",
-   "excerpt": "Grupo Pilar Innova’s recent acquisition of a 35% stake might open new opportunities for pet food market expansion for Vitalcan..."
-  },
-  {
-   "title": "How is the pet industry capitalizing on healthcare and vet growth?",
-   "url": "https://globalpetindustry.com/news/how-is-the-pet-industry-capitalizing-on-healthcare-and-vet-growth/",
-   "source": "Global Pet Industry",
-   "category": "📈 Market",
-   "date": "2026-11-04",
-   "ai_summary": "How is the pet industry capitalizing on healthcare and vet growth? — Even though an increasing number of surveys around the world show pet owners apprehensive about the costs of veterinary consultations and treatments, revenue data from selected countries shows that the sector continues t…",
-   "excerpt": "Even though an increasing number of surveys around the world show pet owners apprehensive about the costs of veterinary consultations and treatments, revenue data from selected countries shows that the sector continues t…"
-  },
-  {
-   "title": "Pet trade associations strengthen leadership teams",
-   "url": "https://globalpetindustry.com/news/pet-trade-associations-strengthen-leadership-teams/",
-   "source": "Global Pet Industry",
-   "category": "💡 Innovation",
-   "date": "2026-11-04",
-   "ai_summary": "Pet trade associations strengthen leadership teams — New CEOs, executive directors and board officers have been appointed at the UK Pet Food, Pet Sustainability Coalition (PSC), the Pet Food Institute, IndiePet and the Animal Health Institute. UK Pet Food UK Pet Food, the …",
-   "excerpt": "New CEOs, executive directors and board officers have been appointed at the UK Pet Food, Pet Sustainability Coalition (PSC), the Pet Food Institute, IndiePet and the Animal Health Institute. UK Pet Food UK Pet Food, the …"
-  },
-  {
-   "title": "Sportsman’s Pride introduces 50-lb dog food bags",
-   "url": "https://www.petfoodprocessing.net/articles/21050-sportsmans-pride-introduces-50-lb-dog-food-bags",
-   "source": "Pet Food Processing",
-   "category": "💡 Innovation",
-   "date": "2026-11-04",
-   "ai_summary": "Sportsman’s Pride introduces 50-lb dog food bags — The larger bags are designed to meet growing demand for value and convenience.",
-   "excerpt": "The larger bags are designed to meet growing demand for value and convenience."
-  },
-  {
-   "title": "Lord Jameson gives dogs the ‘Royal’ treatment",
-   "url": "https://www.petfoodprocessing.net/articles/21049-lord-jameson-gives-dogs-the-royal-treatment",
-   "source": "Pet Food Processing",
-   "category": "📈 Market",
-   "date": "2026-11-04",
-   "ai_summary": "Lord Jameson gives dogs the ‘Royal’ treatment — The brand will offer an exclusive dog treat to patrons of The Royal Poinciana Plaza in Florida.",
-   "excerpt": "The brand will offer an exclusive dog treat to patrons of The Royal Poinciana Plaza in Florida."
-  },
-  {
-   "title": "Giddy Kitty expands distribution into Canada",
-   "url": "https://www.petfoodprocessing.net/articles/21048-giddy-kitty-expands-distribution-into-canada",
-   "source": "Pet Food Processing",
-   "category": "📈 Market",
-   "date": "2026-11-04",
-   "ai_summary": "Giddy Kitty expands distribution into Canada — The new partnership with Natural Pet Distributors marks a key step in Giddy Kitty’s North American growth.",
-   "excerpt": "The new partnership with Natural Pet Distributors marks a key step in Giddy Kitty’s North American growth."
-  },
-  {
-   "title": "Women in the Pet Industry: Meet Mary Tan of Whisker Media",
-   "url": "https://www.petfoodprocessing.net/articles/21047-women-in-the-pet-industry-meet-mary-tan-of-whisker-media",
-   "source": "Pet Food Processing",
-   "category": "📈 Market",
-   "date": "2026-11-04",
-   "ai_summary": "Women in the Pet Industry: Meet Mary Tan of Whisker Media — Veteran journalist turned pet industry communicator shares insights on consumer trust, crisis preparedness and the evolving media landscape shaping today’s pet food companies.",
-   "excerpt": "Veteran journalist turned pet industry communicator shares insights on consumer trust, crisis preparedness and the evolving media landscape shaping today’s pet food companies."
   }
  ]
 }

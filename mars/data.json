@@ -1,18 +1,36 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-04T18:49:00Z",
+ "updated": "2026-12-05T02:19:00Z",
  "briefing": {
-  "date": "2026-12-04",
-  "hook": "Mars focuses on snacking launches and a Super Bowl return while upgrading Pringles production.",
+  "date": "2026-12-05",
+  "hook": "Mars keeps rolling out new snack launches, pet‑care initiatives and tech upgrades, while gearing up for the Super Bowl.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Siemens and Kellanova upgraded a Pringles factory with AI and digital twins to enhance production.",
-   "🐾 Petcare & Royal Canin": null,
-   "🍫 Snacking & FMCG Market": "Snickers is returning to the Super Bowl with a new campaign while launching new textures and a protein chip partnership with Cinnabon.",
-   "⚡ Tech & Operations": null,
+   "🤝 Mars Corporate & M&A": "Pringles plant upgrades by Siemens and Kellanova deploy AI and digital twins to improve manufacturing, while a key executive moves to Reliance Consumer Products.",
+   "🐾 Petcare & Royal Canin": "Sheba invites cat owners to join coral reef conservation efforts in the Dominican Republic, expanding its restoration work.",
+   "🍫 Snacking & FMCG Market": "Snickers returns to the Super Bowl with a signature campaign, new textures are released, M&M’s launches a new flavor, and Quest partners with Cinnabon on a sweet protein chip.",
+   "⚡ Tech & Operations": "Siemens and Kellanova upgrade a Pringles factory with AI and digital twins, enhancing food manufacturing processes.",
    "🌱 Sustainability & Sourcing": null
   }
  },
  "articles": [
+  {
+   "title": "Pet Pals: Guinea pigs Snickers & Cheesecake are looking for their forever homes! - KTVZ",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaF95cU93a214OUh5aEJwaGhvMXVIZkxmQWV4aHlmTWhVQTczNFBSRDZ1TFE1eUV4a3JsYTM4UXVRaXMyTTlNM3VXR09QSERERmVBUFpIYzVUTmlfUWQyVDdSQ1NPVDRuYXpNNHRpel8zTHhpYmROQWxVWkdFUHE0RHp2STR1QTBBYjNFb3Y5M3VjbmZ1Q0xoZjBhWElHSWY3blZDZExqRlFxdEVYMy1KdzcwTUQtMTJhQUFVRy1qNzA0YU5vMDRFWGxCUDJhTGJfWlR2TA?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-05",
+   "ai_summary": "Pet Pals: Guinea pigs Snickers & Cheesecake are looking for their forever homes! - KTVZ — Pet Pals: Guinea pigs Snickers & Cheesecake are looking for their forever homes! KTVZ",
+   "excerpt": "Pet Pals: Guinea pigs Snickers & Cheesecake are looking for their forever homes! KTVZ"
+  },
+  {
+   "title": "How Sheba invites cat owners to take part in coral reef conservation",
+   "url": "https://www.petfoodindustry.com/sustainable-dog-and-cat-food/article/16580155/how-sheba-invites-cat-owners-to-take-part-in-coral-reef-conservation",
+   "source": "Petfood Industry",
+   "category": "🐾 Petcare & Royal Canin",
+   "date": "2026-12-04",
+   "ai_summary": "How Sheba invites cat owners to take part in coral reef conservation — As the Mars cat food brand expands its restoration work in the Dominican Republic, its North American marketing lead explains...",
+   "excerpt": "As the Mars cat food brand expands its restoration work in the Dominican Republic, its North American marketing lead explains..."
+  },
   {
    "title": "Leftovers: Cheez-It merges with pretzels | Buldak spices up grocery store sushi",
    "url": "https://www.fooddive.com/news/cheezit-pretzel-buldak-sushi-quest-cinnabon-protein-chip/876426/",
@@ -1461,15 +1479,6 @@
    "date": "2026-11-05",
    "ai_summary": "From Military Rations to 146 Billion Sold: The Fascinating History of M&M's",
    "excerpt": "From Military Rations to 146 Billion Sold: The Fascinating History of M&M's Yahoo"
-  },
-  {
-   "title": "Sweeten your holiday mani with OPI’s new M&M’s Advent calendar - USA Today",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQamJ6eFBDbjdqMWhpYjNqcUpDamc0UWJiOFMybXhXemxxS29KcXBGbWFyd0MxRUpuTnV3MWRIbVdTTzVUanNiSnZ4eW9pYWtEZ0lITzlmcEFEVmdZNXFuZUY2N21iM0c1MDFCTmp6VU1VMGF6SHlHajB6SW5sRTF4N18tLW0wTExOb2JhcDdfQlJFbjJIX1NKWEpjZWJ0SmRTZlYyc3k2SHNWR25MSXdMOEhBVlk2Z1dkTS1qUm93?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-04",
-   "ai_summary": "OPI releases a new M&M’s Advent calendar to add a sweet twist to holiday manicures. The product is highlighted in a USA Today feature on festive nail care.",
-   "excerpt": "Sweeten your holiday mani with OPI’s new M&M’s Advent calendar USA Today"
   }
  ]
 }
