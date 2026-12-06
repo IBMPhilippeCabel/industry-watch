@@ -1,18 +1,54 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-06T12:58:00Z",
+ "updated": "2026-12-06T21:39:00Z",
  "briefing": {
   "date": "2026-12-06",
-  "hook": "Standard Chartered’s digital banking outages dominate the day, while open banking rules and AI‑driven fintech moves signal a shift toward resilience and innovation.",
+  "hook": "Standard Chartered’s digital banking outages dominate the day, while open banking rules and fintech funding signal a shift toward digital resilience and innovation.",
   "categories": {
-   "💡 Innovation & Fintech": "Qatar Central Bank’s new open banking rules aim to transform digital financial services, while HSBC pauses non‑mandatory tech work to focus on cyber‑resilience amid AI fears.",
-   "📈 Market": "Citi promotes a senior executive to managing director, signalling a focus on rebuilding credibility and competitive positioning.",
-   "💳 Payments & Digital": "FedNow’s new cross‑border rule expands instant payments, and Amex pushes tap‑to‑pay into transit markets.",
-   "⚖️ Regulation": "Standard Chartered’s widespread digital banking outages across Asia, Africa, and other markets highlight the fragility of online banking services.",
-   "🤝 Strategy & M&A": "HSBC’s rapid tech staff reallocation amid cybersecurity concerns underscores the bank’s strategic pivot to protect its digital infrastructure."
+   "💡 Innovation & Fintech": "Qatar Central Bank’s new open banking rules, HSBC’s pause of non‑mandatory tech work for cyber‑resilience, TD’s appointment of an AI chief, and Pocketnest’s partnership with Nymbus illustrate a focus on digital innovation and security.",
+   "📈 Market": "Citi promotes a senior executive to managing director, U.S. Bank names a new CIO, USAA plans to open several branches on military bases, and BCB Bancorp exits its cannabis business.",
+   "💳 Payments & Digital": "Amex expands tap‑to‑pay to transit riders, BNPL spending surges over the holiday weekend, FedNow adds a cross‑border option, and PayPal revamps its merchant strategy.",
+   "⚖️ Regulation": "Standard Chartered temporarily suspends digital banking services in several markets amid security upgrades, causing widespread outages that disrupted customers’ online banking access.",
+   "🤝 Strategy & M&A": "Fintech firms raise capital in a recent funding round, Santander plans to change U.S. reporting after its Webster acquisition, and Bank of Spain’s Botín positions the bank as a ‘JPMorgan of Europe’."
   }
  },
  "articles": [
+  {
+   "title": "Standard Chartered restores digital banking services in some countries after outage - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-06",
+   "ai_summary": "Standard Chartered restores digital banking services in some countries after outage.",
+   "excerpt": "Standard Chartered restores digital banking services in some countries after outage Reuters"
+  },
+  {
+   "title": "Standard Chartered suspends digital banking in parts of Asia on security upgrades - Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdG93ZHVQUmpBR1dxS0xjUXZYQXo2X2J0dXNuQk84RjUwVm9tQld5S09wTFRGbFlfUGt5Uk11U2czbWI3LUtmYmV2bm14WWlLMVp5Q3pGZFExWVU1NXU1VEtEYWJMbFNaZVdUWldVSHBMT1RoeFV2Y2xOajJtZTdnUncza3MydUU3Tlkwbk80d2tjTm5WeGFCdDFFNXVweG5ZcDhNUHRlRjZOMlJjd1dZbm9mbjRzNHh3dnJBbjlHcndvaTRCTFRkRENtdUkxOGRnVl9sSg?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-06",
+   "ai_summary": "Standard Chartered suspends digital banking in parts of Asia on security upgrades.",
+   "excerpt": "Standard Chartered suspends digital banking in parts of Asia on security upgrades Investing.com"
+  },
+  {
+   "title": "Standard Chartered temporarily suspends digital banking services in some markets amid security upgrades - SRN News",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMDl0eVc2aTVpT2Z6WTVHbi1nbXRLS09FdlJ5MEpmRGU1YkdOTzJXS3hUNVZiZnpuZ1luNmlPbFhsTm93ekZTc01kMkxOUnc2TDN2ejBqQnpUUl93RDRsUVc0b1lHVE9kNmd3cG12X0VNRW9IdlNmeXJlRmFieTNHYkFkRlRnZ2p1NHAwSUhpTFhTb0luc0lHa1dRdGdVLVFOLTd6RHJFRWF6NVF3dzcybGFyLTJkVnd2UEo5bWRES2NuUQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-06",
+   "ai_summary": "Standard Chartered temporarily suspends digital banking services in some markets amid security upgrades.",
+   "excerpt": "Standard Chartered temporarily suspends digital banking services in some markets amid security upgrades SRN News"
+  },
+  {
+   "title": "Standard Chartered temporarily suspends digital banking services in some markets amid security upgrades - Euronext Markets: Real-time Stock Market Data | live",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHlPRVFYZ1dpS1RfejdHcElTRDJ6M0dTSVd2UWlILUFSRjQ1Vm9XX2pfLVdHUWFPNFVpVmYyT3J1S3F5YlNxejAwUXpvR2l6dUtaNjdZbHlCaVBGVzNnaTlnUGo0VWV5VVdtQk4wVVk3TUFMc3lralhxMjJfUnpxSFZIMkJGOXBRYU11WXhucGJXbWlEd1RISzI2LUZyRWNPaWNzdHNPdHVBOEJjdWJiSHIwYUtZOTRPS3Rna3dvWi1jb3gz?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-06",
+   "ai_summary": "Standard Chartered temporarily suspends digital banking services in some markets amid security upgrades.",
+   "excerpt": "Standard Chartered temporarily suspends digital banking services in some markets amid security upgrades Euronext Markets: Real-time Stock Market Data | live"
+  },
   {
    "title": "Standard Chartered Service Outage Hits Digital Banking Across Multiple Markets - Nasdaq",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSGFQTl9zM1VGWktfa1piZVdDVmlfTGIteDZFOE5vb25RVGFhXy1YcHB0YUdXWFRpNWFUaUw0Ykp5LUZLb20yOEkxbEJLVXAzTmt0QnVrRnQyNHhUX1d4a0g4RUduTmxuajYwOVQ4Nmc5TDVReUpjdTV2SjV0X0FKZmMyRDVVbFpzbDF2dFhGeXJFdVRtdVFtcF85MGlRTFNtODU0VS1XenZYQlhUbWNz?oc=5",
