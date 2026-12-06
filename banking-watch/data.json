@@ -1,18 +1,90 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-06T03:01:00Z",
+ "updated": "2026-12-06T12:58:00Z",
  "briefing": {
   "date": "2026-12-06",
-  "hook": "HSBC pivots tech focus to cyber‑resilience while fintech deals and AI‑driven payments expand worldwide.",
+  "hook": "Standard Chartered’s digital banking outages dominate the day, while open banking rules and AI‑driven fintech moves signal a shift toward resilience and innovation.",
   "categories": {
-   "💡 Innovation & Fintech": "HSBC halts non‑mandatory tech work to strengthen cyber‑resilience amid AI threats, while banks like TD and Thunes pursue AI leadership and cross‑border stablecoin integration.",
-   "📈 Market": "Citi promotes a senior executive to reinforce credibility, and U.S. Bank appoints a new chief information and tech officer to drive digital initiatives.",
-   "💳 Payments & Digital": "American Express expands tap‑to‑pay to transit, PayPal revamps merchant strategy, and the FedNow rule adds cross‑border instant payments.",
-   "⚖️ Regulation": "The New York State Department of Financial Services demands AI oversight details, and the ECB and Payments Council sign a memorandum to support the digital euro.",
-   "🤝 Strategy & M&A": "Thunes acquires Januar to enhance stablecoin interoperability, and Santander plans a U.S. reporting shift following the Webster acquisition."
+   "💡 Innovation & Fintech": "Qatar Central Bank’s new open banking rules aim to transform digital financial services, while HSBC pauses non‑mandatory tech work to focus on cyber‑resilience amid AI fears.",
+   "📈 Market": "Citi promotes a senior executive to managing director, signalling a focus on rebuilding credibility and competitive positioning.",
+   "💳 Payments & Digital": "FedNow’s new cross‑border rule expands instant payments, and Amex pushes tap‑to‑pay into transit markets.",
+   "⚖️ Regulation": "Standard Chartered’s widespread digital banking outages across Asia, Africa, and other markets highlight the fragility of online banking services.",
+   "🤝 Strategy & M&A": "HSBC’s rapid tech staff reallocation amid cybersecurity concerns underscores the bank’s strategic pivot to protect its digital infrastructure."
   }
  },
  "articles": [
+  {
+   "title": "Standard Chartered Service Outage Hits Digital Banking Across Multiple Markets - Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSGFQTl9zM1VGWktfa1piZVdDVmlfTGIteDZFOE5vb25RVGFhXy1YcHB0YUdXWFRpNWFUaUw0Ykp5LUZLb20yOEkxbEJLVXAzTmt0QnVrRnQyNHhUX1d4a0g4RUduTmxuajYwOVQ4Nmc5TDVReUpjdTV2SjV0X0FKZmMyRDVVbFpzbDF2dFhGeXJFdVRtdVFtcF85MGlRTFNtODU0VS1XenZYQlhUbWNz?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-06",
+   "ai_summary": "Standard Chartered Service Outage Hits Digital Banking Across Multiple Markets — A service interruption occurred, affecting digital banking operations in several markets. The outage disrupted customers’ access to online banking services.",
+   "excerpt": "Standard Chartered Service Outage Hits Digital Banking Across Multiple Markets Nasdaq"
+  },
+  {
+   "title": "Standard Chartered Suffers Widespread Digital Banking Outage - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQm9EMkp4Z19vRG44T2pyU1NYeFFGcTlWZ0ZTaTJrY29ZM1JpRkxublpyQjNWbjhFRkgzRnJsSE5sdy04bzBTRW5uY3NoWUdYQUgtM1FTTk5RRzc5bGNhdG1zWTMxMGthUmlxSGhTRVRmX1RVbE84MWhPX0pnMmdQVUdZNEl6ZF85eng0dVJTT1pZSDJXc1IwaXV0aHRnSWJuTTd3eHFHeThJN1ZYTFBmTw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-06",
+   "ai_summary": "Standard Chartered Suffers Widespread Digital Banking Outage — The bank experienced a broad disruption affecting its digital banking services. This outage impacted customers’ ability to access online banking functions.",
+   "excerpt": "Standard Chartered Suffers Widespread Digital Banking Outage Bloomberg"
+  },
+  {
+   "title": "Standard Chartered Digital Banking Goes Down Across Asia and Africa as Cyber Controls Kick In - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1udDVQVGVmcXo3TjJZbmFmc0VxWFFJbXZ6WHBsbmpXYVFza3N6SnNZWkpla3VZdTEwXzZsV1JuYzdOOGMzVDR1SzVqaldCaXU5OE1yU3lxSlgyc0E5MUdzdHFKaVFkMk9HZUFjNm9VVTE4bVRiTFE?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-06",
+   "ai_summary": "Standard Chartered Digital Banking Goes Down Across Asia and Africa as Cyber Controls Kick In — The bank’s digital banking services failed in Asia and Africa due to activated cyber controls. This incident caused a temporary shutdown of online banking access.",
+   "excerpt": "Standard Chartered Digital Banking Goes Down Across Asia and Africa as Cyber Controls Kick In BigGo Finance"
+  },
+  {
+   "title": "Qatar Central Bank issues new open banking rules to transform digital financial services - Arabian Business",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcVMxNkRYbDl0TFJZdnB5UUJ0aVJFSXhUWVZ6bjJfdHlGS2l5SDk3ZF9jNGlOOE4wZjFDOEpURXBkV3BOR2xXUmQyNGZIMkNnSVJoNmlxMFFoZDVvNWhEalNwQkpTcVFyS05ISWxqSi1pX2xUUWJobHdrN2JKVjFlcDBjQk5iOUhsRllXdDZPZ1NrR08xUE5aMWVrem54SnhONWFoQm82ZlhjaXhmSG1Ra21rZVdtZkQ4YXRHQUVKYlh4TGExakJWSEE1Z1RjREF3R0E?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-06",
+   "ai_summary": "Qatar Central Bank issues new open banking rules to transform digital financial services — The central bank introduced new regulations aimed at promoting open banking. These rules are intended to transform and enhance digital financial services in the country.",
+   "excerpt": "Qatar Central Bank issues new open banking rules to transform digital financial services Arabian Business"
+  },
+  {
+   "title": "StanChart's Digital Banking Services Face Outages in Asia, Africa - marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1I1Mm1pYk5GRkV2YjdfSG5uX0x1LVVhRmRzaVdCYUlZc1VCeXlqUXpxaGhuaVNlWWl0ZEs4SXJnRU1UQ1BMWWZOMW95ZFFZbVVyNy1SLXZQV0IxTGRNWXU2ejJQa2pWSkV6WGt3NGJTNmRncGE5QXhjVWx1eVJFLWtwMG5IeEtFVDVyME9KUGJzNThsWGZYNjRGZy1iRmMzMEd5MkpRYldyTWF5eGlsOFRKN2c0YXpi?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-06",
+   "ai_summary": "StanChart's Digital Banking Services Face Outages in Asia, Africa — Digital banking services at StanChart were affected by outages in Asian and African markets. The disruptions hindered customers’ use of online banking platforms.",
+   "excerpt": "StanChart's Digital Banking Services Face Outages in Asia, Africa marketscreener.com"
+  },
+  {
+   "title": "Standard Chartered Digital Banking Outage Hits Kenya and Five Markets - Dawan Africa",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUN0ZXBtbVJoV1ZiYURhSjBoaXlSdVN4dVdOR3QyU3AxRWFNNFlybGdwdENJS2ZFMXVtOWRjdGFOTzVqc2NEUFN0VkxMdjdMdl9iOV9RaXFnTW9fUURJV0Y1Qmhad3hKb19lbl9vR09uX3lLdi1WRXNLY3hqNEtkVWFDWDdMdVBaOTlXVFRUSzZobzR6SEVMTlN5dUMzRXhF?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-06",
+   "ai_summary": "Standard Chartered faces a digital banking outage affecting Kenya and five other markets, disrupting service availability.",
+   "excerpt": "Standard Chartered Digital Banking Outage Hits Kenya and Five Markets Dawan Africa"
+  },
+  {
+   "title": "Symcor Returns as Headline Partner of Open Banking Expo Canada 2027 - Fintech.ca |",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBack45RVAxNzZFUlVYT05CTlFQd2M5UVN0em1kdWNVeGd4UVVSeTJ3VzVZNXBwWFRBN3RJbnMyTWV1VzhlUEhfaHRzdGZiY0pVMFpFT2hhdmlRbGFBOGhmUFhSYkpTa3FDYV9oTjczU0RTQ3pHLXE1dmZTYw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-06",
+   "ai_summary": "Symcor returns as headline partner of Open Banking Expo Canada 2027, highlighting its role in the event's focus on open banking initiatives.",
+   "excerpt": "Symcor Returns as Headline Partner of Open Banking Expo Canada 2027 Fintech.ca |"
+  },
+  {
+   "title": "Standard Chartered hit by digital banking outages across Asia and Africa - Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOEFkaVJZVzJ3RG9RdkI1OUtjX3pvS1pvVEpvQWNCejZfY1Q0dmducmNZenU0b1RFeG9qX2NKQ3pDQUx1YjFQTzVIU01FTzZ4VEZqNGtaa1NhamVyY2l4NkotWDhwWkgxRUE4Qm01TUlFOU8tbjlfWWp3T0hQVFltSy1PVDhLU0MyTGpNZ2ZLY2UzMmFkVjFEbGVRN1YwTXpvSm9SOGplSTB0T3pOMW9tTWJKZFp2M3pfc1FWeGJqVEl6Zw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-06",
+   "ai_summary": "Standard Chartered experiences digital banking outages across Asia and Africa, impacting customer access to services.",
+   "excerpt": "Standard Chartered hit by digital banking outages across Asia and Africa Investing.com"
+  },
   {
    "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News",
    "url": "https://www.finextra.com/newsarticle/48861/hsbc-redirects-all-tech-efforts-to-cybersecurity-amid-ai-fears---sky-news?utm_medium=rssfinextra&utm_source=finextrafeed",
