@@ -1,17 +1,75 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-07T03:04:00Z",
+ "updated": "2026-12-07T14:51:00Z",
  "briefing": {
-  "date": "2026-12-06",
-  "hook": "Pet food firms push sustainability, expand retail, and navigate regulatory challenges.",
-  "categories": {
-   "📈 Market": "Pet Supplies Plus is expanding into six U.S. states by converting former Petsense stores.",
-   "⚖️ Regulation": "A company seeks dismissal of two federal counts tied to facility registration that could halt its raw pet food.",
-   "💡 Innovation": "Pet food brands are exploring sustainable protein sources and conservation partnerships, from invasive carp proteins to coral reef restoration.",
-   "🤝 M&A": "Mars Petcare is integrating coffee by‑products into its 2026 accelerator, while Arcaplanet expands its Italian footprint."
-  }
+  "date": "2026-12-07",
+  "hook": "8 new articles today — 4 📈 Market, 3 💡 Innovation, 1 🤝 M&A.",
+  "categories": {}
  },
  "articles": [
+  {
+   "title": "America’s Top Dogs Take Center Stage at the AKC National - GlobeNewswire",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQSWVQRTYzMlpUVlRLdldXNzJHcks2MHRYUWZlN1diWWh2dlRLaDI1aVhSdDJnMDZ1TXR4V2xvaXo0UXdzMWxodUdZM2JRV3FFV0RKRE5oUC11Q3NSQjVwYnZDX3RPVmw3VXB3emNRN21yemZYeTRqOGRIb0JQTXNGSi11Wm9lY1lramlZeEtibXduMDZMSWpOWHdnaU1fS0NvWFNEbmZzSVZDVFRTTGZpVXRGQVcwS0s4NS1NeklsVEZfcUtZUHlhekpCMERhUE9SVlcyMUZCdDNLUFo1N19uSW0zbTFRSndfaGFwRGhlS3BQd3V6OWRLWHhlLWxuUWZTSncxcnI4VEMxTHdvTXFuUW5IVVlFMThQRnMtN2M4T1ItZw?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-07",
+   "ai_summary": "America’s Top Dogs Take Center Stage at the AKC National.",
+   "excerpt": "America’s Top Dogs Take Center Stage at the AKC National GlobeNewswire"
+  },
+  {
+   "title": "Mars expands regenerative agriculture partnerships",
+   "url": "https://www.petfoodprocessing.net/articles/21137-mars-expands-regenerative-agriculture-partnerships",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-07",
+   "ai_summary": "Mars expands regenerative agriculture partnerships — The partnerships aim to cut GHG emissions and conserve water across key rice, corn and wheat regions.",
+   "excerpt": "The partnerships aim to cut GHG emissions and conserve water across key rice, corn and wheat regions."
+  },
+  {
+   "title": "Smalls enters Whole Foods Market",
+   "url": "https://www.petfoodprocessing.net/articles/21136-smalls-enters-whole-foods-market",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-07",
+   "ai_summary": "Smalls enters Whole Foods Market — The rollout will bring Smalls’ Broths and Licks products to more than 500 Whole Foods Market stores nationwide.",
+   "excerpt": "The rollout will bring Smalls’ Broths and Licks products to more than 500 Whole Foods Market stores nationwide."
+  },
+  {
+   "title": "Corbion names new head of North America",
+   "url": "https://www.petfoodprocessing.net/articles/21135-corbion-names-new-head-of-north-america",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-07",
+   "ai_summary": "Corbion names new head of North America — Veronica Herboth brings more than three decades of international leadership experience to her new role.",
+   "excerpt": "Veronica Herboth brings more than three decades of international leadership experience to her new role."
+  },
+  {
+   "title": "Rabobank predicts global protein production will decrease",
+   "url": "https://www.petfoodprocessing.net/articles/21134-rabobank-predicts-global-protein-production-will-decrease",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-07",
+   "ai_summary": "Rabobank predicts global protein production will decrease — Supply shortages, rising costs and market uncertainty are expected to limit global animal protein production growth to 0.3% in 2027.",
+   "excerpt": "Supply shortages, rising costs and market uncertainty are expected to limit global animal protein production growth to 0.3% in 2027."
+  },
+  {
+   "title": "Round-up: Pet health and technology draw fresh investment",
+   "url": "https://globalpetindustry.com/news/round-up-pet-health-and-technology-draw-fresh-investment/",
+   "source": "Global Pet Industry",
+   "category": "🤝 M&A",
+   "date": "2026-12-07",
+   "ai_summary": "Round-up: Pet health and technology draw fresh investment — From the US and Europe to Asia, pet companies are securing investments to advance product development, expand manufacturing and distribution, develop new platforms and strengthen their presence in the pet market. Nanos P…",
+   "excerpt": "From the US and Europe to Asia, pet companies are securing investments to advance product development, expand manufacturing and distribution, develop new platforms and strengthen their presence in the pet market. Nanos P…"
+  },
+  {
+   "title": "Champion Petfoods inks new e-commerce deals with JD and Tmall Global",
+   "url": "https://globalpetindustry.com/news/china-champion-petfoods-inks-new-e-commerce-deals-with-jd-com-and-tmall-global/",
+   "source": "Global Pet Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-07",
+   "ai_summary": "Champion Petfoods signed cooperation agreements with Chinese e-commerce platforms JD.com and Tmall Global during the 9th China International Import Expo.",
+   "excerpt": "Champion Petfoods, a Mars-owned pet food manufacturer, signed cooperation agreements with Chinese e-commerce platforms JD.com and Tmall Global during the 9th China International Import Expo (CIIE), held in Shanghai in No…"
+  },
   {
    "title": "How Sheba invites cat owners to take part in coral reef conservation",
    "url": "https://www.petfoodindustry.com/sustainable-dog-and-cat-food/article/16580155/how-sheba-invites-cat-owners-to-take-part-in-coral-reef-conservation",
@@ -19,6 +77,15 @@
    "category": "💡 Innovation",
    "date": "2026-12-04",
    "ai_summary": "How Sheba invites cat owners to take part in coral reef conservation — As the Mars cat food brand expands its restoration work in the Dominican Republic, its North American marketing lead explains...",
+   "excerpt": "As the Mars cat food brand expands its restoration work in the Dominican Republic, its North American marketing lead explains..."
+  },
+  {
+   "title": "Inspiring cat owners to take part in coral reef conservation",
+   "url": "https://www.petfoodindustry.com/sustainable-dog-and-cat-food/article/16580155/inspiring-cat-owners-to-take-part-in-coral-reef-conservation",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-04",
+   "ai_summary": "Inspiring cat owners to take part in coral reef conservation — As the Mars cat food brand expands its restoration work in the Dominican Republic, its North American marketing lead explains...",
    "excerpt": "As the Mars cat food brand expands its restoration work in the Dominican Republic, its North American marketing lead explains..."
   },
   {
