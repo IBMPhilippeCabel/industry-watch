@@ -1,0 +1,1 @@
+{"hook": "Pernod Ricard escalates legal battle over Scotch tariffs.", "categories": {"🤝 Strategy & M&A": "Pernod Ricard has filed a legal challenge against India over steep duty and bank guarantee on Scotch imports, claiming unfairness.", "🥃 Spirits & Brands": null, "📈 Market": null, "💡 Innovation & RTD": null}}
