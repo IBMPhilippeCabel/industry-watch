@@ -1,18 +1,45 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-06T21:39:00Z",
+ "updated": "2026-12-07T03:04:00Z",
  "briefing": {
-  "date": "2026-12-06",
-  "hook": "Standard Chartered’s digital banking outages dominate the day, while open banking rules and fintech funding signal a shift toward digital resilience and innovation.",
+  "date": "2026-12-07",
+  "hook": "Standard Chartered’s digital banking hiccups and Qatar’s open‑banking push dominate the day.",
   "categories": {
-   "💡 Innovation & Fintech": "Qatar Central Bank’s new open banking rules, HSBC’s pause of non‑mandatory tech work for cyber‑resilience, TD’s appointment of an AI chief, and Pocketnest’s partnership with Nymbus illustrate a focus on digital innovation and security.",
-   "📈 Market": "Citi promotes a senior executive to managing director, U.S. Bank names a new CIO, USAA plans to open several branches on military bases, and BCB Bancorp exits its cannabis business.",
-   "💳 Payments & Digital": "Amex expands tap‑to‑pay to transit riders, BNPL spending surges over the holiday weekend, FedNow adds a cross‑border option, and PayPal revamps its merchant strategy.",
-   "⚖️ Regulation": "Standard Chartered temporarily suspends digital banking services in several markets amid security upgrades, causing widespread outages that disrupted customers’ online banking access.",
-   "🤝 Strategy & M&A": "Fintech firms raise capital in a recent funding round, Santander plans to change U.S. reporting after its Webster acquisition, and Bank of Spain’s Botín positions the bank as a ‘JPMorgan of Europe’."
+   "💡 Innovation & Fintech": "Qatar Central Bank’s new open‑banking rules aim to transform digital financial services.",
+   "📈 Market": "Citi’s promotion of a managing director signals internal restructuring.",
+   "💳 Payments & Digital": "American Express expands tap‑to‑pay into transit, while BNPL spending surges during the holiday season.",
+   "⚖️ Regulation": "Standard Chartered temporarily suspends digital banking services amid security upgrades.",
+   "🤝 Strategy & M&A": "Santander seeks to grow its U.S. retail banking footprint."
   }
  },
  "articles": [
+  {
+   "title": "Standard Chartered temporarily suspends digital banking services in some markets amid security upgrades - bfsi.economictimes.indiatimes.com",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQOFpiSXVrVnZ1SlpzV2RDeHpvS2VMUHA0MWthX1J2VTJGYkJIam1oVV9hRzY5SzBha3FmY2VHeUEtWkdwNlk1R0o5UU1tLWxXQktPMWRueUxRdm84Q1FFSlZJaHlrVmt6eXF0TFotbWFleDVVTkZTNjgtUmNWdWVwZXpjc1Bub0JjTnJuUzg2c1RScjZiRUdsZWpJVDAzN2F1ZWdfU0h4N3lfLTJ0QmpGdThWTmNVVXJrVWF3emVzWDBwMlE2bFd1enMwNGZJejBvYmpoNEtzTndTaV9xTXVDU09nbUN5bWZoQnFqcHlHbTVoajVuaFpscGxYSkc2ZGFCR1EyR3dudGgtWmx6YjNWeXZxY2dNN3lBNVpJaWFQTlFNTWJMNDRJYTBuZjdaZzJ60gH8AUFVX3lxTE5WaFhTTGh6dlN5N1ZRZ2JyM0ctdWE4c2U0TEJWb1ZrWUxNTXdZSXZlaTZTaHVQV21hRER2Z3RDR0F6VlR2UjA4VWozSTVUbkVsY01JZ1pESlJkWEl5aGpYZTZnNWI3QnpvdThQeTh0ZG01dVdldUFRTEJKcWc4VV9ZY3pNVlJnOTZZcXJLWE00WnBleFh3cE92c1lYajdrR0FSTlg3M1pwYkVXNEcxbmptN3RWUlVITHM1UVEwQWdheDk3S2ZaSDZRWFRXZ3JlT29LRDF4Z0FqdEhVelVZaXprdjAzT0k4NWxCZVBZeG1UZXNhLWtKT091UEJwUg?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-07",
+   "ai_summary": "Standard Chartered temporarily suspends digital banking services in some markets amid security upgrades.",
+   "excerpt": "Standard Chartered temporarily suspends digital banking services in some markets amid security upgrades bfsi.economictimes.indiatimes.com"
+  },
+  {
+   "title": "Santander Looks to Expand US Retail Banking Footprint - PYMNTS.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmE2VlB1QTgtRWxPRnZJQkNNMFBWWV9Ed09OR0p0VXJDREVaOUdTNk8tQ3F6MUVZcFVZa1lKU3dpMVZ3dmc3b1c4T1d0NkpvaGdRejVIMmJOMUZxYnBZTVRNeHQ1S2ZyTmhZUDBvaXd2aDVnZklkeWFCM3Y3NVFCenF3TE53aFNaR3Q4QXUtSWdYdmM0SzEyb29UOA?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-06",
+   "ai_summary": "Santander is looking to expand its US retail banking footprint.",
+   "excerpt": "Santander Looks to Expand US Retail Banking Footprint PYMNTS.com"
+  },
+  {
+   "title": "Qatar Central Bank introduces Open Banking Regulation to boost fintech innovation - Digital Watch Observatory",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xR1dBWjFKSDR6TzVhakRYdmlNRjkzUTZCWVR3eFlXbnZBRWh2eWswYkNMZmU5V3hYRXNUVnBEYzhaanlQTGotVEVHTGRrczBFUmV2Q090S0pFa3d2RUl0TXJ6clRTZw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-06",
+   "ai_summary": "Qatar Central Bank introduces open banking regulation to boost fintech innovation.",
+   "excerpt": "Qatar Central Bank introduces Open Banking Regulation to boost fintech innovation Digital Watch Observatory"
+  },
   {
    "title": "Standard Chartered restores digital banking services in some countries after outage - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
