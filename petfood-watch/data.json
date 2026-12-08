@@ -1,12 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-07T14:51:00Z",
+ "updated": "2026-12-08T04:52:00Z",
  "briefing": {
-  "date": "2026-12-07",
-  "hook": "8 new articles today — 4 📈 Market, 3 💡 Innovation, 1 🤝 M&A.",
-  "categories": {}
+  "date": "2026-12-08",
+  "hook": "Today’s pet‑food news highlights a study linking food format to cat health, Mars’ sustainability push, a Whole Foods rollout, and fresh investment in pet tech.",
+  "categories": {
+   "📈 Market": "Mars expands regenerative agriculture partnerships to cut GHG emissions and conserve water, while Smalls launches its broths and licks in over 500 Whole Foods stores and Rabobank warns of a 0.3% protein growth slowdown.",
+   "⚖️ Regulation": null,
+   "💡 Innovation": "A KatKin‑funded study of 5,653 cats links dry, wet and fresh foods to different body conditions, prompting manufacturers to focus on measurable health benefits as 2027 trends shift beyond premium ingredients.",
+   "🤝 M&A": "Pet companies are attracting fresh investment to develop products and platforms, and Saxum has acquired a large Mars Petcare complex in Columbus."
+  }
  },
  "articles": [
+  {
+   "title": "Dry, wet, fresh cat foods linked to different body conditions",
+   "url": "https://www.petfoodindustry.com/home/top-story/article/16580561/dry-wet-fresh-cat-foods-linked-to-different-body-conditions",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-07",
+   "ai_summary": "Dry, wet, fresh cat foods linked to different body conditions — A KatKin-funded study of 5,653 cats raises questions about how food format, portioning and household feeding habits influence...",
+   "excerpt": "A KatKin-funded study of 5,653 cats raises questions about how food format, portioning and household feeding habits influence..."
+  },
   {
    "title": "America’s Top Dogs Take Center Stage at the AKC National - GlobeNewswire",
    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQSWVQRTYzMlpUVlRLdldXNzJHcks2MHRYUWZlN1diWWh2dlRLaDI1aVhSdDJnMDZ1TXR4V2xvaXo0UXdzMWxodUdZM2JRV3FFV0RKRE5oUC11Q3NSQjVwYnZDX3RPVmw3VXB3emNRN21yemZYeTRqOGRIb0JQTXNGSi11Wm9lY1lramlZeEtibXduMDZMSWpOWHdnaU1fS0NvWFNEbmZzSVZDVFRTTGZpVXRGQVcwS0s4NS1NeklsVEZfcUtZUHlhekpCMERhUE9SVlcyMUZCdDNLUFo1N19uSW0zbTFRSndfaGFwRGhlS3BQd3V6OWRLWHhlLWxuUWZTSncxcnI4VEMxTHdvTXFuUW5IVVlFMThQRnMtN2M4T1ItZw?oc=5",
@@ -69,6 +83,15 @@
    "date": "2026-12-07",
    "ai_summary": "Champion Petfoods signed cooperation agreements with Chinese e-commerce platforms JD.com and Tmall Global during the 9th China International Import Expo.",
    "excerpt": "Champion Petfoods, a Mars-owned pet food manufacturer, signed cooperation agreements with Chinese e-commerce platforms JD.com and Tmall Global during the 9th China International Import Expo (CIIE), held in Shanghai in No…"
+  },
+  {
+   "title": "7 cat food trends to watch in 2027",
+   "url": "https://www.petfoodindustry.com/pet-food-market/article/15837768/7-cat-food-trends-to-watch-in-2027",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-07",
+   "ai_summary": "7 cat food trends to watch in 2027 — As feline nutrition moves beyond premium ingredients and novel formats, manufacturers must deliver measurable health benefits...",
+   "excerpt": "As feline nutrition moves beyond premium ingredients and novel formats, manufacturers must deliver measurable health benefits..."
   },
   {
    "title": "How Sheba invites cat owners to take part in coral reef conservation",
@@ -1671,24 +1694,6 @@
    "date": "2026-11-09",
    "ai_summary": "Freshpet experienced a 10% year-over-year increase in net sales in Q3 FY2026, driven by higher volumes. The growth reflects the company's expanding market presence and sales momentum.",
    "excerpt": "Freshpet reported a 10% year-over-year (YoY) increase in net sales in the third quarter (Q3) of fiscal year (FY) 2026, ended 30 September 2026, reaching $317.8 million (€284.6M). The increase was driven by volume gains o…"
-  },
-  {
-   "title": "Royal Canin Ragdoll 4kg - Royal mark of approval The changing face of official cyphers of Britain s Kings and Queens - www.auroradesio.it",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wUnhBcnNuZGl1NjN2ODF2ZW1XUjh6MWJ3RkE3OHRuY1N3NmRNZW9xbE54cGlYVDIwZEJtZ21VMU5wR2FxaVJGQS1NNTVONlJHZTdJ?oc=5",
-   "source": "Royal Canin (Google News)",
-   "category": "💡 Innovation",
-   "date": "2026-11-07",
-   "ai_summary": "Royal Canin offers a 4kg Ragdoll cat food with a Royal mark of approval. The article also discusses the changing face of official cyphers of Britain's Kings and Queens.",
-   "excerpt": "Royal Canin Ragdoll 4kg - Royal mark of approval The changing face of official cyphers of Britain s Kings and Queens www.auroradesio.it"
-  },
-  {
-   "title": "Complete Custom Pet Food & Treat Lines from Reiser",
-   "url": "https://www.petfoodprocessing.net/articles/21059-complete-custom-pet-food-and-treat-lines-from-reiser",
-   "source": "Pet Food Processing",
-   "category": "📈 Market",
-   "date": "2026-11-07",
-   "ai_summary": "Reiser offers complete custom pet food and treat lines, automating fresh pet food production. They handle grinding, mixing, forming, portioning, and packaging to support every step of the process.",
-   "excerpt": "Let Reiser help you automate your fresh pet food production. Grinding, mixing, forming, portioning, packaging – we can help you every step of the way."
   }
  ]
 }
