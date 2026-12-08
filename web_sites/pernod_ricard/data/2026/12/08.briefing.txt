@@ -1,0 +1,1 @@
+{"hook": "Pernod Ricard is challenging India’s high tariffs on Scotch whisky.", "categories": {"🤝 Strategy & M&A": "Pernod Ricard has initiated a legal challenge against India over a 162.5% duty on Scotch imports and a 223.9% bank guarantee requirement.", "🥃 Spirits & Brands": null, "📈 Market": null, "💡 Innovation & RTD": null}}
