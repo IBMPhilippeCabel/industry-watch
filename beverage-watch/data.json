@@ -1,18 +1,135 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-08T04:52:00Z",
+ "updated": "2026-12-08T17:52:00Z",
  "briefing": {
   "date": "2026-12-08",
-  "hook": "Market turbulence, M&A moves and a lone innovation note shape the day for drinks and spirits.",
+  "hook": "Heineken reshapes U.S. ops, India eases Scotch terms, and RTDs rise ahead of 2027.",
   "categories": {
-   "🤝 Strategy & M&A": "Heineken completes a €1.5 billion share buyback while France’s Les Bienheureux acquires Campari rum brands.",
-   "📈 Market": "Uncle Nearest founders face fraud charges, a Brown‑Forman optimism pause, and Reliance enters India’s prebiotic soda market.",
-   "🍸 Spirits & Premium": "No new premium spirits signal beyond the M&A activity.",
-   "🍺 Beer & Brewing": "No beer brewing signal beyond the Heineken share buyback.",
-   "💡 Innovation & No-Low": "A GoFundMe campaign is launched for Jameson McCarvel after his parents’ deaths."
+   "🤝 Strategy & M&A": "Heineken is consolidating its U.S. business by folding Lagunitas into its operations and restructuring, while Pernod Ricard India strengthens its board with new non‑executive directors.",
+   "📈 Market": "India has relaxed financial terms for bulk Scotch imports, easing pressure on distillers, even as cyber incidents disrupt retailers like Woolworths.",
+   "🍸 Spirits & Premium": "A GoFundMe campaign has been launched for Jameson McCarvel after the deaths of his parents, drawing attention to the brand’s community support.",
+   "🍺 Beer & Brewing": "Vocation Brewery has appointed former BrewDog executive Gareth Bath as CEO, and Asgard Alcobev plans to more than double its brewing capacity with a new facility.",
+   "💡 Innovation & No-Low": "Drinks brands are shifting toward RTDs and smarter hydration for 2027, while India’s ASCI tightens health‑claim guidelines, adding regulatory pressure."
   }
  },
  "articles": [
+  {
+   "title": "Who Are Pink’s Kids? Meet Her Daughter Willow and Son Jameson - Parade Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUWGVyNTVtWUxSU1ZUaXVRblQxV3dmMkx3cWdVUmViVXBKWVRwVF84S2ZialROTHNZNVdzLUJETzlmUUVWZ19mSA?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "Who Are Pink’s Kids? Meet Her Daughter Willow and Son Jameson Parade Magazine",
+   "excerpt": "Who Are Pink’s Kids? Meet Her Daughter Willow and Son Jameson Parade Magazine"
+  },
+  {
+   "title": "Who Should I Start? Jameson Williams or Isaiah Likely - Fantasy Football Calculator",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYjBaXzhHRmdzNi1kTlZkVndoRmtVQ21YdDh6T0V2ek1xeHd2dmdIejJLSzNyQ1I0OVJJS2hSRDQ4ekNvWVRTeUNBZjljSGVDOEJuTTduRFQ2X0xEVkxjUVJJdnJJRnNzN1N3SVlMQ2loS29Da2ZNMWxQSlIxeGx1ZDhkcw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "Who Should I Start? Jameson Williams or Isaiah Likely Fantasy Football Calculator",
+   "excerpt": "Who Should I Start? Jameson Williams or Isaiah Likely Fantasy Football Calculator"
+  },
+  {
+   "title": "Heineken restructures US business - Food Dive",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PWGxSa2kyY1dSUUtaVWx5TUx0MEcxY0wyaTE3czdUUm1OdWtuQnBPejlSLWtndzFXdWhNWUNEUnBsTFJYV21RRTRMNmpyWGFRNTJMWEZiWHFiNGJtWWw5Tk15dG5HZ05oVThKSE9HOWM3QQ?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "Heineken restructures US business Food Dive",
+   "excerpt": "Heineken restructures US business Food Dive"
+  },
+  {
+   "title": "Drinks trends in 2027: RTDs to the fore, hydration gets smarter and tea goes social",
+   "url": "https://www.just-drinks.com/comment/drinks-trends-2027/",
+   "source": "Just Drinks",
+   "category": "💡 Innovation & No-Low",
+   "date": "2026-12-08",
+   "ai_summary": "Drinks trends in 2027: RTDs to the fore, hydration gets smarter and tea goes social — In 2027, drinks brands will compete less on novelty than on their ability to make products relevant to everyday occasions.",
+   "excerpt": "In 2027, drinks brands will compete less on novelty than on their ability to make products relevant to everyday occasions."
+  },
+  {
+   "title": "India eases financial terms on bulk Scotch imports",
+   "url": "https://www.just-drinks.com/news/india-eases-financial-terms-on-bulk-scotch-imports/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-08",
+   "ai_summary": "India eases financial terms on bulk Scotch imports — India's government has relaxed the financial terms it had imposed on distillers to release bulk Scotch imports into the country.",
+   "excerpt": "India's government has relaxed the financial terms it had imposed on distillers to release bulk Scotch imports into the country."
+  },
+  {
+   "title": "Nestlé examining possible cyber “incident”",
+   "url": "https://www.just-drinks.com/news/nestle-examining-possible-cyber-incident/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-08",
+   "ai_summary": "Nestlé examining possible cyber “incident” — Nestlé is probing a potential “cybersecurity incident” amid reports hackers have demanded a ransom from the company.",
+   "excerpt": "Nestlé is probing a potential “cybersecurity incident” amid reports hackers have demanded a ransom from the company."
+  },
+  {
+   "title": "Former BrewDog exec named CEO at UK’s Vocation Brewery",
+   "url": "https://www.just-drinks.com/news/former-brewdog-exec-named-ceo-at-vocation-brewery/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-08",
+   "ai_summary": "Former BrewDog exec named CEO at UK’s Vocation Brewery — Vocation Brewery has appointed former BrewDog executive Gareth Bath as its new CEO.",
+   "excerpt": "Vocation Brewery has appointed former BrewDog executive Gareth Bath as its new CEO."
+  },
+  {
+   "title": "India’s Asgard Alcobev looks to double capacity with new facility",
+   "url": "https://www.just-drinks.com/news/asgard-alcobev-to-double-capacity/",
+   "source": "Just Drinks",
+   "category": "💡 Innovation & No-Low",
+   "date": "2026-12-08",
+   "ai_summary": "India’s Asgard Alcobev looks to double capacity with new facility — Asgard Alcobev says it is set to more than double brewing capacity through plans to build a new production facility in western India.",
+   "excerpt": "Asgard Alcobev says it is set to more than double brewing capacity through plans to build a new production facility in western India."
+  },
+  {
+   "title": "Food, drinks brands face tougher health-claim guidelines in India",
+   "url": "https://www.just-drinks.com/news/india-food-drink-brands-health-claim-advertising-guidelines/",
+   "source": "Just Drinks",
+   "category": "💡 Innovation & No-Low",
+   "date": "2026-12-08",
+   "ai_summary": "",
+   "excerpt": "India’s self-regulatory ad body ASCI has proposed tighter draft guidelines on health, nutrition and ingredient claims for food and beverage brands."
+  },
+  {
+   "title": "Cyber incident leads Aussie grocer Woolworths to pull online shopping",
+   "url": "https://www.just-drinks.com/news/cyber-incident-leads-aussie-grocer-woolworths-to-pull-online-shopping/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-08",
+   "ai_summary": "",
+   "excerpt": "Woolworths has suspended online shopping across Australia and New Zealand after detecting further unauthorised activity on its systems."
+  },
+  {
+   "title": "Pernod Ricard India Strengthens Board With Leadership From Consumer, Policy And Global Businesses - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOS1N5U3o4SnotTnpzYVh1Y0V4elRCX1d5UXRaWmxtMWtldkZkMk1NNnliSDViczBkbzhfSGlWYzVFOEtRb1paMmF2d29ySFYyaWhXVXpOU0ZDX0dNVlFNclFsakVOVDM4TThJUXg5TERFV3pTUE81RmViQ1JWa2tMQ2I4akwtTHFRWEVNTmkwajZfZ0lDcFhKUDFvMXdjYzRfSlpLRDR1RGk2NWZyZGVPZTRWTzFKQ2VRMEF6MFFBaHdZT2xyclg0VnZ2cnBpZXdfTjdtRjctdlRhNElYYVc5Y1U5cHpWYklw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "Pernod Ricard India Strengthens Board With Leadership From Consumer, Policy And Global Businesses TradingView",
+   "excerpt": "Pernod Ricard India Strengthens Board With Leadership From Consumer, Policy And Global Businesses TradingView"
+  },
+  {
+   "title": "Pernod Ricard India Appoints Five Non-executive Directors To Its Board - BW Marketing World",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSFVGSEc5ZzRRb0RDMEZmTktTVlFvUmhMdkJOXzZnU2ZUUEtQTnctOE54aDRxa0JHWHhWNHhFbGdTeVBUc19xck5rVmFTX2o0UTNlbDFubFA3YnNtcGdQQ295Q01vX2gxVWRuWVZBWmVnckMzU1RPNGRhSW1sV2xxdlp2bzV4X1o4c09GaGIxQ2tJb0otVEpwbk5OeV9yZk4xYVI3eGY5TVhfakZMSFJxYUtiYVVoWlQ2V3c?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "Pernod Ricard India appoints five non‑executive directors to its board.",
+   "excerpt": "Pernod Ricard India Appoints Five Non-executive Directors To Its Board BW Marketing World"
+  },
+  {
+   "title": "Heineken Will Fold Lagunitas Into Its U.S. Operations - Vinetur",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0U0V0ZmM09iUnBnSjhfbFJfTEJHOE9WZHdycDZQM1A4RFRGb0w2ckl3dHp4UkRmeEhMQ2pmVmtlM1JkTXpjRVA2eWs2MW5pUXFOYVFpSEVPYVBFTU1hX1JOSXNtdEM1UzVubU42c3AycWVTREZUa200RzVCNHpvell0N0M5cWpNd1M3VGRZR2QxZVFjd3l6WllLeFFJckXSAaQBQVVfeXFMT29DQmN6cGRZazZlSm5YeWFZa3dnRVhKc3pqVFpXMWh6c1UtMm15STVXbllib3Q4SlNVcTY3RjlvM1RmdHJiaEdMMWpveE1hQm5sRnpuNDZpWmJ5MlBKTHFFbF9HNjBlUG16QVhNNWN0ZS1raDVQZ3F5OEY2aUNwN2paS2tXd0VtSVBObHZaU3ZoMVJtd2g2d3BMZGptc0U0VXpheC0?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "Heineken Will Fold Lagunitas Into Its U.S. Operations Vinetur",
+   "excerpt": "Heineken Will Fold Lagunitas Into Its U.S. Operations Vinetur"
+  },
   {
    "title": "Uncle Nearest founders face fraud, conspiracy charges",
    "url": "https://www.just-drinks.com/news/uncle-nearest-founders-face-fraud-conspiracy-charges/",
@@ -174,6 +291,15 @@
    "date": "2026-12-06",
    "ai_summary": "Jameson Williams Limited to one catch in win - Fantasy Footballers Podcast: Jameson Williams Limited to one catch in win Fantasy Footballers Podcast",
    "excerpt": "Jameson Williams Limited to one catch in win Fantasy Footballers Podcast"
+  },
+  {
+   "title": "Is Jameson Williams Playing? Why Lions WR Has No Catches - Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZERYdjByaGE1aENOTUZ3UjRHbmxlUWRMU2pmV0RBMzEzSWQ0Y0NWaWh5RlZfamNQek1XcS1qeDlBWXItWERQY3BrRHdrLVlYaFEyeG9nbU8yMWFXNlZCcFZsMnRRTU9rM1JCbmRSaWluMmxndTVNTEJrNTh1R1drZ2cxQXNHRmJ5N21iNFc0TWE?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-06",
+   "ai_summary": "Is Jameson Williams Playing? Why Lions WR Has No Catches Yahoo Sports",
+   "excerpt": "Is Jameson Williams Playing? Why Lions WR Has No Catches Yahoo Sports"
   },
   {
    "title": "Jameson Williams Returns Against Falcons After Arm Injury - cwibc.co.id",

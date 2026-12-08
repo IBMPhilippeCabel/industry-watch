@@ -1,18 +1,54 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-08T04:52:00Z",
+ "updated": "2026-12-08T17:52:00Z",
  "briefing": {
   "date": "2026-12-08",
-  "hook": "Mars Corp sees a mix of product launches and legal drama, while its corporate moves highlight award wins and facility upgrades.",
+  "hook": "Mars expands petcare holiday line while boosting brand visibility through award float and dog show appearances.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Mars Wrigley earned a Best of Parade award for its M&M-themed float, and the company highlighted a Pringles factory upgrade and its 2006 hiring firms.",
-   "🐾 Petcare & Royal Canin": null,
-   "🍫 Snacking & FMCG Market": "Pringles faced a smuggling scandal involving heroin in cans, while the brand launched butter caramel Pringles and Snickers introduced a holiday chocolate.",
+   "🤝 Mars Corporate & M&A": "Mars boosts petcare holiday offerings and celebrates brand visibility with award float and dog show appearances.",
+   "🐾 Petcare & Royal Canin": "Mars boosts petcare holiday offerings and celebrates brand visibility with award float and dog show appearances.",
+   "🍫 Snacking & FMCG Market": "M&M's tops candy rankings, securing top spot in Kentucky’s favorite Christmas candy and leading YouGov’s CPG brand list.",
    "⚡ Tech & Operations": null,
    "🌱 Sustainability & Sourcing": null
   }
  },
  "articles": [
+  {
+   "title": "MARS PETCARE SERVES UP HOLIDAY FAVORITES FOR DOGS AND CATS - PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONjdKR3pLS2E2UEd0U0RiNE01bjFNazgtU2l5a0pMVFJjc1QtanotSmlSalFrXzQ4YllJZXJBUmsyYnRYcEtqa2JSbGVrekJ0WlpvRkJ0NTVlN2Y0U09kTWtrMDFtclk4djJRRWFyeS1SQnF1cHZETlFKR19yQmJrNzRjbFZxREFjbFpCaGtkSlZHQi1Ed3d4SG1DM3ZGOGRCNkdoMTVYTnpEbFNOVmd3d2tmU3g?oc=5",
+   "source": "Mars & Brands Watch (Google News)",
+   "category": "🤝 Mars Corporate & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "MARS PETCARE SERVES UP HOLIDAY FAVORITES FOR DOGS AND CATS",
+   "excerpt": "MARS PETCARE SERVES UP HOLIDAY FAVORITES FOR DOGS AND CATS PR Newswire"
+  },
+  {
+   "title": "Heinz, M&M's, Kraft Are Most Considered CPG Brands in U.S.: Report - Progressive Grocer",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTXk5c1o0aXNOWTZVU3NvLWlrbzlFZEFPN1U4cTFEanFVQlFrZmNfaGV1UWtpWlFERDFHVGlITFN6MFExc3B3RVBOWV93cC1qOGY2VWdYbkNPRXdfU2dHMFdFZEFWUFdjR3lFanVUUk9mXzEwVmNXUjdtajVPeTlLYU9pNUNvRGJlbGZGZVJGRQ?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-08",
+   "ai_summary": "Heinz, M&M's, Kraft Are Most Considered CPG Brands in U.S.: Report",
+   "excerpt": "Heinz, M&M's, Kraft Are Most Considered CPG Brands in U.S.: Report Progressive Grocer"
+  },
+  {
+   "title": "M&M’s take top spot as Kentucky’s favorite Christmas candy - The Lane Report",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlpoRFpnZVMxMWduNHI1cndxMkZOT1owc0lqTzk2N0c3aUoyUzFFeTRSdVpKbWNNZTBaeGRBNnNkWmpFMERuQjlDa0ZxZkRiMC1ZU3hNa1dxVEhQbVF4NDFRMENOcVljYVRaeGtqMW11dDBOTXY5MlRKV2k2bGFENDBEMnNlQkF0?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-08",
+   "ai_summary": "M&M’s take top spot as Kentucky’s favorite Christmas candy",
+   "excerpt": "M&M’s take top spot as Kentucky’s favorite Christmas candy The Lane Report"
+  },
+  {
+   "title": "Heinz, M&M’s, Kraft, Lay’s and Doritos lead YouGov’s CPG food brand rankings - FoodNavigator.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObWprbXRjZTIyODhYNHAwUG1OZE5LU21kZmxLZTMxTEFhZ1ktSHY5TVE0eWNwcVdZbVZ5NVplc251V0liUWVZclJfQXZ5RmE5OTlVbEJ4NmwzU0VUMEtBTk5jS2ZXdGp2X2haX1lQenp3cUU3SnkxNnlVTFYyUG9sZEl6c1Q0OThPSWRSdWJWd1JnWGpfbkdxTTVhbmw?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-08",
+   "ai_summary": "Heinz, M&M’s, Kraft, Lay’s and Doritos lead YouGov’s CPG food brand rankings",
+   "excerpt": "Heinz, M&M’s, Kraft, Lay’s and Doritos lead YouGov’s CPG food brand rankings FoodNavigator.com"
+  },
   {
    "title": "Former sheriff's deputy admits to smuggling heroin into jail in Pringles cans - WKRC",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSXpmWC1rUlUweFU4aUVmQXFhSGNZU0JyR3p5QnM3emo1QVB2YktUWDhMUGx2SXNuSDN4SkcxaVhuOXUwZFRxXzVsYkVfV1Z1dXNxa3pHaDlBaXp5ZFNEZGV6Z3R5Z2xoRFd1OF92bFBURzhJa1dIX2s1TWZoT3FTZW9YNHYtcjZFOHdfdVNsb1R1TzFYYVVjeTNHZ205UjFIMmt6WjZWdmJVcEZtZmNsdDFBbUc?oc=5",
@@ -21,6 +57,15 @@
    "date": "2026-12-07",
    "ai_summary": "Former sheriff's deputy admits to smuggling heroin into jail in Pringles cans",
    "excerpt": "Former sheriff's deputy admits to smuggling heroin into jail in Pringles cans WKRC"
+  },
+  {
+   "title": "Homemade \"Snickers\" Recipe - FOX 13 News Utah",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzUUo1Y3FQbG41RU5GVEljbVI0eTktUlMzZEV0ZzZnZEllbWJYZGpCQWVwTTAwUzExTlFvVVdTcmxJS0NsSThNNXk3emt1T2lRNWdiSkw0aXFzeFhqaXduYnlZNk95M3pITktaN0ZVbjlRNlRU?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-07",
+   "ai_summary": "Homemade \"Snickers\" Recipe",
+   "excerpt": "Homemade \"Snickers\" Recipe FOX 13 News Utah"
   },
   {
    "title": "Sheriff’s Deputy Who Tried to Smuggle Heroin into Jail in Pringles Cans Gets New Prison Sentence - People.com",
