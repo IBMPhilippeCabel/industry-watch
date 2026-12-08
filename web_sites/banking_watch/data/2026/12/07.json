@@ -54,6 +54,15 @@
     "ai_summary": "Synapse victims are seeking a $9.95 million settlement from partner banks, which is unopposed by defendants."
   },
   {
+    "source": "Banking Dive",
+    "title": "Unbanked households dip to 4.1%, FDIC finds",
+    "link": "https://www.bankingdive.com/news/fdic-survey-unbanked-fintech-credit-checking-savings-accounts-cash/876580/",
+    "summary": "Use of fintech apps and prepaid cards has increased, the agency noted in its biennial survey. But the previously used “underbanked” category is absent, as is any breakdown by race or ethnicity.",
+    "date": "2026-12-07T17:14:54+00:00",
+    "category": "📈 Market",
+    "ai_summary": "The FDIC reports a decline in unbanked households to 4.1%, noting increased use of fintech apps and prepaid cards, while omitting the previously used “underbanked” category and any racial or ethnic breakdown."
+  },
+  {
     "source": "Payments Dive",
     "title": "Mastercard clutches Cap One cards",
     "link": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/",
@@ -61,6 +70,15 @@
     "date": "2026-12-07T16:49:31+00:00",
     "category": "💳 Payments & Digital",
     "ai_summary": "Mastercard aims to retain as much Capital One card business as possible, while Capital One has alternative options after acquiring the Discover network."
+  },
+  {
+    "source": "Banking Dive",
+    "title": "Mastercard clutches Capital One cards",
+    "link": "https://www.bankingdive.com/news/mastercard-capital-one-credit-cards-discover/876643/",
+    "summary": "The card network wants to retain as much Capital One card business as possible, but the bank has other options now that it owns the Discover network.",
+    "date": "2026-12-07T16:49:31+00:00",
+    "category": "📈 Market",
+    "ai_summary": "Mastercard aims to keep as many Capital One cards as possible, while Capital One now has alternative options after acquiring the Discover network."
   },
   {
     "source": "Banking Dive",
