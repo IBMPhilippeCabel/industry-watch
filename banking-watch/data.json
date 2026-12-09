@@ -1,18 +1,117 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-08T17:52:00Z",
+ "updated": "2026-12-09T03:25:00Z",
  "briefing": {
-  "date": "2026-12-08",
-  "hook": "Today’s banking news highlights board moves, fintech AI funding, and regulatory pushes toward AI transparency.",
+  "date": "2026-12-09",
+  "hook": "Day highlights fintech innovation, regulatory shifts, and strategic moves in banking.",
   "categories": {
-   "💡 Innovation & Fintech": "OpenAI and IProov push AI agent oversight, while Payward and DPT Pay expand digital asset banking and virtual cards.",
-   "📈 Market": "JPMorgan adds Paul Ryan to its board, FDIC notes a drop in unbanked households, and Mastercard seeks to keep Capital One cards amid its Discover acquisition.",
-   "💳 Payments & Digital": "Fiserv and Walmart launch real‑time pay‑by‑bank, Mastercard aims to retain Capital One cards, and issuers push for flexible credentials to combine debit, credit and BNPL.",
-   "⚖️ Regulation": "NYDFS demands AI agent transparency, the EBA simplifies notification rules, and the UK sets a 2028 tokenisation target to boost wholesale markets.",
-   "🤝 Strategy & M&A": "JPMorgan adds Paul Ryan to its board, Nike faces divergent bank views, Obin raises AI agent funding, UICCU plans to acquire Heritage Bank, and Germany’s €500 bn fund backs infrastructure projects."
+   "💡 Innovation & Fintech": "Stripe-backed Tempo forms a post‑quantum security group with BitGo, Coinbase and Stripe to address AI threats to cryptography.",
+   "📈 Market": "FDIC notes a drop in unbanked households to 4.1% as fintech apps and prepaid cards gain traction.",
+   "💳 Payments & Digital": "Fiserv and Walmart launch a real‑time, pay‑by‑bank option for online and app purchases.",
+   "⚖️ Regulation": "Qatar Central Bank issues open banking regulation while NYDFS demands AI transparency from banks and fintechs.",
+   "🤝 Strategy & M&A": "HSBC shifts focus on high‑net‑worth individuals as Stakk secures a Santander banking deal in Chile."
   }
  },
  "articles": [
+  {
+   "title": "Wall Street veteran Ida Liu shakes up HSBC’s bet on big fortunes - The Business Times",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmJFXzlnZ2Fpc0JFbXNwTGtxTHdWX0h5WnU4MG9SdmgtNjhMeGZxOEdUdGRtZ19UV0xSbmhfcGF3SUtna3BfTnN1b2JPM3dzcHdaUUVVYzQ2VlFxS1hzYXBzSEUzSm11QTUyaDBfMFozdDIxR1Z2RVVHdDlYYmpOcGRTbEpQUEhZT0Jfa3k2aHl4SVJTN3FrMExSb3pvbmpBaTZTOW5xZmdib2RUU3JqNkViS052a2xlRkY4MGswMGxOZw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "Wall Street veteran Ida Liu shakes up HSBC’s bet on big fortunes",
+   "excerpt": "Wall Street veteran Ida Liu shakes up HSBC’s bet on big fortunes The Business Times"
+  },
+  {
+   "title": "Stakk wins Santander banking deal in Chile - The Australian",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSkd6enN3OVJrOXdNWlNMM0JBUDJWTnRIQUVFajFaTGQ1bW9vRmJPX21HeFlmeXFtb0YyeU5xMlJrQ3pIZl9xVEhYZHFpdmxra1ExRmJwWGNOby1wWmdLV3V4S002eTE3aF9IU19FNmdEeFJLSUZubE9NLUUtVVJEcVltcWRRdjBOcWM0ajYwaXdXTVNvOFBlcU9rRnRNZUpKS3dlV1lNRTdKRXl6dGxDV2NmU3VxNVJ6S0hpZE1MS05FcVdTSmktMmpvZ21iUHUyaE1IMnZ0czU3a0QtZjRNdGdYRHZuVUR0VXNpcUw3TXduZHJRNHdGLWI2ajlzcWJxb2tv?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "Stakk wins Santander banking deal in Chile - The Australian",
+   "excerpt": "Stakk wins Santander banking deal in Chile The Australian"
+  },
+  {
+   "title": "Fitch revises Middle East banks’ 2027 outlook to neutral; Qatar sets open banking rules - The Asian Banker",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRnlRSVNoUkZfbzRKdXA1Nko0Z19ZNU90aEx5SzBzdlJNdGhhOThOUFk3S0JJaEE1WVFRRGdNUmhqU0ZhNi1WeWRzTDBRcnRKTkRrN0d0LW11dDYtTnJUQ2xRZGtsRHA1MjFSQmplNGtHMDVmbEZSaTRBdi1USTNJQUVzb1pIR0hOTnUyUndRemFDdW9tVVBNbjYtbTVWdjZULW0zZlpGSzc4ck1MT1ZFd3c4VkNxaGZkVGpRd2hoYV9STUN5bVh0bmVueDlLeGE3X19R?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "Fitch revises Middle East banks’ 2027 outlook to neutral; Qatar sets open banking rules",
+   "excerpt": "Fitch revises Middle East banks’ 2027 outlook to neutral; Qatar sets open banking rules The Asian Banker"
+  },
+  {
+   "title": "Stakk Limited Secures Global Banking Giant Santander - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemotdXJOWXRpelR5Y29HYkdycXdXVGd0YURxRnV1VGNCbUYybnFmdFdrVjY4SThkaTFBblAwNF9ZdF9vQXliRUc1OTUydUN2dzM5bk5xQ1Y2OWZMQXcwcm5sU2Q1YzVLeWdCTm96b29xTXJ3dUtjbDFjeVA1YkVwcXlhdGlPLW1LRFRRU2N2aWtFWGd1QWhQMC1MeGhuZUJ0NjA5a0QwSTRaVXczMGtuMGF3UEtrNmtjZTR6c1ZkNA?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "Stakk Limited Secures Global Banking Giant Santander - TradingView",
+   "excerpt": "Stakk Limited Secures Global Banking Giant Santander TradingView"
+  },
+  {
+   "title": "Goldman Sachs Warns: Strategy's Bitcoin Premium Nears Zero as Corporate Treasury Buying May Flip to Procyclical Selling Pressure - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYdUVKYTlZLTg3SG9KSC1SVVpnREZnNlBJOHU4aEFLVGZXbEdqQVhEVTN4RjRuM1BQd1ZfWlhqV1JqQ28xc2x2Vy1KaDJJT0hVeXBEQ2p2YW5rNUV5Z3d6aFkwTFRZaV9wWmJ3V05qYnZsQVp2Z2c?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "Goldman Sachs Warns: Strategy's Bitcoin Premium Nears Zero as Corporate Treasury Buying May Flip to Procyclical Selling Pressure - BigGo Finance",
+   "excerpt": "Goldman Sachs Warns: Strategy's Bitcoin Premium Nears Zero as Corporate Treasury Buying May Flip to Procyclical Selling Pressure BigGo Finance"
+  },
+  {
+   "title": "Stripe-backed blockchain Tempo launches post-quantum security group",
+   "url": "https://www.finextra.com/newsarticle/48874/stripe-backed-blockchain-tempo-launches-post-quantum-security-group?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "Stripe-backed blockchain Tempo launches post-quantum security group — With debate raging about the threat that AI is posing to cryptography, payments blockchain Tempo has brought together the likes of BitGo, Coinbase and Stripe to a post-quantum readiness group.",
+   "excerpt": "With debate raging about the threat that AI is posing to cryptography, payments blockchain Tempo has brought together the likes of BitGo, Coinbase and Stripe to a post-quantum readiness group."
+  },
+  {
+   "title": "Taking action for the climate transition towards a low-carbon economy and for regions’ adaptation to climate change - Crédit Agricole",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeDRyN0o0Z3RiQ0U3S1hjMWRxMUJpLWwtakZFcXpMRjNSWlZsZ2V6WFJZRk8wUmZ5SDEtUHBkWUtObHUyTEhIakFHc2RfbEdjWDE4aG1uRWFYSkRwOE5YbDRlMzRXRTdpU0x0WTkwMEJIeXJ2NWRYOGYwbUNtekRBbU04NVJHTnN3MEREaEhISjdmaDFYa2VoLXE4bWJRZVpCNmpJNkZ1Ty0yR3ktTWVYMFJiVjVTYWNacDlrV0I5U3ZtZHJld3lJRjBKQWpGWjg?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "Taking action for the climate transition towards a low‑carbon economy and for regions’ adaptation to climate change - Crédit Agricole",
+   "excerpt": "Taking action for the climate transition towards a low-carbon economy and for regions’ adaptation to climate change Crédit Agricole"
+  },
+  {
+   "title": "Investment banking’s top dealmakers revealed as M&A values soar - AFR",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY0xmNHJYOGtKZkllM1pqcFdaZGR1QmF3RlRiQXE2T3RPcVdmS1RtRnNEN3N6eGlkLTRJbGxDTElaUGxJbG9TRmZfUmZLWllYYnFSVVlrT3U2cG93d1RHZlVnVmZsaFZ2YTg4Rmp2MWt2ZURTdXU4Zmp6M0pCRW5PcUtMQ1ZaLXN6TGt5WEpLRGhrc3Fac190czQ2SjBEVkNDYlk5eC1Ub0ZNT2tRRG5WR2lETFFPUVBIRkFzX1lvVUVLOVM2RE9JdXNqcS0?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "Investment banking’s top dealmakers revealed as M&A values soar",
+   "excerpt": "Investment banking’s top dealmakers revealed as M&A values soar AFR"
+  },
+  {
+   "title": "HSBC: Strong Q3 results broaden beyond the Magnificent Seven - Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlRkRlRmVjhwelg1bmhmR3RCRENJVTVHX254STdhaHlBa0NGOWJQN190cXVabjUweWVOdFloUm5INXNFeDlEUWFuZTYwUldrRjFGeVdsNGxMYzBYVHZBMFRENmFocmtnc2ZKcWRuQlJhLTlsRDRnSm9MWHktdTlZdVpvQkVaMzh6S0xUZnZ0MS1qTkEtWElZNDhPaW1Zdw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "HSBC: Strong Q3 results broaden beyond the Magnificent Seven - Seeking Alpha — HSBC: Strong Q3 results broaden beyond the Magnificent Seven Seeking Alpha",
+   "excerpt": "HSBC: Strong Q3 results broaden beyond the Magnificent Seven Seeking Alpha"
+  },
+  {
+   "title": "General Mills faces earnings pressure as UBS sees limited upside from results - Proactive financial news",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaVZtalgyS0tweGNTc3ZfRGp4NkltQ0R1MUdHQU9BdWJuUGUzRmhHdGFCOFdYZzBYTTlzMkIzYU5CZVJ0bDZOWVFZUk5IMFM3eWZRN21TdDZTOWNYWk0tOWlHZC1WMjloTjhXQUpBWFpBMDM5V21GNVA0Q0c5RG1zX0o0M0hhMGpLMTBuekg2M0t4N2Rsd0M5UHRsdi0tS043UVh1U0lJbXp0WUsweXBpV04xQWxiMW1qR3ljQW5MbFg4UzY3V21xZmcwYThvaGItREk0SDlKT1BKdHVaZG14aHR0UDZsUkhIY1c4?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "General Mills faces earnings pressure as UBS sees limited upside from results - Proactive financial news",
+   "excerpt": "General Mills faces earnings pressure as UBS sees limited upside from results Proactive financial news"
+  },
+  {
+   "title": "T‑Mobile outlines network-led growth plan - Briefs Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTElrQUl3Sks1aHVLZzNiNkZLUklfZ0F2czdkX0FBa2xVZENqTzNhaTFUZWhyd2FHd3RxT3MxZFRxaGxQQlBWRUN5QWppaF9kSmZtUTQ2QllZYWFhMmRoYjl3QmZTa0QyRENHWnVLZnIwZURFOFVpWXZMNVhmblZsbF9iU1I0cE5SY2VvNXpPcmlRUQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "T‑Mobile outlines network‑led growth plan - Briefs Finance",
+   "excerpt": "T‑Mobile outlines network-led growth plan Briefs Finance"
+  },
   {
    "title": "Ex-House speaker Paul Ryan joins JPMorgan’s board - Banking Dive",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX1hSMi1fSmJTS2xDUU8wLXdteFFYdS1MT1pZSTJxTTlvOHU2N080TkN3VVJNcWFCMHFQaGdzelJnd1RORmszbmNYdEo2a2EwYTY4SVlfRzN1eS1xSDRmZ1JiWXpsMC1WWU9HZzdLbkMyaHNLMTN0ZXlzUHV3c2pob2ZkZ2NueU9Wbk4yRC1wandlQ3ZNQndVWnQtd0JMb2RpVGpyOG0wc0ZTWkU?oc=5",
@@ -41,6 +140,15 @@
    "excerpt": "JPMorgan appointed the onetime candidate for U.S. vice president to the bank’s risk committee."
   },
   {
+   "title": "Qatar Central Bank issues Open Banking Regulation - The Paypers",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0FQNjZlbmpwVGlzemlqdjJ2UWVnTk5WWXVFVjI0V1hiWm1oOExKQm16VVh0eF9od29BdEt5Qmw2am1qMG1LWmJjTF9zOHJpekcxbHNUOW5MYjlJRzA2RXpVSi1IX3pmVDlqTDJ1a3NrOWVOdTBGS095SnFpLVQxamRPTTNlaXpJTUR2RU1PNmlFcmc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-08",
+   "ai_summary": "Qatar Central Bank issues Open Banking Regulation",
+   "excerpt": "Qatar Central Bank issues Open Banking Regulation The Paypers"
+  },
+  {
    "title": "NYDFS seeks more info on AI use in finance",
    "url": "https://www.bankingdive.com/news/nydfs-ai-agent-benefits-risk-rfi-information-data/876702/",
    "source": "Banking Dive",
@@ -48,6 +156,15 @@
    "date": "2026-12-08",
    "ai_summary": "The NYDFS requests banks, fintechs and AI developers to explain how their agents are trained, how decisions are made, and how unauthorized actions are prevented.",
    "excerpt": "The regulator is asking banks, fintechs and AI developers to detail how agents are trained, how they decide to take action, and how to prevent unauthorized actions."
+  },
+  {
+   "title": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027? - Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUHRFT3ZXYTc2aTRnQUVBUFVRTHc5QVJ1dmZDQXI0eXROMDFhSGF5RFBDd0lCeElMTkxTMHE1cUJtb0xtUHJPYjZUT1psYW5PQW16bG4tbU9qUHVxclVfN2JyRVJ1OU4ycHVVMjF3X3E4eFNWV1pmY1ZFek1hS3VtSTk0dk9rckg5UURITDhYYXVoaVRZN0pGOXpZY1lhRXZ3MEtz?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027? - Nasdaq — Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027? Nasdaq",
+   "excerpt": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027? Nasdaq"
   },
   {
    "title": "EBA E-mail alert 8 December, 2026",
@@ -111,6 +228,33 @@
    "date": "2026-12-08",
    "ai_summary": "Payward has received conditional approval to charter a national bank focused on digital assets.",
    "excerpt": "Payward, the parent company of crypto exchange Kraken, has been granted conditional approval from the Office of the Comptroller of the Currency to charter a digital assets-focused national bank."
+  },
+  {
+   "title": "People’s Pension adopts AI-native research platform ProAllocate",
+   "url": "https://www.finextra.com/pressarticle/111894/peoples-pension-adopts-ai-native-research-platform-proallocate?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "People’s Pension adopts AI-native research platform ProAllocate — People’s Partnership, the provider of People’s Pension¹, has signed a three-year agreement³ with research platform ProAllocate⁴ to strengthen its investment research capabilities.",
+   "excerpt": "People’s Partnership, the provider of People’s Pension¹, has signed a three-year agreement³ with research platform ProAllocate⁴ to strengthen its investment research capabilities."
+  },
+  {
+   "title": "Taurus integrates Crystal Intelligence to add real-time crypto risk monitoring",
+   "url": "https://www.finextra.com/pressarticle/111893/taurus-integrates-crystal-intelligence-to-add-real-time-crypto-risk-monitoring?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-08",
+   "ai_summary": "Taurus integrates Crystal Intelligence to add real-time crypto risk monitoring — Financial institutions that use Taurus-PROTECT to custody digital assets can now screen wallet addresses for AML and sanctions exposure risk in real time, using Crystal Intelligence, without leaving the platform.",
+   "excerpt": "Financial institutions that use Taurus-PROTECT to custody digital assets can now screen wallet addresses for AML and sanctions exposure risk in real time, using Crystal Intelligence, without leaving the platform."
+  },
+  {
+   "title": "Narmi appoints Kevin Pettet SVP, head of growth",
+   "url": "https://www.finextra.com/pressarticle/111892/narmi-appoints-kevin-pettet-svp-head-of-growth?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-08",
+   "ai_summary": "Narmi appoints Kevin Pettet SVP, head of growth — Narmi, a leading provider of digital banking solutions for financial institutions, today announced the appointment of Kevin Pettet as Senior Vice President and Head of Growth.",
+   "excerpt": "Narmi, a leading provider of digital banking solutions for financial institutions, today announced the appointment of Kevin Pettet as Senior Vice President and Head of Growth."
   },
   {
    "title": "US State Department payment system hacked",
@@ -507,6 +651,15 @@
    "date": "2026-12-07",
    "ai_summary": "Moneyhub is recognized as one of the top 10 open banking platforms by Fintech Magazine, highlighting its prominence in the sector.",
    "excerpt": "Moneyhub Named Among Top 10 Open Banking Platforms by Fintech Magazine FF News"
+  },
+  {
+   "title": "Qatar’s Open Banking Regulation: Market Access, Mandatory Platform Connectivity, and Customer Protection - Crowell & Moring LLP",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNHdpZmFhRGdTQS04OXlLcURwdU1yRGhud2R2WmFRSFY0alVIZWxmTnJlazA4aWhQaG5Ec240bzAyQXVuSFB3UDhsdGJjRzNRUmRQaEthcmdTcGlBNVlVSlpBM1FZVlJRV1hROGpqYkpCS0dMdUVqRHR5U3ozdGU5MHdTVmpabjFWSTljVDk0MzcxTkluNmdYazVEQUp4MElucm1LNDdXMGs1ZWZLOW5kTXExR0xQS0ZZYzZzTEtUM0xWeWlIRlQ4UzlJM2hKcVVrcDhsYXMzNjFVNFUzQTdYV3E3c1g?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-07",
+   "ai_summary": "Qatar’s Open Banking Regulation: Market Access, Mandatory Platform Connectivity, and Customer Protection",
+   "excerpt": "Qatar’s Open Banking Regulation: Market Access, Mandatory Platform Connectivity, and Customer Protection Crowell & Moring LLP"
   },
   {
    "title": "Qatar Central Bank issues open banking regulation for financial data sharing - IBS Intelligence",

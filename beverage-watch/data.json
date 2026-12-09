@@ -1,18 +1,45 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-08T17:52:00Z",
+ "updated": "2026-12-09T03:25:00Z",
  "briefing": {
-  "date": "2026-12-08",
-  "hook": "Heineken reshapes U.S. ops, India eases Scotch terms, and RTDs rise ahead of 2027.",
+  "date": "2026-12-09",
+  "hook": "India reshapes board and import terms while Heineken restructures US, and 2027 trends push RTDs and smarter hydration.",
   "categories": {
-   "🤝 Strategy & M&A": "Heineken is consolidating its U.S. business by folding Lagunitas into its operations and restructuring, while Pernod Ricard India strengthens its board with new non‑executive directors.",
-   "📈 Market": "India has relaxed financial terms for bulk Scotch imports, easing pressure on distillers, even as cyber incidents disrupt retailers like Woolworths.",
-   "🍸 Spirits & Premium": "A GoFundMe campaign has been launched for Jameson McCarvel after the deaths of his parents, drawing attention to the brand’s community support.",
-   "🍺 Beer & Brewing": "Vocation Brewery has appointed former BrewDog executive Gareth Bath as CEO, and Asgard Alcobev plans to more than double its brewing capacity with a new facility.",
-   "💡 Innovation & No-Low": "Drinks brands are shifting toward RTDs and smarter hydration for 2027, while India’s ASCI tightens health‑claim guidelines, adding regulatory pressure."
+   "🤝 Strategy & M&A": "Pernod Ricard India revamps its board, appointing Shantanu Khosla as chair, while Heineken restructures its U.S. operations to streamline its business.",
+   "📈 Market": "India eases financial terms on bulk Scotch imports, easing pressure on distillers.",
+   "🍸 Spirits & Premium": null,
+   "🍺 Beer & Brewing": "Former BrewDog executive Gareth Bath becomes CEO of UK’s Vocation Brewery.",
+   "💡 Innovation & No-Low": "2027 drinks trends point to RTDs taking center stage, smarter hydration, and tea becoming more social."
   }
  },
  "articles": [
+  {
+   "title": "Pernod Ricard India overhauls board, names Shantanu Khosla as chairperson - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUENTMVgwbjNMbmJNS1p0MWw2dG80WG1JM2xEbUxEZ0xxeWNjNzBLcjRuU18yeU9MWmxRY1VPWWdZckFSeks2alpmdk5RRXo0cEZ1RDlKZThFMHplano3Uy1xWHNDZlUwT1BlTkt0WUlJa2R0YU5rR2dJSWgtYlIzTHUtSjk5ZUUwdDRGYVhQRU5TZGJGQ3J2U09KRnFJQ1Z0dXVTNTlvZnMwcTBXZXZrOFctejJReFcyaWlpWUVxUXJiLWZpaWk4bFBmamUxMVRJN1V6NlhrczZiU3ZnbWhLa0pNbXlvZlAzbDBMLUdLb9IB9AFBVV95cUxPX2hQaFYwXzVWdDROVTktMi1WcmVzRzJJVXVCc3VfNTIzR3ItRHI3YnBNb0dUem1LenQ5QWtLQUFOS2tOOEk3RGxuSy1GdzFiVnZWMWxIMUV0VkYwanJGSHFPVWIzaGxQMXItQzRRV3FUeDNVZDltTjN4Slg5LWM4eWMwTVhJY29KYnBhMjJsWWlDWERrTTB5aUdMbVlPSWFUZ2t3cW1ubDRzaktPMnJ2RlhFeVlnbFNLWkJySmlMclY0UVNxV3R1OG1TQ3lCZ0J6TjRkTnlPaVBJN29yMWxGQ3FFN240c193bUhqeUt3TDhfWERh?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "Pernod Ricard India overhauls board, names Shantanu Khosla as chairperson – The Times of India",
+   "excerpt": "Pernod Ricard India overhauls board, names Shantanu Khosla as chairperson The Times of India"
+  },
+  {
+   "title": "Jameson Geers: Added to Dolphins' practice squad - CBS Sports",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWFJNE43UmJBTEdOQThBVDhMTlZoeFUwaXc0UnZYWHc2YW9PVXVQQ2tzVURVcDNDZWluSnVIUmJOeThPOWdNMDVxUjB6NnkwVGtYeXNEVTJreGNlSUxEVVlTSmdKTC1IVDZPdlpUVjZCRmdwdHlWWUpOeGZCMVRIRVZmaFJZMmx1Y2N0cEVzdEhURWlsMVpiam5saw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "Jameson Geers: Added to Dolphins' practice squad – CBS Sports",
+   "excerpt": "Jameson Geers: Added to Dolphins' practice squad CBS Sports"
+  },
+  {
+   "title": "Start Jameson Williams for Massive Titans Shootout - Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdE04NkhWZi1sZmVpY2tvVmZXalBCNUNVREpURF9fSXlmMXdTZGl6QjB6MzY1VTdHZGl4cl9fNWI1bFViYVlkU3BkTVM5dTJ3Sm9OMHRJVndHNEI4eG1PNF9JSXlUMFptdjNFODU2SktOc0RtUG81c0M4S2hkMmtsY1dwY19VY3RndlNzVGpkSVdBaGFnM01N?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "Start Jameson Williams for Massive Titans Shootout – Yahoo Sports",
+   "excerpt": "Start Jameson Williams for Massive Titans Shootout Yahoo Sports"
+  },
   {
    "title": "Who Are Pink’s Kids? Meet Her Daughter Willow and Son Jameson - Parade Magazine",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUWGVyNTVtWUxSU1ZUaXVRblQxV3dmMkx3cWdVUmViVXBKWVRwVF84S2ZialROTHNZNVdzLUJETzlmUUVWZ19mSA?oc=5",
@@ -3702,114 +3729,6 @@
    "date": "2026-11-09",
    "ai_summary": "The article reports Jameson Williams had two touches in Week 9 win. It highlights his limited involvement in the game.",
    "excerpt": "Jameson Williams sees two touches in Week 9 win FantasyPros"
-  },
-  {
-   "title": "Jameson Winston, J.J. McCarthy combine to lead Giants to win and hand Eagles 7th straight loss - Rome Sentinel",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdTJKUzExY0w5dmlVRXg4WHZPZnJmU2ltbm9Zb25UMDQxUjRnVmRTZ013NGZ0QkUzVWdNZ2JtUl9GRy1iZ3NHdzAyS2JIdUFod2VjVlpjVEhKcHdBVTVzbVdrbXdadlZQbmpfTlhlUDlaRlI4dm5GdUwyWmdjY1piOG5zUUROQnJlTGtJeVpEUGJGVEdxWWt1WldGTlNWM3YtRXpGRHdlUlRVakFuVE9LVUgtQ2QzSTRqNm1mWWl3UFNjbk16dllmY2RrQjlIeGhWYU4zN0xiQVpLR1dqU2FIUVFpdHY0ZFhXNTJpWjhhT1J3SlZWbVVyR2Iwdw?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-08",
-   "ai_summary": "The article reports Jameson Winston and J.J. McCarthy combined to lead Giants to a win and hand Eagles a seventh straight loss. It emphasizes the Giants' victory and the Eagles' continued losing streak.",
-   "excerpt": "Jameson Winston, J.J. McCarthy combine to lead Giants to win and hand Eagles 7th straight loss Rome Sentinel"
-  },
-  {
-   "title": "Jameson Williams Two touches in Week 9 win - Fantasy Footballers Podcast",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMjhqaTNPUW1TY00tOFlqZWRISFhHX1RRZGN2bnI3S0J2T01GT2lTYmdSRzNPckdDMkFBekRVODUycUZKanl0QVRMNFhJTU9sUUtta0xSb0t2bWJnQ0Y5M2lMWmtkYndLcmY0OUFnT3RGRDFwREZBS1BQd1BVZzViSDdDZFdLdXYyRVRYV2lXaEVjMWZLWml0Zw?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-08",
-   "ai_summary": "The article reports Jameson Williams had two touches in Week 9 win. It highlights his limited involvement in the game.",
-   "excerpt": "Jameson Williams Two touches in Week 9 win Fantasy Footballers Podcast"
-  },
-  {
-   "title": "Jameson Williams News: Two touches in Week 9 win - RotoWire",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDJYbEFoOE1renZoLVN3dzd2Njl6dHhySEZKTEtmSTJ3UVhTLXgyUThBeEEyVXNLQ2ZZNXpTUmh5R3dDTWlEVk5PYWgzbzhSTE81dVY5SW1fT2hMOVN4c1pFV01scEctNmZJU2tuY0lNcDlVSnpLelNjcnQxLVNjLVFvQzU5NzZ0a3JpR2dNXzZ5OEpZQTZqN2w2OTlHZ1U?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-08",
-   "ai_summary": "The article reports Jameson Williams had two touches in Week 9 win. It highlights his limited involvement in the game.",
-   "excerpt": "Jameson Williams News: Two touches in Week 9 win RotoWire"
-  },
-  {
-   "title": "Jameson Williams held to two touches in Week 9 - Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTnpzRnFzVG1NQl9wcVB0d1hQOC1JeVdDcVlTNzk2SGRKbE5QcnBELW5nOTVHLU5yRFNoZ2ZiWEF0RDdiLUZXQ3hDM1NaRHlRcXp0ZkF2Y3lfYkRJUDQzODlHVmJNRUkzc3BOb0xIVU5OVno5N01Id0lPaXNLcGlBOGUxWlh4ejBs?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-08",
-   "ai_summary": "Jameson Williams was limited to two touches during Week 9. The report comes from Yahoo.",
-   "excerpt": "Jameson Williams held to two touches in Week 9 Yahoo"
-  },
-  {
-   "title": "Jared Goff's 31-yard completion to Jameson Williams gets Lions into Dolphins' territory - NFL.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnA3T2ZJNXJiZFQxaWpONkEwSl94VG9HYjQtR1RsX1lEZ09ocV9hdno5RXRMVENFb21xcUZqVkMyQ21vNnVoVHRqZFhKTGRGcnUteXN5SlpSblBHdkN3V3lLODNfdkFsT1VZWG9GVFUwMWVsMFlRYWUtNkdUUFRXX2pzVTdUYnBjNDlpRHc2M2wySG9ZenNtWGpNY01SSlVOZzNwQW1FN0RMajZFT0t0blpGZw?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-08",
-   "ai_summary": "Jared Goff's 31-yard completion to Jameson Williams gets Lions into Dolphins' territory.",
-   "excerpt": "Jared Goff's 31-yard completion to Jameson Williams gets Lions into Dolphins' territory NFL.com"
-  },
-  {
-   "title": "Experts Recommend This Irish Whiskey Brand For Quality Without The High Price - Mashed",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUGNNTm1yaFVISUZoMWprTlBELUswbmZRV2JoaW13ako4LURVOTZvZU9Xbkl5dmlkeXE1aHREMVlXOVIxc0EzQ0MzUjdTS3VraFVhUXQ2ZlFBajB1Wm5nZ1hkR1IxTHRlS044SElfcGxRZDh2RlNaN2JrWmhHQ180RW1wZw?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-08",
-   "ai_summary": "Experts Recommend This Irish Whiskey Brand For Quality Without The High Price.",
-   "excerpt": "Experts Recommend This Irish Whiskey Brand For Quality Without The High Price Mashed"
-  },
-  {
-   "title": "Why Dolly Weaver From Marshals Looks So Familiar - TVLine",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONzRHb2VoeVNsWTgwOE5BS3JCaElfd1hpdmR4RFlQUnFOTU0yYWY3VTRyS1ZJZzUxQVJCN3Q4QlI2UFVHZXdITExic2VHYVV2MWowVDJBLXNUUUN2XzBWT1BvWnkzTUgxTjhzQTREdlJNV24ybFY0ZGhjeVU2R3FGMA?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-08",
-   "ai_summary": "Why Dolly Weaver From Marshals Looks So Familiar.",
-   "excerpt": "Why Dolly Weaver From Marshals Looks So Familiar TVLine"
-  },
-  {
-   "title": "NFL Week 9 Start ‘Em, Sit ‘Em WRs: Jameson Williams vs. Jaylen Waddle - PrizePicks",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVWlmaS1sbXVaV1pROTJtMG4wVVd1ejR2NjZOSGFqWVhVYV9jd3ZkYVZUTVlHTkxSZE5tNU9VdE0zQVpOMDVoODVhQUtSX2JjckxjUzltSXBaT0c5X2xsejBSSHVESWRwMVBDT1NqcVZLYjZlWUY3QnY3TU1ad2xrejY1UHVlZUNrUGZUcTFQODhoN1VMTzY0X3dsTXJmVXA2eG8xTVJUbmVEMzBD?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-08",
-   "ai_summary": "NFL Week 9 Start ‘Em, Sit ‘Em WRs: Jameson Williams vs. Jaylen Waddle - PrizePicks. This article compares the two wide receivers for the upcoming week.",
-   "excerpt": "NFL Week 9 Start ‘Em, Sit ‘Em WRs: Jameson Williams vs. Jaylen Waddle PrizePicks"
-  },
-  {
-   "title": "12 Irish Whiskeys To Try If You Like Jameson - Tasting Table",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HNFg3aWtFN2I0ZnMwQ05tbDNvYk84Q2hlaW1xTTUzQS1UMVpDN0dkSlBGWXVwM3M5ZWlleGc2YjdDSUUtRUhMekEtSHFteXMwNFBsLV9TYVZhX0VieHVKRjV2RVFiVnRBZGptVzZQYXhsQWItMk1xdw?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-08",
-   "ai_summary": "12 Irish Whiskeys To Try If You Like Jameson – Tasting Table",
-   "excerpt": "12 Irish Whiskeys To Try If You Like Jameson Tasting Table"
-  },
-  {
-   "title": "Best Irish Whiskeys for Winter and Holiday Pours: Jameson, Redbreast, Bushmills, Teeling - stupidDOPE",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN0U2MVVuWWNxZGlsUi1ZWVR5NWxtcm1MOGs5UjNkMkV3LVZ2R01ZRFk4QktIdE52YzBma2ZhSkhqak41QU5wYjVpcC16b3pGQ056TlRpLXBwcWRuRE9hOWhFR0hjamVwMnNTcmg2Q1ExR1lXV1NQZEhaY2liZnlBWml0ZEE4VFp5UzV4OVA4aFZubmhxYVRkSkFnNGJpYkFQWlBBQ1JSNXpIc2xBX1M2U3R5MDF6OVdoS1o2T3hvemlfUkJZeHIw?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-08",
-   "ai_summary": "Best Irish Whiskeys for Winter and Holiday Pours: Jameson, Redbreast, Bushmills, Teeling – stupidDOPE",
-   "excerpt": "Best Irish Whiskeys for Winter and Holiday Pours: Jameson, Redbreast, Bushmills, Teeling stupidDOPE"
-  },
-  {
-   "title": "Best NFL Week 9 Anytime TD Scorer Picks (Target Jameson Williams, This Rams Tight End on Sunday) - Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdlpJMUY5eGVLQmVpVFB1bE85N0NoeUNtSDNzNUJwZUMySzc2TEt0X2thQUlTSDFzZDZhdHEyeW5nc2ExLWoxbWtxRXdEOGRoZU1NNk1OMG1VejVEOW0yQnVubF9xYWM0OFVTZWJnZnBBeWFDZWxWckxBcERXYmROTGdVS1dpQXZmNjVSWnJ4dVBWcTlxcy1nN2RpOUh1UEk5bEZEbHgxNlBBcFAtbDlxY096QlhpU1J3OVk4V2JiUUd1Z28?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-08",
-   "ai_summary": "Best NFL Week 9 Anytime TD Scorer Picks (Target Jameson Williams, This Rams Tight End on Sunday) – Sports Illustrated",
-   "excerpt": "Best NFL Week 9 Anytime TD Scorer Picks (Target Jameson Williams, This Rams Tight End on Sunday) Sports Illustrated"
-  },
-  {
-   "title": "Lions WR Jameson Williams Hit With NFL Punishment for What He Did vs Vikings - Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdWRzaTc4ZXhiMS04VGcxQmd0NXdrSlJINnZ1QUJuQjQxcXNDSVRqWEFtbGR2SjJGejdQcTdZdjdjRGZfeHoxTFROY243Y3dFc3ZfNnhHQUhsRHM4YmpFMU9VdFhxeDVZRW1GWkZoM0F3aGlZTHV6YkVTS0lleHl3Y3NGUUI?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-08",
-   "ai_summary": "Lions WR Jameson Williams receives NFL punishment after incident vs Vikings. The league penalized him for his actions during the game.",
-   "excerpt": "Lions WR Jameson Williams Hit With NFL Punishment for What He Did vs Vikings Yahoo Sports"
   }
  ]
 }
