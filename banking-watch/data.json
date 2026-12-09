@@ -1,18 +1,216 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-09T03:25:00Z",
+ "updated": "2026-12-09T17:44:00Z",
  "briefing": {
   "date": "2026-12-09",
-  "hook": "Day highlights fintech innovation, regulatory shifts, and strategic moves in banking.",
+  "hook": "Banks pivot to AI, fintech, and regulatory clarity amid M&A moves and payment innovations.",
   "categories": {
-   "💡 Innovation & Fintech": "Stripe-backed Tempo forms a post‑quantum security group with BitGo, Coinbase and Stripe to address AI threats to cryptography.",
-   "📈 Market": "FDIC notes a drop in unbanked households to 4.1% as fintech apps and prepaid cards gain traction.",
-   "💳 Payments & Digital": "Fiserv and Walmart launch a real‑time, pay‑by‑bank option for online and app purchases.",
-   "⚖️ Regulation": "Qatar Central Bank issues open banking regulation while NYDFS demands AI transparency from banks and fintechs.",
-   "🤝 Strategy & M&A": "HSBC shifts focus on high‑net‑worth individuals as Stakk secures a Santander banking deal in Chile."
+   "💡 Innovation & Fintech": "JPMorgan opens an AI lab for market models, while Mollie and Slice boost fraud detection and AI capacity with Nvidia and new funding.",
+   "📈 Market": "Credit Agricole finalizes its Bank Lviv acquisition, and the FDIC notes a drop in unbanked households as fintech apps rise.",
+   "💳 Payments & Digital": "Fiserv and Walmart launch real‑time pay‑by‑bank, and Yuze partners Visa to expand digital payments for UAE SMEs.",
+   "⚖️ Regulation": "Qatar Central Bank issues open banking rules, and the NYDFS demands AI transparency from banks and fintechs.",
+   "🤝 Strategy & M&A": "Credit Agricole’s Bank Lviv deal expands its Ukrainian presence, while Truist plans to exit a $7.5B insurance finance unit."
   }
  },
  "articles": [
+  {
+   "title": "A bank exec who’s also a classical musician",
+   "url": "https://www.bankingdive.com/news/a-bank-exec-whos-also-a-classical-musician/876845/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-09",
+   "ai_summary": "",
+   "excerpt": "Mark Salatino spent 15 years playing trombone professionally. Now, he orchestrates a different thing – how two teams work in sync at U.S. Bank."
+  },
+  {
+   "title": "CREDIT AGRICOLE SA: Crédit Agricole finalises the acquisition of Bank Lviv in Ukraine - The Manila Times",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQTFPSFI4MUl1eHh0eXhTNkVuWWNOSkhMZGd0Q3MtTV8ySmswR2VqNHNpLXBFS19tMGdHeUJxX3dJempTR1YwQ212TUROa0VRWlhIYWVKUzVJT0dUWi0tLXJlMzlWVTgxYVhxQUNlTllPZEJoWlhNM2o0UkRFMEtzRmx3TUFuZzdvcnctb2dpUnZXVGNLZ3Y1QW1NanpuelR5ajBOTERCdlpSelV0anQxMkY4TV9OY1BrVEI0eVZXc3Bvdko1RWpWMGJMa19Gc0w1cDRjTUkzSTc1bEtOZW56VFAwWE9xMExNU2tMYzF5VdIB9AFBVV95cUxQcU9aa0xFeEtWTFl2VF9CVTRRSDhzQ1JESERsZDB3WWVvNEYzRXhIUmJJanNkWmQ3VGg4ZndYQVF3WGYxbUxaUjdBVEl4WGxUeDRQYmpjS2RFd1BrRUZQd3BpRmpRdE5UNW84RUsxSU1ZaGo2c29uM0l3ZG9FeEpIOWpTSWNXSzNKaDdGZGNocTVJSlJiNGVaRDVGdjVWcEdwYzJmSS0wOWhFT1JhQmZiV3lWdWtVS21zbnhia1pWXzNuRlN6bFdQelU5eW0yR3dqMzIyZ0lkcmdEd2FVY2d0cWVSbG1TdERfZ0NmOHFGQXBqV2lD?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "CREDIT AGRICOLE SA finalises the acquisition of Bank Lviv in Ukraine, marking a significant expansion. The Manila Times reports the completion of the deal.",
+   "excerpt": "CREDIT AGRICOLE SA: Crédit Agricole finalises the acquisition of Bank Lviv in Ukraine The Manila Times"
+  },
+  {
+   "title": "Crédit Agricole completes the acquisition of Bank Lviv in Ukraine - marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTU1QaF94MGxOX3dicW5jV2FfeFBxNGJhUXAyRlZlV1JoRS02VnliMWhyVVB6ajg2WXoxWHN3VWowX2ZSWHVoWjB2TFlhY0VPOFB3d2I2S3ZjaUlTTXQwZV9DSnBkSHB0TVA3aVpHRXBsOGxHTWFndXhxMTlVUU96M3k5TzVSTjQxeGpQMWVMaWZublc2aHRNb3AxNFppNTQ1aElKMVExUlVqVmlWeVlBbnNZZGNkM3RSRmc?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "Crédit Agricole completes the acquisition of Bank Lviv in Ukraine, expanding its presence in the region. The transaction is reported by marketscreener.com.",
+   "excerpt": "Crédit Agricole completes the acquisition of Bank Lviv in Ukraine marketscreener.com"
+  },
+  {
+   "title": "Crédit Agricole S.A. (ACA) Completes Bank Lviv Acquisition; CET1 Impact Negligible - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQk5sRVpRb2k1a29xX3J0V3o0Mkd4QUhRWUtUX0JUTU9hTHhYR2F3LVdXLXlGelRMYzNVV1dfQTFnZ2hIMmpNNVdnQUVIT3JxRXFOSm5WT0JWMDdtRlY5R0ZiXy1NUE1yYUtQUGhPdlJLc3lkeG93QlRpYmhWUmozeUl4YXVYdzlSZWxjb2JpQWlELUlPN012UXpzdkhyYTh0RFdKU05pR1JxaGs4cTctVzY5cmgzTVBRZjFDWkt1WE1mX0ZvQm9XLTZuNV9sRHAyODdBbzFkSQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "Crédit Agricole S.A. (ACA) Completes Bank Lviv Acquisition; CET1 Impact Negligible - TradingView — Crédit Agricole S.A. (ACA) Completes Bank Lviv Acquisition; CET1 Impact Negligible TradingView",
+   "excerpt": "Crédit Agricole S.A. (ACA) Completes Bank Lviv Acquisition; CET1 Impact Negligible TradingView"
+  },
+  {
+   "title": "EBA E-mail alert 9 December, 2026",
+   "url": "https://www.eba.europa.eu/node/20348",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-09",
+   "ai_summary": "EBA E-mail alert 9 December, 2026 — EBA E-mail alert 9 December, 2026 Date 09/12/2026 Anonymous (not verified) Wed, 12/09/2026 - 17:00 News & Press The EBA finds current regulatory framework effective in managing residual credit losses New EU-wide reposito…",
+   "excerpt": "EBA E-mail alert 9 December, 2026 Date 09/12/2026 Anonymous (not verified) Wed, 12/09/2026 - 17:00 News & Press The EBA finds current regulatory framework effective in managing residual credit losses New EU-wide reposito…"
+  },
+  {
+   "title": "JPMorgan builds AI lab to train ‘foundation models’ for markets - Crain's New York Business",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdHVYQkRkRGhPUURyWG9paEd2a0xETUoyaEkycjQ0Q19VYjFkUXVjdmtxUS1VWmdyaUFYZUVsdmVWd1k4MGdwRTAwUHBOa05XZGxqV0F3Z3pPMi03bUN3eC12MFJmNzFybWJoa192VUFKNktrS2VNQlZ6bWxQUHVtUEh4T0hrRW00Qnc?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "JPMorgan builds AI lab to train ‘foundation models’ for markets - Crain's New York Business — JPMorgan builds AI lab to train ‘foundation models’ for markets Crain's New York Business",
+   "excerpt": "JPMorgan builds AI lab to train ‘foundation models’ for markets Crain's New York Business"
+  },
+  {
+   "title": "ECB president Lagarde says digital euro accounts will be capped at €3000",
+   "url": "https://www.finextra.com/newsarticle/48878/ecb-president-lagarde-says-digital-euro-accounts-will-be-capped-at-3000?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "ECB president Lagarde says digital euro accounts will be capped at €3000 – The European Central Bank president Christine Lagarde has announced that digital euro wallet balances will be limited to €3000 to address bank concerns about deposit impacts. This move aims to reassure banks about the potential effects of a digital euro on their deposit base.",
+   "excerpt": "European Central Bank president Christine Lagarde has moved to allay bank fears about the impact of a digital euro on deposits, saying that the amount that anyone could hold in their digital wallet will be capped at arou…"
+  },
+  {
+   "title": "LSEG invests in AI investment research engine Reflexivity",
+   "url": "https://www.finextra.com/newsarticle/48877/lseg-invests-in-ai-investment-research-engine-reflexivity?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "LSEG invests in AI investment research engine Reflexivity – The London Stock Exchange Group has led a $52 million Series C funding round for Reflexivity, an AI-driven investment research platform for institutional investors. This investment underscores LSEG’s commitment to enhancing AI capabilities in financial research.",
+   "excerpt": "The London Stock Exchange Group is doubling down on its relationship with Reflexivity, leading a $52 million Series C funding round for the AI investment research engine for institutional investors."
+  },
+  {
+   "title": "Mollie builds AI model that detects 27% more payment fraud",
+   "url": "https://www.finextra.com/newsarticle/48876/mollie-builds-ai-model-that-detects-27-more-payment-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "Mollie builds AI model that detects 27% more payment fraud – European fintech Mollie has partnered with Nvidia to develop a proprietary AI model that claims a 27% increase in card fraud detection. The collaboration focuses on improving payment security through advanced machine learning techniques.",
+   "excerpt": "European fintech Mollie has teamed up with Nvidia to develop a proprietary foundation AI model that it claims delivers a 27% increase in card fraud detection."
+  },
+  {
+   "title": "Visa CEO rips card rate cap idea",
+   "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
+   "source": "Payments Dive",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-09",
+   "ai_summary": "",
+   "excerpt": "The company’s chief executive, Ryan McInerney, said that efforts to curb credit card interest rates would make for “terrible” policy."
+  },
+  {
+   "title": "Merchants back Illinois card law",
+   "url": "https://www.paymentsdive.com/news/merchants-back-illinois-card-law/876805/",
+   "source": "Payments Dive",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-09",
+   "ai_summary": "",
+   "excerpt": "Sen. Dick Durbin joined retail, food and other interest groups in urging a federal appeals court to affirm the Illinois Interchange Fee Prohibition Act."
+  },
+  {
+   "title": "India's Slice raises $100m",
+   "url": "https://www.finextra.com/newsarticle/48875/indias-slice-raises-100m?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "India's Slice raises $100m – Indian fintech Slice has secured a $100 million capital injection to expand its AI capabilities and cybersecurity infrastructure. The funding is intended to support the company’s growth and technological development.",
+   "excerpt": "Indian fintech Slice has secured a $100 million capital injection to build out its AI capabilities and cybersecurity infrastructure."
+  },
+  {
+   "title": "Maybank goes live on CLSNet automated bilateral payment netting calculation service",
+   "url": "https://www.finextra.com/pressarticle/111906/maybank-goes-live-on-clsnet-automated-bilateral-payment-netting-calculation-service?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "",
+   "excerpt": "CLS, a financial market infrastructure group delivering settlement, processing and data solutions across the global FX ecosystem, announced today that Maybank has gone live on CLSNet, its automated bilateral payment nett…"
+  },
+  {
+   "title": "Yuze partners Visa on digital payments for businesses in the UAE",
+   "url": "https://www.finextra.com/pressarticle/111905/yuze-partners-visa-on-digital-payments-for-businesses-in-the-uae?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "Yuze partners Visa on digital payments for businesses in the UAE – Yuze, a Dubai-headquartered fintech platform, has announced a strategic partnership with Visa to enhance digital payment solutions for small and medium-sized enterprises in the UAE. The collaboration aims to improve payment services for businesses in the region.",
+   "excerpt": "Yuze, a Dubai-headquartered fintech platform, has announced a strategic partnership with Visa, a world leader in digital payments, aimed at enhancing digital payment solutions for small and medium-sized enterprises (SMEs…"
+  },
+  {
+   "title": "Truist aims to exit $7.5B insurance finance business",
+   "url": "https://www.bankingdive.com/news/truist-bank-cuts-ceo-lyons-strategic-review-afco/876785/",
+   "source": "Banking Dive",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "",
+   "excerpt": "CEO Mike Lyons said a “lack of clear strategy” led the bank into a disparate array of businesses. He aims to lay out Truist’s cost-cutting and reinvestment efforts in January."
+  },
+  {
+   "title": "CLICX selects AWS to power its digital banking operations in Thailand - IBS Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZm1yOGRpZXFUSkJPV09DbXhObk5ZZ1ByOTZzbWpMREZxcUZ4MjY1SEFsRzEtSVhTQmYzbjhETzFaZ1NoZUM5TXh6VWlpQUhPUWxJQi1fTlM2ZVBkd3JVZkRaZ1VMM3Q3M0UySGQ2emMtODJrUWdmVXVWc3JYc3o2UzZYbXpYeHVHMzdtTnlMZXRlUi05VmJ2S2NHM2VhUTBWRnZ4SDlYRjlmUi1Q?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "CLICX chooses AWS to support its digital banking operations in Thailand.",
+   "excerpt": "CLICX selects AWS to power its digital banking operations in Thailand IBS Intelligence"
+  },
+  {
+   "title": "Rightmove cuts tenant referencing time to one day using Open Finance - Open Banking Expo",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM1B6NVlvUWJtMld6V0U4aC16VWZmMl9yd21xQ1hpcUtNeFFEUGdqS1c4MUV0SWp5X05wQmVpQWlpUW1CSFNSMnZrREhtbEdReEs0eERidTVmblc4OEFOdUdjWHBYLVBmeWQyQkFCdEJoLVYzRkp2QjFfVDJpakUtUWlsZGFNdVBnZ1JTM1ZXb0x5cFlyZnB4Vng1TDJlazZrVy1Vc25EOTROQQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "Rightmove cuts tenant referencing time to one day using Open Finance, streamlining the rental process. Open Banking Expo reports the implementation.",
+   "excerpt": "Rightmove cuts tenant referencing time to one day using Open Finance Open Banking Expo"
+  },
+  {
+   "title": "Reimagining digital identity: Building trust in a digital banking world - Arise Investment",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWRUWWpKNXdncjlRX044alZGOFluSlJydGRHOXBjZEtwR2hsZXdBRXI4MFhHeGlQbzhLbVJQVldwUEwzZGxTZEY2dzI4ZnI4OEFILUpJMU8yOUdiVXdsbU9GTW92SzY3QWJmZDRDZm9oWVFvQkFXNklvUVNYTmhJR2NyeTBJbXpGTzNMV0I0S2JDYUo5Q0kyU2N3VQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "The article discusses how digital identity can be reimagined to build trust in digital banking.",
+   "excerpt": "Reimagining digital identity: Building trust in a digital banking world Arise Investment"
+  },
+  {
+   "title": "Goldman Sachs Launches Financing for Tmap Mobility Acquisition; NH Investment & Securities to Arrange approximately $227 Million - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QaHUzek04U0FXck1ZeWJCN1RWMlE0V212aGJ6VkptR21UX0Vwa0U5cHZXNUFFcExkRWdRczZMQXRDc0tvQWUyLXJNc3psNzMxNUx3MXVtSVdGOUcteGtGYWgtRmxVSWFxTEUwWjk0TUU5MmM2YUE?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "Goldman Sachs Launches Financing for Tmap Mobility Acquisition; NH Investment & Securities to Arrange approximately $227 Million - BigGo Finance — Goldman Sachs Launches Financing for Tmap Mobility Acquisition; NH Investment & Securities to Arrange approximately $227 Million BigGo Finance",
+   "excerpt": "Goldman Sachs Launches Financing for Tmap Mobility Acquisition; NH Investment & Securities to Arrange approximately $227 Million BigGo Finance"
+  },
+  {
+   "title": "France's Crédit Agricole sets out portfolio decarbonisation strategy - Sustainability Online",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTnFrZUF0Y2F4ZXFLbEFlb2VVN2g5QnVOb0JzbjRvVlpfUDZtaGVIX2ZVc1JkT2pTd1hPNUZ0SzQ2TEtUV3ZDd3lkNFRpQzNMSWpiRDF0RmpEWmtHeFdSSFNyNDVGNDB4Q1ZrdTEzM3pkRjZ1WUlIN2U3T0NKR2hEcy1td0RXM0MtM3VFVnVxRXYwTVJWUGxZYWlSWXI4NWQtZXhheGZFUUVNZw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "France's Crédit Agricole sets out portfolio decarbonisation strategy - Sustainability Online — France's Crédit Agricole sets out portfolio decarbonisation strategy Sustainability Online",
+   "excerpt": "France's Crédit Agricole sets out portfolio decarbonisation strategy Sustainability Online"
+  },
+  {
+   "title": "Kenya Banking Builds on Its Early Mobile Money Success - Global Finance Magazine",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbktSR3VDRFNQeEZWejdrWE1jSjBPWTJCa1VRQnVKQ01PTnpJNW9pUW9Edl9XVzh4c0s4eDVvNWtHTjVNRk9hRUxISjEzSnZVVVN0MHRDYXJseWM3SXN1ZUVYWmp0YkRJemRtVXNGVlc2VlN6Q0FkdTJGV2J0V2dnNHhlUQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "Kenya Banking builds on its early mobile money success, highlighting continued growth in digital financial services. Global Finance Magazine covers the sector’s progress.",
+   "excerpt": "Kenya Banking Builds on Its Early Mobile Money Success Global Finance Magazine"
+  },
+  {
+   "title": "Abu Dhabi’s Mbank Selects Temenos SaaS to Accelerate Digital Banking Growth - Temenos",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQk9hSzcxaTlnS3BYRHRQbEJ4cWtoQks5bnY1U1dPSVFkblJkZm9WMGxvRjNGVjlRUGFyaWg4ZE5zNjJicnNzbVpGbDJLVFNZb0htVlc1c1pySGtCWFE2QzFQcDdCUVBrMGNoWTF3bmd0SGkydjZiX0NIM0lySkR4aGJpTmpfZURKRDllRHFhcHlCZUtrc2VJOERwVnI2ZWNGTUwxY2tjaHE0dndWV1JHU0I0dw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-09",
+   "ai_summary": "Abu Dhabi’s Mbank selects Temenos SaaS to accelerate digital banking growth, aiming to enhance its digital capabilities. Temenos announces the partnership.",
+   "excerpt": "Abu Dhabi’s Mbank Selects Temenos SaaS to Accelerate Digital Banking Growth Temenos"
+  },
   {
    "title": "Wall Street veteran Ida Liu shakes up HSBC’s bet on big fortunes - The Business Times",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmJFXzlnZ2Fpc0JFbXNwTGtxTHdWX0h5WnU4MG9SdmgtNjhMeGZxOEdUdGRtZ19UV0xSbmhfcGF3SUtna3BfTnN1b2JPM3dzcHdaUUVVYzQ2VlFxS1hzYXBzSEUzSm11QTUyaDBfMFozdDIxR1Z2RVVHdDlYYmpOcGRTbEpQUEhZT0Jfa3k2aHl4SVJTN3FrMExSb3pvbmpBaTZTOW5xZmdib2RUU3JqNkViS052a2xlRkY4MGswMGxOZw?oc=5",
@@ -86,6 +284,15 @@
    "excerpt": "Investment banking’s top dealmakers revealed as M&A values soar AFR"
   },
   {
+   "title": "LeapXpert brings governed AI agents into client WhatsApp and SMS conversations",
+   "url": "https://www.finextra.com/pressarticle/111904/leapxpert-brings-governed-ai-agents-into-client-whatsapp-and-sms-conversations?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-08",
+   "ai_summary": "LeapXpert brings governed AI agents into client WhatsApp and SMS conversations – LeapXpert has launched Communications Platform 4.0, enabling firms to deploy AI agents in live client conversations on consumer messaging channels. This platform supports governed communication intelligence for enhanced customer interactions.",
+   "excerpt": "LeapXpert, the leader in Governed Communication Intelligence, today announced LeapXpert Communications Platform 4.0, which allows firms to bring AI agents into live client conversations on consumer messaging channels."
+  },
+  {
    "title": "HSBC: Strong Q3 results broaden beyond the Magnificent Seven - Seeking Alpha",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlRkRlRmVjhwelg1bmhmR3RCRENJVTVHX254STdhaHlBa0NGOWJQN190cXVabjUweWVOdFloUm5INXNFeDlEUWFuZTYwUldrRjFGeVdsNGxMYzBYVHZBMFRENmFocmtnc2ZKcWRuQlJhLTlsRDRnSm9MWHktdTlZdVpvQkVaMzh6S0xUZnZ0MS1qTkEtWElZNDhPaW1Zdw?oc=5",
    "source": "Banking M&A & Strategy (Google News)",
@@ -120,6 +327,15 @@
    "date": "2026-12-08",
    "ai_summary": "Former House speaker Paul Ryan has joined JPMorgan’s board, as reported by Banking Dive.",
    "excerpt": "Ex-House speaker Paul Ryan joins JPMorgan’s board Banking Dive"
+  },
+  {
+   "title": "HSBC launches program to decarbonize business travel",
+   "url": "https://www.bankingdive.com/news/hsbc-launches-program-to-decarbonize-business-travel/876844/",
+   "source": "Banking Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-08",
+   "ai_summary": "",
+   "excerpt": "The London-based bank is partnering with British Airways, Cathay Pacific and Shell Aviation to back sustainable aviation fuel and address emissions associated with its business flights."
   },
   {
    "title": "Nike faces contrasting BofA and UBS views ahead of 17 December results - Proactive financial news",
@@ -309,6 +525,15 @@
    "date": "2026-12-08",
    "ai_summary": "Germany’s €500‑billion Special Fund for Infrastructure and Climate Neutrality finances projects outside the core federal budget, preserving cancelled projects and funding new ones.",
    "excerpt": "Germany’s €500-billion Special Fund for Infrastructure and Climate Neutrality (SVIK) finances investments outside the core federal budget, preserving projects that would otherwise be cancelled and funding new ones to boo…"
+  },
+  {
+   "title": "Holiday BNPL use expands loan juggling",
+   "url": "https://www.paymentsdive.com/news/holiday-bnpl-use-expands-loan-juggling/876711/",
+   "source": "Payments Dive",
+   "category": "💳 Payments & Digital",
+   "date": "2026-12-08",
+   "ai_summary": "Holiday BNPL use expands loan juggling — Many consumers were intentional with credit cards and buy now, pay later loans this year, but the rising cost of essentials is pressuring budgets.",
+   "excerpt": "Many consumers were intentional with credit cards and buy now, pay later loans this year, but the rising cost of essentials is pressuring budgets."
   },
   {
    "title": "Crédit Agricole shares gain 1.5% in a banking trio leading the CAC 40 - Idéal Investisseur",

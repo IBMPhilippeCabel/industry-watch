@@ -1,17 +1,98 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-09T03:25:00Z",
+ "updated": "2026-12-09T17:44:00Z",
  "briefing": {
   "date": "2026-12-09",
-  "hook": "Pet food news today highlights consumer focus on safety, new EU market shifts, and fresh investment in tech and sustainability.",
+  "hook": "Today’s highlights show pet food firms pushing seasonal products, exploring novel ingredients, and regulators stressing safety over sustainability.",
   "categories": {
-   "📈 Market": "Smalls expands into Whole Foods, while Mars partners in regenerative agriculture and Viewtech secures a US distributor for its systems.",
-   "⚖️ Regulation": "Consumer surveys show U.S. pet owners prioritize nutrition and safety over sustainability claims, while Asia tightens food safety and welfare standards.",
-   "💡 Innovation": "Ollie sources chicken from Global Animal Partnership farms for jerky strips, and a KatKin study links food format to cat health.",
-   "🤝 M&A": "Pet health and technology firms attract fresh investment across the U.S., Europe, and Asia to boost product development and distribution."
+   "📈 Market": "Industry groups are urging Congress to pass the 2026 Farm Bill, underscoring policy influence on the pet food sector.",
+   "⚖️ Regulation": "Consumers rank nutrition and safety above sustainability claims, while new EU and Asia standards tighten production and import rules.",
+   "💡 Innovation": "A mealworm shell trial shows palatable dry cat food, and Canadian pet owners increasingly rely on vets and AI for advice, reflecting ingredient and tech shifts.",
+   "🤝 M&A": "Mars Petcare is launching holiday-themed treats and toys, signaling a seasonal product push amid broader investment activity in the pet food market."
   }
  },
  "articles": [
+  {
+   "title": "Mars Petcare rolls out holiday Greenies, Temptations products - PetfoodIndustry",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVWxtM1UySXRBdGtRcllOVUY2b3dEb2dNdWY2S3BRV3RZaU11TzdLVE1GNTNBQUloSnNreUpDRW96YkE3cHNaRUVJN3BtSjNrbzhEYktkSEhkdjBEdWVnSXU3SDF2RlRVNEpCSXh5RVBYRWYweDVVS1FjQzNEb2FxWHhNTmFYZ0xpTmhtTjZHN1RWVlRZc2hwQWktVXFxaEVQdDdGdWthUUpydjVINnB5UFhMclJhbm1TelJVM0FUWUExbFZ5eFFNLUpnNHRmX0xNT2FpVA?oc=5",
+   "source": "Mars Petcare (Google News)",
+   "category": "🤝 M&A",
+   "date": "2026-12-09",
+   "ai_summary": "Mars Petcare rolls out holiday Greenies, Temptations products - PetfoodIndustry — Mars Petcare rolls out holiday Greenies, Temptations products PetfoodIndustry",
+   "excerpt": "Mars Petcare rolls out holiday Greenies, Temptations products PetfoodIndustry"
+  },
+  {
+   "title": "Mealworm shell chitin was palatable in dry cat food feeding trial",
+   "url": "https://www.petfoodindustry.com/nutrition/research-notes/article/16580810/mealworm-shell-chitin-was-palatable-in-dry-cat-food-feeding-trial",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-09",
+   "ai_summary": "Mealworm shell chitin was palatable in dry cat food feeding trial — In a 10-cat study, kibble made with yellow mealworm exoskeleton was denser and took less force to compress.",
+   "excerpt": "In a 10-cat study, kibble made with yellow mealworm exoskeleton was denser and took less force to compress."
+  },
+  {
+   "title": "Animal Agriculture Alliance names new board leaders",
+   "url": "https://www.petfoodprocessing.net/articles/21145-animal-agriculture-alliance-names-new-board-leaders",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-09",
+   "ai_summary": "Animal Agriculture Alliance names new board leaders — Brett Kaysen from United Animal Health will serve as board chairperson.",
+   "excerpt": "Brett Kaysen from United Animal Health will serve as board chairperson."
+  },
+  {
+   "title": "FAM STUMABO enhances manufacturing capabilities with new facility",
+   "url": "https://www.petfoodprocessing.net/articles/21144-fam-stumabo-enhances-manufacturing-capabilities-with-new-facility",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-09",
+   "ai_summary": "FAM STUMABO enhances manufacturing capabilities with new facility — The new facility houses STUMABO's expanded hydrocutting blade operations.",
+   "excerpt": "The new facility houses STUMABO's expanded hydrocutting blade operations."
+  },
+  {
+   "title": "The Farmer’s Dog teams up with WNBA MVP",
+   "url": "https://www.petfoodprocessing.net/articles/21143-the-farmers-dog-teams-up-with-wnba-mvp",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-09",
+   "ai_summary": "The Farmer’s Dog teams up with WNBA MVP — The partnership with A’ja Wilson celebrates the human-animal bond and the importance of premium nutrition.",
+   "excerpt": "The partnership with A’ja Wilson celebrates the human-animal bond and the importance of premium nutrition."
+  },
+  {
+   "title": "Industry associations welcome 2026 Farm Bill, urge congressional passage",
+   "url": "https://www.petfoodprocessing.net/articles/21142-industry-associations-welcome-2026-farm-bill-urge-congressional-passage",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-09",
+   "ai_summary": "Industry associations welcome 2026 Farm Bill, urge congressional passage — AFIA and NARA encourage Congress to pass the negotiated farm bill before the end of the year.",
+   "excerpt": "AFIA and NARA encourage Congress to pass the negotiated farm bill before the end of the year."
+  },
+  {
+   "title": "Data: Canadian pet owners turn to vets and AI for advice while maintaining brand loyalty",
+   "url": "https://globalpetindustry.com/news/data-canadian-pet-owners-turn-to-vets-and-ai-for-advice-while-maintaining-brand-loyalty/",
+   "source": "Global Pet Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-09",
+   "ai_summary": "Canadian pet owners turn to vets and AI for advice while maintaining brand loyalty — More than half (52%) of Canadian households own at least one dog or cat, according to the 2026 Canadian Pet Shopping Report by market research firm Caddle in collaboration with Ontario-based retailer Pet Valu. Surveys we…",
+   "excerpt": "More than half (52%) of Canadian households own at least one dog or cat, according to the 2026 Canadian Pet Shopping Report by market research firm Caddle in collaboration with Ontario-based retailer Pet Valu. Surveys we…"
+  },
+  {
+   "title": "Central eyes European expansion, Freshpet doubles down on digital growth",
+   "url": "https://globalpetindustry.com/news/central-eyes-european-expansion-freshpet-doubles-down-on-digital-growth/",
+   "source": "Global Pet Industry",
+   "category": "🤝 M&A",
+   "date": "2026-12-09",
+   "ai_summary": "Central eyes European expansion, Freshpet doubles down on digital growth — Central Garden & Pet and Freshpet have outlined their priorities at recent investor conferences, offering insight into how they plan to navigate an increasingly competitive market. While Central is looking to build its p…",
+   "excerpt": "Central Garden & Pet and Freshpet have outlined their priorities at recent investor conferences, offering insight into how they plan to navigate an increasingly competitive market. While Central is looking to build its p…"
+  },
+  {
+   "title": "Mars Petcare highlights holiday-themed treats, toys and meals for dogs and cats - WRNJ Radio",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDNKZDhDY0xKbU9xdkl4dTgyeWdiR2VkTnB6VlZhN1c2T0ZHaXB3VkM0bmk4VjZkWjcxQXVCQWJtT2dfSXBTdC1SWEVGYjlmUldTMnR1WXhsVThudXFacnlQekoyQUVOMDlnYjVJcGthTTVIR1FzZGV2TUtjSWdsaFhCeGZua3VGWUc3dU11d1J1WWJkR1BBbG5wUFA0MUhFZ2RN?oc=5",
+   "source": "Mars Petcare (Google News)",
+   "category": "🤝 M&A",
+   "date": "2026-12-09",
+   "ai_summary": "Mars Petcare highlights holiday-themed treats, toys and meals for dogs and cats - WRNJ Radio — Mars Petcare highlights holiday-themed treats, toys and meals for dogs and cats WRNJ Radio",
+   "excerpt": "Mars Petcare highlights holiday-themed treats, toys and meals for dogs and cats WRNJ Radio"
+  },
   {
    "title": "Pet owners put nutrition, safety ahead of sustainability claims",
    "url": "https://www.petfoodindustry.com/pet-food-market/market-trends-and-reports/article/16580718/pet-owners-put-nutrition-safety-ahead-of-sustainability-claims",
