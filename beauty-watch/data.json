@@ -1,17 +1,107 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-09T17:44:00Z",
+ "updated": "2026-12-10T07:26:00Z",
  "briefing": {
-  "date": "2026-12-09",
-  "hook": "Today’s highlights show a surge in AI‑driven beauty trends, strategic brand consolidations, and a growing focus on sustainability and wellness.",
+  "date": "2026-12-10",
+  "hook": "K‑wellness trends, new fragrance launches, and strategic shifts shape today’s beauty landscape.",
   "categories": {
-   "📈 Market": "Retailers like Sephora and Boots are expanding their own‑brand ranges, underscoring the rise of private label beauty.",
-   "💄 Brands & Retail": "Brands are leveraging pop‑ups and athlete ambassadors to drive sales and reduce waste, while museums partner with fragrance houses to create immersive scent experiences.",
-   "🤝 Strategy & M&A": "L’Oréal is trimming its U.S. portfolio, while Beach House Group and CPPE acquire niche brands to broaden their offerings.",
-   "💡 Innovation & Regulation": "AI and biotech are shaping new products, from L’Oréal Professionnel’s exclusive launch to Viablife’s ceramide‑based barrier care, and government grants are fueling beauty‑tech R&D."
+   "📈 Market": "K‑wellness ingestibles are set to boom in 2027, while retailers like Sephora and Boots push own‑brand ranges and the Amelia Knight Group faces UK manufacturing layoffs.",
+   "💄 Brands & Retail": "Athena Club doubles sales with TikTok‑driven fragrance, Paul Mitchell revives Baywatch glam, and Westfield seeks holiday shoppers while StockX monetises resale.",
+   "🤝 Strategy & M&A": "L’Oréal trims U.S. ambitions, Beach House expands with Standard Procedure, and CPPE acquires Forever Institut to grow its Swiss presence.",
+   "💡 Innovation & Regulation": "Beauty Tech Group joins FTSE 250, Goodbond Lab launches clinical‑style hair care, Estée Lauder spotlights skin longevity, Google highlights copper peptides, and Viablife blends ceramides with biotech."
   }
  },
  "articles": [
+  {
+   "title": "The Beauty Tech Group to Join FTSE 250 Index - Global Cosmetics News",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHAzc2VHWWVxQi1kZ2ktYzdFZzFJeGNudVNSNUpNVm9hQ1Z6bkNUQmtTcTlIUzljVFdvbzhpTjRNZ3RscHdYdkEtN0xTd0tSaV9hQmpVRXV5dmhFSjZHWEJOWENwdE1TNUhTQ2RQaUlkNHV3aXRQZGxIRHVmLVlpTjRMTHJHSXF3?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-10",
+   "ai_summary": "The Beauty Tech Group to Join FTSE 250 Index - Global Cosmetics News — The Beauty Tech Group to Join FTSE 250 Index Global Cosmetics News",
+   "excerpt": "The Beauty Tech Group to Join FTSE 250 Index Global Cosmetics News"
+  },
+  {
+   "title": "Athena Club Expects To Double Sales To $200M As Its Fragrance Strategy Pays Off",
+   "url": "https://www.beautyindependent.com/athena-club-expects-double-sales-fragrance-strategy-pays-off/",
+   "source": "Beauty Independent",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-10",
+   "ai_summary": "Athena Club Expects To Double Sales To $200M As Its Fragrance Strategy Pays Off — When the $12 body lotion in Bare Gold, the marshmallow-forward scent Athena Club created with TikTok fragrance content creator Paul Reacts, sold out in 54 minutes on the brand’s website Oct. 27, it was a highly visible v…",
+   "excerpt": "When the $12 body lotion in Bare Gold, the marshmallow-forward scent Athena Club created with TikTok fragrance content creator Paul Reacts, sold out in 54 minutes on the brand’s website Oct. 27, it was a highly visible v…"
+  },
+  {
+   "title": "EXCLUSIVE: Paul Mitchell Is Bringing Back ‘Baywatch’ Bombshell Hair",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/baywatch-reboot-hair-paul-mitchell-partnership-1239487793/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-10",
+   "ai_summary": "EXCLUSIVE: Paul Mitchell Is Bringing Back ‘Baywatch’ Bombshell Hair — The brand is the official hair partner of Fox’s “Baywatch” reboot, with lead hair designer Miko Nishida revealing how she modernized the show’s signature ’90s glam.",
+   "excerpt": "The brand is the official hair partner of Fox’s “Baywatch” reboot, with lead hair designer Miko Nishida revealing how she modernized the show’s signature ’90s glam."
+  },
+  {
+   "title": "Inside Westfield Century City’s bid to win holiday in Los Angeles",
+   "url": "https://www.glossy.co/shop/inside-westfield-century-citys-bid-to-win-holiday-in-los-angeles/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-10",
+   "ai_summary": "Inside Westfield Century City’s bid to win holiday in Los Angeles — What does it take to win holiday shoppers in Los Angeles? Snow, celebrity and entertainment is a good place to start.",
+   "excerpt": "What does it take to win holiday shoppers in Los Angeles? Snow, celebrity and entertainment is a good place to start."
+  },
+  {
+   "title": "Fashion Briefing: How StockX is turning the closet sale into a recurring source of engagement",
+   "url": "https://www.glossy.co/fashion/fashion-briefing-how-stockx-is-turning-the-closet-sale-into-a-recurring-source-of-engagement/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-10",
+   "ai_summary": "Fashion Briefing: How StockX is turning the closet sale into a recurring source of engagement — StockX, the resale marketplace known for sneakers, watches and collectibles, is cutting through the noise by combining these two trends. Its \"Listed\" video series combines a shoppable closet sale featuring notable athlet…",
+   "excerpt": "StockX, the resale marketplace known for sneakers, watches and collectibles, is cutting through the noise by combining these two trends. Its \"Listed\" video series combines a shoppable closet sale featuring notable athlet…"
+  },
+  {
+   "title": "David Mallett Opens Doors of Third Paris Salon",
+   "url": "https://wwd.com/beauty-industry-news/hair/david-mallett-opens-third-paris-salon-1239488357/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-10",
+   "ai_summary": "David Mallett Opens Doors of Third Paris Salon — Located by the Saint-Sulpice church, it’s like an ’80s loft in a 17th-century building.",
+   "excerpt": "Located by the Saint-Sulpice church, it’s like an ’80s loft in a 17th-century building."
+  },
+  {
+   "title": "EXCLUSIVE: New Hair Care Brand Goodbond Lab Aims to Redefine the Clinical Category",
+   "url": "https://wwd.com/beauty-industry-news/hair/hair-care-brand-goodbond-lab-launch-1239484171/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-10",
+   "ai_summary": "EXCLUSIVE: New Hair Care Brand Goodbond Lab Aims to Redefine the Clinical Category — The brand's debut assortment features five core products, available in bergamot and rose as well as a fragrance-free option.",
+   "excerpt": "The brand's debut assortment features five core products, available in bergamot and rose as well as a fragrance-free option."
+  },
+  {
+   "title": "Teen Boys Splurge On Fragrance. Why Not Skincare?",
+   "url": "https://www.beautyindependent.com/teen-boys-splurge-fragrance-why-not-skincare/",
+   "source": "Beauty Independent",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-10",
+   "ai_summary": "Teen Boys Splurge On Fragrance. Why Not Skincare? — About three years ago, Hawthorne co-founder and CEO Brian Jeong stopped by the Nordstrom men’s store near Columbus Circle in Manhattan. The manager had noticed groups of middle and high school boys coming in after school…",
+   "excerpt": "About three years ago, Hawthorne co-founder and CEO Brian Jeong stopped by the Nordstrom men’s store near Columbus Circle in Manhattan. The manager had noticed groups of middle and high school boys coming in after school…"
+  },
+  {
+   "title": "Make way K-beauty, K-wellness will boom in 2027 as it brings edible skin care to the forefront of beauty",
+   "url": "https://www.cosmeticsbusiness.com/make-way-k-beauty-k-wellness-will-boom",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-09",
+   "ai_summary": "Make way K-beauty, K-wellness will boom in 2027 as it brings edible skin care to the forefront of beauty — Korea’s beauty influence is moving beyond the surface. From melting fruit strips for glowing skin to pro-retinol powder melts, trending K-wellness ingestibles are landing in retail",
+   "excerpt": "Korea’s beauty influence is moving beyond the surface. From melting fruit strips for glowing skin to pro-retinol powder melts, trending K-wellness ingestibles are landing in retail"
+  },
+  {
+   "title": "Estée Lauder Travel Retail puts skin longevity centre stage with Re-Nutriv launch in Asia Pacific - Moodie Davitt Report",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNelRla1VuWTlrcEpIQ1Yxa0RkdmZ1Yy1odDB3dVlWb0xocHM3Wks4X0VGTkc5SXdVQWpPTGg1cnZ5SnpQYnVXZTRaZmtramVaeE5Yd0xzTDdUWDNObXBwTkJZQ2RsVUFiWXJJVkF0anJ5UVRqNkhXSnZVV2N4WUk1NktJOXh0MDFQYlQwOUNfRHRhZERfMldWajdaNnJkZWZnU2oyNXA2LU1kNmR2SEVYaXhBZUxCV2pVSzhFaDVEalVyZWZmQ0xoTQ?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-09",
+   "ai_summary": "Estée Lauder Travel Retail puts skin longevity centre stage with Re-Nutriv launch in Asia Pacific - Moodie Davitt Report — Estée Lauder Travel Retail puts skin longevity centre stage with Re-Nutriv launch in Asia Pacific Moodie Davitt Report",
+   "excerpt": "Estée Lauder Travel Retail puts skin longevity centre stage with Re-Nutriv launch in Asia Pacific Moodie Davitt Report"
+  },
   {
    "title": "Inside L’Oréal Professionnel x Papa Don’t Preach’s Exclusive Launch! - Brut",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaUVkR2ZXZHBFX1ptUGRRYllFaHRkSW9GbkloSHFjdEtITWxWMjBtSUg4R3dmMWFuZ1FqNjYwLVdRWmQwQ0djNGdzYVhrNmZRaGQtLUxFMnNscXIzeTRic1dKZVVfdmFjZnJCbkVta3NjazlvMFlHMkR5cVQxc0JScU9uY2d4Q3h5NlJZd2pjaC1hMW1qaV9xWVZkOGVkenJjMEIwaDZnTkZGQ0FJOTZkVTl6OW9WejkydnhMR1FmSlpnRHJw?oc=5",
@@ -299,6 +389,15 @@
    "date": "2026-12-08",
    "ai_summary": "Pinterest Predicts outlines the 2027 beauty trends of Cyber Grime, Pixiedusted, and Wing Woman, highlighting grunge futurism, bird-inspired looks, and whimsical aesthetics.",
    "excerpt": "Pinterest Predicts reveals the impending trends that will take beauty by storm next year, with 2027 being all about grunge futurism, bird-inspired looks and whimsical aesthetics. Olivia Vaughan-Griffith, Director of Life…"
+  },
+  {
+   "title": "Vegan beauty rebuilds animal ingredients with biotech and plant-based swaps. - Personal Care Insights",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdmU0QTB0YjFTZXoyQy1WSkNfWGgwYnBxWElBSlVoejhYZkJFVU9SdndyWjhMT2RGMjZSN0pjTXVHVWpuajZuLU44ZmNhU2tqU2FWbHNkWHZEZXJZeHYyUEdLMXVEUzVXUUxfQ3Nta0V3ZkUxaXJNNTdBejBTOV9ZYWtnM3lUZw?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-08",
+   "ai_summary": "Vegan beauty rebuilds animal ingredients with biotech and plant-based swaps. - Personal Care Insights — Vegan beauty rebuilds animal ingredients with biotech and plant-based swaps. Personal Care Insights",
+   "excerpt": "Vegan beauty rebuilds animal ingredients with biotech and plant-based swaps. Personal Care Insights"
   },
   {
    "title": "L’Oréal Rethinks its Strategy for Three American Brands - Luxury Tribune",
@@ -5537,294 +5636,6 @@
    "date": "2026-11-10",
    "ai_summary": "Greentech wins top IFSCC award for breakthrough in neuro-pigmentation. The company received the 2026 IFSCC Grand Prize for Applied Research at the 36th International Federation of Societies of Cosmetic Chemists Congress in Perth, Australia, for research highlighting the role…",
    "excerpt": "Greentech has received the 2026 IFSCC Grand Prize for Applied Research at the 36th International Federation of Societies of Cosmetic Chemists (IFSCC) Congress, held in Perth, Australia, for research highlighting the role…"
-  },
-  {
-   "title": "Coty Inc. 2027 Q1 - Results - Earnings Call Presentation (NYSE:COTY) 2026-11-09 - Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSkxrd1ZGMFZkSGZmZlozNE5ZdmJ1bGFPOU84M2g3d0NIbGFsNFhKNXlZQU51Sm4taWk5ZFl2bmo5RFotSHBzTkpHQ052ZmFIRG9LR0ZyNVRLNGRWNmhKbGlERUp1VDdDOWlQNE9KZnJlcUpaUkRTdWx6VjAzRGNuTE5vNll3bVdUTnFSd2M3ZHpjalllUk84?oc=5",
-   "source": "Beauty M&A & Corporate (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-09",
-   "ai_summary": "Coty Inc. presents its 2027 Q1 earnings call results on 2026-11-09.",
-   "excerpt": "Coty Inc. 2027 Q1 - Results - Earnings Call Presentation (NYSE:COTY) 2026-11-09 Seeking Alpha"
-  },
-  {
-   "title": "Brands are putting YouTube front and center in their holiday marketing strategies",
-   "url": "https://www.glossy.co/sponsored/brands-are-putting-youtube-front-and-center-in-their-holiday-marketing-strategies/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Glossy",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-09",
-   "ai_summary": "Brands are prioritizing YouTube in their holiday marketing strategies, with holiday shopping videos drawing over 300 million U.S. views in Q4 last year.",
-   "excerpt": "Partner insights from YouTube Ads Last year, holiday shopping videos on YouTube drew more than 300 million views in the U.S. in the fourth quarter alone, according to internal YouTube data. These audiences aren’t just wi…"
-  },
-  {
-   "title": "Well People Brings High-Performance Clean Beauty to Sprouts Farmers Market - e.l.f. Beauty",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczZsTDUwQXNleDF3MmJKWG1tUmNaQ2JVazB3eE9vbld1X3NHWmJ3VjNDY3prR3JKb1ZzSkpmeks2dmFPQWpVaGVtQVhwLTBhRGdmSTMza3BXZS1RWWtJc0Q4SUctR1NOTE9JY0h1N3RmbHJXd2czWEloNDZzdXVFcV8zU0xGUU1QNWdFSnk3MjkzWFhFcGYwX1EtNkJid0pwclhzVWVHdjRpYXpveVE?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "Well People brings high-performance clean beauty to Sprouts Farmers Market. e.l.f. Beauty.",
-   "excerpt": "Well People Brings High-Performance Clean Beauty to Sprouts Farmers Market e.l.f. Beauty"
-  },
-  {
-   "title": "Learn Why The Bull Case For Sprouts Market Stock Could Change Following Clean Beauty Rollout - Simply Wall St",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNURWeGtEVkFhaDV3WmplN2tJTFByNjhlMUc5X0JUWnBIS2ZHaHRsV3d4eXNtdkVzVmVfSWUwT1VfWFYyY3pCQVVtQWhEcDcyVnFnUnZqTzdSTXVrRmdFR092WFlud1NzdkxGc0FmM3dpZldpX0NzOExRc1E3MkM5cC1XdlR4X3huUXBZb1RCLUcwaFdjU282NWZKd2k4STdCR1htUWlkaXhDcm1YcUthTUJQeWlienBQcEJoWHBIc25jV0ozdlB0LV9Ja1VzeGJTZ0loVlE2NTNhNXB1SXJXanF2c0HSAeoBQVVfeXFMT0s3QVYxbDI2bElwMlhlTjNFeU9ieW9rUWRNMHYycWw4NWg0SVJtQzVhSUtaWk90LTE4SFI4aE81djFJeEF5NkRxNGdteGhQbGV6ZTRia3AtWjVRb21kWk52eWdKSkhzYmwtUzFQMHhQOVZhVldLb01lRkkwX0s0NXp4TGJ1MUdDaFVzeUpDazVoUUpURVBWeGJGLWN3Qlo1NHB4NDNPSlBqU3dobHk0STlhVkh3QUVZVHpodUxmZVE1cDJzTlJ6X2RTM0FNTFBTUktnTzlrTkZubmdtZUZLNFpIbGYzOXFtY1Nn?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "The article discusses how the bull case for Sprouts Market stock could change following the clean beauty rollout.",
-   "excerpt": "Learn Why The Bull Case For Sprouts Market Stock Could Change Following Clean Beauty Rollout Simply Wall St"
-  },
-  {
-   "title": "From keychains to whimsymaxxing: PZ Cussons on making Gen Z and Gen Alpha packaging trends more sustainable",
-   "url": "https://www.cosmeticsbusiness.com/from-keychains-to-whimsymaxxing-pz-cussons-on-making",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "PZ Cussons’ European Packaging Lead discusses balancing eye-catching design with circular sustainability for Gen Z and Gen Alpha packaging trends.",
-   "excerpt": "PZ Cussons’ European Packaging Lead Mark Browne explains how brands can balance eye-catching packaging with circular design"
-  },
-  {
-   "title": "Is the glow over? Why matte lips are making a big comeback",
-   "url": "https://www.cosmeticsbusiness.com/is-the-glow-over-why-matte-lips-are",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "Matte lip products are returning, driven by nostalgia and maximalist makeup, but now offer skin‑care ingredients instead of drying formulas.",
-   "excerpt": "Matte is back when it comes to lip looks, driven by nostalgia and the revival of maximalist make-up. But these next-generation lip products are a long way from the drying formulas of the past, delivering skin care ingred…"
-  },
-  {
-   "title": "Estée Lauder unveils ‘breakthrough’ platform to accelerate skin science and longevity innovations",
-   "url": "https://www.cosmeticsbusiness.com/elc-unveils-mastering-skin-longevity-platform",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "Estée Lauder’s new Mastering Skin Longevity platform focuses on master regulators of skin longevity to advance skin science and longevity innovations.",
-   "excerpt": "Estée Lauder Companies’ new Mastering Skin Longevity platform claims to look beyond the study of individual hallmarks of ageing by placing the focus on the ‘master regulators of skin longevity’, helping to advance skin s…"
-  },
-  {
-   "title": "Analysis: Where does Coty's new Fragrance Club initiative fit post-Gucci loss?",
-   "url": "https://www.cosmeticsbusiness.com/analysis-coty-new-fragrance-club-initiative",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "Coty’s new Fragrance Club initiative aims to strengthen fragrance expertise and competitiveness after losing the Gucci Beauty licence.",
-   "excerpt": "As Coty navigates the loss of its Gucci Beauty licence, the launch of the giant’s new Fragrance Club signals a strategic push to strengthen its fragrance expertise and gain a competitive edge in the hotly contested perfu…"
-  },
-  {
-   "title": "Unilever to exit joint venture in Myanmar after a decade",
-   "url": "https://www.cosmeticsbusiness.com/unilever-to-exit-joint-venture-in-myanmar",
-   "source": "Cosmetics Business",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-09",
-   "ai_summary": "Unilever plans to sell its stake in Unilever EAC Myanmar Company Limited, with the exit expected to complete in 2027.",
-   "excerpt": "Consumer goods giant Unilever is set to sell its stake in Unilever EAC Myanmar Company Limited, with completion expected in 2027"
-  },
-  {
-   "title": "Estée Lauder Companies Global President Justin Boxford exits the business",
-   "url": "https://www.cosmeticsbusiness.com/est%C3%A9e-lauder-companies-global-president-justin-boxford-exits",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-09",
-   "ai_summary": "Estée Lauder Companies’ Global President Justin Boxford, who has served the company for over 22 years, is leaving the business.",
-   "excerpt": "Justin Boxford has worked at Estée Lauder Companies for more than 22 years and was named Global President of the company’s luxury beauty brands in September 2026"
-  },
-  {
-   "title": "Rhode, Cécred and Cetaphil named in Google’s most searched for gifts 2026 list",
-   "url": "https://www.cosmeticsbusiness.com/rhode-cecred-cetaphil-named-in-google-2026-holiday-100",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-09",
-   "ai_summary": "Rhode, Cécred and Cetaphil are highlighted in Google’s 2026 Holiday 100 list as top searched gifts in the US beauty category.",
-   "excerpt": "Google’s Holiday 100 highlights the top trending gifts of the year in the US across a range of categories, with beauty brands Rhode, Cécred, Cetaphil, Tower 28 and Summer Fridays all making the search engine’s 2026 list"
-  },
-  {
-   "title": "Qiaoyi and GEKA showcase complementary beauty solutions at Cosmoprof Asia Hong Kong 2026",
-   "url": "https://www.cosmeticsbusiness.com/qiaoyi-and-geka-showcase-complementary-beauty-solutions-at",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "Qiaoyi and GEKA will showcase complementary beauty solutions at Cosmoprof Asia Hong Kong 2026, inviting visitors to Booth 6-F11, AWE Hall 6.",
-   "excerpt": "Qiaoyi, a part of medmix beauty will exhibit at Cosmoprof Asia Hong Kong 2026 joined by colleagues from GEKA’s sales and innovation team. Visitors can meet the teams at Booth 6- F11, AWE Hall 6 and discover their complem…"
-  },
-  {
-   "title": "Exclusive: Ulta Beauty bets on health tracking with Oura in 1,000 stores",
-   "url": "https://www.glossy.co/beauty/wellness/ulta-beauty-oura-ring-health-tracking/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Glossy",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-09",
-   "ai_summary": "Ulta Beauty introduces Oura’s $399 ring as its first health tracker, positioning wearables as a potential billion-dollar category.",
-   "excerpt": "Oura’s $399 ring will be Ulta Beauty’s first health tracker. With Whoop set to follow in March, the retailer sees wearables as part of what CEO Kecia Steelman has called its next potential billion-dollar category."
-  },
-  {
-   "title": "e.l.f. Beauty (NYSE:ELF): How Does Well People Fit Into Sprouts' Clean Beauty Push? - Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUVZa0N6eVZURnJMV2xGc1JJSGd3Nmd1TGltNWVPSFhCaTFVUWxGcTF2dXprbkFuOVM2bzdWZ1RFaDVuRHJURmhYUXBpNEctemlyRnNNOGxvWm4xZUtCemdNbkV0bVJQTU5WT0lDcHFjSmdYNndsVE5UaWs3Ml95V1BPVDB2T3RUZHN0QUp1ME5ISHNlbFotelhaZTdvSjMxWXJKZ0w1WXhLZ1dJMVl3Zg?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "e.l.f. Beauty examines how Well People fits into Sprouts' clean beauty strategy, exploring potential synergies and market positioning.",
-   "excerpt": "e.l.f. Beauty (NYSE:ELF): How Does Well People Fit Into Sprouts' Clean Beauty Push? Kalkine"
-  },
-  {
-   "title": "Well People Brings High-Performance Clean Beauty to Sprouts Farmers Market - Quantisnow",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2VxS1ctWWhXRVRMUTMxLWR4ZTltYkxiRFdvUVhCa0hsNmpPdk13Z0U0RzhCcW1qc3VNUzlzX0puWkpoenp4Z2xvZHhTcU54S0Rid2t6TEdDczJGLU5YalQ1SkI4Q2g3YlZZOVZObkFGbVFTWmJlMHQtUkZEMk5GZGNFUVJGYlh1MTZRT0tVUkNzaGk4MXZ3SEZjX0UwdVBjSWdsa3NDMWplWXg0WWpLeDN5TVRudWVm?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "Well People launches its high-performance clean beauty line at Sprouts Farmers Market, as reported by Quantisnow.",
-   "excerpt": "Well People Brings High-Performance Clean Beauty to Sprouts Farmers Market Quantisnow"
-  },
-  {
-   "title": "Well People Brings High-Performance Clean Beauty to Sprouts Farmers Market - The Joplin Globe",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOU1BFVG5hdF8zOGlWd3AzZ013Wm1nVmthWHpDSFVRekFSY3VIclJ0clVQVDU1ZEtTVGVtNDZOeGkxYU5sLUpLcUNfMVpienBlTmN5S0ZHcDh3dnZNZ3lyMVVwdGRuMkZEdEtUN0ZfQUV6WHBfNmNyRmxUeXRLTVhVbGVDMG1uTGFBWWs4bnJIOE9YQjloaVFQc2tSWG0tb2wzNWVaNzg1LVdZRFBnU3RhNmVSUzB2LWsxUmk5UnNxZlpyM1NoSUJMdmpYb19HM0hId292cHRobEdMV0pzVGczVS05cnVyZG12SDR3cTdhUkdzM2F6b3N4aUdXUTY3dVQ5dHFhMXJ5T1g?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "The Joplin Globe reports on Well People’s launch of high-performance clean beauty at Sprouts Farmers Market.",
-   "excerpt": "Well People Brings High-Performance Clean Beauty to Sprouts Farmers Market The Joplin Globe"
-  },
-  {
-   "title": "Brand Founders Became Content Creators. Now They’re Getting More Strategic.",
-   "url": "https://www.beautyindependent.com/brand-founders-content-creators-now-more-strategic/",
-   "source": "Beauty Independent",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-09",
-   "ai_summary": "The piece explores how beauty founders are shifting from public brand building to more strategic content creation on social media.",
-   "excerpt": "Last year, we asked whether beauty founders had to build their brands in public, as entrepreneurs, particularly female entrepreneurs, discovered that making themselves the faces of their brands on social media could cut …"
-  },
-  {
-   "title": "Costco Steps Up Its Beauty Destination Ambitions With New Prestige Displays",
-   "url": "https://www.beautyindependent.com/costco-steps-up-beauty-destination-ambitions-new-prestige-displays/",
-   "source": "Beauty Independent",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-09",
-   "ai_summary": "Costco is expanding its prestige beauty offerings by adding dedicated discovery tables in many locations to emulate specialty store experiences.",
-   "excerpt": "Costco wants a bigger piece of prestige beauty. The warehouse club retailer is borrowing from the shopping experience at specialty beauty and department stores with new dedicated beauty discovery tables at 25 of its near…"
-  },
-  {
-   "title": "Office Nature asserts global growth targets in organic personal care",
-   "url": "https://www.premiumbeautynews.com/en/office-nature-asserts-global,28502",
-   "source": "Premium Beauty News",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-09",
-   "ai_summary": "Office Nature, formed from the merger of two French natural cosmetics companies, is targeting global growth in organic personal care.",
-   "excerpt": "Born from the merger of Laboratoire Science et Nature and Nature et Stratégie, two pioneering French players in natural & organic cosmetics and household cleaning products, Office Nature aims to speed up its global expan…"
-  },
-  {
-   "title": "Stabilo and Kiko turn the iconic Boss Mini highlighter into a lip marker",
-   "url": "https://www.premiumbeautynews.com/en/stabilo-and-kiko-turn-the-iconic,28499",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "Stabilo and Kiko Milano have collaborated to release a limited-edition lip collection inspired by the design of the Stabilo Boss Mini highlighter.",
-   "excerpt": "Stabilo and Kiko Milano have joined forces to launch a limited-edition lip collection inspired by the design of the Stabilo Boss Mini highlighter. In a playful twist, the iconic highlighter swaps the pencil case for the …"
-  },
-  {
-   "title": "Beautyworld Osaka draws record 37,561 visitors, highlights sleep wellness",
-   "url": "https://www.premiumbeautynews.com/en/beautyworld-osaka-draws-record-37,28504",
-   "source": "Premium Beauty News",
-   "category": "📈 Market",
-   "date": "2026-11-09",
-   "ai_summary": "Beautyworld Osaka attracted a record 37,561 trade visitors, up 7.3% from the previous year, during its three-day run from 19-21 October 2026 at INTEX Osaka. The event featured 573 exhibitors and highlighted sleep wellness as a key theme.",
-   "excerpt": "The beauty trade fair focusing on western Japan concluded its three-day run from 19-21 October 2026 at INTEX Osaka, welcoming a record 37,561 trade visitors, up 7.3% from the previous year. A total of 573 exhibitors from…"
-  },
-  {
-   "title": "The New Desire: Givaudan explores the impact of GLP-1 on consumers",
-   "url": "https://www.premiumbeautynews.com/en/the-new-desire-givaudan-explores,28508",
-   "source": "Premium Beauty News",
-   "category": "📈 Market",
-   "date": "2026-11-09",
-   "ai_summary": "The article discusses how GLP-1-based treatments like Ozempic, Wegovy, and Mounjaro are increasingly used for aesthetic purposes worldwide.",
-   "excerpt": "Ozempic, Wegovy, Mounjaro: the names of these GLP-1-based medical treatments for diabetes and obesity have become commonplace. All around the world, their use is soaring and increasingly extending to aesthetic purposes, …"
-  },
-  {
-   "title": "Beiersdorf and Novelis push recycled aluminium in Nivea Creme tin to 95%",
-   "url": "https://www.premiumbeautynews.com/en/beiersdorf-and-novelis-push,28505",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "The German skincare group is increasing the recycled aluminium content of its Nivea Creme tin to 95% through a partnership with Novelis.",
-   "excerpt": "The German skincare group is building on its partnership with aluminium specialist Novelis to raise the recycled aluminium content of its iconic Nivea Creme tin to 95%. This new achievement builds on an initial milestone…"
-  },
-  {
-   "title": "Takasago expands its Middle East presence with new Dubai Creative Centre",
-   "url": "https://www.premiumbeautynews.com/en/takasago-expands-its-middle-east,28510",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "Takasago opened a new Creative Centre in Dubai ahead of the Beautyworld Middle East trade show, expanding its regional presence. The inauguration marks a further step in strengthening its footprint in the Middle East.",
-   "excerpt": "On October 5, ahead of the Beautyworld Middle East trade show, Takasago officially inaugurated its new Creative Centre in Dubai, marking a further step in strengthening its presence in the region. The opening ceremony br…"
-  },
-  {
-   "title": "Caper flower and onycha: Stéphane Piquart's latest olfactory discoveries",
-   "url": "https://www.premiumbeautynews.com/en/caper-flower-and-onycha-stephane,28512",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "Stéphane Piquart’s Behave explores new olfactory discoveries using original, environmentally responsible ingredients.",
-   "excerpt": "Having entered the world of perfumery through Australian sandalwood, Stéphane Piquart founded Behave in 2007 with the ambition of introducing the industry to original ingredients sourced through environmentally responsib…"
-  },
-  {
-   "title": "Sustainable Beauty Awards 2026: Guerlain, Wella and Unilever among the winners",
-   "url": "https://www.premiumbeautynews.com/en/sustainable-beauty-awards-2026,28513",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "The 2026 Sustainable Beauty Awards winners were announced in Paris on 27 October, recognising innovations in sustainable beauty products, ingredients, packaging and responsible sourcing.",
-   "excerpt": "The winners of the 2026 Sustainable Beauty Awards were announced in Paris on 27 October, recognising innovations in sustainable beauty products, ingredients, packaging and responsible sourcing. Organised by Ecovia Intell…"
-  },
-  {
-   "title": "Head of Product Development (AE976234)",
-   "url": "https://www.premiumbeautynews.com/en/head-of-product-development,28519",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "Head of Product Development (AE976234) — Arthur Edward Salary: £60-70,000 Are you passionate about developing innovative skincare that delivers real results for consumers? Can you lead an ambitious skincare pipeline, turning new ideas and consumer insights into…",
-   "excerpt": "Arthur Edward Salary: £60-70,000 Are you passionate about developing innovative skincare that delivers real results for consumers? Can you lead an ambitious skincare pipeline, turning new ideas and consumer insights into…"
-  },
-  {
-   "title": "Grasse jasminum grandiflorum: Behind the scenes of an iconic harvest",
-   "url": "https://www.premiumbeautynews.com/en/grasse-jasminum-grandiflorum,28516",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "Grasse jasminum grandiflorum: Behind the scenes of an iconic harvest — In early October, dsm-firmenich invited a select group of journalists and content creators to the Grasse region, the birthplace of Grandiflorum jasmine (Jasminum grandiflorum), commonly known as Grasse jasmine. The immer…",
-   "excerpt": "In early October, dsm-firmenich invited a select group of journalists and content creators to the Grasse region, the birthplace of Grandiflorum jasmine (Jasminum grandiflorum), commonly known as Grasse jasmine. The immer…"
-  },
-  {
-   "title": "Product D&I Manager (AE974209 )",
-   "url": "https://www.premiumbeautynews.com/en/product-d-i-manager-ae974209,28518,en",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "Product D&I Manager (AE974209 ) — Arthur Edward Salary: £60-80,000 Do you love turning ambitious ideas into commercially successful consumer products? Can you lead the NPD process from concept, engineering, prototyping, to mass production? An ambitious, …",
-   "excerpt": "Arthur Edward Salary: £60-80,000 Do you love turning ambitious ideas into commercially successful consumer products? Can you lead the NPD process from concept, engineering, prototyping, to mass production? An ambitious, …"
-  },
-  {
-   "title": "Operations Manager (AE979232)",
-   "url": "https://www.premiumbeautynews.com/en/operations-manager-ae979232,28517",
-   "source": "Premium Beauty News",
-   "category": "📈 Market",
-   "date": "2026-11-09",
-   "ai_summary": "Operations Manager (AE979232) — Arthur Edward Salary: £50,000 Are you an operations expert with beauty, skincare or luxury retail experience? Do you know how to keep complex global supply chains running smoothly during rapid growth? Take ownership of e…",
-   "excerpt": "Arthur Edward Salary: £50,000 Are you an operations expert with beauty, skincare or luxury retail experience? Do you know how to keep complex global supply chains running smoothly during rapid growth? Take ownership of e…"
-  },
-  {
-   "title": "Schwan Cosmetics taps Korean beauty innovation with new Seoul hub",
-   "url": "https://www.premiumbeautynews.com/en/schwan-cosmetics-taps-korean,28520",
-   "source": "Premium Beauty News",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-09",
-   "ai_summary": "Schwan Cosmetics will open a North Asia Innovation Hub in Seoul, South Korea, in January 2027 to tap Korean beauty innovation.",
-   "excerpt": "The Germany-headquartered manufacturer of white-label color cosmetics and supplier to many of the world's most recognized beauty brands is set to open its North Asia Innovation Hub in Seoul, South Korea, in January 2027.…"
-  },
-  {
-   "title": "A day to explore the new dimensions of perfumery",
-   "url": "https://www.premiumbeautynews.com/en/a-day-to-explore-the-new,28525",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-09",
-   "ai_summary": "The event explores new dimensions of perfumery through AI, neuroscience, and discovery techniques. It highlights the rapid dynamism of the category and the role of hybridization, dupes, and personalization.",
-   "excerpt": "Artificial intelligence, neuroscience, groundbreaking discovery techniques, hybridization, dupes, personalization… In just a few years, perfumery has become one of the most dynamic category of the beauty industry. To mak…"
   }
  ]
 }

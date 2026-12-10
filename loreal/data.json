@@ -1,17 +1,80 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/loreal/",
- "updated": "2026-12-09T17:44:00Z",
+ "updated": "2026-12-10T07:26:00Z",
  "briefing": {
-  "date": "2026-12-09",
-  "hook": "L’Oréal refocuses U.S. brands, boosts Lancôme packaging, and deepens AI ties while athletes headline fragrance campaigns.",
+  "date": "2026-12-10",
+  "hook": "Today L’Oréal pushes women empowerment, refills and AI, while expanding its luxury packaging and digital reach.",
   "categories": {
-   "🤝 Strategy & M&A": "L’Oréal trims U.S. ambitions, targeting three brands for a streamlining strategy.",
-   "💄 Brands & Launches": "Aptar Beauty delivers custom refillable packaging for Lancôme’s Luxury Absolue Collection.",
-   "💡 Beauty Tech & ESG": "L’Oréal partners with NVIDIA to provide AI training for a beauty innovation competition.",
-   "📈 Market": "Athletes are now fronting fragrance launches, with L’Oréal eyeing job cuts in underperforming areas."
+   "🤝 Strategy & M&A": "L’Oréal Paris launches the Women For Worth initiative with Alia Bhatt to support women entrepreneurs and adds NVIDIA AI training to its Brandstorm 2027 program.",
+   "💄 Brands & Launches": "L’Oréal Paris introduces the Women For Worth campaign featuring Alia Bhatt, while Lancôme partners with Aptar Beauty to create refillable packaging for its Luxury Absolue collection.",
+   "💡 Beauty Tech & ESG": "L’Oréal India scales influencers and AI in beauty, and the group brings NVIDIA AI training to a beauty innovation competition.",
+   "📈 Market": "Aptar Beauty collaborates with Lancôme on premium refillable packaging for the Absolue collection, and L’Oréal taps athletes as new faces for its fragrance line."
   }
  },
  "articles": [
+  {
+   "title": "L'Oréal Paris Unveils 'Women For Worth', Featuring Global Brand Ambassador Alia Bhatt - IMPACT Magazine",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYkxmeXI5ME9EY0R2eTJRZkl2OVhicjBEc1M3bWYtU2RMVkxaTjVoWGRQZW50NGc4U01lUTgyaUlDQ1lzT0l1QWVvRzQzNUtELXNJWXNqWHFGb1piWUJXSVROYnhxaWl4TWJ4dENScmswUF9IZUU2QkllaFZkMG9iVDVHcU1hbGxzVHdqNTBUUFZULUd1VGNvTHhnSjZJT2tSQnBOaUVSczlUSk5Na3U1X1FGaFlCNy1tdFVJaVdJS3BLUlNDZF94My1Lc2JZNkl4Nmc?oc=5",
+   "source": "L'Oréal Brands (Google News)",
+   "category": "💄 Brands & Launches",
+   "date": "2026-12-10",
+   "ai_summary": "L'Oréal Paris introduces the 'Women For Worth' initiative. The campaign features global brand ambassador Alia Bhatt.",
+   "excerpt": "L'Oréal Paris Unveils 'Women For Worth', Featuring Global Brand Ambassador Alia Bhatt IMPACT Magazine"
+  },
+  {
+   "title": "L’Oréal Paris Introduces 'Women For Worth' Initiative With Alia Bhatt To Support Women Entrepreneurs - bwdisrupt",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUk9FLXM0bEVYZFNlT1BkaUNZSUthbXVjRWQ5a2tFb2ZWUlJfQjVndEFTMFVtRi1PVFNZTGUzMlNITzhtZUdjZHBwX2N6M0JNdC1rWGtZNUhiZ2JtTmFMTWlJSjlfR1Z1MmFsTjktdEU0MXViV1BRcERTQk45SlZ1ZTR3TWdiSGF1NGZTZTdmT0dTX2Zzc0lJQjEtWUdjR0dFeGVibGtKTWtkTXRGR2gzZXR5OHFUcHdaWkJzbjRncDdNdjllTFdIREZVVEpmdlVQcGNSZ1ZR?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "L’Oréal Paris Introduces 'Women For Worth' Initiative With Alia Bhatt To Support Women Entrepreneurs - bwdisrupt",
+   "excerpt": "L’Oréal Paris Introduces 'Women For Worth' Initiative With Alia Bhatt To Support Women Entrepreneurs bwdisrupt"
+  },
+  {
+   "title": "L’Oréal Paris launches ‘Women For Worth’ with Alia Bhatt for aspiring women entrepreneurs - MediaBrief",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN3puVzF0TVBJMHhvc2JFS0g4endvdEJkV24zRmZKWV9jdWFBZEhWYjNjaVp4RXhmckwzeHNlSnRYRUJJU3ZlampweFRHODZpLV9WU2toZVJWUFo1dmwyMGN5blpNY0thcnVyY19lNnM5RFYwUV9GQTlNbHJOSm5TUlZZa293MlJvQnFKWXJqMXFuSDBGWlhZQXctc05Ea2pZTVlZeXZrcTV3TXh1ZElV?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "L’Oréal Paris launches ‘Women For Worth’ with Alia Bhatt for aspiring women entrepreneurs - MediaBrief",
+   "excerpt": "L’Oréal Paris launches ‘Women For Worth’ with Alia Bhatt for aspiring women entrepreneurs MediaBrief"
+  },
+  {
+   "title": "Three Vietnamese scientists receive 2026 L’Oréal-UNESCO fellowships - Báo VietNamNet",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUFdEUWlhY0Ewel9FcC14TDhUUVh0YVNwQ0dvSnBmc3pKd0htTUdCZHhYc3kzRnhvUzZOSFNUSXdocmNQOWluVkM3a1FXd2FFWFU5ZE1SUTItcXhoTGt5eWFmZm5KU2NWZUxFekJJMzJFVWJTbm9JMGtQbGgxdTFSZzNoZXJUYjdLSXhFTjBTcVF4UnNqS2FSUG45RmZROXVFc05aYWptRXQ?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "Three Vietnamese scientists receive 2026 L’Oréal-UNESCO fellowships - Báo VietNamNet",
+   "excerpt": "Three Vietnamese scientists receive 2026 L’Oréal-UNESCO fellowships Báo VietNamNet"
+  },
+  {
+   "title": "L’Oréal Adds NVIDIA AI Training to Brandstorm 2027 - Oui Speak Fashion (OSF)",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LOThtU3dnYXRmT19WMjZ5SWlxNzhUUHZuNnp6eGFrZk5SSXJJbmpSZkYtUUppMy1jN1ZZUWgwdDdSN0FYU28wQ0F0c1NXOS1DQU1aaVRuX0ZWbVZuV3VrYTFiQU83NktMZklHSmFqM3JxaEVkcF80WUJB?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "L’Oréal Adds NVIDIA AI Training to Brandstorm 2027 - Oui Speak Fashion (OSF)",
+   "excerpt": "L’Oréal Adds NVIDIA AI Training to Brandstorm 2027 Oui Speak Fashion (OSF)"
+  },
+  {
+   "title": "How L’Oréal scales financial planning across 150 countries with IBM - IBM",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSVdPRW9DZkczRjlCeFdwVktGUkdtb3dKWEpuRXV5REJNaDZMOUI2eDJGN19JckNsS0hfZ0lYZGtrTXlRRGJ3OHNDVDlfVTFXTk5DRklvT3lkTFBOQnF1NDY3RFZXSTZhNlRORF9SZFBhVG9Dc2JsYnNNZnhmekhhM2wzd0p3dTgxM3ZxS0s4NnF2WVJKYVh2dnBnaGd6X1BqSDhvSEVR?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "How L’Oréal scales financial planning across 150 countries with IBM - IBM",
+   "excerpt": "How L’Oréal scales financial planning across 150 countries with IBM IBM"
+  },
+  {
+   "title": "Lancôme, Guerlain and e.l.f. Build Holiday Campaign Worlds Around Gift Packaging, Product Design and Retail Screens - RETAILBOSS | Substack",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBOFdSd012UHZZVVhlaHZLNlJVT09yLUN1Y3JmSHlyUVhlSHA5N1BxUC1QdWRxV09JdVNnQTBCa0djUlM5alA3ZDBBV3M3TGlFMFdEMC1vM19RNkdHV0RicDRoSHBWbmtYdzFyQW1XaUlRYTZlaWhEbi1OTW4?oc=5",
+   "source": "L'Oréal Brands (Google News)",
+   "category": "💄 Brands & Launches",
+   "date": "2026-12-09",
+   "ai_summary": "Lancôme, Guerlain and e.l.f. Build Holiday Campaign Worlds Around Gift Packaging, Product Design and Retail Screens - RETAILBOSS | Substack",
+   "excerpt": "Lancôme, Guerlain and e.l.f. Build Holiday Campaign Worlds Around Gift Packaging, Product Design and Retail Screens RETAILBOSS | Substack"
+  },
   {
    "title": "L’Oréal Paris Women of Worth Honors Vy Le - ThurstonTalk",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02dkxCT3JKenotcnhHY1lkWTlfU1RQMWhlanpEWTBVUDFKRS1HeWRydDhfWEtfYUs4WkpDNW8zU1RGVV9QeExlTGM2ZmJPYUY2RS1UWEZnTWhaM3VfbFotRmZHc25lZW14V0lEd1VUMjIwcUVkdWY0ckZpUQ?oc=5",
@@ -2648,60 +2711,6 @@
    "date": "2026-11-10",
    "ai_summary": "L'Oréal Paris launches Women for Worth in Australia and New Zealand, a global grant program celebrating those who elevate women’s roles in society.",
    "excerpt": "L'ORÉAL PARIS LAUNCHES WOMEN FOR WORTH IN AUSTRALIA AND NEW ZEALAND: A GLOBAL GRANT PROGRAM TO SUPPORT AND CELEBRATE THOSE WHO ELEVATE THE ROLE OF WOMEN IN SOCIETY FilmInk"
-  },
-  {
-   "title": "L’Oréal Paris Launches ‘Women for Worth’ Grant Program in Australia and New Zealand - Ministry of Sport",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLXlPWnNmQ18ydFpLd2pPNnJSQ0lNVW1jSXZQVXJINmVsUUdJQVpNRmxmQVZueHE5bXprRkFLUEh5NGdObGtzbUtITmo2RHgzd1VOOFFjd2Nmc3JpYWZyNTR0QWRKeDMwQ2kwN3A3OTJHaUxtRnI2MjRJaTBUcWxiLUcxTjF6SnFSb3p2aV9IcVpzOUsyTmI0bTQ3SEpodVFEa0R1YmhaRlBiX1otWmc?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-09",
-   "ai_summary": "L’Oréal Paris introduces the ‘Women for Worth’ Grant Program in Australia and New Zealand, focusing on empowering women through sports initiatives. The program is supported by the Ministry of Sport, aiming to enhance opportunities for female athletes in the region.",
-   "excerpt": "L’Oréal Paris Launches ‘Women for Worth’ Grant Program in Australia and New Zealand Ministry of Sport"
-  },
-  {
-   "title": "L'Oreal stock: Broad Q3 growth adds detail on haircare demand - ad-hoc-news.de",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkx3QVFfT0xubGJ0SGY1UWZCZk9STzBFbkdFZGFGSU1Tbzl1dVRtb0dYdXhuak5UV016NDEyMFZtRUdxbF9GM2tNTFZONkJweTV2S1V6NnkzeVp0WEh4U3VMNFpmZkJwTXBtSXZvNTRnc1VRWFI2Zm52c0U5MmszcThBcUpjWDJhdUxOWXhzRTFUYy1qQmZOWERBeXR2aXBoeTdOQ3ZGNzhFODRlUFBkSkFHeDRoSGRDV2ZCNFNwcVg?oc=5",
-   "source": "L'Oréal Beauty Tech & ESG (Google News)",
-   "category": "💡 Beauty Tech & ESG",
-   "date": "2026-11-09",
-   "ai_summary": "L’Oreal’s Q3 growth highlights increased demand in the haircare segment.",
-   "excerpt": "L'Oreal stock: Broad Q3 growth adds detail on haircare demand ad-hoc-news.de"
-  },
-  {
-   "title": "Kering Eyewear and L’Oréal unite Valentino eyewear and fragrance at Istanbul Airport - Moodie Davitt Report",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZF95MVVpaWx1MmttTWhoSnAtbllkdGVuMFRZek9ZalZ4R0ZxVHA1UUZ5OHpwck1XWkJpWVU3Qm1GVHVRdHJMSnJ6QjBvajhPbUZ5V1l0TmdLMnVxMzQzV3dnU3RBTVpXRjgycXdFNkQ1bUU0UUpZYlZzZ2xsYlREb0JZU3NuZHpzM3N3YkRWQmZ3VXFKWXN5aVBoajhoaGlvMGE2VlA3Z203eE5Qb0VBdDZDS2h5Zw?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-09",
-   "ai_summary": "Kering Eyewear and L’Oréal collaborate to showcase Valentino eyewear and fragrance at Istanbul Airport.",
-   "excerpt": "Kering Eyewear and L’Oréal unite Valentino eyewear and fragrance at Istanbul Airport Moodie Davitt Report"
-  },
-  {
-   "title": "L'Oreal stock: Q3 sales growth broadens across all divisions - ad-hoc-news.de",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNkNGc0FzUjVoMlBCckJDWnhLNTFSS2tUaUxudTNaVEgza3Z5Z18tcGFBanVsLUZJWktMQ2lnMEcyZW42cE9aS1RaMThDcWtYeWVGXzlweXBPaURjdnRKaWJwQ0JhLXpKUDdnTS05dkxiWS00M3hXTU1qZnFreUEwbXJCYzg1LVN1NzR2cnk5NmhtSV96UVBFR2w1VF81eFhPdjQtM09uRjBSV0JWcmcxeDZESGhBSTc5RXVzb1ZDZw?oc=5",
-   "source": "L'Oréal Beauty Tech & ESG (Google News)",
-   "category": "💡 Beauty Tech & ESG",
-   "date": "2026-11-09",
-   "ai_summary": "L'Oreal stock: Q3 sales growth broadens across all divisions",
-   "excerpt": "L'Oreal stock: Q3 sales growth broadens across all divisions ad-hoc-news.de"
-  },
-  {
-   "title": "Billionaire L’Oréal Family Expands Team at Investment Vehicle - The Business of Fashion",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczdXSWFHRHREUmdzdVVoOXlzTElXR0dBeEtBc3p1QkpvVEk1R1pNUE5uQ1pDQXNqSEF6OW9LbnJwcnFkMEFBS2xURmhtWUx2aTJhS1A1TDV2LVBvRHl3cHcwTTdydE9zMVQzVzZJWjFKVzZkYk1YQzdZUWhEeDR5SG1DMXE0em43Ymxud3BGRzU5ZDEzTW5jSUdpQm5xQWdQSGtzWWdUZmY3VFk?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-09",
-   "ai_summary": "Billionaire L’Oréal Family Expands Team at Investment Vehicle",
-   "excerpt": "Billionaire L’Oréal Family Expands Team at Investment Vehicle The Business of Fashion"
-  },
-  {
-   "title": "L'Oréal Paris Is Offering A$32,000 Grants to Women Leading Change in Tech — Here's How to Enter - Women Love Tech",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rNE85M3F0bFBCZVRsRW42RVNjMnBWbkRSVmIyUnBmUVhmR05qaFg0cGhmTUxadEtUN3RFTGlXZGdXdWF1bGpKQWN1a3dCb2pydzljaVNoODlpb1FTd0FEVVVTb1B4cHNSQnJXYXp3?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-09",
-   "ai_summary": "L'Oréal Paris is offering A$32,000 grants to women leading change in tech. The article explains how to enter the program.",
-   "excerpt": "L'Oréal Paris Is Offering A$32,000 Grants to Women Leading Change in Tech — Here's How to Enter Women Love Tech"
   }
  ]
 }

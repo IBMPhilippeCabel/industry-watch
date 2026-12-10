@@ -1,18 +1,45 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-09T17:44:00Z",
+ "updated": "2026-12-10T07:26:00Z",
  "briefing": {
-  "date": "2026-12-09",
-  "hook": "Mars continues holiday push across petcare and snacking, reinforcing brand presence with themed products and awards.",
+  "date": "2026-12-10",
+  "hook": "Mars Corp focuses on holiday product launches and brand collaborations, while Pringles and M&M’s roll out new snack variants.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Mars Petcare launches holiday-themed treats, toys and meals for dogs and cats, while Mars Wrigley wins a Parade award for its M&M float.",
-   "🐾 Petcare & Royal Canin": null,
-   "🍫 Snacking & FMCG Market": "M&M’s introduces two new candy twists and partners with Kith Treats for a holiday collection, topping Christmas candy polls.",
-   "⚡ Tech & Operations": null,
-   "🌱 Sustainability & Sourcing": null
+   "🤝 Mars Corporate & M&A": "Mars Petcare launches holiday-themed treats, toys and meals for dogs and cats, and Royal Canin outlines a strategic roadmap for India’s pet care ecosystem.",
+   "🐾 Petcare & Royal Canin": "Royal Canin outlines a strategic roadmap for India’s pet care ecosystem.",
+   "🍫 Snacking & FMCG Market": "Pringles and M&M’s introduce new snack variants, with M&M’s launching dark chocolate pretzel and POP’d brownie crunch twists.",
+   "⚡ Tech & Operations": "null",
+   "🌱 Sustainability & Sourcing": "null"
   }
  },
  "articles": [
+  {
+   "title": "Royal Canin Champions Strategic Roadmap for Indias Pet Care Ecosystem at PetBridge Industry Forum - TheWire.in",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM2liN1RvMW9zNkltVWM5V0ZnUFVHWVg2ZDV4ZEc0N2lDdXdja2RsSGFvM2hhMEtMRXI4bXRIV2NPazNGWUxWREtiVFRmdmcyWVVaQUFFdVBZN2ZiQmJmSlFxZW1ZbzlXaEdudF9JSzlRejNjT1oxTnM3WVBUaTJ3Wm4zRUlDcEpjU05tSVhsYjlTRVJ4LUlYeHNfTEVUVHBud241V0RvR3FLVGpWT0dDY2NfMThsd1p5SllXVGlLRUxyVGI3RlFTeGt4RFZhTm9iU2fSAdcBQVVfeXFMTTFSUWFPN2g3T1pmX0lsbjhya2JZV2ltSDBlV1F1RUNqeEJtcmQ1LXQxQmZCRFhDZ3lGTjZ3d0F1cjJ0ejdPSVcyb2dKOW96U2l5ODZUVjdGTGFhQ0RWSnF3QmNCR2R1cmYyNTlTTzRWSlZkQldWb09jYXZyYThOZ3RTNHhkRkY3VDBUemhYNnptVjlMRENmXzB6bzdtZlhIUGpiaktBblZkUWhCYk9wTDdfNnhfa091MHJlNnZaR1QwTFFDNUFselFJWklLZjdEMTNuTWNSVDA?oc=5",
+   "source": "Mars & Brands Watch (Google News)",
+   "category": "🤝 Mars Corporate & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "Royal Canin Champions Strategic Roadmap for Indias Pet Care Ecosystem at PetBridge Industry Forum",
+   "excerpt": "Royal Canin Champions Strategic Roadmap for Indias Pet Care Ecosystem at PetBridge Industry Forum TheWire.in"
+  },
+  {
+   "title": "▶️ Ad for Pringles - IMDb",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54bXBuTWp6T0tsVGl1RnpVNl9LR3VDOE1BcHhyNDk1U0ZJc3FXaktNck5CcTEwVmNYV1BDU3cwWnpUaC1tT3JEMjZ3N1Z1Nkk0?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-09",
+   "ai_summary": "▶️ Ad for Pringles",
+   "excerpt": "▶️ Ad for Pringles IMDb"
+  },
+  {
+   "title": "If You Love The Crispy Edges Of Brownies, M&M’s Has A New Candy For You - Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2NNQ3lkdjU1Wk8yczEwVUxOaFlWYkoxc2sxLXJEREJ2RWtzWDNBX1RjWHZnSEZTLUwtZzZsV0hHdFY2aG1ieUtXRGFRR0N6c081M1RFTG5CR1d3Ni02QjlPYTd3T2hHZy1teG5oMF9fdHVKYV9QSi1SRWJEbXFSaGYzS1Nma3ZYNjVUN1gtNXdBdGROWlM3TzdnVQ?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-09",
+   "ai_summary": "If You Love The Crispy Edges Of Brownies, M&M’s Has A New Candy For You",
+   "excerpt": "If You Love The Crispy Edges Of Brownies, M&M’s Has A New Candy For You Yahoo"
+  },
   {
    "title": "Mars Petcare rolls out holiday Greenies, Temptations products - PetfoodIndustry",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVWxtM1UySXRBdGtRcllOVUY2b3dEb2dNdWY2S3BRV3RZaU11TzdLVE1GNTNBQUloSnNreUpDRW96YkE3cHNaRUVJN3BtSjNrbzhEYktkSEhkdjBEdWVnSXU3SDF2RlRVNEpCSXh5RVBYRWYweDVVS1FjQzNEb2FxWHhNTmFYZ0xpTmhtTjZHN1RWVlRZc2hwQWktVXFxaEVQdDdGdWthUUpydjVINnB5UFhMclJhbm1TelJVM0FUWUExbFZ5eFFNLUpnNHRmX0xNT2FpVA?oc=5",
@@ -21,6 +48,15 @@
    "date": "2026-12-09",
    "ai_summary": "Mars Petcare launches holiday-themed Greenies and Temptations products for pets.",
    "excerpt": "Mars Petcare rolls out holiday Greenies, Temptations products PetfoodIndustry"
+  },
+  {
+   "title": "Heinz, M&M's, Kraft Are Most Considered CPG Brands in U.S. - Drug Store News",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjZNUGNvdm5NM013T1VDVkVnWG1hLWx2aE16NlVZR1VzcnNXSEphRF90cXQ5SnVLOXBrR1FsaGpwaWJCdDZTSFZxeW13Z2dKMzhJdDRScHNtMTF3WGFTSVlCU0cybnFOYzVtelZkaGhTRWVWd2lsWnNwX2I1cXV2Xw?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-09",
+   "ai_summary": "Heinz, M&M's, Kraft Are Most Considered CPG Brands in U.S.",
+   "excerpt": "Heinz, M&M's, Kraft Are Most Considered CPG Brands in U.S. Drug Store News"
   },
   {
    "title": "M&M'S brings two new treats to the candy aisle - Mass Market Retailers",
@@ -1407,87 +1443,6 @@
    "date": "2026-11-10",
    "ai_summary": "Denny Hamlin Responds to Hendrick’s Snickers Photo Jab",
    "excerpt": "Denny Hamlin Responds to Hendrick’s Snickers Photo Jab Yahoo Sports"
-  },
-  {
-   "title": "Mars bringing Cheez-It, Club and Pringles to LA28 & Team USA - Mass Market Retailers",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNGVtWVFEaGVDZVVIN1NYSS1kN1U0MFFFOGlRS3c1Snl0R0F1Y0I5N1BQSE13blEtTExCSkExdGpXd3hPQnpKU01rSDRkem5fMmk3Y1dlRm1QMGRrclc1UjJIa1VmX09mQ1VWUXhLUkJvR0N0cWQxWXFKdHRwUXR4cDZPU3Z3dlJ6d1BtUlVfNDRZM25f?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-09",
-   "ai_summary": "Mars bringing Cheez-It, Club and Pringles to LA28 & Team USA - Mass Market Retailers — Mars bringing Cheez-It, Club and Pringles to LA28 & Team USA Mass Market Retailers",
-   "excerpt": "Mars bringing Cheez-It, Club and Pringles to LA28 & Team USA Mass Market Retailers"
-  },
-  {
-   "title": "Hendrick Motorsports has a Snickers — and the last laugh over Hamlin - NASCAR.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVmRDenY4OU5hSi1lbnZNVklLSUlWTUU0TTZ5dngwQ19iVXl4Vm1MREF1MTdNN0xUUkhKNnpHV0pwMVk1RE50b2FCSFpjUkNQVnVBVjVmU0xvNU8wZ0NtUWYwWEQtSkg5UUVJMG0tUkFaM09uUWsyMzE2am5ybXNmc29WbHY2SnlsTG1uRTdtSnZkTjJ3YTRYTUoyWE8tYkJGMk5yTVhHQW5UWFhwN2d6bHp30gG6AUFVX3lxTFAwcG0yYmRGVjh3cWlnVFl0SDVOM2swaGNRTURkdGp5dW85bnVIUFBxRl9iVFkwUnFCUWtPclZiS1FBcHhOcjMtV3V5OU05MmhoS0xaS1NIaTdtM2luaHc0a2lIam5rbWp1b2ZneEdEUEhDbzNiZGNtTUVKUWxGaEZjclNMZ2syajZ5b3h5UDZGUFJndzlSVHlFa0VoMHVKSmthdmpDZmRoZFBiU3VhZmJPS2dnMWE4SlFHdw?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-09",
-   "ai_summary": "Hendrick Motorsports has a Snickers — and the last laugh over Hamlin",
-   "excerpt": "Hendrick Motorsports has a Snickers — and the last laugh over Hamlin NASCAR.com"
-  },
-  {
-   "title": "Hendrick has Snickers, last laugh over Hamlin - MRN - Motor Racing Network",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMThZcXVpTUpMVmQ0Q0U4LTN6REtwZWN4VmRDZ2JwLUVDYmhyVHlFcEt0cl8zT0MxaWtwUVFLME5LWktUM2JFamxFd1VUYktRN3FEVmNsSHozenVFYkVWV0pJb1dFanI3eDROck51ZVpYZE1yX1JqVTEwWVVOS21nYzlR?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-09",
-   "ai_summary": "Hendrick has Snickers, last laugh over Hamlin MRN - Motor Racing Network",
-   "excerpt": "Hendrick has Snickers, last laugh over Hamlin MRN - Motor Racing Network"
-  },
-  {
-   "title": "Mars partners with LA28, Team USA to bring Cheez-It, Pringles and other snack brands to 2028 Olympics - The Sporting Tribune",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZnNVUjNFT21OU3diVkE4M2FrN0ZUdVVucG8ycW5CWWZqU2JsMTFXUzZoV0Jhd21YRHdfbDloLUdfaUx1NGhLR05CYlpYMWR3a3BaLUlPRkl6eGtRNkFYYkNvOHNlYmhueG9GaUpEQlcwbjdJWURuSVlZOHNYcUE4dVp3cjRmWTlKNVpzUWlMSTVuQlFZSk44djBYLTZKVzBfam1fTlBQLXJydw?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-09",
-   "ai_summary": "Mars partners with LA28 and Team USA to supply snack brands for the 2028 Olympics. The partnership includes Cheez-It, Pringles, and other Mars snack products.",
-   "excerpt": "Mars partners with LA28, Team USA to bring Cheez-It, Pringles and other snack brands to 2028 Olympics The Sporting Tribune"
-  },
-  {
-   "title": "L.A. sheriff’s deputy tried to smuggle heroin into jail using Pringles cans - True Crime News",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmJJR19QLUVUZGJzWmd6S01IcWkxOU5XUDhqOGVURnl5N00wa0ViZU1TODZWbDJDV3pCbnQyRWhYbGFpcG9xcmRZYXk3ejZ3aVNVTDdLb1B4eXRWNzk2U2RuSHpndm9sQkRkYnB1UDVYYWpsb0VCbmFhN1hLSU1ndEs2Zk1aV2tYSjZKdlc5QnlLSml5Q1JDeTUxYmxIblVNVE5QNWR4RmgwUTVJQzEzdTNR?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-09",
-   "ai_summary": "L.A. sheriff’s deputy tried to smuggle heroin into jail using Pringles cans.",
-   "excerpt": "L.A. sheriff’s deputy tried to smuggle heroin into jail using Pringles cans True Crime News"
-  },
-  {
-   "title": "Hendrick Motorsports has a Snickers -- and the last laugh over Hamlin - Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW8wWV82QVlFMW1idFhfemxfU3lSLUxWMzZZSzhGTFNkZHZGc01xLTJTTzdyRzRwaEYwd2RpS3haTk5ySVE4QUF4RGhzOW9SN1MxN2FWWDdLcnVvb2MyU2FNbzVwRG9acENvdmNVUkZEUTZCbkJSeG5VSEEybXN0N2Y1NXdOc3d3Ty13UUhkUlRRbWM?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-09",
-   "ai_summary": "Hendrick Motorsports has a Snickers -- and the last laugh over Hamlin. Yahoo Sports",
-   "excerpt": "Hendrick Motorsports has a Snickers -- and the last laugh over Hamlin Yahoo Sports"
-  },
-  {
-   "title": "Mars announces CHEEZ-IT®, CLUB® and PRINGLES® as the official salty snacks... - Mars, Incorporated",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMlQwRVV1czM4VzhYVWZOOGNXNUtGTGNObWZqdXVmN0JZcldtVHhIbFg3dGY2dWtoOXpyeTU5d2pqN2dVQkJjRkVkN3EtdjlDN0dkMEhZTUQ0XzhuZlZDQXM2V1ZzbERCaXgwd05KNW00OGdMZFl5VFI3WWk4ZFlVZ3V2Wl9TdXVQUkhud3dDa0ppdlpxQUZPU09tbjc5NWpLX3I1X0E4THdZbWJYdGhCTW9n?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-09",
-   "ai_summary": "Mars announces CHEEZ-IT®, CLUB® and PRINGLES® as the official salty snacks...",
-   "excerpt": "Mars announces CHEEZ-IT®, CLUB® and PRINGLES® as the official salty snacks... Mars, Incorporated"
-  },
-  {
-   "title": "Mars Announces Cheez-It, Club and Pringles as the Official Salty Snacks Providers and Proud Supporters of LA28 and Team USA - LA 2028",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQemMxV3JZdUdJQ21zWmFENUxGNS1udXJEMmpxMW1xVC1sWGJuT0FCVEQxV0hPT3JvVEVoTlRLVjNLRUEydkRQMldhaHhKaGhHZzZPd0t2cHgyb2JJQ0VQMlpRM1RGR3paYThaWi1pUDlTWGQ0ekZXQ1NfQkplR3FibG9nVmZrX1hCLXk2bFpZc3V0MXhlelMwaVRqeTRkVjdCZkF5NXI4QkFsZk9wcUpaZk5KN2IxN3JEcXlXaDN6ZnhYRXNZTi1TWk9BS2ZvNWUtejc3dnFtYXRHNkRLaXBVclFoR3VEeG9rc2dyWQ?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-09",
-   "ai_summary": "Mars announces Cheez-It, Club, and Pringles as the official salty snacks providers and proud supporters of LA28 and Team USA. The announcement highlights the partnership with the upcoming Olympic Games and national team.",
-   "excerpt": "Mars Announces Cheez-It, Club and Pringles as the Official Salty Snacks Providers and Proud Supporters of LA28 and Team USA LA 2028"
-  },
-  {
-   "title": "MARS ANNOUNCES CHEEZ-IT®, CLUB® AND PRINGLES® AS THE OFFICIAL SALTY SNACKS PROVIDERS AND PROUD SUPPORTERS OF LA28 & TEAM USA - PR Newswire",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQzgtNzFmOFJ3R0J5dzdCQ1RuX1lOUGwtM0NKNEM3VEctVjV6aWVuZWc3NGt2cnZVOUlXelF0bTJiOVBPYWlvMldzUnF6VW5pMXozYlQ0U3g5dFg5QjN5enc3RVZWcHJIdVc5QkhPcmNpUTZFNUFEeFdUQ1Q5WnVWdm5FeExrT2lOaUdrcXd1a1JNa19WUWZjbkRGVkxUZGtIRHkwWHBTNkxsRmx6TnpuOE1mOE9VeFRTeDN3cVl5aVVkM3VGODJUeXRNSUM4dUNDeDZIeFRQbV9HVVl0SnMxcV80WlVBLTJQejZPb3pESVYzRjVEUjBHMHFpeDJwNnJaZzg4RjR3?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-09",
-   "ai_summary": "MARS ANNOUNCES CHEEZ-IT®, CLUB® AND PRINGLES® AS THE OFFICIAL SALTY SNACKS PROVIDERS AND PROUD SUPPORTERS OF LA28 & TEAM USA.",
-   "excerpt": "MARS ANNOUNCES CHEEZ-IT®, CLUB® AND PRINGLES® AS THE OFFICIAL SALTY SNACKS PROVIDERS AND PROUD SUPPORTERS OF LA28 & TEAM USA PR Newswire"
   }
  ]
 }

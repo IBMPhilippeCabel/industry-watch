@@ -1,17 +1,62 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-09T17:44:00Z",
+ "updated": "2026-12-10T07:26:00Z",
  "briefing": {
-  "date": "2026-12-09",
-  "hook": "Today’s highlights show pet food firms pushing seasonal products, exploring novel ingredients, and regulators stressing safety over sustainability.",
+  "date": "2026-12-10",
+  "hook": "Pet food news today highlights obesity focus, new supplement trends, and holiday product launches.",
   "categories": {
-   "📈 Market": "Industry groups are urging Congress to pass the 2026 Farm Bill, underscoring policy influence on the pet food sector.",
-   "⚖️ Regulation": "Consumers rank nutrition and safety above sustainability claims, while new EU and Asia standards tighten production and import rules.",
-   "💡 Innovation": "A mealworm shell trial shows palatable dry cat food, and Canadian pet owners increasingly rely on vets and AI for advice, reflecting ingredient and tech shifts.",
-   "🤝 M&A": "Mars Petcare is launching holiday-themed treats and toys, signaling a seasonal product push amid broader investment activity in the pet food market."
+   "📈 Market": "Industry associations urge passage of the 2026 Farm Bill to support the sector.",
+   "⚖️ Regulation": "Pet owners prioritize nutrition and safety over sustainability claims, while Germany leads EU pet food production.",
+   "💡 Innovation": "Veterinarians call for clearer feeding guidance to treat obesity as a disease, and cat supplement makers emphasize species-specific formulations.",
+   "🤝 M&A": "Mars Petcare launches holiday-themed treats and toys for dogs and cats, expanding its seasonal product line."
   }
  },
  "articles": [
+  {
+   "title": "Treat pet obesity as a disease, prevent it with communication",
+   "url": "https://www.petfoodindustry.com/pet-obesity/article/15837270/treat-pet-obesity-as-a-disease-prevent-it-with-communication",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-10",
+   "ai_summary": "Treat pet obesity as a disease, prevent it with communication — One veterinarian calls for clearer feeding guidance, stronger explanations of weight-management nutrition and earlier conversations...",
+   "excerpt": "One veterinarian calls for clearer feeding guidance, stronger explanations of weight-management nutrition and earlier conversations..."
+  },
+  {
+   "title": "Cat supplement category looks to come into its own",
+   "url": "https://www.petfoodindustry.com/nutrition/pet-food-additives-supplements/article/15836556/cat-supplement-category-looks-to-come-into-its-own",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-10",
+   "ai_summary": "Cat supplement category looks to come into its own — As cat ownership continues rising, pet supplement formulators need to treat cats as biologically and behaviorally distinct from...",
+   "excerpt": "As cat ownership continues rising, pet supplement formulators need to treat cats as biologically and behaviorally distinct from..."
+  },
+  {
+   "title": "Pet food industry rises to help people, pets",
+   "url": "https://www.petfoodindustry.com/pet-food-market/article/15836550/pet-food-industry-rises-to-help-people-pets",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-10",
+   "ai_summary": "Pet food industry rises to help people, pets — We’re spotlighting pet food manufacturers and brands whose charitable programs support pets, people and communities worldwide...",
+   "excerpt": "We’re spotlighting pet food manufacturers and brands whose charitable programs support pets, people and communities worldwide..."
+  },
+  {
+   "title": "How Yak9 Chews is revolutionizing its pet chew category",
+   "url": "https://www.petfoodindustry.com/pet-food-market/pet-food-company-profiles/article/15837230/how-yak9-chews-is-revolutionizing-its-pet-chew-category",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-10",
+   "ai_summary": "How Yak9 Chews is revolutionizing its pet chew category — As the first yak cheese chew brand to add flavors to its products, this small company has continued to innovate with new textures...",
+   "excerpt": "As the first yak cheese chew brand to add flavors to its products, this small company has continued to innovate with new textures..."
+  },
+  {
+   "title": "Royal Canin Champions Strategic Roadmap for Indias Pet Care Ecosystem at PetBridge Industry Forum - TheWire.in",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM2liN1RvMW9zNkltVWM5V0ZnUFVHWVg2ZDV4ZEc0N2lDdXdja2RsSGFvM2hhMEtMRXI4bXRIV2NPazNGWUxWREtiVFRmdmcyWVVaQUFFdVBZN2ZiQmJmSlFxZW1ZbzlXaEdudF9JSzlRejNjT1oxTnM3WVBUaTJ3Wm4zRUlDcEpjU05tSVhsYjlTRVJ4LUlYeHNfTEVUVHBud241V0RvR3FLVGpWT0dDY2NfMThsd1p5SllXVGlLRUxyVGI3RlFTeGt4RFZhTm9iU2fSAdcBQVVfeXFMTTFSUWFPN2g3T1pmX0lsbjhya2JZV2ltSDBlV1F1RUNqeEJtcmQ1LXQxQmZCRFhDZ3lGTjZ3d0F1cjJ0ejdPSVcyb2dKOW96U2l5ODZUVjdGTGFhQ0RWSnF3QmNCR2R1cmYyNTlTTzRWSlZkQldWb09jYXZyYThOZ3RTNHhkRkY3VDBUemhYNnptVjlMRENmXzB6bzdtZlhIUGpiaktBblZkUWhCYk9wTDdfNnhfa091MHJlNnZaR1QwTFFDNUFselFJWklLZjdEMTNuTWNSVDA?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-10",
+   "ai_summary": "Royal Canin Champions Strategic Roadmap for Indias Pet Care Ecosystem at PetBridge Industry Forum - TheWire.in — Royal Canin Champions Strategic Roadmap for Indias Pet Care Ecosystem at PetBridge Industry Forum TheWire.in",
+   "excerpt": "Royal Canin Champions Strategic Roadmap for Indias Pet Care Ecosystem at PetBridge Industry Forum TheWire.in"
+  },
   {
    "title": "Mars Petcare rolls out holiday Greenies, Temptations products - PetfoodIndustry",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVWxtM1UySXRBdGtRcllOVUY2b3dEb2dNdWY2S3BRV3RZaU11TzdLVE1GNTNBQUloSnNreUpDRW96YkE3cHNaRUVJN3BtSjNrbzhEYktkSEhkdjBEdWVnSXU3SDF2RlRVNEpCSXh5RVBYRWYweDVVS1FjQzNEb2FxWHhNTmFYZ0xpTmhtTjZHN1RWVlRZc2hwQWktVXFxaEVQdDdGdWthUUpydjVINnB5UFhMclJhbm1TelJVM0FUWUExbFZ5eFFNLUpnNHRmX0xNT2FpVA?oc=5",
@@ -1784,69 +1829,6 @@
    "date": "2026-11-10",
    "ai_summary": "Pet treats market grows to $13.5 billion — Packaged Facts data show cat treat households grew 31% since 2020, outpacing a 2% drop among dog treat buyers, as Gen Z adoption...",
    "excerpt": "Packaged Facts data show cat treat households grew 31% since 2020, outpacing a 2% drop among dog treat buyers, as Gen Z adoption..."
-  },
-  {
-   "title": "New pet food factory: Cosechas Argentinas bets on market recovery",
-   "url": "https://www.petfoodindustry.com/regions/latin-america-carribean/article/16425020/new-pet-food-factory-cosechas-argentinas-bets-on-market-recovery",
-   "source": "Petfood Industry",
-   "category": "📈 Market",
-   "date": "2026-11-09",
-   "ai_summary": "New pet food factory: Cosechas Argentinas bets on market recovery — The entry of another pet food manufacturer into the Argentinian market is a sign that companies continue to see opportunities.",
-   "excerpt": "The entry of another pet food manufacturer into the Argentinian market is a sign that companies continue to see opportunities..."
-  },
-  {
-   "title": "Hill’s World of the Small Dog Report highlights specific health needs of small, mini dog breeds",
-   "url": "https://www.petfoodprocessing.net/articles/21061-hills-world-of-the-small-dog-report-highlights-specific-health-needs-of-small-mini-dog-breeds",
-   "source": "Pet Food Processing",
-   "category": "📈 Market",
-   "date": "2026-11-09",
-   "ai_summary": "Hill’s World of the Small Dog Report highlights specific health needs of small, mini dog breeds — The report is a comprehensive, evidence-based guide that aims to redefine how veterinary teams and pet parents understand and care for small dogs.",
-   "excerpt": "The report is a comprehensive, evidence-based guide that aims to redefine how veterinary teams and pet parents understand and care for small dogs."
-  },
-  {
-   "title": "Matrix Partners launches Growth Accelerator Program",
-   "url": "https://www.petfoodprocessing.net/articles/21063-matrix-partners-launches-growth-accelerator-program",
-   "source": "Pet Food Processing",
-   "category": "💡 Innovation",
-   "date": "2026-11-09",
-   "ai_summary": "Matrix Partners launches Growth Accelerator Program — The new service aims to uncover new retail and distribution partnerships for existing and emerging brands.",
-   "excerpt": "The new service aims to uncover new retail and distribution partnerships for existing and emerging brands."
-  },
-  {
-   "title": "Dr. Tim’s Pet Food introduces K9 Hero Series treats",
-   "url": "https://www.petfoodprocessing.net/articles/21062-dr-tims-pet-food-introduces-k9-hero-series-treats",
-   "source": "Pet Food Processing",
-   "category": "💡 Innovation",
-   "date": "2026-11-09",
-   "ai_summary": "Dr. Tim’s Pet Food introduces K9 Hero Series treats — The freeze‑dried treat bags feature the story of a working dog hero, starting with Hercules.",
-   "excerpt": "The freeze-dried treat bags feature the story of a working dog hero, starting with Hercules."
-  },
-  {
-   "title": "New tricks to stand out in pet joint health",
-   "url": "https://www.petfoodprocessing.net/articles/21060-new-tricks-to-stand-out-in-pet-joint-health",
-   "source": "Pet Food Processing",
-   "category": "📈 Market",
-   "date": "2026-11-09",
-   "ai_summary": "The article explores strategies for differentiating in the pet joint health market, emphasizing the importance of proof, convenience, and quality. It discusses how these factors can help brands stand out in a competitive space.",
-   "excerpt": "What does it take to stand out in the pet joint health space? Proof, convenience, and quality."
-  },
-  {
-   "title": "BARK to exit air travel business: what we know so far",
-   "url": "https://globalpetindustry.com/news/bark-to-exit-air-travel-business-what-we-know-so-far/",
-   "source": "Global Pet Industry",
-   "category": "📈 Market",
-   "date": "2026-11-09",
-   "ai_summary": "BARK has agreed to sell its BARK Air customer list and license the brand, indicating a strategic move away from dog air travel. The preliminary deal marks a shift in the company's focus toward its core omnichannel dog brand business.",
-   "excerpt": "American omnichannel dog brand BARK has reached a preliminary agreement to sell BARK Air’s customer list and license the brand, marking a strategic shift away from its dog air travel business. BARK Air contributed $3.5 m…"
-  },
-  {
-   "title": "Freshpet benefits from higher volumes and sales growth",
-   "url": "https://globalpetindustry.com/news/freshpet-benefits-from-higher-volumes-and-sales-growth/",
-   "source": "Global Pet Industry",
-   "category": "📈 Market",
-   "date": "2026-11-09",
-   "ai_summary": "Freshpet experienced a 10% year-over-year increase in net sales in Q3 FY2026, driven by higher volumes. The growth reflects the company's expanding market presence and sales momentum.",
-   "excerpt": "Freshpet reported a 10% year-over-year (YoY) increase in net sales in the third quarter (Q3) of fiscal year (FY) 2026, ended 30 September 2026, reaching $317.8 million (€284.6M). The increase was driven by volume gains o…"
   }
  ]
 }
