@@ -1,18 +1,36 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-11T01:16:00Z",
+ "updated": "2026-12-11T17:48:00Z",
  "briefing": {
   "date": "2026-12-11",
-  "hook": "Mars Corp’s day highlights new M&M flavors, a Pringles plant upgrade, and holiday petcare launches.",
+  "hook": "Mars Corp moves on packaging, solar, and new flavors while expanding petcare and upgrading production.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Mars invests in sports coaching and upgrades a Pringles factory with Siemens and Kellanova while launching holiday petcare products.",
-   "🐾 Petcare & Royal Canin": "Mars Petcare announces holiday-themed Greenies and Temptations for dogs and cats.",
-   "🍫 Snacking & FMCG Market": "M&M’s releases two new flavors, Dark Chocolate Pretzel and POP’d Brownie Crunch, marking the first unique offering in sixteen years.",
-   "⚡ Tech & Operations": "Pringles factory upgrade by Siemens and Kellanova enhances production capacity.",
-   "🌱 Sustainability & Sourcing": null
+   "🤝 Mars Corporate & M&A": "Mars invests in sports talent and partners with Siemens and Kellanova to upgrade Pringles production, signaling a focus on brand engagement and operational efficiency.",
+   "🐾 Petcare & Royal Canin": "Mars Petcare launches holiday-themed Greenies and Temptations and Royal Canin presents a strategic roadmap for India’s pet care ecosystem, underscoring seasonal sales and market expansion.",
+   "🍫 Snacking & FMCG Market": "Mars Wrigley shifts to paper packaging, signs California solar projects, and debuts a first new M&M flavor in 16 years, while exploring freeze‑dried and chocolate‑pretzel combos, highlighting sustainability and innovation.",
+   "⚡ Tech & Operations": "Pringles production is upgraded through a Siemens and Kellanova collaboration, boosting automation and efficiency in Mars’s snack manufacturing.",
+   "🌱 Sustainability & Sourcing": "Mars Wrigley’s move to paper packaging and its California solar agreements demonstrate a commitment to reducing environmental impact across its supply chain."
   }
  },
  "articles": [
+  {
+   "title": "Mars Wrigley’s Paper Packaging Shift Offers Industry Lessons - Environment+Energy Leader",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVTZlaElVaUNsdmd3UXduNHJObmJLRmg4ZmczMVFXd1ZieHJWOTMyTmZpc2xta3UycEZCVER5TWZsYnFua0tsUmpZQWs0a2ZvR3RzSk00SmpLbzM0YkZYT1U2TTdjeHp4NFZjbnJqLTBvd2VXeGNfN0RMdUZaMTZDLTBBRm92WTBMZ1ZydE5GU0lTXzV3YzNLNFFUVVJ4RmpMOVB1TVhDTzVHSzY4VW5NN3FqODc?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-11",
+   "ai_summary": "Mars Wrigley’s Paper Packaging Shift Offers Industry Lessons - Environment+Energy Leader — Mars Wrigley’s Paper Packaging Shift Offers Industry Lessons Environment+Energy Leader",
+   "excerpt": "Mars Wrigley’s Paper Packaging Shift Offers Industry Lessons Environment+Energy Leader"
+  },
+  {
+   "title": "Mars inks California solar deal to cut supply chain emissions",
+   "url": "https://www.fooddive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876483/",
+   "source": "Food Dive",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-11",
+   "ai_summary": "Mars inks California solar deal to cut supply chain emissions — The Snickers maker is backing two solar projects through an agreement with renewable energy developer Terra-Gen.",
+   "excerpt": "The Snickers maker is backing two solar projects through an agreement with renewable energy developer Terra-Gen."
+  },
   {
    "title": "M&Ms First-of-Its-Kind Flavor in 16 Years Is Perfect - AOL.com",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtRDFiSW81V0tZWlRQTlVQWmZ2d0Y2Rm8ySXdiM3lWLUtfaUxQU2ZhR1N0M3lkam1rNERjSUFtc3pfNXFxLTFrNEQ4UUZSMnpLQkpFaU1kSWxkMGFwZktCNXRmSlVWQXJNYjRMVzVvVGEtN2gt?oc=5",
@@ -21,6 +39,15 @@
    "date": "2026-12-10",
    "ai_summary": "M&Ms First-of-Its-Kind Flavor in 16 Years Is Perfect is presented on AOL.com, announcing a new flavor that marks the first unique offering in sixteen years. The article discusses the flavor’s novelty and reception.",
    "excerpt": "M&Ms First-of-Its-Kind Flavor in 16 Years Is Perfect AOL.com"
+  },
+  {
+   "title": "If you want to try freeze-dried M&M's...here's your chance - wandtv.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTFhselo2bEw4VDhneXNMMXZKUlVwVVFoOFB1UnpoRTg0Rmc3SmxhdUZDc2dNZXotMDdKRkFLdWNNamtrUGxJemJwdHczcG0zMkRFU0dlN053N3Q2ZVA2Q0Q1OVJLX0N6a1VERXNnRTlPUGlVRGhSeklqVk11ZTBMeDZzVGFrMHJhTEpxc1RkZnRaeXJ1?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-10",
+   "ai_summary": "If you want to try freeze-dried M&M's...here's your chance - wandtv.com — If you want to try freeze-dried M&M's...here's your chance wandtv.com",
+   "excerpt": "If you want to try freeze-dried M&M's...here's your chance wandtv.com"
   },
   {
    "title": "Which packaged food brands would each generation consider? Kinder, Oreo and Pringles skew young - YouGov",

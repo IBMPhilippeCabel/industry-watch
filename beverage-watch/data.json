@@ -1,18 +1,99 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-11T01:16:00Z",
+ "updated": "2026-12-11T17:48:00Z",
  "briefing": {
   "date": "2026-12-11",
-  "hook": "Today’s highlights show Heineken’s creative push, Pernod Ricard’s efficiency gains, and a forecast of steady spirits growth amid evolving consumer trends.",
+  "hook": "Tariff disputes, cyberattacks and capacity hikes shape the beverage landscape today.",
   "categories": {
-   "🤝 Strategy & M&A": "Heineken and designer Jeff Hamilton launch a limited‑edition jacket while Pernod Ricard streamlines receivables in Brazil.",
-   "📈 Market": "Spirits brands can find growth in 2027 despite macroeconomic headwinds, as Diageo and Carlsberg expand Guinness distribution across Europe.",
-   "🍸 Spirits & Premium": "Spirits brands can find growth in 2027 despite persistent macroeconomic headwinds and consumer moderation.",
-   "🍺 Beer & Brewing": "Diageo and Carlsberg widen their distribution agreement for Guinness across nine European markets.",
-   "💡 Innovation & No-Low": "RTDs are set to dominate 2027 drinks trends, with hydration becoming smarter and tea gaining social appeal."
+   "🤝 Strategy & M&A": "A $6 Indian whisky faces a tariff dispute with the UK, while Treasury Wine Estates sells two wine brands to Fogarty Hall.",
+   "📈 Market": "Suntory halts shipments in Japan after a cyberattack, and Diageo and Carlsberg expand Guinness distribution across nine European markets.",
+   "🍸 Spirits & Premium": "Spirits brands anticipate growth in 2027 despite macro headwinds, while a $6 Indian whisky outsells Scotch amid tariff tensions.",
+   "🍺 Beer & Brewing": "Harboes Bryggeri issues a profit warning due to rising input costs, and Asgard Alcobev plans to double brewing capacity with a new facility.",
+   "💡 Innovation & No-Low": "Drinks trends point to RTDs and smarter hydration in 2027, and India’s ASCI proposes tighter health‑claim guidelines for brands."
   }
  },
  "articles": [
+  {
+   "title": "Week 14 Best and Worst WR, TE Matchups: Ladd McConkey, Jameson Williams have good outlooks - NBC Sports",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRHREWExETnBpMmFLbXlHNDhvei1JR2NxcU9tazNmVUU5N3MtaGhGR3BoVG9uMk1JaGRONTlhVWR2NHNTN2cxY3p1MlI3UllVUHhiQUQySGdMZFFUazRDYWE0VlFIVlU5Tkp6MW91MUNmRjF0OW02VVNfZDNqSmpmZUlLcjNkbUptZHd0aDUyUHFDcm5sTW1ZdnNlNEp0UDVaVnhSN1FwdTdEUWE1VTViNGdKRElpbzhtMkFUT1dtanNxTHlIc24xMl84MGJYR1Bs?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "Week 14 Best and Worst WR, TE Matchups: Ladd McConkey, Jameson Williams have good outlooks - NBC Sports — Week 14 Best and Worst WR, TE Matchups: Ladd McConkey, Jameson Williams have good outlooks NBC Sports",
+   "excerpt": "Week 14 Best and Worst WR, TE Matchups: Ladd McConkey, Jameson Williams have good outlooks NBC Sports"
+  },
+  {
+   "title": "Cyberattack hits Suntory’s shipments in Japan",
+   "url": "https://www.just-drinks.com/news/cyberattack-hits-suntorys-shipments-japan/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-11",
+   "ai_summary": "Cyberattack hits Suntory’s shipments in Japan — Suntory Holdings has suspended distribution of its food and drinks products in Japan after a cyberattack affected its shipping systems.",
+   "excerpt": "Suntory Holdings has suspended distribution of its food and drinks products in Japan after a cyberattack affected its shipping systems."
+  },
+  {
+   "title": "PepsiCo shelves North America “integration” plan",
+   "url": "https://www.just-drinks.com/news/pepsico-shelves-north-america-integration-plan/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-11",
+   "ai_summary": "PepsiCo has abandoned its plan to merge the supply chains of its food and beverages businesses in North America, ending the proposed integration strategy.",
+   "excerpt": "PepsiCo has scrapped its plan to merge the supply chains of its food and beverages businesses in North America."
+  },
+  {
+   "title": "TWE sells two wine brands to local group Fogarty Hall",
+   "url": "https://www.just-drinks.com/news/twe-sells-brands-forgarty-hall/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-11",
+   "ai_summary": "Treasury Wine Estates has agreed to sell two of its wine brands to the Australian wine group Fogarty Hall.",
+   "excerpt": "Treasury Wine Estates has agreed to sell the two more wine brands to fellow Australian wine group Fogarty Hall."
+  },
+  {
+   "title": "Harboes Bryggeri issues profit warning on higher costs",
+   "url": "https://www.just-drinks.com/news/harboes-bryggeri-issues-profit-warning-on-higher-costs/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-11",
+   "ai_summary": "Harboes Bryggeri has issued a profit warning, citing a negative trend in input costs as the reason for the warning.",
+   "excerpt": "Danish brewer Harboes has issued a profit warning, attributing the move to an ongoing \"negative trend in input costs\" in its second quarter."
+  },
+  {
+   "title": "Midsona launches review of two divisions",
+   "url": "https://www.just-drinks.com/news/midsona-launches-review-of-two-divisions/",
+   "source": "Just Drinks",
+   "category": "💡 Innovation & No-Low",
+   "date": "2026-12-11",
+   "ai_summary": "Midsona has initiated a strategic review of two of its three regional divisions in Europe and is reassessing its financial targets.",
+   "excerpt": "Midsona has begun a “strategic review” of two of its three regional divisions in Europe, alongside a reassessment of its financial targets."
+  },
+  {
+   "title": "A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute - Reuters — A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute Reuters",
+   "excerpt": "A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute Reuters"
+  },
+  {
+   "title": "Jameson Appling Obituary (2026) - Nampa, ID - Idaho Press Tribune - Legacy | Obituary",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOazRYV1E3a2JILUFyZ25tdWVjQmF2dHEydjVMYWEyNlpiaTJJb3ZrQkVJLXlvYXlKY3lJQzZvTnpaZzh1NEo5QXJtMExhR0tBYlpYeERNNU1Tc3lLalFPbkpCd0ZyRnd1bS1LcU54SkdnNjYyX1dzVzJ2WTZvd01SOS1Yc29OOGdGaUlpS0FkZVJ6YUU?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "Jameson Appling Obituary (2026) - Nampa, ID - Idaho Press Tribune - Legacy | Obituary — Jameson Appling Obituary (2026) - Nampa, ID - Idaho Press Tribune Legacy | Obituary",
+   "excerpt": "Jameson Appling Obituary (2026) - Nampa, ID - Idaho Press Tribune Legacy | Obituary"
+  },
+  {
+   "title": "Heineken x Jeff Hamilton: New York fan jackets - ContentGrip",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DLVZOaGJRVGpfejFMYWxzSk9fcnk5TFZ2bTdabndZaUNyb0hqM1prNDdWVHZCYnlSNTNDSXlMX3lHMU1ZNUQwRl9NQy1kZ3YzdDBON1oxQmxzd2Nabi1JN0NLUHhFeGE0RUtBUE1hZkZnQmpfLWs3Mg?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "Heineken x Jeff Hamilton: New York fan jackets - ContentGrip — Heineken x Jeff Hamilton: New York fan jackets ContentGrip",
+   "excerpt": "Heineken x Jeff Hamilton: New York fan jackets ContentGrip"
+  },
   {
    "title": "Rita Jameson Obituary (2026) - Napa, CA - Legacy | Obituary",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS2lmU3kxMVd0RjVSLTJsekZ6MHpucklPUkN4Mm53dUtwdDRpNGV4TkNEamotS045MUtSV1MtZ3N6SVdYMmVRN081MzRWYndYZGNjZzJhZWZ0anlRaEk5aHl1aVFvamR2amFpcGpkOXN6VGlZT09rZDRLamY1THlrMw?oc=5",

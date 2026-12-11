@@ -1,17 +1,107 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-11T01:16:00Z",
+ "updated": "2026-12-11T17:48:00Z",
  "briefing": {
   "date": "2026-12-11",
-  "hook": "Today’s beauty landscape sees new launches, strategic streamlining, and a surge in K‑wellness, as brands pivot to digital engagement and sustainability.",
+  "hook": "UK retailer Boots spotlights K‑wellness and body mists as 2026 beauty trends while ASOS expands its beauty pop‑up lineup.",
   "categories": {
-   "📈 Market": "K‑wellness and edible skincare are set to boom in 2027, while Watsons appoints a new CEO for seven Asian markets and brands like Litt Sun combine mineral sun with everyday skincare.",
-   "💄 Brands & Retail": "Athena Club’s TikTok‑driven fragrance sales surged, StockX turns closet sales into recurring engagement, and Westfield Century City seeks holiday shoppers with celebrity‑centric tactics.",
-   "🤝 Strategy & M&A": "Shiseido will launch Anessa in Europe in 2027, L’Oréal trims its U.S. portfolio, and Beach House Group expands by acquiring Australian sun‑care brand Standard Procedure.",
-   "💡 Innovation & Regulation": "Renude’s AI Skin Advisor won a breakthrough award, L’Oréal Paris partners with Alia Bhatt for Women For Worth, and Ouai’s Morocco mist will feature in Sephora pop‑ups."
+   "📈 Market": "Boots’ 2026 trend data highlights K‑wellness, body mists, electrolytes and beauty tech as top consumer interests, and ASOS is showcasing Kylie Cosmetics and L’Oréal Paris in a new pop‑up.",
+   "💄 Brands & Retail": "Rare Beauty’s collaboration with Lola Blankets turns a blanket into a fashion statement, while Athena Club’s TikTok‑driven fragrance strategy drives rapid sales growth.",
+   "🤝 Strategy & M&A": "L’Oréal is streamlining its U.S. portfolio, targeting three brands for potential divestiture, and Shiseido plans to launch Anessa in Europe next year.",
+   "💡 Innovation & Regulation": "The British Beauty Council’s Beauty Clean Up campaign will run in March 2027 to tackle beauty waste, and new AI research shows most brands still lack effective online shade matching."
   }
  },
  "articles": [
+  {
+   "title": "K-wellness, fibremaxxing and body mists top Boots’ top 2026 beauty trends",
+   "url": "https://www.cosmeticsbusiness.com/k-wellness-fibremaxxing-and-body-mists-top-boots",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-11",
+   "ai_summary": "K-wellness, fibremaxxing and body mists top Boots’ top 2026 beauty trends — Electrolytes, beauty tech, skin protection and playfulness were also among the UK health and beauty retailer’s breakthrough trends in 2026, based on sales and data from more than 17 million of its Advantage Card holders",
+   "excerpt": "Electrolytes, beauty tech, skin protection and playfulness were also among the UK health and beauty retailer’s breakthrough trends in 2026, based on sales and data from more than 17 million of its Advantage Card holders"
+  },
+  {
+   "title": "ASOS festive beauty pop-up to showcase Kylie Cosmetics, L’Oréal Paris and Anua",
+   "url": "https://www.cosmeticsbusiness.com/asos-pop-up-kylie-cosmetics-loreal-paris-anua",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-11",
+   "ai_summary": "ASOS festive beauty pop-up to showcase Kylie Cosmetics, L’Oréal Paris and Anua — The Covent Garden, London, UK, pop-up will highlight the online retailer’s role as ‘The Stylist’, offering customers curated beauty edits and expert advice, and comes as ASOS Face + Body rebrands to ASOS Beauty",
+   "excerpt": "The Covent Garden, London, UK, pop-up will highlight the online retailer’s role as ‘The Stylist’, offering customers curated beauty edits and expert advice, and comes as ASOS Face + Body rebrands to ASOS Beauty"
+  },
+  {
+   "title": "Cosmetics Business picks: 6 new beauty launches for December 2026",
+   "url": "https://www.cosmeticsbusiness.com/cb-picks-6-new-beauty-launches-dec26",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-11",
+   "ai_summary": "Cosmetics Business picks: 6 new beauty launches for December 2026 — In our final new beauty products round-up of the year, uncover skin care from Drunk Elephant and K-beauty's Dr. Reju-All, a new foundation from Estée Lauder and Revive Collagen’s entry into functional drinks",
+   "excerpt": "In our final new beauty products round-up of the year, uncover skin care from Drunk Elephant and K-beauty's Dr. Reju-All, a new foundation from Estée Lauder and Revive Collagen’s entry into functional drinks"
+  },
+  {
+   "title": "British Beauty Council's Beauty Clean Up campaign returns in 2027 highlighting ‘non-sexy issue’ of waste",
+   "url": "https://www.cosmeticsbusiness.com/british-beauty-council-beauty-clean-up-campaign-returns-2027",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-11",
+   "ai_summary": "British Beauty Council's Beauty Clean Up campaign returns in 2027 highlighting ‘non-sexy issue’ of waste — The council’s Sustainable Beauty Coalition’s industry-wide initiative ‘Beauty Clean Up’ will run throughout March next year to address the beauty waste issue, with a pop-up also planned during the month to highlight circ…",
+   "excerpt": "The council’s Sustainable Beauty Coalition’s industry-wide initiative ‘Beauty Clean Up’ will run throughout March next year to address the beauty waste issue, with a pop-up also planned during the month to highlight circ…"
+  },
+  {
+   "title": "Parfums de Marly unveils hot air balloon pop-up in Paris celebrating French heritage",
+   "url": "https://www.cosmeticsbusiness.com/parfums-de-marly-unveils-hot-air-balloon-pop-up",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-11",
+   "ai_summary": "Parfums de Marly unveils hot air balloon pop-up in Paris celebrating French heritage — The fragrance brand’s month-long pop-up, L’Odyssée Céleste, has taken over Paris’ Palais-Royal garden to promote French culture and is inspired by the Montgolfier brothers’ 1783 hot air balloon flight",
+   "excerpt": "The fragrance brand’s month-long pop-up, L’Odyssée Céleste, has taken over Paris’ Palais-Royal garden to promote French culture and is inspired by the Montgolfier brothers’ 1783 hot air balloon flight"
+  },
+  {
+   "title": "Arbelle finds that 87% of makeup brands still leave foundation shade matching to shoppers",
+   "url": "https://www.cosmeticsbusiness.com/arbelle-finds-that-87-of-makeup-brands-still",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-11",
+   "ai_summary": "Arbelle finds that 87% of makeup brands still leave foundation shade matching to shoppers — New research from beauty AI company Arbelle reveals a significant gap between the shade guidance makeup brands offer online and the help shoppers actually need",
+   "excerpt": "New research from beauty AI company Arbelle reveals a significant gap between the shade guidance makeup brands offer online and the help shoppers actually need"
+  },
+  {
+   "title": "Beaza Connects Skincare Innovation and Manufacturing as a China Top Face Cream Moisturizer Supplier - EIN News",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMElJT19STS1veGRUZFpTOU9pMnltcXFkYmdBWVVMZ2pkaVk5S1RTUFR2SmRETm5fU3pUbG5YSVdFWmxzMy1wR1FEU2UwSTF4M2RSZnlZWU82Sk9GdTFyTkZfUVlHaVQ4NmloRHVqNG1iRDhjYTZla1Q4MmhNRUhTNXpEemJEWVNFdWRiUk1MaHh1X0s1ODVRWXFGaDF0ekxCX3JFOWxoLTJxN1ViRk5fZjduNFpSUl96ZUwtS3VRY2xRSll0SEtWQTZlVWJpQWZMeXRkekpWMEI?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-11",
+   "ai_summary": "",
+   "excerpt": "Beaza Connects Skincare Innovation and Manufacturing as a China Top Face Cream Moisturizer Supplier EIN News"
+  },
+  {
+   "title": "Lola Blankets have made $300 blankets into a coveted accessory. But are they worth it?",
+   "url": "https://www.glossy.co/pop/lola-blankets-have-made-300-blankets-into-a-coveted-accessory-but-are-they-worth-it/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-11",
+   "ai_summary": "",
+   "excerpt": "On Friday, Rare Beauty gave its official endorsement to Lola Blankets with a limited-edition collab. But the blanket brand isn’t lacking for hype. Like Stanley cups before them, Lola Blankets have refashioned an everyday…"
+  },
+  {
+   "title": "Luxury Briefing: Luxury fashion’s new buyers are betting on a market in crisis",
+   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-luxury-fashion-new-owners-frasers-marc-jacobs/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "",
+   "excerpt": "Retailers and licensing specialists are capitalizing on acquisition opportunities created by the luxury downturn. But their plans for growth could test the desirability of the brands they acquire."
+  },
+  {
+   "title": "What Grand Theft Auto VI’s sexy Miami clothes say about the fashion trends today",
+   "url": "https://www.glossy.co/podcasts/what-grand-theft-auto-vis-sexy-miami-clothes-say-about-the-fashion-trends-today/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-11",
+   "ai_summary": "",
+   "excerpt": "On the Glossy Podcast this week, senior fashion reporter Danny Parisi, international reporter Zofia Zwieglinska and editor-in-chief Jill Manoff discuss why GTA VI's clothing is capturing so many people's attention and wh…"
+  },
   {
    "title": "Jane Hertzmark Hudis, Kim Seymour and The Vitamin Shoppe Honored at CEW Cancer and Careers Luncheon",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/cew-cancer-and-careers-beauty-of-giving-2026-1239490305/",
@@ -4097,6 +4187,15 @@
    "date": "2026-11-18",
    "ai_summary": "THG LABS has chosen Centric PLM to streamline beauty innovation from formulation to commercialization, leveraging the platform’s 30+ years of expertise. The partnership aims to accelerate product development and transformation.",
    "excerpt": "Leading UK beauty manufacturer to leverage 30+ years of expertise to accelerate innovation and transform new product development"
+  },
+  {
+   "title": "What Estée Lauder Companies’ Beauty Reimagined strategy can teach businesses about agility and consumer centricity - Cosmetics Business",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGF4OW5oZEtkaEQ2VjBWd3Jfdmk0dzl4bi0tUmpvMnIwd2hmUHZXcVZRX3RQQWFBb2M2VHB5Rzg5TFRmajdwYmltMXJFc09JZjhsNVIyMXNxZkd1bXNoQUx2YVVFaVZyRjRncWlSMzJLUUlZbGItR1FHdzZmWDJJOWc0UlZHRTdDOTdYc3RTWGg?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-18",
+   "ai_summary": "",
+   "excerpt": "What Estée Lauder Companies’ Beauty Reimagined strategy can teach businesses about agility and consumer centricity Cosmetics Business"
   },
   {
    "title": "The $41M Fight Over the Future of Beckham’s Fragrance Business - The Fashion Law",

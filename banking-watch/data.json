@@ -1,18 +1,297 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-11T01:16:00Z",
+ "updated": "2026-12-11T17:48:00Z",
  "briefing": {
   "date": "2026-12-11",
-  "hook": "AI and digital banking moves dominate the day as banks boost tech, regulators tweak rules, and fintechs expand services.",
+  "hook": "Today’s highlights show fintech funding surging, regulators easing cannabis rules, and banks tightening cyber defenses.",
   "categories": {
-   "💡 Innovation & Fintech": "Rogo raises $400 million to expand its AI operating system for financial services, while partners like D&B, Databricks, and Microsoft accelerate AI in banking.",
-   "📈 Market": "The Fed finalizes Basel and G‑SIB surcharge rules, cutting capital requirements for the largest banks by 4.1% amid governor dissent.",
-   "💳 Payments & Digital": "Fiserv and Walmart launch a real‑time pay‑by‑bank option for online and app purchases, expanding instant payment choices.",
-   "⚖️ Regulation": "EU lawmakers agree on a digital euro, setting the stage for a 2029 launch amid broader regulatory focus on AI in finance.",
-   "🤝 Strategy & M&A": "Pioneer Bancorp plans to acquire Champlain Bank, expanding its footprint in Upstate New York, while JPMorgan sees fee growth amid market uncertainty."
+   "💡 Innovation & Fintech": "Goldman Sachs beats its $750 billion sustainable finance target, while Rogo raises $400 million for banking AI, Summit Credit Union partners with Mahalo Banking, and Affirms secures FDIC deposit insurance to launch a bank next summer.",
+   "📈 Market": "The FDIC cuts staff amid budget cuts, FinCEN relaxes cannabis transaction reporting, the Fed trims Basel G‑SIB surcharges, and China’s rare‑earth dominance underscores supply risks.",
+   "💳 Payments & Digital": "AmEx rejects a 10% rate cap, Southwest opens a large airport lounge, Fiserv and Walmart launch real‑time pay‑by‑bank, and BNPL use rises as consumers juggle credit amid higher essentials costs.",
+   "⚖️ Regulation": "Affirm gains an industrial bank charter, a Delaware court blocks Western Union’s termination of International Money Express, the EU moves toward a 2029 digital euro, and regulators are urged to focus on AI risks.",
+   "🤝 Strategy & M&A": "Banks like JPMorgan and Wells Fargo boost cyber defenses, Citi and Schwab target game‑changing AI, Mesh expands crypto payments with Brazil’s pix, Goldman Sachs exits its Bitcoin ETF, and Santander, BBVA and CaixaBank share fraud data."
   }
  },
  "articles": [
+  {
+   "title": "Goldman Sachs hits $750B sustainable finance goal early - Banking Dive",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFc0bUk0OHZzaWdqYk1GOHJkN1FDU19NZU9SeWV4LWVpZTRNMG1yc3lsZWNYWm5hZkIyVHVGcmw5QmV0M0V0b25BMDVvaUFKYkwzVy1YdE90dVdWR19oVXJLNkRGZEE5bGpJdHk1OWpBdGJUdHhPdDRaSVRWb0Fvb0NrRTdRekpEaUlIZ1hJU25aOUZKbzVJVzhIbmtYT0hMMmpidw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Goldman Sachs reached its $750 billion sustainable finance goal ahead of schedule.",
+   "excerpt": "Goldman Sachs hits $750B sustainable finance goal early Banking Dive"
+  },
+  {
+   "title": "Goldman Sachs hits $750B sustainable finance goal early",
+   "url": "https://www.bankingdive.com/news/goldman-sachs-hits-750-billion-sustainable-finance-goal-early/877115/",
+   "source": "Banking Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Goldman Sachs reports early achievement of its $750B sustainable finance goal, having facilitated approximately $760 billion toward climate transition and underserved communities.",
+   "excerpt": "The bank has facilitated roughly $760 billion toward the climate transition and supporting underserved communities, according to a sustainability report issued Thursday."
+  },
+  {
+   "title": "FDIC cuts budget and staff, finalizes stablecoin rule",
+   "url": "https://www.bankingdive.com/news/fdic-budget-staff-cuts-stablecoin-hill-consolidation-large-bank-supervision/877109/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-11",
+   "ai_summary": "The FDIC announces budget and staff reductions, with over half of the 243 employee cuts linked to consolidating responsibilities for supervising, monitoring risk, and resolving large institutions.",
+   "excerpt": "More than half of the 243 employee cuts stem from a consolidation of responsibilities related to the supervision, risk monitoring and resolution functions for large institutions, FDIC Chair Travis Hill said."
+  },
+  {
+   "title": "Banking cannabis doesn’t always warrant a SAR, FinCEN says",
+   "url": "https://www.bankingdive.com/news/banking-cannabis-doesnt-always-warrant-a-sar-fincen-says/877112/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-11",
+   "ai_summary": "FinCEN issues new guidance stating that banking cannabis transactions do not always require a suspicious activity report, updating its 2014 rules that treated cannabis as a dangerous drug.",
+   "excerpt": "Fresh guidance supersedes FinCEN’s most recent cannabis-related rules from 2014, which leaned on the notion that cannabis was a “dangerous drug.”"
+  },
+  {
+   "title": "Summit Credit Union Partners with Mahalo Banking to Transform Digital Member Experience - FF News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc08zZFlFWlk4YzQycmNyaUxLWjlfdmVxMXFCOWYzQ2ZXajJpUVFDSnZRMk5Ua2hYemdkMGM4NXdyb3k2UGVFa0xUak9NU3JfVkdmbFBjX3RqbTdQeDZObkFZNjJjLU9UVlNYS0htdVQ0Qnl1YVJiemhDbS1wcS1tREJiSXN2TFdRLTNlSUIxNk1GTlZxTm53REZ3ZktXNFNmSnZCVmdlc0hldWl3dEtLNndlNA?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Summit Credit Union partners with Mahalo Banking to transform digital member experience.",
+   "excerpt": "Summit Credit Union Partners with Mahalo Banking to Transform Digital Member Experience FF News"
+  },
+  {
+   "title": "Rogo Secures $400 Million for Its Banking AI - Brief IA",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmNfSUhxMUdpWE1uSHJLdHRWSEFER1pNTVQ4Z1Q0LTIxd2s3VENkSUZXZkdYdXZBOUtMLXhfa3Bpekg4WWlJRl9uMDQyQ3RGYUxlWTM4YmRzQWxvOUlhVjNnbmUwdU1uR1gyd3JmVUdLZU1IbE9vbzVrZEtyVFBHUV9QWHR0bHd2ZWJvSVZMY3FJaWhVbHc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Rogo secures $400 million for its banking AI.",
+   "excerpt": "Rogo Secures $400 Million for Its Banking AI Brief IA"
+  },
+  {
+   "title": "BNPL provider Affirm gets FDIC approval to establish a bank",
+   "url": "https://www.finextra.com/newsarticle/48890/bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-11",
+   "ai_summary": "BNPL provider affirm receives regulatory approval to establish an industrial bank charter.",
+   "excerpt": "Buy now, pay later provider Affirm has received regulatory approval for an industrial bank charter."
+  },
+  {
+   "title": "Western Union can’t halt Intermex deal, court says",
+   "url": "https://www.paymentsdive.com/news/western-union-cant-halt-intermex-deal-court-says/877100/",
+   "source": "Payments Dive",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-11",
+   "ai_summary": "The Delaware Court of Chancery prohibited Western Union from terminating its purchase of International Money Express, at least for now.",
+   "excerpt": "The cross-border payments company was prohibited by the Delaware Court of Chancery from terminating its purchase of International Money Express, at least for now."
+  },
+  {
+   "title": "Affirm’s charter application gets FDIC approval",
+   "url": "https://www.bankingdive.com/news/affirm-fdic-bank-charter-approval-nevada/877102/",
+   "source": "Banking Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Affirm receives FDIC approval for its charter application, securing deposit insurance and planning to launch its bank next summer.",
+   "excerpt": "The buy now, pay later company secured deposit insurance from the agency and aims to launch its bank next summer."
+  },
+  {
+   "title": "Affirm wins FDIC bank approval",
+   "url": "https://www.paymentsdive.com/news/affirm-wins-fdic-bank-approval/877096/",
+   "source": "Payments Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Affirm secured deposit insurance from the FDIC and plans to launch its bank next summer.",
+   "excerpt": "The buy now, pay later company secured deposit insurance from the agency and aims to launch its bank next summer."
+  },
+  {
+   "title": "Visa picks France for new European data centre",
+   "url": "https://www.finextra.com/newsarticle/48889/visa-picks-france-for-new-european-data-centre?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Visa announces plans to open a European data centre in Greater Paris by summer 2028 to enhance payment resilience and security.",
+   "excerpt": "Visa says it will establish a European data centre in the Greater Paris area by the summer of 2028 in a move designed to boost the resilience and security of payments across the region."
+  },
+  {
+   "title": "How JPMorgan, Wells Fargo and others prioritize cyber defenses - Banking Dive",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTDZfeUtpSnRWbzhwZ09jMzA5UjQwVHA5WDl6dlU5UkpLaW94ZkJabk40Q094Q3V4VXlfdy1YTm9TR1o2RUgwRTdnRkFVZ0FVZ08zb0hHTGpIWVgxN3hQQlNsei04ZVZOYXJkZUp4c1RZUEM0S3UyU2F1b3BlQWhpbUpYeXFNbVhMSjJ2YWVUNUNha0RDOThpN1dTMG5Jc0ItT0lla1VxaTk?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "JPMorgan, Wells Fargo and other banks are focusing on strengthening cyber defenses to protect their operations.",
+   "excerpt": "How JPMorgan, Wells Fargo and others prioritize cyber defenses Banking Dive"
+  },
+  {
+   "title": "Tampa Bay Federal Credit Union Selects Alkami to Transform Its Digital Banking Experience - PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMUlYUkZsVTJ4dm5MRlQ1UzU4UmpSakxxR1Q0UGpybk5hbmtwRXFXRzB5c01ZdERUUmJwYWdWSHFoMzdJNHN0VVR3OWU5QUM3eEpDeVZvSDhTTFVFUmJNUGkxXzNrSnJnR2Nqa25Ebl9EVmlvNUZILTQtYVNnY29LdlZ2aEVxVDdGZ1MwR0t5Q0EtdWJncVd4Q0kzckR4Mm9GSWM0bThXLUEzRE5BT255U3B4cDFDQU9icmdoNks4LW53TnJRdG9SZDNobUtsemZnZUpoNUphQ05NR0dFbnc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Tampa Bay Federal Credit Union selects Alkami to transform its digital banking experience.",
+   "excerpt": "Tampa Bay Federal Credit Union Selects Alkami to Transform Its Digital Banking Experience PR Newswire"
+  },
+  {
+   "title": "How Citi, Ally and Charles Schwab gain value from AI investments",
+   "url": "https://www.bankingdive.com/news/citi-ally-charles-schwab-gain-value-ai-investments/877063/",
+   "source": "Banking Dive",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "Citi, Ally, and Charles Schwab emphasize pursuing only “game-changing” AI projects, focusing on trust and visibility as key strategic priorities.",
+   "excerpt": "Chasing only “game-changing” AI projects, focusing on trust and improving visibility are key strategic priorities, executives said Wednesday."
+  },
+  {
+   "title": "Mesh buys Aurex to connect stablecoins and Pix in Brazil",
+   "url": "https://www.finextra.com/newsarticle/48888/mesh-buys-aurex-to-connect-stablecoins-and-pix-in-brazil?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "Mesh acquires aurex capital to connect stablecoins with Brazil’s pix system, expanding its crypto payments network.",
+   "excerpt": "Crypto payments network Mesh has acquired Aurex Capital in a deal that give it a foothold in Brazil and enables it to connect stablecoins to the country's Pix system. Terms were not disclosed."
+  },
+  {
+   "title": "Reserve Bank of New Zealand takes site offline to fix potential vulnerabilities",
+   "url": "https://www.finextra.com/newsarticle/48887/reserve-bank-of-new-zealand-takes-site-offline-to-fix-potential-vulnerabilities?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Reserve bank of new zealand takes its website offline to address potential vulnerabilities in a proactive manner.",
+   "excerpt": "The Reserve Bank of New Zealand has taken its website offline in a \"proactive\" move while it fixes \"potential vulnerabilities\"."
+  },
+  {
+   "title": "Mbank selects Temenos SaaS for core banking - The Paypers",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXV0c2lhcGt1OHpjSWRzVkM2RkhjODItSTk3NnVPN0EwZ2FGOU1kMVpLRnFLT0psLS0wbkxpQWdWZzEwWkpyWVFYQlJ1UXFmbWVRcGtQQ0YzN1ZtSmY5dllSQ0VyTk96SDZTWE1oYTVYLVc4TThTRkluVFR3V1dJdWRNVGU1WjNxaUNsc3RfUzQ2TzVkLUlBazVGeGMzQ3RlRlE?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Mbank selects Temenos SaaS for core banking.",
+   "excerpt": "Mbank selects Temenos SaaS for core banking The Paypers"
+  },
+  {
+   "title": "How JPMorgan, Wells Fargo and others prioritize cyber defenses",
+   "url": "https://www.bankingdive.com/news/jpmorgan-wells-fargo-bofa-capital-one-cyber-defenses-spending-ai/877049/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-11",
+   "ai_summary": "One bank executive cited an “unconstrained” budget to fight the threat of cyberattacks, another conjured the atmosphere of a “race,” and at least one big bank wants to portray itself as “never down.”",
+   "excerpt": "One bank executive cited an “unconstrained” budget to fight the threat of cyberattacks. Another conjured the atmosphere of a “race.” And at least one big bank wants to portray itself as “never down.”"
+  },
+  {
+   "title": "Rare Earths: The Small Market Behind a Global Power Struggle",
+   "url": "https://internationalbanker.com/finance/rare-earths-the-small-market-behind-a-global-power-struggle/",
+   "source": "International Banker",
+   "category": "📈 Market",
+   "date": "2026-12-11",
+   "ai_summary": "Rare-earth metals are essential for manufacturing products such as the magnets used in electric-vehicle motors, and China’s dominance in processing these materials has made it the global leader in their production.",
+   "excerpt": "Rare-earth metals are essential to manufacturing products such as the magnets used in electric-vehicle motors. China’s dominance in processing these materials has made it the global leader in their production. Other gove…"
+  },
+  {
+   "title": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN3Y2cUJuQlBYYXpqNlZBTE1kOE1LcnpxMzl3bXR1VnViaHhKQVIydlJ0R2puTGVreVNteWl1VDZodGpzTnFuRXR6cGhYTFlyU0JpbGVQVzQyQjdoXzZCb1dfbnU0cy1URGVfQ2lsd1B1d0dKWkpLUS15NTQ2WUpILVdUTVpsUXIyeFFUcGx1SmtFLTN2TFZ2ZDZjQVdodDlqbjNtS1l2dkFfZlVfYUo5WHJ3NA?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Goldman is considering reducing junior banker hiring as AI-driven savings become more prevalent.",
+   "excerpt": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold Bloomberg.com"
+  },
+  {
+   "title": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? - Crunchbase News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTFuNWU0amNuOHNaU3dKRjdRWEJqdnV6d0VPOS1YYkxKSDEtRW1Oc0N2Z1R4TGl4ajEyaUlhMmlMNGg3MUNBcEdTOUpXY18zaWs3QUhCaHRjYUI3RWxEZ0JoTjJnZXA3SVFiTV9xdVQwaFNscUVYUmxuOEdqalA5a0Zpc0ZPMklKaGY1QjhJMmFPMkE5a1BWSl9OVnR4MWxoYnNyWk13?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
+   "excerpt": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027? Crunchbase News"
+  },
+  {
+   "title": "Goldman Sachs scraps Bitcoin income ETF after $2.25 billion NEOS acquisition - Crypto News",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkZW1xMURvUGdOS1dtY0QwN0hBZFZ3S0JmSEpkU3Q2dE9FaTc3OEE3a1ZvQlh0bVlFRjRVSmduZnhRVW44NFJ1YzZ0c0hjNld5Rl9RdVpDcmZkMmpyX0lzUUE5M1hzRkFvcnNmNg?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "Goldman Sachs has decided to discontinue its Bitcoin income ETF following the acquisition of NEOS for $2.25 billion.",
+   "excerpt": "Goldman Sachs scraps Bitcoin income ETF after $2.25 billion NEOS acquisition Crypto News"
+  },
+  {
+   "title": "Santander, BBVA & CaixaBank Pool Fraud Data via FrauDfense - FinTech Magazine",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZWFfVWdPLVNVVWZ0Q3NFVThwQ2s4RjdUdWlVQzBQX040UWdLSDU0LVZPVm1URzJ1QjZ6S2Eydl9lVkF6WDloSUtXOFNvTUFRVExrQ0pvTTEtSGpURF9CT3I1Tk5ULXoyZjVkNnRoaG1XMG8wMmlid3VFWi01dEpfVHV2YVNGbV9EOTBZNUM1b1BuSmhJWWlTTi1CWXE?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "Santander, BBVA and CaixaBank are collaborating to share fraud data through FrauDfense.",
+   "excerpt": "Santander, BBVA & CaixaBank Pool Fraud Data via FrauDfense FinTech Magazine"
+  },
+  {
+   "title": "ICYMI fintech funding round-up: Dotfile, Trackk, Ozav, and more - FinTech Futures",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTFXcUJIUk0xZHpTT0VsTllFcnZDV3ZLZGYzUE90eVBHdWRQYXJpWVRiUVJhOVg3UzhkOWFBQk81S2kwTl9zRlI1Ql85UmhUYWNhQ3ZydWhWdGd1Si1NNFNkUDFad2V5Q2w5a0tySGxYeDNTeXRONEVfcUtCelVQQTYybVlsenFhcWJZa2pUOVZqMmlLS1UtUHFyc3dXUEpnNS1EUTljc2RnTjNqMkFJLUhmVXA?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "ICYMI fintech funding round-up: Dotfile, Trackk, Ozav, and more",
+   "excerpt": "ICYMI fintech funding round-up: Dotfile, Trackk, Ozav, and more FinTech Futures"
+  },
+  {
+   "title": "Open banking-based A2A payments: enabling high-value billing and transactions - UK Finance",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOXy1UTWt4NnBQRlRPbkxlX29taFVBNkFka1liMnFRV3J6RHg5UlM3MlBRWGI3dExkNTl0S3FEVjRVbW9NR2FvdUkyblJGWDVQMEN6eHVhdkEzZXhIYTc5WU8wZ0FWRUU5TFZZcjFPN2R3Zjl2cnJfZjlpQkhreDlVcFlEeF92LUpnZldldGpWenRtWkRfdllJNTJLRGhUa2VFODNVb1M1MUxxcnJ3SThSS1o3cFdOQWp1d0FrMXY4WGI4eV9mQXc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Open banking-based A2A payments enable high-value billing and transactions.",
+   "excerpt": "Open banking-based A2A payments: enabling high-value billing and transactions UK Finance"
+  },
+  {
+   "title": "Summit Credit Union Selects Mahalo Banking to Drive Ongoing Digital Banking Innovation - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBiWTNqODVfZEJEVWFlLWgwRFZTcU5VdTNCLVVQYzZTMmY3djdlM2VtOTQyc2NCQ0tiakcw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Summit Credit Union Selects Mahalo Banking to Drive Ongoing Digital Banking Innovation",
+   "excerpt": "Summit Credit Union Selects Mahalo Banking to Drive Ongoing Digital Banking Innovation Howl.Link"
+  },
+  {
+   "title": "Temenos Named Best Core Banking System at Banking Tech Awards 2026 - Temenos",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnhaTTdDTDBqZFhualdwMXR5NkNGTk16Vkx6UDZNcHMtVUFzYkkxUkhlZjUzVXhnUTZEM1ZDNHZSVVpOdjVSbUNvWmJTM19uTm9Ub1NMX3hZTE5tMjlFRVJzZlhQZHlnZXFTQzIxNU82WmJZa0tNSldQLVBhY2hSZjB0VEFoaDN1VF9UU2o2MHJPVXdfUVY1WVI1T2hBQl91TXpRN0VzTDc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Temenos Named Best Core Banking System at Banking Tech Awards 2026",
+   "excerpt": "Temenos Named Best Core Banking System at Banking Tech Awards 2026 Temenos"
+  },
+  {
+   "title": "Mbank selects Temenos SaaS to modernise core and digital banking in UAE - IBS Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNejZncnVKTC1pOHRtLWx0NjFQUEROcWg2eEhvTWpoT2hjdzVVNnR5MzFmdnFHckdmTzRuZ0dNTGRRX1hLSzNuUUlNWU9mOEhnRm1EVWtXR19WUEFIQkJrektsSnJsczZEempaeS1aQzR6a0RpLUtTaHQyQVZtNjQ3WkZadXprc2Fwb2VyNVhSMGRyMWk4aUNfNGltMEI3ampOSXUxSlAxMGtHbGU0NFpN?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Mbank has chosen Temenos SaaS to upgrade its core and digital banking platforms in the UAE. This move aims to modernise the bank’s operations and enhance customer experience.",
+   "excerpt": "Mbank selects Temenos SaaS to modernise core and digital banking in UAE IBS Intelligence"
+  },
+  {
+   "title": "Goldman Sachs Scraps Bitcoin Income ETF Launch Weeks After NEOS Acquisition - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1COUhaaEUwMF9KY2VXSzlhM0g3XzRVMGVmSGU3RTVnczFwS2M5TEpoc0psLV9WUldWNk10dGVROU9WTzhCYU92eFRadUREWUxrbEQyY01DZ3lyZklfMlBUU3F3OUc3bGdtSFZyTGtQNTFJamtIaXc?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "Goldman Sachs Scraps Bitcoin Income ETF Launch Weeks After NEOS Acquisition",
+   "excerpt": "Goldman Sachs Scraps Bitcoin Income ETF Launch Weeks After NEOS Acquisition BigGo Finance"
+  },
+  {
+   "title": "REG - JPMorgan Japanese IT - Final Results - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNal9mb3p5cnFHZzA4cm9CX2tsQjFydndKTGRrZDQxR1M5SEVMTGhqVXNhT2k3cVFfbGFLUDlwaFlsUnYtOVdkMlpDLVpOcU9MQ1NuZTB5V2pSUEQzR1hxM2UyUWJQYXZZQW94ZUJnTHY1emwwNzhWSkdRZFRUOFpvZUpESlNTbEZGS2ZBUXNpS2ltVFd6eXlNWVdRTnE0OEFGc2hQcGdTeEM2bkU2SzkzUXNZZ0s?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "The final results of JPMorgan’s Japanese IT project are reported on TradingView.",
+   "excerpt": "REG - JPMorgan Japanese IT - Final Results TradingView"
+  },
+  {
+   "title": "GXS Group takes a holistic approach to making digital banking more intuitive - The Digital Banker",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb0pjbVh6ZHVrRmpJZml3eFlpNnpaTmpIbXlldUhhSHFLRF83QWRzTHY2M0x2ZTdTeG5XZEEyNjA5b2h3UzNfaWhuLU1QbHdDQThTODJ6U2NDdWNhcUZSUnpZRGdIakJTY2ZyTGtuQzVIUjgtc3RNeU9ydFBodEE0V3VSeGR2emNweG5QZ0VkSzVTbVcwZC1UcUJ4eTlSZlR1Tk1DellQV3NWZw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "GXS Group takes a holistic approach to making digital banking more intuitive.",
+   "excerpt": "GXS Group takes a holistic approach to making digital banking more intuitive The Digital Banker"
+  },
   {
    "title": "Rogo raises $400m for financial services AI OS",
    "url": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -30,6 +309,33 @@
    "date": "2026-12-10",
    "ai_summary": "Dun & Bradstreet Partners with Databricks to Power AI Assistants for Banks and Insurers - FF News",
    "excerpt": "Dun & Bradstreet Partners with Databricks to Power AI Assistants for Banks and Insurers FF News"
+  },
+  {
+   "title": "GeniosAI as Lloyds veteran Derek Whigham as senior security advisor",
+   "url": "https://www.finextra.com/pressarticle/111942/geniosai-as-lloyds-veteran-derek-whigham-as-senior-security-advisor?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-10",
+   "ai_summary": "GeniosAI appoints Lloyds veteran Derek Whigham as senior security advisor to enhance its financial intelligence platform, addressing rising security and governance concerns in financial organizations.",
+   "excerpt": "As financial organizations face increasing security and governance concerns, geniosAI, the financial intelligence platform that transforms how institutions analyze, decide, and build on their expertise, today announced t…"
+  },
+  {
+   "title": "Summit Credit Union picks Mahalo for digital banking services",
+   "url": "https://www.finextra.com/pressarticle/111941/summit-credit-union-picks-mahalo-for-digital-banking-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "Summit credit union selects mahalo banking as its new digital banking provider to support continued investment in digital banking and enhance member experience.",
+   "excerpt": "Greensboro, N.C.-based Summit Credit Union (‘Summit’) has selected Mahalo Banking as its new digital banking provider. The partnership will support Summit’s continued investment in digital banking by enhancing the member…"
+  },
+  {
+   "title": "Dort Financial Credit Union chooses CheckAlt for lockbox services",
+   "url": "https://www.finextra.com/pressarticle/111940/dort-financial-credit-union-chooses-checkalt-for-lockbox-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-10",
+   "ai_summary": "Dort financial credit union expands its relationship with checkalt to include lockbox services, leveraging integrated receivables and payment processing solutions.",
+   "excerpt": "CheckAlt, a leader in integrated receivables and payment processing solutions, today announced that Dort Financial Credit Union ($2.4 billion in assets) has expanded its relationship with CheckAlt to include lockbox serv…"
   },
   {
    "title": "Fed finalizes Basel, G-SIB surcharge rules",
@@ -75,6 +381,15 @@
    "date": "2026-12-10",
    "ai_summary": "How TD balances speed and security in digital banking - BetaKit",
    "excerpt": "How TD balances speed and security in digital banking BetaKit"
+  },
+  {
+   "title": "See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2JwTFFxem9mUDRhQ0VQM2ExU2ZESnhIeXljQ2s1SFJ3ZEJOMW5Wd1FOVlk3djRqTW94eExFb0dzVjhoRzYyaUIxMHFJR3NHMTh3aWRqSUZXWW94bi0wSWdEYmxpZHd3VWNxUlBrUnJBUHVUMy1ycElCUjFUSnBrYWJNQ2dya00xZjY0WG1iOFI5WC1wcGt6M3B1NTdZMTdrTmhFV1VZV0lpajQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "JPMorgan’s proposed London skyscraper features a pyramid-shaped design.",
+   "excerpt": "See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper WSJ"
   },
   {
    "title": "PayPal brings BNPL options to Apple Pay",
@@ -174,6 +489,15 @@
    "date": "2026-12-10",
    "ai_summary": "Goldman Sachs is automating parts of banking while trying to protect the human judgment banking runs on.",
    "excerpt": "Goldman Sachs is automating parts of banking while trying to protect the human judgment banking runs on Tearsheet"
+  },
+  {
+   "title": "Just How Much Does Global Economic Growth Depend on the AI Boom?",
+   "url": "https://internationalbanker.com/finance/just-how-much-does-global-economic-growth-depend-on-the-ai-boom/",
+   "source": "International Banker",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-10",
+   "ai_summary": "Activity related to producing equipment and constructing buildings for artificial intelligence is surging, delivering immediate benefits to the local areas where it takes place, and the economic boom’s spread is being examined.",
+   "excerpt": "Activity related to producing equipment and constructing buildings for artificial intelligence is surging, delivering immediate benefits to the local areas where it takes place. How well this economic boom spreads across…"
   },
   {
    "title": "Qatar Central Bank rolls out open banking framework - FinTech Futures",
@@ -660,6 +984,15 @@
    "date": "2026-12-08",
    "ai_summary": "General Mills faces earnings pressure as UBS sees limited upside from results - Proactive financial news",
    "excerpt": "General Mills faces earnings pressure as UBS sees limited upside from results Proactive financial news"
+  },
+  {
+   "title": "General Mills faces earnings pressure as UBS sees limited upside from results - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaWQ0a2JuYldnNU9OZTV5SUZqY21oQWpKc1Fmekt2Q1ZnSG41Zktqa3JnNWhtQnZHTktVajV5b3k5U2pEZjFaUHJDM2NwQlBUeEVhSDVRSmNVQVVBb1hxakZxRVFEM2YzMEktN2JGRWMwZVF2X2JRcDBGSjJHaEJYQWlBUENIbDFtamtNbC1fTDNIbDJXNmlfVA?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-08",
+   "ai_summary": "General Mills faces earnings pressure as UBS sees limited upside from results",
+   "excerpt": "General Mills faces earnings pressure as UBS sees limited upside from results Yahoo Finance"
   },
   {
    "title": "T‑Mobile outlines network-led growth plan - Briefs Finance",
