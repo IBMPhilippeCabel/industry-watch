@@ -1,17 +1,116 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-10T07:26:00Z",
+ "updated": "2026-12-11T01:16:00Z",
  "briefing": {
-  "date": "2026-12-10",
-  "hook": "Pet food news today highlights obesity focus, new supplement trends, and holiday product launches.",
+  "date": "2026-12-11",
+  "hook": "Pet food news today highlights holiday product pushes, market growth in cat nutrition, and evolving regulatory standards across the globe.",
   "categories": {
-   "📈 Market": "Industry associations urge passage of the 2026 Farm Bill to support the sector.",
-   "⚖️ Regulation": "Pet owners prioritize nutrition and safety over sustainability claims, while Germany leads EU pet food production.",
-   "💡 Innovation": "Veterinarians call for clearer feeding guidance to treat obesity as a disease, and cat supplement makers emphasize species-specific formulations.",
-   "🤝 M&A": "Mars Petcare launches holiday-themed treats and toys for dogs and cats, expanding its seasonal product line."
+   "📈 Market": "Growth in cat nutrition and fresh‑frozen products helped retailers deliver a third straight quarter of positive comparable sales growth.",
+   "⚖️ Regulation": "New standards, customs rules and tax incentives in Asia address food safety, welfare, training and consumer incentives.",
+   "💡 Innovation": "Pet parents increasingly view treats as an affordable luxury, prompting marketers to balance affordability, quality and indulgence.",
+   "🤝 M&A": "Mars Petcare’s holiday product launches and Brazil’s second‑largest producer’s expansion plans signal continued strategic moves in the pet food sector."
   }
  },
  "articles": [
+  {
+   "title": "Mealworms, mushrooms, cultivated meat: Petfood Industry News Quiz Dec. 4-10",
+   "url": "https://www.petfoodindustry.com/blogs-columns/news-hound/article/16581002/mealworms-mushrooms-cultivated-meat-petfood-industry-news-quiz-dec-410",
+   "source": "Petfood Industry",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-10",
+   "ai_summary": "Mealworms, mushrooms, cultivated meat: Petfood Industry News Quiz Dec. 4-10 — See how well you understand the research, market forces and regulatory questions shaping pet food.",
+   "excerpt": "See how well you understand the research, market forces and regulatory questions shaping pet food."
+  },
+  {
+   "title": "Mars Petcare highlights holiday offerings for dogs, cats",
+   "url": "https://www.petfoodprocessing.net/articles/21149-mars-petcare-highlights-holiday-offerings-for-dogs-cats",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-10",
+   "ai_summary": "Mars Petcare highlights holiday offerings for dogs, cats — The company put a spotlight on a range of festive products from its CESAR®, GREENIES™ and TEMPTATIONS™ brands.",
+   "excerpt": "The company put a spotlight on a range of festive products from its CESAR®, GREENIES™ and TEMPTATIONS™ brands."
+  },
+  {
+   "title": "Study: Many pet parents misjudge the cost of preventive care",
+   "url": "https://www.petfoodprocessing.net/articles/21148-study-many-pet-parents-misjudge-the-cost-of-preventive-care",
+   "source": "Pet Food Processing",
+   "category": "💡 Innovation",
+   "date": "2026-12-10",
+   "ai_summary": "Study: Many pet parents misjudge the cost of preventive care — More than 80% of pet parents worry about the rising cost of veterinary care, yet many misjudge the price of routine preventive services.",
+   "excerpt": "More than 80% of pet parents worry about the rising cost of veterinary care, yet many misjudge the price of routine preventive services."
+  },
+  {
+   "title": "Pet treats become an affordable luxury",
+   "url": "https://www.petfoodprocessing.net/articles/21147-pet-treats-become-an-affordable-luxury",
+   "source": "Pet Food Processing",
+   "category": "💡 Innovation",
+   "date": "2026-12-10",
+   "ai_summary": "Pet treats are becoming an affordable luxury as budget-conscious owners rethink purchases, prompting marketers to balance affordability, quality, and indulgence.",
+   "excerpt": "Packaged Facts research shows budget-conscious pet owners are rethinking treat purchases, challenging marketers to balance affordability, quality and indulgence."
+  },
+  {
+   "title": "Cat nutrition, veterinary diets support Petco’s Q3 growth",
+   "url": "https://www.petfoodprocessing.net/articles/21146-cat-nutrition-veterinary-diets-support-petcos-q3-growth",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-10",
+   "ai_summary": "Growth in cat nutrition, veterinary diets, and fresh-frozen products helped the retailer deliver a third straight quarter of positive comparable sales growth.",
+   "excerpt": "Growth in cat nutrition, veterinary diets and fresh-frozen products helped the retailer deliver a third straight quarter of positive comparable sales growth."
+  },
+  {
+   "title": "Mars Petcare highlights holiday offerings for dogs, cats - Pet Food Processing",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONVVHbXhCRzVLOGdFT3ZZUDZtQ29CSWFjUVN0SDg4ajM1VXpTY2ZPRTRXUnU1cGtnY2ZzajRoN1BFNzViaXJNWHRSNUd6SGpqd2Y5ckxmY214aDBiYUFVSm5HZ2Fia2h4dTZSRWFzYmdRY0ZMVXo0bzBxZUZXc0ZzY0EydXROdHNjM2RUejdCQ2E4NVpLZVBvbTZVWjFneG5ZaFpPMDEzbw?oc=5",
+   "source": "Mars Petcare (Google News)",
+   "category": "🤝 M&A",
+   "date": "2026-12-10",
+   "ai_summary": "Mars Petcare highlighted holiday offerings for dogs and cats in a recent Pet Food Processing feature.",
+   "excerpt": "Mars Petcare highlights holiday offerings for dogs, cats Pet Food Processing"
+  },
+  {
+   "title": "Petco lowers FY26 outlook: spending pressures intensify, cat category drives growth",
+   "url": "https://globalpetindustry.com/news/petco-lowers-fy26-outlook-spending-pressures-intensify-cat-category-drives-growth/",
+   "source": "Global Pet Industry",
+   "category": "📈 Market",
+   "date": "2026-12-10",
+   "ai_summary": "Petco reported net sales of $1.5 billion for the third quarter of fiscal year 2026, with comparable sales edging up 0.2% despite a 0.3% year-over-year decline in net sales.",
+   "excerpt": "Petco reported net sales of $1.5 billion (€1.4B) for the third quarter (Q3) of fiscal year (FY) 2026, ended 31 October, down 0.3% year over year (YoY). Comparable sales, however, edged up 0.2%, marking the pet retailer’s…"
+  },
+  {
+   "title": "Interview: How is Brazil’s second-largest pet food producer taking on the US market?",
+   "url": "https://globalpetindustry.com/news/interview-how-is-brazils-second-largest-pet-food-producer-taking-on-the-us-market/",
+   "source": "Global Pet Industry",
+   "category": "🤝 M&A",
+   "date": "2026-12-10",
+   "ai_summary": "The interview discusses how Brazil’s second-largest pet food producer is expanding internationally by exporting to the US and taking further steps to strengthen its presence.",
+   "excerpt": "MBRF Pet, the pet food division of Brazilian food manufacturer MBRF – formed by the merger of Marfrig and BRF – has taken two steps to strengthen its international presence: the company began exporting to the US and inve…"
+  },
+  {
+   "title": "Changing the market: What 'type' of impact do you want to make?",
+   "url": "https://www.petfoodindustry.com/blogs-columns/ingredient-issues/article/15836758/changing-the-market-what-type-of-impact-do-you-want-to-make",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-10",
+   "ai_summary": "Changing the market: What 'type' of impact do you want to make? No description available.",
+   "excerpt": "null"
+  },
+  {
+   "title": "Cat owners prioritize value for cat food",
+   "url": "https://www.petfoodindustry.com/blogs-columns/something-to-chew-on/article/15836583/cat-owners-prioritize-value-for-cat-food",
+   "source": "Petfood Industry",
+   "category": "📈 Market",
+   "date": "2026-12-10",
+   "ai_summary": "Cat owners prioritize value for cat food — Cat food spending may have remained steady, but cat owners expect premium and other cat food claims to be justified and prove...",
+   "excerpt": "Cat food spending may have remained steady, but cat owners expect premium and other cat food claims to be justified and prove..."
+  },
+  {
+   "title": "Pet food shoppers and feast-or-famine macroeconomic trends",
+   "url": "https://www.petfoodindustry.com/blogs-columns/market-report/article/15836776/pet-food-shoppers-and-feastorfamine-macroeconomic-trends",
+   "source": "Petfood Industry",
+   "category": "📈 Market",
+   "date": "2026-12-10",
+   "ai_summary": "Pet food shoppers and feast-or-famine macroeconomic trends No description available.",
+   "excerpt": "null"
+  },
   {
    "title": "Treat pet obesity as a disease, prevent it with communication",
    "url": "https://www.petfoodindustry.com/pet-obesity/article/15837270/treat-pet-obesity-as-a-disease-prevent-it-with-communication",
@@ -1658,177 +1757,6 @@
    "date": "2026-11-11",
    "ai_summary": "Hill’s Pet Nutrition focuses on cat food as a key growth area, reporting a 5.6% YoY increase in net sales to $1.2 billion in Q3 FY2026. The segment accounts for 22% of the group’s total net sales, highlighting its importance to the company’s strategy.",
    "excerpt": "Hill’s Pet Nutrition recorded a 5.6% year-over-year (YoY) increase in net sales to $1.2 billion (€1.04B) in the third quarter (Q3) of fiscal year (FY) 2026, accounting for 22% of the group’s total net sales. Organic sale…"
-  },
-  {
-   "title": "How Mars Is Investing in the Future of British Manufacturing - Mars, Incorporated",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMk9hQTNvWWZiY0l2VGVwUlo1OHlHUVdpT0c2aEJGVkkyYmJ1U2VmcnZJZHJqNVZyVm5ZaFVyQkxTMDAyUm4yRERpSkZsR2huR3M3NExDSmp0VjROSGZfTFZCUzJKVHRCX0VEd05BZjJXV3F2cXBWQkJTSGd3bGpiQWlINEVaem9DNzR0SDdhZnhPMVVHbkZMcVdLMjYzaE5pNWpDNGNyNDBGVkk?oc=5",
-   "source": "Mars Petcare (Google News)",
-   "category": "🤝 M&A",
-   "date": "2026-11-10",
-   "ai_summary": "Mars, Incorporated is investing in the future of British manufacturing.",
-   "excerpt": "How Mars Is Investing in the Future of British Manufacturing Mars, Incorporated"
-  },
-  {
-   "title": "Bison co-products in pet food support regenerative ranching",
-   "url": "https://www.petfoodindustry.com/sustainable-dog-and-cat-food/article/16425094/bison-coproducts-in-pet-food-support-regenerative-ranching",
-   "source": "Petfood Industry",
-   "category": "💡 Innovation",
-   "date": "2026-11-10",
-   "ai_summary": "Bison co-products in pet food support regenerative ranching. At West Bijou Ranch, bison ranchers explained how pet food ingredients, whole-animal utilization and grazing management contribute.",
-   "excerpt": "At West Bijou Ranch, bison ranchers explained how pet food ingredients, whole-animal utilization and grazing management contribute..."
-  },
-  {
-   "title": "University and pet food industry partnerships drive research, train workforce",
-   "url": "https://www.petfoodindustry.com/business-strategy/article/15835012/university-and-pet-food-industry-partnerships-drive-research-train-workforce",
-   "source": "Petfood Industry",
-   "category": "💡 Innovation",
-   "date": "2026-11-10",
-   "ai_summary": "Partnerships between universities and pet food companies combine academic rigor with real-world manufacturing and marketplace experience. These collaborations aim to advance research and train a skilled workforce for the industry.",
-   "excerpt": "Partnerships between universities and pet food companies combine academic rigor with real-world manufacturing and marketplace..."
-  },
-  {
-   "title": "'We are strengthening the site's role within our regional supply network and ensuring we can continue to meet the needs of British pet owners for years to come' - Melton Times",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUzFzaTNUdXdKVHAtRFVZdDdXRjNBRXVYTFZWWjlCcGxBQkY4Q2JPVnNDdDZ4ckRfMHAzNVU1WHJNckFOZ1Ria2FCVUs0OWRJWWl6VzVaMTd3MlpPZFgxX21DUWdJNnBZZ2JUMl9LUVRCRzNYRnRpVHhHZ3Y1T1RibFlIUC1FbnpHMzlzbjI4TWk5UTRyTTR2QkY0SmdraXBXbVJnMFdMbE9ta1lhT0JOQnlKalNXVzA5d2c?oc=5",
-   "source": "Mars Petcare (Google News)",
-   "category": "🤝 M&A",
-   "date": "2026-11-10",
-   "ai_summary": "The company emphasizes strengthening the site’s role in the regional supply network to continue meeting British pet owners’ needs for years to come.",
-   "excerpt": "'We are strengthening the site's role within our regional supply network and ensuring we can continue to meet the needs of British pet owners for years to come' Melton Times"
-  },
-  {
-   "title": "Mars invest £161M into Leicestershire factory - Food Manufacture",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWNULTg4dGlrUGFLWkw1YWswUG1iYzhnRW9qTW4zTlIwaGdKOGZmLXZmbzVPVVZ3N0FTWGpXU2tleXhQUEktRlBCbzhFSHBEME8wVXFqeXZiOGlmRmhFQzA0YjdRbWdQU0o0QU5LclBUbm1FY1ZWLU9CcGhLdzVOQUptak81NWxyWnJfY3BLUDZKY24tQVVBV2E3a09vZw?oc=5",
-   "source": "Mars Petcare (Google News)",
-   "category": "🤝 M&A",
-   "date": "2026-11-10",
-   "ai_summary": "Mars will invest £161M to expand its Leicestershire factory, enhancing production capacity for pet food products.",
-   "excerpt": "Mars invest £161M into Leicestershire factory Food Manufacture"
-  },
-  {
-   "title": "ADM to focus on precision fermentation for future potential",
-   "url": "https://www.petfoodprocessing.net/articles/21066-adm-to-focus-on-precision-fermentation-for-future-potential",
-   "source": "Pet Food Processing",
-   "category": "📈 Market",
-   "date": "2026-11-10",
-   "ai_summary": "ADM is focusing on precision fermentation to support its future growth, with executives laying the groundwork for this approach.",
-   "excerpt": "The supplier’s executives are laying the foundation for precision fermentation to power its next phase of growth."
-  },
-  {
-   "title": "Fortifi acquires I.J. White, expands processing capabilities",
-   "url": "https://www.petfoodprocessing.net/articles/21065-fortifi-acquires-ij-white-expands-processing-capabilities",
-   "source": "Pet Food Processing",
-   "category": "🤝 M&A",
-   "date": "2026-11-10",
-   "ai_summary": "Fortifi has acquired I.J. White Systems, adding spiral cooling, freezing and conveying systems to its processing capabilities.",
-   "excerpt": "I.J. White Systems offers spiral cooling, freezing and conveying systems."
-  },
-  {
-   "title": "Bocce’s unveils holiday treats inspired by Elf movie",
-   "url": "https://www.petfoodprocessing.net/articles/21064-bocces-unveils-holiday-treats-inspired-by-elf-movie",
-   "source": "Pet Food Processing",
-   "category": "💡 Innovation",
-   "date": "2026-11-10",
-   "ai_summary": "Bocce’s has released holiday treats inspired by the Elf movie, featuring two new soft and chewy flavors.",
-   "excerpt": "The collection features two new soft and chewy treat flavors."
-  },
-  {
-   "title": "Mars announces £161m investment at historic Melton Mowbray factory - Hillingdon Times",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVG02YXVlUjBNUi0tcHBPd0xOV0pGTHBMWXo4R0lxSEFzMFZjX2dsMm92Q0ljdmxUdkt3X1Bncng2N1ZMYlpua244VkhUWkNmdXdOWEl3bGozS2luRkNscnRYd01BR0k4TmVmWERLcnBGUFRxVTVJTXBwSUF2czY0WTc0eFd4WkIxaTNGQ1JtYU1tYWI5YjI2TGc3ZGl1UXlVRHNIQlNPb0FNN09LTEhQUQ?oc=5",
-   "source": "Mars Petcare (Google News)",
-   "category": "🤝 M&A",
-   "date": "2026-11-10",
-   "ai_summary": "Mars announces a £161m investment at its historic Melton Mowbray factory. The announcement was reported by the Hillingdon Times.",
-   "excerpt": "Mars announces £161m investment at historic Melton Mowbray factory Hillingdon Times"
-  },
-  {
-   "title": "Pet supplements surge in Italy as specialist retail gains ground",
-   "url": "https://globalpetindustry.com/news/pet-supplements-surge-in-italy-as-specialist-retail-gains-ground/",
-   "source": "Global Pet Industry",
-   "category": "💡 Innovation",
-   "date": "2026-11-10",
-   "ai_summary": "Pet supplements are experiencing a surge in Italy as specialist retail channels gain traction, contributing to a 3.8% year-over-year growth in the Italian pet market, which reached €5.4 billion in July 2026.",
-   "excerpt": "The Italian pet market grew by 3.8% year-over-year (YoY) in July 2026, reaching €5.4 billion ($6.3B), according to the latest data from market research company Circana. Pet care ranks as the second-largest category by va…"
-  },
-  {
-   "title": "Beyond the price tag: the changing game of retail negotiations",
-   "url": "https://globalpetindustry.com/news/beyond-the-price-tag-the-changing-game-of-retail-negotiations/",
-   "source": "Global Pet Industry",
-   "category": "💡 Innovation",
-   "date": "2026-11-10",
-   "ai_summary": "Price continues to be a key factor in supplier‑retailer negotiations, but it is no longer the sole determinant as cost pressures and evolving consumer expectations reshape the pet industry.",
-   "excerpt": "Price remains central to supplier-retailer negotiations, but it is no longer the only deciding factor. As cost pressures and changing consumer expectations reshape the pet industry, commercial discussions are extending t…"
-  },
-  {
-   "title": "Formulating for pets: Why animal skin needs its own science",
-   "url": "https://globalpetindustry.com/news/formulating-for-pets-why-animal-skin-needs-its-own-science/",
-   "source": "Global Pet Industry",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Formulating for pets: Why animal skin needs its own science — The global pet care market is going through a shift driven by “skinification”, with brands focusing on mild, safe, natural and effective products backed by trustworthy labels. During a recent webinar co-hosted by GlobalP…",
-   "excerpt": "The global pet care market is going through a shift driven by “skinification”, with brands focusing on mild, safe, natural and effective products backed by trustworthy labels. During a recent webinar co-hosted by GlobalP…"
-  },
-  {
-   "title": "5 pet food supplier stocks outpace S&P 500 so far in 2026",
-   "url": "https://www.petfoodindustry.com/business-strategy/article/15834682/5-pet-food-supplier-stocks-outpace-sp-500-so-far-in-2026",
-   "source": "Petfood Industry",
-   "category": "💡 Innovation",
-   "date": "2026-11-10",
-   "ai_summary": "5 pet food supplier stocks outpace S&P 500 so far in 2026 — Darling Ingredients and SLB reversed their 2025 declines, while ADM and Sensient continued to outperform the broader market.",
-   "excerpt": "Darling Ingredients and SLB reversed their 2025 declines, while ADM and Sensient continued to outperform the broader market."
-  },
-  {
-   "title": "Best uses of AI in pet food from farm to bag to bowl",
-   "url": "https://www.petfoodindustry.com/business-strategy/article/15834656/best-uses-of-ai-in-pet-food-from-farm-to-bag-to-bowl",
-   "source": "Petfood Industry",
-   "category": "💡 Innovation",
-   "date": "2026-11-10",
-   "ai_summary": "Best uses of AI in pet food from farm to bag to bowl — Artificial intelligence is moving into pet food formulation, sourcing, production and marketing, but industry experts say the...",
-   "excerpt": "Artificial intelligence is moving into pet food formulation, sourcing, production and marketing, but industry experts say the..."
-  },
-  {
-   "title": "Stop demonizing the process: What really makes pet food nutritious",
-   "url": "https://www.petfoodindustry.com/blogs-columns/ingredient-issues/article/15834288/stop-demonizing-the-process-what-really-makes-pet-food-nutritious",
-   "source": "Petfood Industry",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Stop demonizing the process: What really makes pet food nutritious — Marketing may pit raw against cooked and frozen against freeze-dried, but true nutritional quality comes down to safety, digestibility...",
-   "excerpt": "Marketing may pit raw against cooked and frozen against freeze-dried, but true nutritional quality comes down to safety, digestibility..."
-  },
-  {
-   "title": "Petfood Industry evolves along with the market",
-   "url": "https://www.petfoodindustry.com/blogs-columns/something-to-chew-on/article/15834146/petfood-industry-evolves-along-with-the-market",
-   "source": "Petfood Industry",
-   "category": "📈 Market",
-   "date": "2026-11-10",
-   "ai_summary": "Petfood Industry evolves along with the market — The pet food industry and market have seen many developments over the past two decades, and the magazine (and its staff) has changed...",
-   "excerpt": "The pet food industry and market have seen many developments over the past two decades, and the magazine (and its staff) has changed..."
-  },
-  {
-   "title": "Changes are coming: FDA's GRAS proposal impacts animal food",
-   "url": "https://www.petfoodindustry.com/blogs-columns/pet-food-insights/article/15833854/changes-are-coming-fdas-gras-proposal-impacts-animal-food",
-   "source": "Petfood Industry",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Changes are coming: FDA's GRAS proposal impacts animal food — The FDA's proposed overhaul of the GRAS notification process would reshape how pet food ingredients reach the market, and AFIA...",
-   "excerpt": "The FDA's proposed overhaul of the GRAS notification process would reshape how pet food ingredients reach the market, and AFIA..."
-  },
-  {
-   "title": "Purina, Hill’s and Smucker strategies shift toward cat, wet and fresh",
-   "url": "https://www.petfoodindustry.com/business-strategy/article/15834675/purina-hills-and-smucker-strategies-shift-toward-cat-wet-and-fresh",
-   "source": "Petfood Industry",
-   "category": "💡 Innovation",
-   "date": "2026-11-10",
-   "ai_summary": "Purina, Hill’s and Smucker strategies shift toward cat, wet and fresh — Top pet food companies are targeting specific pet food segments for growth as broader category conditions remain uneven.",
-   "excerpt": "Top pet food companies are targeting specific pet food segments for growth as broader category conditions remain uneven."
-  },
-  {
-   "title": "Pet treats market grows to $13.5 billion",
-   "url": "https://www.petfoodindustry.com/blogs-columns/market-report/article/15833736/pet-treats-market-grows-to-135-billion",
-   "source": "Petfood Industry",
-   "category": "💡 Innovation",
-   "date": "2026-11-10",
-   "ai_summary": "Pet treats market grows to $13.5 billion — Packaged Facts data show cat treat households grew 31% since 2020, outpacing a 2% drop among dog treat buyers, as Gen Z adoption...",
-   "excerpt": "Packaged Facts data show cat treat households grew 31% since 2020, outpacing a 2% drop among dog treat buyers, as Gen Z adoption..."
   }
  ]
 }

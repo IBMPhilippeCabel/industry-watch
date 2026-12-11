@@ -1,17 +1,125 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-10T07:26:00Z",
+ "updated": "2026-12-11T01:16:00Z",
  "briefing": {
-  "date": "2026-12-10",
-  "hook": "K‑wellness trends, new fragrance launches, and strategic shifts shape today’s beauty landscape.",
+  "date": "2026-12-11",
+  "hook": "Today’s beauty landscape sees new launches, strategic streamlining, and a surge in K‑wellness, as brands pivot to digital engagement and sustainability.",
   "categories": {
-   "📈 Market": "K‑wellness ingestibles are set to boom in 2027, while retailers like Sephora and Boots push own‑brand ranges and the Amelia Knight Group faces UK manufacturing layoffs.",
-   "💄 Brands & Retail": "Athena Club doubles sales with TikTok‑driven fragrance, Paul Mitchell revives Baywatch glam, and Westfield seeks holiday shoppers while StockX monetises resale.",
-   "🤝 Strategy & M&A": "L’Oréal trims U.S. ambitions, Beach House expands with Standard Procedure, and CPPE acquires Forever Institut to grow its Swiss presence.",
-   "💡 Innovation & Regulation": "Beauty Tech Group joins FTSE 250, Goodbond Lab launches clinical‑style hair care, Estée Lauder spotlights skin longevity, Google highlights copper peptides, and Viablife blends ceramides with biotech."
+   "📈 Market": "K‑wellness and edible skincare are set to boom in 2027, while Watsons appoints a new CEO for seven Asian markets and brands like Litt Sun combine mineral sun with everyday skincare.",
+   "💄 Brands & Retail": "Athena Club’s TikTok‑driven fragrance sales surged, StockX turns closet sales into recurring engagement, and Westfield Century City seeks holiday shoppers with celebrity‑centric tactics.",
+   "🤝 Strategy & M&A": "Shiseido will launch Anessa in Europe in 2027, L’Oréal trims its U.S. portfolio, and Beach House Group expands by acquiring Australian sun‑care brand Standard Procedure.",
+   "💡 Innovation & Regulation": "Renude’s AI Skin Advisor won a breakthrough award, L’Oréal Paris partners with Alia Bhatt for Women For Worth, and Ouai’s Morocco mist will feature in Sephora pop‑ups."
   }
  },
  "articles": [
+  {
+   "title": "Jane Hertzmark Hudis, Kim Seymour and The Vitamin Shoppe Honored at CEW Cancer and Careers Luncheon",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/cew-cancer-and-careers-beauty-of-giving-2026-1239490305/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-10",
+   "ai_summary": "Jane Hertzmark Hudis, Kim Seymour and The Vitamin Shoppe Honored at CEW Cancer and Careers Luncheon — The 25th annual Beauty of Giving Luncheon gathered executives, founders and industry denizens — including William P. Lauder, Laura Geller and Veronique Gabai-Pinsky — at 583 Park Avenue.",
+   "excerpt": "The 25th annual Beauty of Giving Luncheon gathered executives, founders and industry denizens — including William P. Lauder, Laura Geller and Veronique Gabai-Pinsky — at 583 Park Avenue."
+  },
+  {
+   "title": "Shiseido’s sun care brand Anessa to make European debut in 2027 - Cosmetics Business",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOG1LNGo3X0g2c2hhYUFZTW51NmZDRmFKM0lOd1F5RUtVWWdKU3FkT3VVeDRBTDZIMThVVk5Qdkd5VF92aE90SlYwamRXZ05RbWJzOVVhNzhpZzk0Qm9wU3lCRXZpWm8xbUk1NF9TY0pDTjdZZHYtUXBSZThFSHFvRTlIWQ?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "Shiseido’s sun care brand Anessa to make European debut in 2027 - Cosmetics Business — Shiseido’s sun care brand Anessa to make European debut in 2027 Cosmetics Business",
+   "excerpt": "Shiseido’s sun care brand Anessa to make European debut in 2027 Cosmetics Business"
+  },
+  {
+   "title": "Ouai to channel ‘spirit of Morocco’ at Sephora pop-up for newest Ouai-cation fragrance",
+   "url": "https://www.cosmeticsbusiness.com/ouai-to-channel-spirit-of-morocco-at-sephora",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-10",
+   "ai_summary": "Ouai’s Morocco Hair & Body Mist will be highlighted at immersive Sephora pop‑ups in Austin and Boston this December.",
+   "excerpt": "Hair and body brand Ouai’s Morocco Hair & Body Mist will take center stage at the immersive experiences taking place in Austin and Boston in the US this December"
+  },
+  {
+   "title": "Selena Gomez’s Rare Beauty cosies up to Lola Blankets for limited-edition collaboration",
+   "url": "https://www.cosmeticsbusiness.com/selena-gomez-rare-beauty-cosies-up-to-lola-blankets",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-10",
+   "ai_summary": "Rare Beauty has released a limited‑edition collection with Lola Blankets, featuring faux fur blankets in three shades and new makeup pouches.",
+   "excerpt": "Rare Beauty has launched a limited-edition collection in partnership with Lola Blankets, offering ultra-soft faux fur blankets in three shades inspired by the brand’s hero blush hues, alongside new make-up pouches"
+  },
+  {
+   "title": "Beauty INCI Lists: why brands need to close the ingredient understanding gap",
+   "url": "https://www.cosmeticsbusiness.com/beauty-inci-lists-brands-close-ingredient-understanding-gap",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-10",
+   "ai_summary": "Translating ingredient science into consumer benefits is becoming a competitive advantage for beauty brands.",
+   "excerpt": "Translating ingredient science into consumer benefits is becoming a competitive advantage for beauty brands, says Lauren Leonard"
+  },
+  {
+   "title": "AS Watson names Caryn Loh CEO of Watsons Asia to lead ‘next chapter of growth’",
+   "url": "https://www.cosmeticsbusiness.com/as-watson-names-caryn-loh-ceo-of-watsons-asia",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-10",
+   "ai_summary": "Caryn Loh will lead Watsons operations across seven Asian markets as CEO of Watsons Asia starting January 2027.",
+   "excerpt": "Caryn Loh will oversee global health and beauty retailer Watsons operations across seven Asian markets, including Malaysia, Singapore and Thailand, from January 2027"
+  },
+  {
+   "title": "Litt Sun’s surfer co-founders want to make waves in the sun care industry",
+   "url": "https://www.cosmeticsbusiness.com/litt-sun-surfer-co-founders-make-waves-in-sun-care",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-10",
+   "ai_summary": "Litt Sun combines mineral sun protection with everyday skincare, and its co‑founders discuss building the independent brand.",
+   "excerpt": "Pure Beauty Award-winning sun care brand Litt Sun is combining mineral sun protection with everyday skin care credentials. Co-founders Magdalena Mandryk and Ivana Saktor discuss building the independent brand, challengin…"
+  },
+  {
+   "title": "Shiseido’s sun care brand Anessa to make European debut in 2027",
+   "url": "https://www.cosmeticsbusiness.com/shiseido-s-sun-care-brand-anessa-european-debut",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-10",
+   "ai_summary": "Shiseido’s Anessa sunscreen brand will launch in Spain, Italy and France in March 2027, expanding beyond Asia.",
+   "excerpt": "The Japanese beauty giant will launch sunscreen brand Anessa in European markets Spain, Italy and France from March 2027, expanding beyond its core Asian market"
+  },
+  {
+   "title": "Renude's AI Skin Advisor wins Best Breakthrough Technology (Omnichannel) at the BeautyMatter Awards 2026",
+   "url": "https://www.cosmeticsbusiness.com/renude-s-ai-skin-advisor-wins-best-breakthrough-technology",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-10",
+   "ai_summary": "Renude's AI Skin Advisor wins Best Breakthrough Technology (Omnichannel) at the BeautyMatter Awards 2026 — Renude, the beauty technology company behind the AI Skin Advisor, has won Best Breakthrough Technology (Omnichannel) at the BeautyMatter Awards 2026",
+   "excerpt": "Renude, the beauty technology company behind the AI Skin Advisor, has won Best Breakthrough Technology (Omnichannel) at the BeautyMatter Awards 2026"
+  },
+  {
+   "title": "Concept 4 develops reusable advent concepts for brands and retailers seeking multi-use packaging options",
+   "url": "https://www.cosmeticsbusiness.com/concept-4-develops-reusable-advent-concepts-for-brands",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-10",
+   "ai_summary": "Concept 4 develops reusable advent concepts for brands and retailers seeking multi-use packaging options — Concept 4, a B Corp certified and EcoVadis Platinum partner provides design, sourcing and full-chain execution support to help clients evaluate and deliver packaging options with secondary utility",
+   "excerpt": "Concept 4, a B Corp certified and EcoVadis Platinum partner provides design, sourcing and full-chain execution support to help clients evaluate and deliver packaging options with secondary utility"
+  },
+  {
+   "title": "L’Oréal Paris and Alia Bhatt launch ‘Women For Worth’ for aspiring women entrepreneurs - Adgully",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnB1U1phak9tUFRtbTNiV2tZTU1WSjVJbkdWZ0FJUHRqRUN4S2ZFYUI2Z1MxLUxNX1hFMC12d0VoTUEzZ3RtY2h5TXdRSnV3eHNwLVlWY045QkxmUHZ6MERkdk9LeWswWWVTSDRjc0NvSFZnbkR6Um9JYUpDYnFZQWVYRDN0MGlzVlpkeU5IZEhybUdwZW02eHpBV1lfLThNTWhQbklrQ295cFV0b3RXWDR0Z2JiaGJ6?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-10",
+   "ai_summary": "L’Oréal Paris and Alia Bhatt launch ‘Women For Worth’ for aspiring women entrepreneurs - Adgully — L’Oréal Paris and Alia Bhatt launch ‘Women For Worth’ for aspiring women entrepreneurs Adgully",
+   "excerpt": "L’Oréal Paris and Alia Bhatt launch ‘Women For Worth’ for aspiring women entrepreneurs Adgully"
+  },
+  {
+   "title": "Beauty Tech Group Announces Share Repurchases - TipRanks",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmI0TzhzZHdsTTFDNTctaFo0MnhRN1E2OER1bVV1R1YyY295T3BBaFFhcVJoMzBjRkg5azBJdUxJZTVBWXJ0NkRBZ19oaF9STXl5MnVwYUszaDJKcXYtd3JmS0ZvR01WcGVId0sxd01CNlRPbmVrakFVLXJMQm8zN1B3UXRQTUUwa25jdkpqaWRwNmFpSkhZZUdDOG9ZZw?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-10",
+   "ai_summary": "Beauty Tech Group Announces Share Repurchases - TipRanks — Beauty Tech Group Announces Share Repurchases TipRanks",
+   "excerpt": "Beauty Tech Group Announces Share Repurchases TipRanks"
+  },
   {
    "title": "The Beauty Tech Group to Join FTSE 250 Index - Global Cosmetics News",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHAzc2VHWWVxQi1kZ2ktYzdFZzFJeGNudVNSNUpNVm9hQ1Z6bkNUQmtTcTlIUzljVFdvbzhpTjRNZ3RscHdYdkEtN0xTd0tSaV9hQmpVRXV5dmhFSjZHWEJOWENwdE1TNUhTQ2RQaUlkNHV3aXRQZGxIRHVmLVlpTjRMTHJHSXF3?oc=5",
@@ -191,6 +299,15 @@
    "date": "2026-12-09",
    "ai_summary": "Cosmetics Business discusses maximalist beauty packaging and designs that double as décor as top packaging trends for 2027.",
    "excerpt": "From maximalist beauty packaging to designs that double as décor, Jo Allen spoke to leading packaging designers to discover their trend predictions for 2027"
+  },
+  {
+   "title": "L’Oréal crowns Beauty Tech Winners from Australia, India, UAE - Singapore Economic Development Board (EDB)",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSXhQbmo4bEVHa3dHRGM3LWRiZW4tcGdEM1A2ZDVFbjYtbjVhXy1vYzJJV3VWVGczUHRMdEFEUDA5YkxJYzR3MHlaY19TODlqTDVHa2d3TkJKcDVqbi1VaEl2NVIzSndvZ0QwMmY1YlRKU3V3c3Y5bThpVm1uOTVDYloxNVpubjFMVVJLem5kNkpPVGRGaFRRUVE5QWpyeElEeWF2aw?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-09",
+   "ai_summary": "L’Oréal crowns Beauty Tech Winners from Australia, India, UAE - Singapore Economic Development Board (EDB) — L’Oréal crowns Beauty Tech Winners from Australia, India, UAE Singapore Economic Development Board (EDB)",
+   "excerpt": "L’Oréal crowns Beauty Tech Winners from Australia, India, UAE Singapore Economic Development Board (EDB)"
   },
   {
    "title": "Beyond Ceramides: How Viablife is advancing skin barrier care through ingredient innovation and technology",
@@ -5249,393 +5366,6 @@
    "date": "2026-11-11",
    "ai_summary": "Quadpack introduces a new packaging collection for haircare, reflecting trends like skinification, premiumisation, and hyper-segmentation. The focus shifts from traditional shampoos and conditioners to targeted treatments aimed at stronger, denser, and healthier hair.",
    "excerpt": "Driven by trends such as skinification, premiumisation and hyper-segmentation, the haircare category is moving beyond traditional shampoos and conditioners towards targeted treatments promising stronger, denser and healt…"
-  },
-  {
-   "title": "Coty to Restructure French Business, Cut Jobs and Refocus Strategy - Global Banking & Finance Review",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjAzcnQtNmtBVkp6OEs0d1pfVXd0enJ0anRWZVRJckRQS0ZzUkxkeXk4VV91eF94Rk1Lbi1NQWxGaGtKT2ZvUWZUVFF4UzRTVDFsWUhWQ0hYMFJ2eHJRMk5wU19nRXl4ZzFwRHJDdTVza2UwaEk3NzJWZ3VqcDIxYzdqdlVTTGU1X05wcjJn?oc=5",
-   "source": "Beauty M&A & Corporate (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "Coty to Restructure French Business, Cut Jobs and Refocus Strategy Global Banking & Finance Review",
-   "excerpt": "Coty to Restructure French Business, Cut Jobs and Refocus Strategy Global Banking & Finance Review"
-  },
-  {
-   "title": "State Of Indie Beauty 2026: The Old Order Gives Way In A Less Forgiving Market",
-   "url": "https://www.beautyindependent.com/state-of-indie-beauty-2026-old-order-gives-way-less-forgiving-market/",
-   "source": "Beauty Independent",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-10",
-   "ai_summary": "In a year when many trends looked backward, the beauty industry steamrolled forward, tearing down walls separating distribution channels, reworking supply chains and pushing technological boundaries with artificial intel…",
-   "excerpt": "In a year when many trends looked backward, the beauty industry steamrolled forward, tearing down walls separating distribution channels, reworking supply chains and pushing technological boundaries with artificial intel…"
-  },
-  {
-   "title": "Sally Beauty Surpasses Expectations in Q4 Results",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/sally-beauty-surpasses-expectations-q4-results-1239409629/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-10",
-   "ai_summary": "Sally Beauty exceeded expectations in its Q4 results, reporting modest sales growth. The retailer continues to focus on its value proposition to drive performance.",
-   "excerpt": "The beauty retailer reported modest sales growth, as it leans into its value proposition."
-  },
-  {
-   "title": "Seasonal Luxury Skin Care Brand Dix Hectares Eyes U.S. Expansion",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/dix-hectares-u-s-expansion-luxury-skin-care-1239408618/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-10",
-   "ai_summary": "Seasonal Luxury Skin Care Brand Dix Hectares Eyes U.S. Expansion — Founder Charlotte Bouygues described the brand philosophy as being about “crafting exceptional actives, and then giving them to your skin at the right time.”",
-   "excerpt": "Founder Charlotte Bouygues described the brand philosophy as being about “crafting exceptional actives, and then giving them to your skin at the right time.”"
-  },
-  {
-   "title": "The evolution of clean beauty - Drug Store News",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LWUNOcElrcm9YVTJXOGJfci1lRmR0U2NfS3QwbUM1VXltQ29KRDM0TnZ1cm96Z1lfaGJGMnNRS2ZMVHBaWTNmVl9nS0hjNmIycUdkM3FuZUEyOHNR?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "The evolution of clean beauty - Drug Store News — The evolution of clean beauty Drug Store News",
-   "excerpt": "The evolution of clean beauty Drug Store News"
-  },
-  {
-   "title": "Shiseido Q3 2026 Earnings Results and Report - MarketBeat",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM20wS1VEeXVJUUxkaXdsdmVZN195dDZ2d05UOURMWGlxMHdoSFEtQjhoUW1zaWFHYXh2WUJYUGpXZVNUQXhwMEZOSERBWFU1QlBmUjBMWFJLRmhpQmNGeEtVcEltaEZlQ2kxb0NIT0hlMU9reHZuSDhEV0NTMFp2RUs0T1BUakpIeXlUNzdFTQ?oc=5",
-   "source": "Beauty M&A & Corporate (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "Shiseido Q3 2026 Earnings Results and Report - MarketBeat. Shiseido Q3 2026 Earnings Results and Report MarketBeat.",
-   "excerpt": "Shiseido Q3 2026 Earnings Results and Report MarketBeat"
-  },
-  {
-   "title": "Maybelline New York updates its 35-year-old ‘Maybe she’s born with it’ tagline",
-   "url": "https://www.cosmeticsbusiness.com/maybelline-new-york-updates-its-35-year-old-tagline",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-10",
-   "ai_summary": "Maybelline New York updates its 35-year-old ‘Maybe she’s born with it’ tagline to reflect a new chapter and modern beauty perceptions.",
-   "excerpt": "The L’Oréal-owned make-up brand has revamped its famous tagline, which first debuted in 1991, to reflect the brand’s “next chapter” and how women see beauty today. Sandrine Jolly, Global Brand President of Maybelline New…"
-  },
-  {
-   "title": "'Clean beauty': How to navigate the latest cosmetic and skincare trends - France 24",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGRZVkp5SEktc09tRC1RaDdVbHdUU3VJRXBWSk56NE9Sd2dJQ3kzd2pETVZtVHY1MXlMMDRXSlZrWnhhdWNXal9IVHB1VXBTYVI1WlBMY1hJRFU3bGx5TEwzMU5DNUgyUmgzcURlcnFfRk1QMjRrbU5OTGlxZ3VmWlZCbWN4Y1pmblZVaFE5MGxGSHF6VjR1NEVUaE5aNTdrOUFLdUNLSTZBSW5yS1RpUDFubGo1UlNHNjFzR053ZXhvM1U?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "The article discusses how to navigate current trends in clean beauty for cosmetics and skincare.",
-   "excerpt": "'Clean beauty': How to navigate the latest cosmetic and skincare trends France 24"
-  },
-  {
-   "title": "K-Beauty at CES: Kolmar Korea Becomes First Company to Win Best of Innovation in Beauty Tech Two Years in a Row - PR Newswire",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMmVTY2c5azlUaFRfRVdCcXc4V1E5dHFZM2VpZ0VEamRyZ1ZXM2prWXl0VmJRWEdCSDBTNjdzeWlCX0FDako4NUVWUXhOdkxUNDQ4WDEtb281RVk4SWFYcVh3QVQwcG5NYUhoTi15UWJfSElrRDhCTHhseDBEMWc5c3ZRQWdBS0c2cW1iUjFYdmloMHNTVXRjY2ZzakltdFBXeVFrSVQ2bGRid1N3T2ljT1JMVmFCT3Q1Zkl2UGpzbU1mTWM4czJEdl91dm5zVlZMallCVDc2U1pqT0o4SWNvUHNKMWtwOEx6Sjd4UWVOV0t5cjVDUEdIUThaX2RNQQ?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Kolmar Korea wins CES Best of Innovation in Beauty Tech for the second consecutive year.",
-   "excerpt": "K-Beauty at CES: Kolmar Korea Becomes First Company to Win Best of Innovation in Beauty Tech Two Years in a Row PR Newswire"
-  },
-  {
-   "title": "K-Beauty at CES: Kolmar Korea Becomes First Company to Win Best of Innovation in Beauty Tech Two Years in a Row - Macau Business",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3B0NFBvc2NMTzVzNEZLSUFXMEJvNE9adjhvM3VDSVVJZzUyaGg0UU1DX21GSWNQS25JUERBeTB0TXFTcDlpejI3SFpfblFBekJIRV9fT09iZWo0b3NFbzViNUVfQVRaUHotcG9HY2UxMGhXSG9OdWhrUTBfOWJIZ0xMVnRtdUZ4NlZSWWwxMVg0aHR1ODNLU2xsU1ZIT0hLSGRtTWUtWVEwby1hQjVDaGNwWXFYajhpYkNadjI1czE2RUY5Tm5ra1JCdEswbk1vSnlV?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "It reports that Kolmar Korea won CES’s Best of Innovation in Beauty Tech for the second consecutive year.",
-   "excerpt": "K-Beauty at CES: Kolmar Korea Becomes First Company to Win Best of Innovation in Beauty Tech Two Years in a Row Macau Business"
-  },
-  {
-   "title": "K-Beauty at CES: Kolmar Korea Becomes First Company to Win Best of Innovation in Beauty Tech Two Years in a Row - Press Release Hub",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcHZWSk0xZjh4dWNheFk3T2pBanNpdzlHMHRtR3RlZFZpVS1HYkRRcnRKdnZ3Mjl0QVJ3NmltWHZJUzRWbk5PMUEwdGlDWk9aRXRHaHhzdWtmSE5tU1FjNWlQMEZ1ZEVEMGRxa0tpcFVicmo4NEtELXBaRkhMSjVxZmpLXzNmS1ROR09vZFVXNEY4WlA4b0hjR3pZZ0x4TmhBQzMwYWNMTEs1a1gydm03UTFaU3k1MS15VlFlbGFhdVlMYmtId0xwOVNLbUpERHAzWGstVjhYXzNiMkZHUTlQOU90dVk1Z3BLWWJmOWJfSTJWUHo4?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "K-Beauty at CES: Kolmar Korea Becomes First Company to Win Best of Innovation in Beauty Tech Two Years in a Row - Press Release Hub — K-Beauty at CES: Kolmar Korea Becomes First Company to Win Best of Innovation in Beauty Tech Two Years in a Row Press Release Hub",
-   "excerpt": "K-Beauty at CES: Kolmar Korea Becomes First Company to Win Best of Innovation in Beauty Tech Two Years in a Row Press Release Hub"
-  },
-  {
-   "title": "Dove moisturising claims supported by US advertising watchdog after P&G challenge",
-   "url": "https://www.cosmeticsbusiness.com/dove-moisturising-claims-supported-nad-p%26g-challenge",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-10",
-   "ai_summary": "The National Advertising Division upheld Dove’s moisturising claims after a challenge from Procter and Gamble, supporting the brand’s statements about 24‑hour moisturisation.",
-   "excerpt": "The National Advertising Division supported claims related to Unilever-owned Dove’s Deep Moisture Body Wash, which were challenged by Procter and Gamble, including that the product offers 24-hours of moisturisation and n…"
-  },
-  {
-   "title": "Is beauty’s new comedic marketing strategy proof the industry needs to lighten up?",
-   "url": "https://www.cosmeticsbusiness.com/beautys-new-comedic-marketing-strategy",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-10",
-   "ai_summary": "The article examines how comedians, especially male comics, are increasingly central to beauty marketing strategies, suggesting a shift toward lighter, humorous campaigns.",
-   "excerpt": "As a number of brands across beauty and wellness place comedians at the forefront of their campaigns, Cosmetics Business explores how male comics have become a central part of the beauty marketing conversation"
-  },
-  {
-   "title": "Coty to restructure France operations amid turnaround efforts - Cosmetics Business",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVjFZZTlGWllEaV8xWW5DWnVxQkxpU2VOd1FpdWlCaUtlamJVZkRTQlNUNnJSWkdXN2FFSy04NGZhZEtYaUF4MXlWTHhETmFhUHBPdjUta2NqeWxSOTJlTUZCekxWS0RuRWdHRzh2MUFVLURmOFp2TGtITVp1U2ZPRzFVcnp5el9xVGlGUUJxR0dhZ1piczg4?oc=5",
-   "source": "Beauty M&A & Corporate (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "Coty will reorganise its French operations as part of its turnaround strategy.",
-   "excerpt": "Coty to restructure France operations amid turnaround efforts Cosmetics Business"
-  },
-  {
-   "title": "E.l.f. Beauty leaks CEO Tarang Amin’s number in marketing stunt",
-   "url": "https://www.cosmeticsbusiness.com/e-l-f-beauty-leaks-ceo-tarang-amin-number",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-10",
-   "ai_summary": "E.l.f. Beauty’s campaign allows customers to call the CEO directly, encouraging feedback on what matters most to them and how the company can improve.",
-   "excerpt": "The beauty giant is giving customers a direct line to its CEO via the ‘Dial 0 for Zero Distance’ campaign, where they can tell Amin what causes matter most to them and where e.l.f. Beauty can make a bigger impact"
-  },
-  {
-   "title": "Coty to restructure France operations amid turnaround efforts",
-   "url": "https://www.cosmeticsbusiness.com/coty-restructure-france-operations-amid-turnaround-cotycurated",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-10",
-   "ai_summary": "Coty plans to adapt its operating model in France to counter declining sales as part of its turnaround strategy.",
-   "excerpt": "The Kylie Cosmetics and Rimmel London owner has ‘proposed to adapt its operating model’ in France as part of its plans to halt declining sales under its ‘Coty:Curated’ strategy"
-  },
-  {
-   "title": "Olive Young to open five more US stores in significant K-beauty expansion",
-   "url": "https://www.cosmeticsbusiness.com/olive-young-to-open-five-more-us-stores",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-10",
-   "ai_summary": "Olive Young will open five new U.S. stores in Los Angeles and San Diego, aiming to finish construction by mid‑2027.",
-   "excerpt": "K-Beauty retailer Olive Young’s new US stores will be located across Greater Los Angeles and San Diego, with plans to complete construction on all five sites in the first half of 2027"
-  },
-  {
-   "title": "Kim Kardashian's Skims Beauty is coming next year, but can it survive in the current market?",
-   "url": "https://www.cosmeticsbusiness.com/kim-kardashian-skims-beauty-can-it-surive-beauty-market",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "The piece questions whether Kim Kardashian’s upcoming Skims Beauty launch in 2027 will succeed amid a highly competitive beauty market.",
-   "excerpt": "Kim Kardashian is banking on her upcoming Skims Beauty launch in 2027 being a success. But can the celebrity mogul's latest beauty venture stick the landing in what is beauty’s most competitive era?"
-  },
-  {
-   "title": "NUBIRAWAVE: Iberchem’s new digital platform to create blooming fragrances with emotional benefits",
-   "url": "https://www.cosmeticsbusiness.com/nubirawave-iberchem-s-new-digital-platform-to-create-blooming",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "NUBIRAWAVE: Iberchem’s new digital platform to create blooming fragrances with emotional benefits — Following the launch of O-DOOR in 2025, Iberchem continues to integrate data-driven tools into its fragrance creation process, empowering perfumers with greater creativity, flexibility, and precision",
-   "excerpt": "Following the launch of O-DOOR in 2025, Iberchem continues to integrate data-driven tools into its fragrance creation process, empowering perfumers with greater creativity, flexibility, and precision"
-  },
-  {
-   "title": "Vytrus launched Hydranode for skin hydration at in-cosmetics Asia",
-   "url": "https://www.cosmeticsbusiness.com/vytrus-launched-hydranode-for-skin-hydration-at-in",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Vytrus launched Hydranode for skin hydration at in-cosmetics Asia — Vytrus Biotech launched Hydranode at in-cosmetics Asia 2026, introducing hydration by activation, not by water supply. Inspired by the drought resilience of the Mediterranean forest, this biotech ferment acts on the skin…",
-   "excerpt": "Vytrus Biotech launched Hydranode at in-cosmetics Asia 2026, introducing hydration by activation, not by water supply. Inspired by the drought resilience of the Mediterranean forest, this biotech ferment acts on the skin…"
-  },
-  {
-   "title": "There's a simple way to see what your customers' skin really needs. Most brands aren't using it",
-   "url": "https://www.cosmeticsbusiness.com/there-s-a-simple-way-to-see-what-your",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "There's a simple way to see what your customers' skin really needs. Most brands aren't using it — Many beauty brands already offer AI skin analysis on their website or in store – but only to recommend products. Added together, the same analyses show what an entire audience's skin needs. Here is how marketing teams tu…",
-   "excerpt": "Many beauty brands already offer AI skin analysis on their website or in store – but only to recommend products. Added together, the same analyses show what an entire audience's skin needs. Here is how marketing teams tu…"
-  },
-  {
-   "title": "Shiseido Co Q3 Results: EPS $0.23 beats estimate, sales up 8.10% - scanx.trade",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSFkxZnZxYTJXd1E2UTJXMHBpdmdTWEs5LUE4X2dWUFJjTmlPNGhEQUlWYVNhYXF2X0piNnA4cFg2emtFb0JzTE1sZEdLZDF6UjdRZk1NZjZZSEZ1UGw1UWRzcFl5dHNVVmlacFpEdDlHckd2RzBsUEVmSnJCRHF0Um1hbGE1UWd1YTNCMW44bUpCQWpKaDJGZmtZX01BakpYcm0zakVfdVl5cFljZ0loN040TnppWC1s?oc=5",
-   "source": "Beauty M&A & Corporate (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "Shiseido Co Q3 Results: EPS $0.23 beats estimate, sales up 8.10% - scanx.trade — Shiseido Co Q3 Results: EPS $0.23 beats estimate, sales up 8.10% scanx.trade",
-   "excerpt": "Shiseido Co Q3 Results: EPS $0.23 beats estimate, sales up 8.10% scanx.trade"
-  },
-  {
-   "title": "Kolmar Korea Wins CES Beauty Tech Award Again - 동아비즈니스리뷰",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4ZlJmaDNyeDJDbUQ4V0drRHhGbjdjYnlKLWVUYWJReHFBbmxEcXBPNktpUzNoN0FtSGhVMXctM3hodHhvbHFzVkxzRmJKTk5VQ05oejkwYXU2b2JQczBsVk1R?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Kolmar Korea wins the CES Beauty Tech Award again. The award is reported by 동아비즈니스리뷰.",
-   "excerpt": "Kolmar Korea Wins CES Beauty Tech Award Again 동아비즈니스리뷰"
-  },
-  {
-   "title": "A device that implements the lip color of an attractive influencer on the screen to my lips won the - 매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5MmpOcVNuNHpJOWwwdnNEOHdVWWNHS3ozVHNWWWN2Z0lQVWVYckVqTkI3cThjV2tWOGVmenpycUZzX2ZsNHo2YjdpNjlFcTVUdXo4?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "A device that applies an influencer's lip color to the user's lips wins recognition in 매일경제.",
-   "excerpt": "A device that implements the lip color of an attractive influencer on the screen to my lips won the 매일경제"
-  },
-  {
-   "title": "Kolmar Korea Wins CES 2027 Best of Innovation Award for Second Consecutive Year - Korea IT Times",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTQVFBRnJiamFyRnlxUHJRVjdtWU5oSTZ0UkpTbERJMlh4LW1sZ3VtZV9HVC1RWlllUHRUTGF5cUhyVDFlUTVLemhJVVVrUDlib0M4RThrMDNXYWd1N2FhU3RuUXczcFYxMGZQQXc5aVM?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Kolmar Korea receives the CES 2027 Best of Innovation Award for the second year in a row.",
-   "excerpt": "Kolmar Korea Wins CES 2027 Best of Innovation Award for Second Consecutive Year Korea IT Times"
-  },
-  {
-   "title": "Kolmar Korea's AI lipstick system wins CES beauty tech award - The Korea Times",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUC1kWUVMa3gxMDJrUmZsQ0otbGE3WFV2VmJLWW54bnBGcXkwa2J2R0VhSjRyeXdIdVpYSEVZQUVYNDM2R0IyX2JVSkNkVHRFNjVESUxpMUlFRFVBR2xTVE5zd2ZsYlZtemxBWmhyeEdPNGhjdGstQ1dDY0tyQzdKQ21iUHhVWTQ1UWkxVTNCSkRiODVXeWtFVWNod3lxdGExUGdVakVOT29Wd01nTGRiSU9SOUplWUHSAbwBQVVfeXFMTzhSNFlVZERqVHh6QTJfSS1yVFh1NnJvOXNWenFYbWJPVkg4eG8wWHVURVdnSzN3YzF5LU8zWFRMbmQ3bkdYVFZVZnV6M1JUZTI4M3lTdWJId00xMF9JaEE1bTFDcVJKNUw4WWhGcjNJaFE5UHN3WUVMLXNJUnl3NlFOS3Y0UjZkOUZESDVMcWZDa21MNkdwSTl6SGp4aWZ6VUd0YTBFWHZnZFJCQ1AxMWdvU0lKNG1VN0kwQ0Q?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Kolmar Korea's AI lipstick system wins CES beauty tech award - The Korea Times — Kolmar Korea's AI lipstick system wins CES beauty tech award The Korea Times",
-   "excerpt": "Kolmar Korea's AI lipstick system wins CES beauty tech award The Korea Times"
-  },
-  {
-   "title": "NakedMD Has Gone From 2 To 50-Plus Locations With A Limited Menu, No Franchising And “Old-School Products”",
-   "url": "https://www.beautyindependent.com/nakedmd-50-plus-locations-limited-menu-no-franchising-old-school-products/",
-   "source": "Beauty Independent",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-10",
-   "ai_summary": "NakedMD is expanding from 2 to over 50 locations, focusing on a limited menu of services delivered consistently without franchising.",
-   "excerpt": "NakedMD wants to do for injectables what In-N-Out has done for burgers: Build a recognizable chain around a limited menu of services delivered consistently from location to location. “They really specialize in the burger…"
-  },
-  {
-   "title": "EXCLUSIVE: Glow Recipe Is Entering Ulta Beauty",
-   "url": "https://wwd.com/beauty-industry-news/skin-care/glow-recipe-ulta-beauty-eye-patch-grinder-1239403548/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-10",
-   "ai_summary": "Glow Recipe is expanding its retail presence by entering Ulta Beauty after a decade since its debut at Sephora and a recent viral moment.",
-   "excerpt": "Nearly a decade after the brand made its debut at Sephora — and one month since it went viral during \"eye patch gate\" — Glow Recipe is expanding its retail footprint."
-  },
-  {
-   "title": "EXCLUSIVE: Maybelline New York’s Iconic ‘Maybe She’s Born With It’ Tagline Gets a Revamp",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/miley-cyrus-maybe-its-maybelline-new-slogan-1239402476/",
-   "source": "WWD Beauty",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Maybelline New York is revamping its iconic ‘Maybe She’s Born With It’ tagline to better align with contemporary women's needs.",
-   "excerpt": "For the first time since the slogan was introduced in 1991, Maybelline is adjusting it “in the direction of what women need today,” said global president Sandrine Jolly."
-  },
-  {
-   "title": "Beauty Briefing: How Sephora is banking on expertise",
-   "url": "https://www.glossy.co/beauty/beauty-briefing-how-sephora-is-banking-on-expertise/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Glossy",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-10",
-   "ai_summary": "This article examines how Sephora leverages expertise in brand curation and marketing, while also covering Olive Young’s expansion plans in Southern California and Skims’ recent developments.",
-   "excerpt": "This week, I checked in on how expertise is showing up at Sephora in both its brand curation and marketing strategies. Additionally, Olive Young announces big ambitions to grow across Southern California, and Skims tries…"
-  },
-  {
-   "title": "K-beauty brand Laneige bets on experiential retail with new lip mask station",
-   "url": "https://www.glossy.co/beauty/k-beauty-brand-laneige-bets-on-experiential-retail-with-new-lip-mask-station/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Glossy",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-10",
-   "ai_summary": "Laneige is enhancing its experiential retail strategy with a new lip mask station as part of its global growth efforts.",
-   "excerpt": "Laneige, a Korean beauty brand known for its lip masks and moisturizers, is stepping up its experiential retail efforts as it targets global growth."
-  },
-  {
-   "title": "Quarterly Checkup: The Top Takeaways From Beauty’s Q3 2026 Earnings Season",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/top-takeaways-beauty-q3-2026-earnings-season-1239406656/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-10",
-   "ai_summary": "The article highlights key takeaways from beauty’s Q3 2026 earnings season, noting continued strength driven by dermocosmetics and China’s market resurgence.",
-   "excerpt": "Despite the ongoing challenges of the macroenvironment, it was good news for beauty companies, which continued to be buoyed by the rise of dermocosmetics and China's resurgence."
-  },
-  {
-   "title": "EXCLUSIVE: Cause and Effect: ‘Women for Worth’ Is L’Oréal Paris’ New Initiative",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/cause-effect-women-for-worth-loreal-paris-new-initiative-1239407415/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-10",
-   "ai_summary": "EXCLUSIVE: Cause and Effect: ‘Women for Worth’ Is L’Oréal Paris’ New Initiative — The program will support and celebrate people who concretely elevate women’s role in society.",
-   "excerpt": "The program will support and celebrate people who concretely elevate women’s role in society."
-  },
-  {
-   "title": "The Latest Beauty Executive Moves at Front Row, the Estée Lauder Cos. and More",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-executive-moves-november-2026-1239398638/",
-   "source": "WWD Beauty",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "The Latest Beauty Executive Moves at Front Row, the Estée Lauder Cos. and More — Lyma and Clinique introduce new leaders to their marketing teams, plus other C-suite changes.",
-   "excerpt": "Lyma and Clinique introduce new leaders to their marketing teams, plus other C-suite changes."
-  },
-  {
-   "title": "The Top 10 Brands Inside Olive Young at Sephora",
-   "url": "https://wwd.com/beauty-industry-news/skin-care/top-brands-olive-young-sephora-1239398701/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-10",
-   "ai_summary": "The Top 10 Brands Inside Olive Young at Sephora — Arencia, Torriden, Abib, and more captured the majority share of dot-com sales among the 19 brands curated by Olive Young at the retailer.",
-   "excerpt": "Arencia, Torriden, Abib, and more captured the majority share of dot-com sales among the 19 brands curated by Olive Young at the retailer."
-  },
-  {
-   "title": "EXCLUSIVE: Dr. Amy Wechsler of Spotless Launches Eponymous Product Line",
-   "url": "https://wwd.com/beauty-industry-news/skin-care/dr-amy-wechsler-skin-care-launch-1239406821/",
-   "source": "WWD Beauty",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "EXCLUSIVE: Dr. Amy Wechsler of Spotless Launches Eponymous Product Line — The brand opens with The Spot Gel, $34, a non-comedogenic, cruelty-free pimple treatment formulated with 2 percent salicylic acid.",
-   "excerpt": "The brand opens with The Spot Gel, $34, a non-comedogenic, cruelty-free pimple treatment formulated with 2 percent salicylic acid."
-  },
-  {
-   "title": "Kolmar Korea Wins CES Beauty Tech Best of Innovation Award for Second Consecutive Year - 파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RVWVPN210SUJlT0JoSHllMGpQLVNOWUZmUlN3cWhHVjg1WHFVLTlyeHlNakZ1VEpENEo4ekN2ZWVINzhWcmN6ekZqdUF0d1cyQXFqZ001VWc?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Kolmar Korea Wins CES Beauty Tech Best of Innovation Award for Second Consecutive Year - 파이낸셜뉴스 — Kolmar Korea Wins CES Beauty Tech Best of Innovation Award for Second Consecutive Year 파이낸셜뉴스",
-   "excerpt": "Kolmar Korea Wins CES Beauty Tech Best of Innovation Award for Second Consecutive Year 파이낸셜뉴스"
-  },
-  {
-   "title": "Kolmar Korea's AI lip maker wins top CES beauty award - The Korea Herald",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xSlJCcDlMQk42Q3I1ZUNKNW93Nkw0OGUwS0RLX3hNUVJxM3lvcFQ5YV9PaDRhSG5OWGJzMFE5aVhvRGdKZWdxNm5tSnN6c2lsWmpKbG90VQ?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Kolmar Korea's AI lip maker received the top award at CES beauty. The award recognizes its leading technology.",
-   "excerpt": "Kolmar Korea's AI lip maker wins top CES beauty award The Korea Herald"
-  },
-  {
-   "title": "Kolmar Korea Wins Top CES Beauty Tech Award for Second Year - Seoul Economic Daily",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZjMtV3BQcjRDbHpXcE9GZFdsMklKbzB6OC1VbnN3Q214cHhvLVZIU3daRTFSOERLRDVNTFJpUTZZRTJTYTE2YjJlZ240YTRzMldmY0lTX1NaTXRDTWtoclNJMXBwUTExcWJGaENZS1g1SEpORWJxZ2ZEaEdFZDFPWTRFV3FKSDNWSTEya19YeTBpWE5JRi00bGRMU042MWQtd1BuaQ?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Kolmar Korea secured the top CES beauty tech award for the second consecutive year. The achievement highlights its continued innovation.",
-   "excerpt": "Kolmar Korea Wins Top CES Beauty Tech Award for Second Year Seoul Economic Daily"
-  },
-  {
-   "title": "50/50 Isn’t Good Enough: Former Lauder M&A Exec Andrew Ross On What Makes Acquisitions Succeed Or Fail",
-   "url": "https://www.beautyindependent.com/former-estee-lauder-ma-exec-andrew-ross-what-derails-acquisitions/",
-   "source": "Beauty Independent",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "50/50 Isn’t Good Enough: Former Lauder M&A Exec Andrew Ross On What Makes Acquisitions Succeed Or Fail — How much humble pie does it take to write an entire book? For Andrew Ross, a senior advisor and venture partner at XRC Ventures’ Brand Capital Fund who spent 12 years overseeing mergers and acquisitions at the Estée Laud…",
-   "excerpt": "How much humble pie does it take to write an entire book? For Andrew Ross, a senior advisor and venture partner at XRC Ventures’ Brand Capital Fund who spent 12 years overseeing mergers and acquisitions at the Estée Laud…"
-  },
-  {
-   "title": "Olive Young Accelerates U.S. Expansion With 5 New California Stores by H1 2027",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/olive-young-usa-expansion-five-new-california-stores-1239408131/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-10",
-   "ai_summary": "Olive Young Accelerates U.S. Expansion With 5 New California Stores by H1 2027 — The K-beauty retailer is set to open new locations across Greater Los Angeles and San Diego.",
-   "excerpt": "The K-beauty retailer is set to open new locations across Greater Los Angeles and San Diego."
-  },
-  {
-   "title": "Kolmar Korea Tops CES Beauty Tech Again - Businesskorea",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nelNNcXNHOUZEQ2dySXZ3dnlBc0cxTk1tcFBkS3pVN2kwaTNacWN3TFVvTnFjYkxrR3laRzZ4UWxDTHhfd2YzWXE5WFlOWGV3Q3pTYmlmUThYejN5WXdwbU0yV0ZFLWtHRmJVM19KYkp5Tm42?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Kolmar Korea Tops CES Beauty Tech Again - Businesskorea — Kolmar Korea Tops CES Beauty Tech Again Businesskorea",
-   "excerpt": "Kolmar Korea Tops CES Beauty Tech Again Businesskorea"
-  },
-  {
-   "title": "Greentech wins top IFSCC award for breakthrough in neuro-pigmentation",
-   "url": "https://www.premiumbeautynews.com/en/greentech-wins-top-ifscc-award-for,28523",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-10",
-   "ai_summary": "Greentech wins top IFSCC award for breakthrough in neuro-pigmentation. The company received the 2026 IFSCC Grand Prize for Applied Research at the 36th International Federation of Societies of Cosmetic Chemists Congress in Perth, Australia, for research highlighting the role…",
-   "excerpt": "Greentech has received the 2026 IFSCC Grand Prize for Applied Research at the 36th International Federation of Societies of Cosmetic Chemists (IFSCC) Congress, held in Perth, Australia, for research highlighting the role…"
   }
  ]
 }

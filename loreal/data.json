@@ -1,17 +1,53 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/loreal/",
- "updated": "2026-12-10T07:26:00Z",
+ "updated": "2026-12-11T01:16:00Z",
  "briefing": {
-  "date": "2026-12-10",
-  "hook": "Today L’Oréal pushes women empowerment, refills and AI, while expanding its luxury packaging and digital reach.",
+  "date": "2026-12-11",
+  "hook": "L’Oréal launches a women‑entrepreneurship campaign with Alia Bhatt and expands sustainable packaging, while spotlighting beauty tech winners.",
   "categories": {
-   "🤝 Strategy & M&A": "L’Oréal Paris launches the Women For Worth initiative with Alia Bhatt to support women entrepreneurs and adds NVIDIA AI training to its Brandstorm 2027 program.",
-   "💄 Brands & Launches": "L’Oréal Paris introduces the Women For Worth campaign featuring Alia Bhatt, while Lancôme partners with Aptar Beauty to create refillable packaging for its Luxury Absolue collection.",
-   "💡 Beauty Tech & ESG": "L’Oréal India scales influencers and AI in beauty, and the group brings NVIDIA AI training to a beauty innovation competition.",
-   "📈 Market": "Aptar Beauty collaborates with Lancôme on premium refillable packaging for the Absolue collection, and L’Oréal taps athletes as new faces for its fragrance line."
+   "🤝 Strategy & M&A": "L’Oréal launches the Women For Worth initiative with Alia Bhatt, while its travel retail arm rolls out a Prada Beauty holiday campaign.",
+   "💄 Brands & Launches": "The Women For Worth campaign, featuring Alia Bhatt, is the headline launch for L’Oréal Paris, alongside new refillable packaging for Lancôme’s Absolue collection.",
+   "💡 Beauty Tech & ESG": "L’Oréal crowns beauty tech winners from Australia, India and UAE, and outlines an India growth strategy that scales influencers and AI.",
+   "📈 Market": "Aptar Beauty’s collaboration with Lancôme on custom refillable packaging for the Absolue luxury collection showcases technical expertise and supports sustainability."
   }
  },
  "articles": [
+  {
+   "title": "L’Oréal Travel Retail rolls out Prada Beauty Holiday Post Office campaign - DFNI",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVzM3TmcxdjVTWk9sMGFlZ2dKZkhiUkJ6c2pQSTUyenM2dDJvMnlOaEt1MVFwMFZ0UE8tblc1WTJFYXdZcV9wdVdvSG9GTVFITjd2ODNtcExFY1l6TlBPMjRoT1kwVERxREVqSWt2SUk0TWc0TU50SXJmVW5sc3lJaERDNGh3S1d3WGFjNmNZSFJ0TVQycVItZ3F4eXhKYWc4aVItTXZ0aXAtNWtLRk9vZG52YmFvbkJjTy0tem5nMFBDR0VsV3NyaVFTeDY?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "L’Oréal Travel Retail rolls out Prada Beauty Holiday Post Office campaign",
+   "excerpt": "L’Oréal Travel Retail rolls out Prada Beauty Holiday Post Office campaign DFNI"
+  },
+  {
+   "title": "L’Oréal Paris launches women entrepreneurship initiative with Alia Bhatt - ET BrandEquity",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdjZqdHBpai01Y2dNb19nMHl2MXVKZ3BEdkFvcTNPLUhZMmRHMXhnRE1Ub04wQ2xxZ1JVU3pKalBjQ3RRX1dDV3pIbGM5aU5IaV9ROGptRnJuLXU4TTBVUXJoN29kdnhqUkZKdXRxa0c4Q09nQnAyYWVXUTZsTXVYWXZBQm5HVkJib3JLanNPNTVTaGhjc3lsWHhMLTdwM2pPRVgwcTFnTVU2QjRfd3JROXg2U2EyamZpVk5FNmxfdFhkSkFFZjZPWWxhZlpGTXdzakEzLWVET3hBRzlKallyenlIY0Vvc1NW0gHuAUFVX3lxTE1IUHg5aFBpZ1pfZG1jdzdpdm1Wam1fbFFfTXM0bERzQkttVlExaFlMVGY5YmJoRFNxUjBhcVBhdE9peWNHR1duOExlSVNVRGpfVjhrejJ5bnQwb2tTdGxCU0pTMWRjNnhNRzBSdUxPbmhpYnFqZmp2c0l5OEVXOTlOSDl0R2tHUE9xRTc3NzVVaWV3dnpINHVLUmRTaWZqclVDa250TTVEanJYTFU1YkxLb3dLMElTTXUxR2J6aUlCZ2M3cHVjMzhjazlWLVk3d1NYaGtqanZnTzhFS2tQbFBuRnJ0WlBVRVc0N01lOXc?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "L’Oréal Paris launches women entrepreneurship initiative with Alia Bhatt",
+   "excerpt": "L’Oréal Paris launches women entrepreneurship initiative with Alia Bhatt ET BrandEquity"
+  },
+  {
+   "title": "L’Oréal Paris and Alia Bhatt launch ‘Women For Worth’ for aspiring women entrepreneurs - Adgully",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnB1U1phak9tUFRtbTNiV2tZTU1WSjVJbkdWZ0FJUHRqRUN4S2ZFYUI2Z1MxLUxNX1hFMC12d0VoTUEzZ3RtY2h5TXdRSnV3eHNwLVlWY045QkxmUHZ6MERkdk9LeWswWWVTSDRjc0NvSFZnbkR6Um9JYUpDYnFZQWVYRDN0MGlzVlpkeU5IZEhybUdwZW02eHpBV1lfLThNTWhQbklrQ295cFV0b3RXWDR0Z2JiaGJ6?oc=5",
+   "source": "L'Oréal Brands (Google News)",
+   "category": "💄 Brands & Launches",
+   "date": "2026-12-10",
+   "ai_summary": "L’Oréal Paris and Alia Bhatt launch ‘Women For Worth’ for aspiring women entrepreneurs",
+   "excerpt": "L’Oréal Paris and Alia Bhatt launch ‘Women For Worth’ for aspiring women entrepreneurs Adgully"
+  },
+  {
+   "title": "L’Oréal Paris launches campaign with Alia Bhatt for women entrepreneurs - afaqs!",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUDJaWC15bVpET1RkZ2pVSng0UHk4MnhKS2tzelRSZEhxSHdNRU1MOFB1UTNPM1dSOHJSWm5ic20zNm9ybzdvVkQ1LUJrci03QW9DdnN2MFRRNjBTZHkwOFhDVWRha0dfdVFvUzlEM24tUVE5cUxJOXVxemw0SnFyNXJsZi1RX3B6a2twaDhHSUtPcU5YY25lYzI5SHd1V2c3djIxUU1Pbk1RdFI3aE9sVjhsZ09GVDQ?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "L’Oréal Paris launches campaign with Alia Bhatt for women entrepreneurs",
+   "excerpt": "L’Oréal Paris launches campaign with Alia Bhatt for women entrepreneurs afaqs!"
+  },
   {
    "title": "L'Oréal Paris Unveils 'Women For Worth', Featuring Global Brand Ambassador Alia Bhatt - IMPACT Magazine",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYkxmeXI5ME9EY0R2eTJRZkl2OVhicjBEc1M3bWYtU2RMVkxaTjVoWGRQZW50NGc4U01lUTgyaUlDQ1lzT0l1QWVvRzQzNUtELXNJWXNqWHFGb1piWUJXSVROYnhxaWl4TWJ4dENScmswUF9IZUU2QkllaFZkMG9iVDVHcU1hbGxzVHdqNTBUUFZULUd1VGNvTHhnSjZJT2tSQnBOaUVSczlUSk5Na3U1X1FGaFlCNy1tdFVJaVdJS3BLUlNDZF94My1Lc2JZNkl4Nmc?oc=5",
@@ -110,6 +146,15 @@
    "date": "2026-12-09",
    "ai_summary": "L’Oréal Revises Its U.S. Ambitions: Three Brands in the Crosshairs of a Streamlining Strategy - Luxus Plus — L’Oréal Revises Its U.S. Ambitions: Three Brands in the Crosshairs of a Streamlining Strategy Luxus Plus",
    "excerpt": "L’Oréal Revises Its U.S. Ambitions: Three Brands in the Crosshairs of a Streamlining Strategy Luxus Plus"
+  },
+  {
+   "title": "L’Oréal crowns Beauty Tech Winners from Australia, India, UAE - Singapore Economic Development Board (EDB)",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSXhQbmo4bEVHa3dHRGM3LWRiZW4tcGdEM1A2ZDVFbjYtbjVhXy1vYzJJV3VWVGczUHRMdEFEUDA5YkxJYzR3MHlaY19TODlqTDVHa2d3TkJKcDVqbi1VaEl2NVIzSndvZ0QwMmY1YlRKU3V3c3Y5bThpVm1uOTVDYloxNVpubjFMVVJLem5kNkpPVGRGaFRRUVE5QWpyeElEeWF2aw?oc=5",
+   "source": "L'Oréal Beauty Tech & ESG (Google News)",
+   "category": "💡 Beauty Tech & ESG",
+   "date": "2026-12-09",
+   "ai_summary": "L’Oréal crowns Beauty Tech Winners from Australia, India, UAE",
+   "excerpt": "L’Oréal crowns Beauty Tech Winners from Australia, India, UAE Singapore Economic Development Board (EDB)"
   },
   {
    "title": "L'Oréal : Bernstein remains Neutral - www.marketscreener.com",
@@ -2558,159 +2603,6 @@
    "date": "2026-11-11",
    "ai_summary": "Maybelline’s 35‑year‑old slogan has been updated, possibly with a new tagline or added punctuation. The Guardian reports on the change to the brand’s long‑standing advertising phrase.",
    "excerpt": "Maybe it’s a new tagline. Maybe it’s more punctuation. Maybelline’s 35-year-old slogan has an update The Guardian"
-  },
-  {
-   "title": "Maybelline Just Changed Its 35-Year-Old Tagline With Miley Cyrus. Fans Are Already Mocking It - Inc.com",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTko1QkRMZGR6RlRVUkhYQ2cwNGRENEtwclZrV3QzS1V0ZkVuQmZMNFczVUhxZ0NnMGdLVlFubkpUSHVyWlo5TlU5VzV0dk4wQzc0OE5HRURtdnRnaHlUZThmWjBrOVhzaWs5b205cGZEc3g1LUZ5TGxIYTZ4SU0zZ2pNLVkxMGZyWkhLaFEycw?oc=5",
-   "source": "L'Oréal Brands (Google News)",
-   "category": "💄 Brands & Launches",
-   "date": "2026-11-10",
-   "ai_summary": "Maybelline has updated its 35-year-old tagline featuring Miley Cyrus, prompting fans to mock the change.",
-   "excerpt": "Maybelline Just Changed Its 35-Year-Old Tagline With Miley Cyrus. Fans Are Already Mocking It Inc.com"
-  },
-  {
-   "title": "Maybelline Rewrites Its Iconic Tagline With Miley Cyrus - famemagazine.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZzhOeDI5X3pFTjlHWjZwOGEwcGpBVmItcnRkZ1pWUmxoWXpDcENfel94Z1RKeXdJdXlTTUdJcDdMSDJLWjFzRmlqUnJNc05lVE5NaEZkaUtNYkZvX2ZQRTU5N190Rk9nNW1xc25wWDFZdDNyY09KU3BJdE54SW1aZkdZak5wUWNkbVNBeG1UMW0?oc=5",
-   "source": "L'Oréal Brands (Google News)",
-   "category": "💄 Brands & Launches",
-   "date": "2026-11-10",
-   "ai_summary": "Maybelline updates its well-known tagline featuring Miley Cyrus. The change reflects a new marketing direction for the brand.",
-   "excerpt": "Maybelline Rewrites Its Iconic Tagline With Miley Cyrus famemagazine.co.uk"
-  },
-  {
-   "title": "These are the 3 best lip products we tried this week from L'Oréal, Watier and Kiima - Vancouver Sun",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOXNHNVM5ZG9aLXdTWF95NnRsREZmT0Vod1hWYkhUVGdGd1AyVWdHNlFJT3pvcnhSLU0wNnQ0YUNsM25TZkw4dDJRMDlVT0ZVSFFkN25uZklsd1h3NmZHY0hpbE4wTHEzVFJCZnFvV0llQWRhNVB1RmlJNjJ6Y05PRUcxMzJhUDlFTHpKV1Q1LXgtNjdXMVhJbDF6T08tdzVEMktrQkhjamF2eVBxRFdUdXpYSFF1YWsyUU95SmszdGczQVJI?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "These are the 3 best lip products we tried this week from L'Oréal, Watier and Kiima Vancouver Sun — These are the 3 best lip products we tried this week from L'Oréal, Watier and Kiima Vancouver Sun",
-   "excerpt": "These are the 3 best lip products we tried this week from L'Oréal, Watier and Kiima Vancouver Sun"
-  },
-  {
-   "title": "Miley Cyrus Is Rewriting Maybelline's Iconic Tagline - Hypebae",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONnRDa2JGWXlXd1QxWktucDVYb0lha0h2X1ZBeWJ0TkVzeU4tblR6WFpTT1hicy1aUTlFVXBOYzFSY2RIWFlBbEctNFdpT1RyZGNnLUFKbFRTdkJsYkFwd2lHbDNLWFF1cGJWcW12blRCeTNWTHF3TFR1ZjI5cFhEcW5IZUVIRzd0c00w?oc=5",
-   "source": "L'Oréal Brands (Google News)",
-   "category": "💄 Brands & Launches",
-   "date": "2026-11-10",
-   "ai_summary": "Miley Cyrus Is Rewriting Maybelline's Iconic Tagline Hypebae — Miley Cyrus Is Rewriting Maybelline's Iconic Tagline Hypebae",
-   "excerpt": "Miley Cyrus Is Rewriting Maybelline's Iconic Tagline Hypebae"
-  },
-  {
-   "title": "Maybelline New York updates its 35-year-old ‘Maybe she’s born with it’ tagline - Cosmetics Business",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT1RuV1ZhVndSYzIxWi1HVDZ4UkdJMWxFdHpKT1k4VHBONmNYMURMOENyejR5UFI1OVhrUnh3VnFLMkF3aDZ2djdaVlFNOW1yVURzU0JUcS1XLVl0cnI5YWxoNGgyelB6MFNtWi1xV282aENzcC15clZ2R2RSYWZlZ3BzNVUxS0Js?oc=5",
-   "source": "L'Oréal Brands (Google News)",
-   "category": "💄 Brands & Launches",
-   "date": "2026-11-10",
-   "ai_summary": "Maybelline New York updates its 35-year-old ‘Maybe she’s born with it’ tagline",
-   "excerpt": "Maybelline New York updates its 35-year-old ‘Maybe she’s born with it’ tagline Cosmetics Business"
-  },
-  {
-   "title": "Maybelline New York updates its 35-year-old ‘Maybe she’s born with it’ tagline",
-   "url": "https://www.cosmeticsbusiness.com/maybelline-new-york-updates-its-35-year-old-tagline",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-10",
-   "ai_summary": "The L’Oréal-owned make-up brand has revamped its famous tagline, which first debuted in 1991, to reflect the brand’s “next chapter” and how women see beauty today.",
-   "excerpt": "The L’Oréal-owned make-up brand has revamped its famous tagline, which first debuted in 1991, to reflect the brand’s “next chapter” and how women see beauty today. Sandrine Jolly, Global Brand President of Maybelline New…"
-  },
-  {
-   "title": "Maybelline Rewrites Its 35-Year-Old Tagline for Gen Z - ADWEEK",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZVBUREMtRkNCVmxBaVlxQ3YwdzVYYUhwSUZHc2Z4TEFGaWwwSXhiVkYwZTVqcWVBVzg5RGwyQjlQb1RVQ0ZWNjNfejdYa3VuaWEzVFI1b0RqQWxZX3hxR1dYSlZ0bnA0OWdlOF80R3pBbXhZczE3YTU0TGxyckJ4N3NSWGtELXlkbkVpcHY2VU55QQ?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "Maybelline updates its 35-year-old tagline to appeal to Gen Z. The change reflects a shift in marketing strategy.",
-   "excerpt": "Maybelline Rewrites Its 35-Year-Old Tagline for Gen Z ADWEEK"
-  },
-  {
-   "title": "MAYBELLINE NEW YORK REIMAGINES ITS ICONIC TAGLINE, GIVING 'MAYBE' A NEW MEANING FOR A NEW ERA - PR Newswire",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTGp6WFprQmcza0NURmFHMVQ4OFhpOVRfOEJHSE9feUIxN2lkSE5nb0dEb0s3TnZpMjhQa0JaOXdCOEFLUURtaE1HcWM5YXA3TllLamI3VnRTcGNGY2tvV0M4NWpjWV9NZUwzT3pqUE9hM2JhSDZpcEJRNkdPTWpUMDlwRVJzVnQzUFJQYXhQTi05b0RBaHRMM0xmWjFQVXozbVhvTTlaaDBiRWk0UnItWDdkTmlTRDlqekJ3YUNSRDM3NFZtRkFOOXNQQ0dYRlliaWFnQ3pPTVVCamg3WjVz?oc=5",
-   "source": "L'Oréal Brands (Google News)",
-   "category": "💄 Brands & Launches",
-   "date": "2026-11-10",
-   "ai_summary": "Maybelline New York updates its iconic tagline, redefining the word 'maybe' for a new era. The change reflects the brand’s evolving message and contemporary positioning.",
-   "excerpt": "MAYBELLINE NEW YORK REIMAGINES ITS ICONIC TAGLINE, GIVING 'MAYBE' A NEW MEANING FOR A NEW ERA PR Newswire"
-  },
-  {
-   "title": "Top 10 Consumer Goods Companies: L’Oréal - Consumer Goods Technology",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qQTFOYVVMc1Zra3ZpWXhfcHlMOTNuVGVzMGIyY0UxZWRMb0ZKa1NXMzhvMW9NeGhtanlqc2w4aTk5NURZaWxxeWdsZFU5cG1RZDJpUjhwVWJvQmRYWkVta3hzTWZDS3NDd0U2S3A0OHlFZw?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "Top 10 Consumer Goods Companies: L’Oréal - Consumer Goods Technology — Top 10 Consumer Goods Companies: L’Oréal Consumer Goods Technology",
-   "excerpt": "Top 10 Consumer Goods Companies: L’Oréal Consumer Goods Technology"
-  },
-  {
-   "title": "How L’Oréal is helping startups turn innovation into business - Jing Daily",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaXhDTnR4cEY3eTRIMDBWQ0dUOVMzYi0yN0pEY1JhYWNSY2pQUkludlpPeGlhVU85MTJfRmdwYmpSRmJxUUhDUXFnaTJaNlh0VHpsSE05c3hXVGtPVzBVdUdna1JCUlgtb1YydmxDakxaSEYtZV9yeE1Sb3doUFFEcE0wYVZmSXRYR0x3ZnNrRFVEZWc?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "L’Oréal assists startups in transforming their innovations into viable business models. The focus is on providing resources and guidance to accelerate commercial success.",
-   "excerpt": "How L’Oréal is helping startups turn innovation into business Jing Daily"
-  },
-  {
-   "title": "L'Oréal : Bernstein remains Neutral - marketscreener.com",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcTloTUtUeDlET3IzTW16a1lxb0phTm5PbFM1SGtZZVAzSW1HNG1EZnZtbE5ZXzNTV3BlcktXOFo1N0REcnpYM2pfZzZUczFyWFVWbm92dDBsaEVBdzJCY3Z0UGEwdDBvZUNUNkdMX2tTTXU4MGF6eGJuaVQwQ3FQSlViX0ZFTi1uVzhDRTlWVQ?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "Bernstein maintains a neutral stance on L'Oréal. The assessment is reported by marketscreener.com.",
-   "excerpt": "L'Oréal : Bernstein remains Neutral marketscreener.com"
-  },
-  {
-   "title": "R.I.P. Maybelline's Brilliant 35-Year-Old Tagline - Allure",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPODN5R3hadUlmTzJ4aUpXeTBucTN0ODJScHBHYUJndGhZcEVYdDZaclNpRjBzZ0dmWndJa3pOSERVN0EwZjJMaGYwemU4VW95YmJEM1FyWHJDVmE3NU9IMmFSWm11VkJETEJxSmZ0cnNUclhBNkZXaHpacXI3UnV6M1dFSVl0ODhIemZOQUtBbjFqclBv?oc=5",
-   "source": "L'Oréal Brands (Google News)",
-   "category": "💄 Brands & Launches",
-   "date": "2026-11-10",
-   "ai_summary": "Maybelline retires its long-standing 35-year-old tagline, marking the end of an iconic marketing era.",
-   "excerpt": "R.I.P. Maybelline's Brilliant 35-Year-Old Tagline Allure"
-  },
-  {
-   "title": "EXCLUSIVE: Maybelline New York’s Iconic ‘Maybe She’s Born With It’ Tagline Gets a Revamp - WWD",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2M5MTJBWkFvN2ZVNi1wSVdQZTVBNkZjbmhvX0VNdGNjcUZCRXhpRlJUWEYyanFqMVFWbHBtdzktQm45Und1cFA5ZjVtVDdkUmROeGphYjNyZEJYQ3Iycms1YjZKQ1FtUmxidWxGNlVQaHBLVVc5X214SkY2SlpNMk9aeTVqREd5UFhJekNFTHRXcEQ4X05DbXJDRm4yNzBPRnFTelR3bnA5VkR5?oc=5",
-   "source": "L'Oréal Brands (Google News)",
-   "category": "💄 Brands & Launches",
-   "date": "2026-11-10",
-   "ai_summary": "EXCLUSIVE: Maybelline New York’s Iconic ‘Maybe She’s Born With It’ Tagline Gets a Revamp",
-   "excerpt": "EXCLUSIVE: Maybelline New York’s Iconic ‘Maybe She’s Born With It’ Tagline Gets a Revamp WWD"
-  },
-  {
-   "title": "EXCLUSIVE: Cause and Effect: ‘Women for Worth’ Is L’Oréal Paris’ New Initiative - WWD",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMVg0cHpFV2VpNFQ5YUZ4dzl5Sk1VMDBhd281M0NjUHFJd0p4UnVqYTRHLXhpOGdPaHFHcU1xVWRoQ0V1OTFUNXJZZTliYlhXMEZNbVNTQzFhU2NTVkxqZVJYMjFyRVM2TWhyMWplSFNOdnBVWDQ0cDZIWTRxQVhBWWdITmhSVHYwenhsZjlWVnJOZVQ5NEM4MTFyaWZyX3VzN0tVQlRmR2FRQmtWYXhYT1g0QnRBQXNfWUlLZlRR?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "EXCLUSIVE: Cause and Effect: ‘Women for Worth’ Is L’Oréal Paris’ New Initiative",
-   "excerpt": "EXCLUSIVE: Cause and Effect: ‘Women for Worth’ Is L’Oréal Paris’ New Initiative WWD"
-  },
-  {
-   "title": "EXCLUSIVE: Cause and Effect: ‘Women for Worth’ Is L’Oréal Paris’ New Initiative - Yahoo News Singapore",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcWR5eGpPNlZlOWlndC1oQlRHb1Yxcnd1S242bUEtb2dSTGtSVXotT2lMRzhETVY3NjVjMldtSk5ScXdqUTlDcGZJb21XcUtTUmZOQ011YVJSNzQzMVJFYk92VzVuQWZWbmM2N09IeFNvcXEyX3VnTVJpNS1LZU9Vbw?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "The article announces L’Oréal Paris’ new initiative titled ‘Women for Worth’. It highlights the cause and effect focus of the program.",
-   "excerpt": "EXCLUSIVE: Cause and Effect: ‘Women for Worth’ Is L’Oréal Paris’ New Initiative Yahoo News Singapore"
-  },
-  {
-   "title": "China International Import Expo: L'Oréal CEO on AI, China's market growth, and the importance of China-EU trade stability - CGTN",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NNXZqcmdzcjg5SXJjTF9lZDRGZGdsd0hPRmZLcG5IRzlaNnZwQnBaQkhjNF9QYWN1YWVtajJ2ZkNUNTR1SndhM0Nra1M5TzdIR3I4U1AtNTV5bWNScGhMOUdubUxkRW9GMTBrS1hGR0draFJqRl9yWQ?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "L'Oréal CEO discusses AI, China’s market growth, and the importance of stable China‑EU trade at the China International Import Expo.",
-   "excerpt": "China International Import Expo: L'Oréal CEO on AI, China's market growth, and the importance of China-EU trade stability CGTN"
-  },
-  {
-   "title": "L'ORÉAL PARIS LAUNCHES WOMEN FOR WORTH IN AUSTRALIA AND NEW ZEALAND: A GLOBAL GRANT PROGRAM TO SUPPORT AND CELEBRATE THOSE WHO ELEVATE THE ROLE OF WOMEN IN SOCIETY - FilmInk",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPLUI4NFpmdlRSVlBtMkxwQ3dheWV2SDViSDJ4QUV1TkhHOFdON0tBMFpxS3hnSjVvdmhTaThod3FjT0lCdzhkVWp3ck42ekFXQ0I5MEk0enZkMXFoeTZ3ektqdWZNYjc1VmVIRE5CdmFwOGRFOHNrOXB3QlAtNUY1LWgtWTBrRTAzdVh4OFFaamhCZkRfWjhyZkxMUDlILV9FX1pUZ2JuUmpaZlhiRThhSzBuVHg0T1V3X0RJRDVLeUxScDhhZU5GNVNzb1dEd2VvdUt4dHVZWEwxVGNjcFhWRVhZb3Q1TUQ5YTBieTJ6MUd0MFVETVJ0d0xUbHVqNVlXT2w3QVR2dmRVZ3phbFh3QzlxYzJhX1A2TTFxSVF6M3NVWTRDYVd1eGRMMA?oc=5",
-   "source": "L'Oréal Corporate & M&A (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "L'Oréal Paris launches Women for Worth in Australia and New Zealand, a global grant program celebrating those who elevate women’s roles in society.",
-   "excerpt": "L'ORÉAL PARIS LAUNCHES WOMEN FOR WORTH IN AUSTRALIA AND NEW ZEALAND: A GLOBAL GRANT PROGRAM TO SUPPORT AND CELEBRATE THOSE WHO ELEVATE THE ROLE OF WOMEN IN SOCIETY FilmInk"
   }
  ]
 }

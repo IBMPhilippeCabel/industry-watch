@@ -1,18 +1,72 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-10T07:26:00Z",
+ "updated": "2026-12-11T01:16:00Z",
  "briefing": {
-  "date": "2026-12-10",
-  "hook": "Mars Corp focuses on holiday product launches and brand collaborations, while Pringles and M&M’s roll out new snack variants.",
+  "date": "2026-12-11",
+  "hook": "Mars Corp’s day highlights new M&M flavors, a Pringles plant upgrade, and holiday petcare launches.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Mars Petcare launches holiday-themed treats, toys and meals for dogs and cats, and Royal Canin outlines a strategic roadmap for India’s pet care ecosystem.",
-   "🐾 Petcare & Royal Canin": "Royal Canin outlines a strategic roadmap for India’s pet care ecosystem.",
-   "🍫 Snacking & FMCG Market": "Pringles and M&M’s introduce new snack variants, with M&M’s launching dark chocolate pretzel and POP’d brownie crunch twists.",
-   "⚡ Tech & Operations": "null",
-   "🌱 Sustainability & Sourcing": "null"
+   "🤝 Mars Corporate & M&A": "Mars invests in sports coaching and upgrades a Pringles factory with Siemens and Kellanova while launching holiday petcare products.",
+   "🐾 Petcare & Royal Canin": "Mars Petcare announces holiday-themed Greenies and Temptations for dogs and cats.",
+   "🍫 Snacking & FMCG Market": "M&M’s releases two new flavors, Dark Chocolate Pretzel and POP’d Brownie Crunch, marking the first unique offering in sixteen years.",
+   "⚡ Tech & Operations": "Pringles factory upgrade by Siemens and Kellanova enhances production capacity.",
+   "🌱 Sustainability & Sourcing": null
   }
  },
  "articles": [
+  {
+   "title": "M&Ms First-of-Its-Kind Flavor in 16 Years Is Perfect - AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtRDFiSW81V0tZWlRQTlVQWmZ2d0Y2Rm8ySXdiM3lWLUtfaUxQU2ZhR1N0M3lkam1rNERjSUFtc3pfNXFxLTFrNEQ4UUZSMnpLQkpFaU1kSWxkMGFwZktCNXRmSlVWQXJNYjRMVzVvVGEtN2gt?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-10",
+   "ai_summary": "M&Ms First-of-Its-Kind Flavor in 16 Years Is Perfect is presented on AOL.com, announcing a new flavor that marks the first unique offering in sixteen years. The article discusses the flavor’s novelty and reception.",
+   "excerpt": "M&Ms First-of-Its-Kind Flavor in 16 Years Is Perfect AOL.com"
+  },
+  {
+   "title": "Which packaged food brands would each generation consider? Kinder, Oreo and Pringles skew young - YouGov",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV3Nhc0J6UlQyTzAzVnE0dXdYYmE4SlJ5czRTQ3BGcXRkN2Jnam1jbzQ2Vk55bXZEMVVJWmtHTGJ3cVVGYmJ6U1hXdkFLN0M1eG5abFdmUjQxNVUyRFhFMElzTzN3Y0VWUWduUTU4TjRNZzVZRzNsck5GbVNreXJUUDVrMHgtclV5RUE?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-10",
+   "ai_summary": "Which packaged food brands would each generation consider? Kinder, Oreo and Pringles skew young - YouGov — Which packaged food brands would each generation consider? Kinder, Oreo and Pringles skew young YouGov",
+   "excerpt": "Which packaged food brands would each generation consider? Kinder, Oreo and Pringles skew young YouGov"
+  },
+  {
+   "title": "M&M's Investments in Winning Coaches, Players and Programs - Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdWFVSDQ5cFluQUdDTWJqN2ZqelJBOFVnZ3pOS0ZIM0NmVnFpTHpWcUR5VnJkNFQzaXJsc3MzM1RfemdPQ3B4TWd1cjZkbVdVellNejJLYUNtSGlFcUM2c1gyOHlfSHVrZU1neDE4bDBoYVg4T0JqNUh3ZEtnNTlJVEh1VFItbmphcnNTd2hkZDA?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🤝 Mars Corporate & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "M&M's Investments in Winning Coaches, Players and Programs - Yahoo Sports — M&M's Investments in Winning Coaches, Players and Programs Yahoo Sports",
+   "excerpt": "M&M's Investments in Winning Coaches, Players and Programs Yahoo Sports"
+  },
+  {
+   "title": "M&M'S Dark Chocolate Pretzel & POP'd Brownie Crunch - Food & Beverage Magazine",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaTlEeTBHVkNZOWgzcnF2RFVHZ0tVU3lhVHFvcGJXREp1cDBKY1ozT0tPUV9OUkJIU3dqc2hWczh1TGhETUhHaWk1MHUyOWQ2ZDVaX2NWMG5NcEN6dkdvSUM1ZUpiSlo4bV8xckRTOXZ3YkRJQnAzeUpiWFBRTDhiUkRJN1k?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-10",
+   "ai_summary": "M&M'S Dark Chocolate Pretzel & POP'd Brownie Crunch is highlighted in Food & Beverage Magazine as a new chocolate and pretzel combination featuring a brownie crunch. The article focuses on the product’s unique flavor profile and packaging details.",
+   "excerpt": "M&M'S Dark Chocolate Pretzel & POP'd Brownie Crunch Food & Beverage Magazine"
+  },
+  {
+   "title": "Mars Petcare highlights holiday offerings for dogs, cats - Pet Food Processing",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONVVHbXhCRzVLOGdFT3ZZUDZtQ29CSWFjUVN0SDg4ajM1VXpTY2ZPRTRXUnU1cGtnY2ZzajRoN1BFNzViaXJNWHRSNUd6SGpqd2Y5ckxmY214aDBiYUFVSm5HZ2Fia2h4dTZSRWFzYmdRY0ZMVXo0bzBxZUZXc0ZzY0EydXROdHNjM2RUejdCQ2E4NVpLZVBvbTZVWjFneG5ZaFpPMDEzbw?oc=5",
+   "source": "Mars & Brands Watch (Google News)",
+   "category": "🤝 Mars Corporate & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "Mars Petcare highlights holiday offerings for dogs, cats - Pet Food Processing — Mars Petcare highlights holiday offerings for dogs, cats Pet Food Processing",
+   "excerpt": "Mars Petcare highlights holiday offerings for dogs, cats Pet Food Processing"
+  },
+  {
+   "title": "M&M’s introduces two new flavors: Dark Chocolate Pretzel and POP’d Brownie Crunch - WRNJ Radio",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVjNKa0p2cWZtaWktUDl3R3ZXTWRKX2NQMU4zM1VuSDI3NG4xUFN3N2U2NDVIYWl6NkdVWUh5UkIwSmFMcWViM3hWRGh3SHQ1TVhwaGlseXpRNTVIbUFvak84UWZabU5Bd1R0XzhDTUdkTWdMVjA5TDlhMU1rc09nbmJYLTVFZzFIYXl2b0xVZHFrcXNVeGxSVVJOZ2s1NDRuOVE?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-10",
+   "ai_summary": "M&M’s introduces two new flavors: Dark Chocolate Pretzel and POP’d Brownie Crunch - WRNJ Radio — M&M’s introduces two new flavors: Dark Chocolate Pretzel and POP’d Brownie Crunch WRNJ Radio",
+   "excerpt": "M&M’s introduces two new flavors: Dark Chocolate Pretzel and POP’d Brownie Crunch WRNJ Radio"
+  },
   {
    "title": "Royal Canin Champions Strategic Roadmap for Indias Pet Care Ecosystem at PetBridge Industry Forum - TheWire.in",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM2liN1RvMW9zNkltVWM5V0ZnUFVHWVg2ZDV4ZEc0N2lDdXdja2RsSGFvM2hhMEtMRXI4bXRIV2NPazNGWUxWREtiVFRmdmcyWVVaQUFFdVBZN2ZiQmJmSlFxZW1ZbzlXaEdudF9JSzlRejNjT1oxTnM3WVBUaTJ3Wm4zRUlDcEpjU05tSVhsYjlTRVJ4LUlYeHNfTEVUVHBud241V0RvR3FLVGpWT0dDY2NfMThsd1p5SllXVGlLRUxyVGI3RlFTeGt4RFZhTm9iU2fSAdcBQVVfeXFMTTFSUWFPN2g3T1pmX0lsbjhya2JZV2ltSDBlV1F1RUNqeEJtcmQ1LXQxQmZCRFhDZ3lGTjZ3d0F1cjJ0ejdPSVcyb2dKOW96U2l5ODZUVjdGTGFhQ0RWSnF3QmNCR2R1cmYyNTlTTzRWSlZkQldWb09jYXZyYThOZ3RTNHhkRkY3VDBUemhYNnptVjlMRENmXzB6bzdtZlhIUGpiaktBblZkUWhCYk9wTDdfNnhfa091MHJlNnZaR1QwTFFDNUFselFJWklLZjdEMTNuTWNSVDA?oc=5",
@@ -39,6 +93,15 @@
    "date": "2026-12-09",
    "ai_summary": "If You Love The Crispy Edges Of Brownies, M&M’s Has A New Candy For You",
    "excerpt": "If You Love The Crispy Edges Of Brownies, M&M’s Has A New Candy For You Yahoo"
+  },
+  {
+   "title": "If You Love The Crispy Edges Of Brownies, M&M’s Has A New Candy For You - Southern Living",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZY2M3aExiRjFOc0Y5aVNncEU5c21XRVIxOVpHdGdVN3BjWi1raG1lN1RXby1YRFB6c0VkenpVSWZmY2I4MkwzM2ppOV9hWk9PYUNOdm9RcDJnZDhwbjNPYWJZUUo4N1I0T3ZSYngtMDI?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-09",
+   "ai_summary": "If You Love The Crispy Edges Of Brownies, M&M’s Has A New Candy For You is featured in Southern Living, promoting a new candy that emphasizes crispy brownie edges. The piece showcases the product’s texture and taste appeal.",
+   "excerpt": "If You Love The Crispy Edges Of Brownies, M&M’s Has A New Candy For You Southern Living"
   },
   {
    "title": "Mars Petcare rolls out holiday Greenies, Temptations products - PetfoodIndustry",
@@ -129,6 +192,15 @@
    "date": "2026-12-08",
    "ai_summary": "Heinz, M&M’s, Kraft, Lay’s and Doritos lead YouGov’s CPG food brand rankings",
    "excerpt": "Heinz, M&M’s, Kraft, Lay’s and Doritos lead YouGov’s CPG food brand rankings FoodNavigator.com"
+  },
+  {
+   "title": "Former California Deputy Sentenced for Sneaking Drugs Into Jail in Pringles Canisters - Officer",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOU1CMGdiOU9pN1loNlFrOUZFM09IOUN6SE5DUEc1Nks4Nm95MVJlRFhqNWFvOVJPWXVrOEZrWUcxa2xsLU9UTFl0UmRFNm5KZ0NCYkRJbWpjWHRHeVZQREZtTGxfMUdzSlNHczVBMmprRG5FSTBJM2V3MFlZRUpYOUVPcnNMRnZxb1QxZ21DdlJBVXpQRDNBQnY1d2NUNXpmcWhMRFl2eEtxdWtza2l6NUZNeC1vN1VETDlmakdkb2RJM1RkOVBST055XzhCVENxUXJZeGNkdklIQm93bEJF?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-08",
+   "ai_summary": "Former California Deputy Sentenced for Sneaking Drugs Into Jail in Pringles Canisters is reported by Officer, detailing a deputy’s sentencing for smuggling drugs into jail using Pringles canisters. The story outlines the legal outcome and the method used.",
+   "excerpt": "Former California Deputy Sentenced for Sneaking Drugs Into Jail in Pringles Canisters Officer"
   },
   {
    "title": "Former sheriff's deputy admits to smuggling heroin into jail in Pringles cans - WKRC",
@@ -525,6 +597,15 @@
    "date": "2026-11-29",
    "ai_summary": "A British scientist turned peanut butter into diamonds in 2014, and a decade later Mars baked M&M's peanut butter at 5,432°F and applied 50 times Mariana Trench pressure to create 14K rings hiding miniature football stadiums.",
    "excerpt": "In 2014, a brilliant British scientist stunned the world by turning peanut butter into diamonds, 10 years later Mars baked M&M's peanut butter at 5,432°F, and 50 times Mariana Trench pressure to create 14K rings hiding m…"
+  },
+  {
+   "title": "Kellanova Lobbying Profile, 2019 - OpenSecrets",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdzdIdkU0WkllVTgzaGNuOTNtYld0ZVBaQUVsdE9vZWk0a0puTHYwTS1TbW5FUERPOU5Sckdmd21LSWl3Q3dlbW94eFdmbzZubHJnS0F4bm5GREYydkhwUWx5TG41YndVQVFWV3JCdnVVcDEtWnhPRXlWNnBoVGVIT3F4dm55TFdQaUQtLUt6TXBUV1ly?oc=5",
+   "source": "Mars & Brands Watch (Google News)",
+   "category": "🤝 Mars Corporate & M&A",
+   "date": "2026-11-27",
+   "ai_summary": "Kellanova Lobbying Profile, 2019 - OpenSecrets — Kellanova Lobbying Profile, 2019 OpenSecrets",
+   "excerpt": "Kellanova Lobbying Profile, 2019 OpenSecrets"
   },
   {
    "title": "Royal Canin India Partners With PPAM And Brihad Veterinary Academy To Launch Milestone Animal Care Assistant Training Program - Outlook Business",
@@ -1290,159 +1371,6 @@
    "date": "2026-11-11",
    "ai_summary": "M&M'S ties three Christmas films to holiday candy packs.",
    "excerpt": "M&M'S ties 3 Christmas films to holiday candy packs ContentGrip"
-  },
-  {
-   "title": "Denny Hamlin Responds to Hendrick's 'Snickers' Photo Jab - MotorBiscuit",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rLXBtb2ItRmFudlZ6Qlh6Uy1zLTJlYldWUVN2QXpYZUVQc3U5bjlpT3A0MUNjR0dKbk5ScnFxckdEU0xfYlBCQ193dUxnbGE5V1JROWFfM2k0eHhSTzZUeWE5T2F5X25nTDJQMmJFbXFQYXB6SzZzbkVHMlZjd0k?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "Denny Hamlin responds to Hendrick's Snickers photo joke, addressing the playful comment.",
-   "excerpt": "Denny Hamlin Responds to Hendrick's 'Snickers' Photo Jab MotorBiscuit"
-  },
-  {
-   "title": "Reviewers Say OPI x M&M's Viral Advent Calendar Is Filled With \"Vibrant\" Colors for Winter - AOL.com",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6UTZWRFA3YXZMbGFqT1VRNzZQb1hrS0tESmtpb0hTN19xN1BxS2dhS1lXYlFkck94WmhiTnhPby1yYURQQzhMNGwyNHZ0M0xMRzMtMzZxYlViaGRQb0tnTXI3NElQSjVUUkNFNWlNQ2JGZw?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "Reviewers praise the OPI x M&M's viral advent calendar for its vibrant colors, ideal for winter celebrations.",
-   "excerpt": "Reviewers Say OPI x M&M's Viral Advent Calendar Is Filled With \"Vibrant\" Colors for Winter AOL.com"
-  },
-  {
-   "title": "Reviewers Say OPI x M&M's Viral Advent Calendar Is Filled With \"Vibrant\" Colors for Winter - Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV19IaDVLWDVDZGYxNTMyMURNSHF2amtVY1JZWkg5RGJ6aDBUM3VDRlBTMjZ5ZTZzQlJjWGFUX3dMY25iXzdNcnFjT09CMHNYVFowZkt0cHFBN0NjSHEwdUxkWmx3VEtCMzBRcXNFRjloV1YxdmdYRmdJRkFNcm95clZyZ1ZQek9WYVFWSA?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "Reviewers say the OPI x M&M's viral advent calendar is filled with vibrant colors for winter.",
-   "excerpt": "Reviewers Say OPI x M&M's Viral Advent Calendar Is Filled With \"Vibrant\" Colors for Winter Yahoo"
-  },
-  {
-   "title": "OPI and M&M’s Advent Calendar Is Filled With \"Beautiful and Vibrant\" Colors for Winter - Good Housekeeping",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVGl2WElPYU83UmhfeXU4NWthWmZnYjdxcTNoNkoxYUVDQkxSX1k1bVRqZXhNWDN1ZVhZR2dmSE1OVHR4V1MzN0FXd1Rtd3dUVFU3dlZnTWVRckUtdEhtSHd1QWdTV0t6R1R4ekh0Z2Y1dlBOOUhCYlAzYmM1d21IOG1FS0kwRTg1c3FmN09TVTFuVmRDbXFkU3daVGdJbTl6RWhUNWdwUFNtdw?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "OPI and M&M’s Advent Calendar Is Filled With \"Beautiful and Vibrant\" Colors for Winter - Good Housekeeping — OPI and M&M’s Advent Calendar Is Filled With \"Beautiful and Vibrant\" Colors for Winter Good Housekeeping",
-   "excerpt": "OPI and M&M’s Advent Calendar Is Filled With \"Beautiful and Vibrant\" Colors for Winter Good Housekeeping"
-  },
-  {
-   "title": "Hendrick Motorsports pokes fun at Denny Hamlin with Snickers photo: \"That was all Rick\" - Motorsport.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdEhORDFPeEYwRk8wOW9rdFBmQjE5enZUZ1RpSFVwcGo4ODJxbUVkdXM5WllkaUo5U0tFczJ6aGJTdC1KRF9oRkdjMzJJLXEzc005SWNJUmRPWTNHZUxNbFBQMm5ZZXowM243WUdCS1NZMGhhZTJNbllia2hkVVFtdGZMZjM2WG1VUDR0Wl9pb3c5SE52V053bVFBZ0w3dGplNWNnY3YwbElweXYwQXh2VnFXMDU0MFNMWUYw?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "Hendrick Motorsports humorously references Denny Hamlin with a Snickers photo, joking that it was all Rick.",
-   "excerpt": "Hendrick Motorsports pokes fun at Denny Hamlin with Snickers photo: \"That was all Rick\" Motorsport.com"
-  },
-  {
-   "title": "Hendrick Motorsports pokes fun at Denny Hamlin with Snickers photo: \"That was all Rick\" - Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUHF2MTFqU0htVnZGRlMzTWJzTWlLLWw5RUlkRGU2eWwxelpPYmVMVDdJeTJSMWN3U0RPZUlyWTEzcTFEREVtdUgyLWdPMU1kb1FnRVc1RWxwclFaT2MweHROTEpJX2NhbEpkNXFBZ2tKMUJvTGt4aUZPVVEyTXpWZjhUTjVRUF9hOWdxd0Nn?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "Hendrick Motorsports humorously references Denny Hamlin with a Snickers photo, claiming it was all Rick.",
-   "excerpt": "Hendrick Motorsports pokes fun at Denny Hamlin with Snickers photo: \"That was all Rick\" Yahoo Sports"
-  },
-  {
-   "title": "NASCAR Champ Kyle Larson Gets Honest on Hendrick’s Snickers Dig at Denny Hamlin - Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONHVhdGVoNTktWHQ1NHJNQ2hwTF83ODdBLUZrNFdrM2c5ak4xVEdHVVViZWFWazlyaXJIcEZ4ZE9xbWliTXRIY2oySm5COVJBcTBSMy1FWF9nTmZIVXBiUG5YLW5zRUN2VlpiMUFLS1BhUlkzSVRRYWVwNUREVk04YjllbXY?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "NASCAR Champ Kyle Larson shares his honest thoughts about Hendrick’s Snickers joke involving Denny Hamlin.",
-   "excerpt": "NASCAR Champ Kyle Larson Gets Honest on Hendrick’s Snickers Dig at Denny Hamlin Yahoo Sports"
-  },
-  {
-   "title": "The FruitGuys’ pitch: Peel away from the breakroom Snickers - AZ Big Media",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE9ROHhBUzZIWHpQX3d1TW9mRVhEZzJxdVZPbTJrckxxQV9pSDFxMWZ2U1dSUzBrcC10ekJaN2h0S0h4cTk0VlY3NXliNmNlLXlKTTJXVlJSTlJxVlNiRk9GOVlrNlhxNjlES2loaS1XT09nQUFpRXBEdXBBQUxiV0x4SmtzN1N1eU44VEdNQUNvYlktZGc?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "The FruitGuys’ pitch: Peel away from the breakroom Snickers - AZ Big Media presents a marketing concept that encourages consumers to choose healthier fruit options over Snickers in workplace settings.",
-   "excerpt": "The FruitGuys’ pitch: Peel away from the breakroom Snickers AZ Big Media"
-  },
-  {
-   "title": "These Holiday Movie-Themed M&M’S Deserve a Major Award - The Pop Insider",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vcU5SdHpQNlpITHl1VkhWQk84OXZ2a0pjMlpaSUhNeS1SUU43WmNTeldzWUhmbXp6MjBhMmE0Rkp1OTM1Q21Oa21mSUVlRERnRXBhM3VjbW8tUzVQQmUtRGpnaGY2UlNKMm1QV0hvVTE2X2l1cXc?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "These Holiday Movie-Themed M&M’S Deserve a Major Award - The Pop Insider highlights a new line of M&M’s inspired by holiday movies, praising their creative packaging and flavor choices.",
-   "excerpt": "These Holiday Movie-Themed M&M’S Deserve a Major Award The Pop Insider"
-  },
-  {
-   "title": "Kyle Larson forgot Denny Hamlin’s Snickers jab, Rick Hendrick made sure nobody else would - On3",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTU1V2QtRWxVVG1pdzYybVlaTXF3WGFTdjRiMGJ2MUIyMkJ3TFEtRHM0VE9Ja0NYNGNPSmREcVhCcmZjdHFRMlBvWDFyTlFEVDZqT2tHOGdWYjZ4N203cHIxR2VFdnRWcXllbnBxRjY2Uy1mdS1feFZsZ2hCYzRITUZnZlZCT0ktN0VmVE5uY3J4RUpGSldtbmlFd0xpZTV6NlI2R0hlbFlPZ0hidERhbjlwVU94R3RYMllFZQ?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "Kyle Larson missed Denny Hamlin’s Snickers joke, and Rick Hendrick ensured no one else would repeat it. The incident was highlighted on On3.",
-   "excerpt": "Kyle Larson forgot Denny Hamlin’s Snickers jab, Rick Hendrick made sure nobody else would On3"
-  },
-  {
-   "title": "Denny Hamlin on the Hendrick \"Snickers\" photo and Hendrick commenting on his podcast takes. @NASCARONFOX - X",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01TjVVdUhxR0hzSGQxaWJFREdoVXZRQ1QzRmx4d1Q4WVhiQzRicEJqclk1czd5bFhkRk40dGtIWEhVUG5INmdHUVlYV0pqUGtZM0ZtZVVteS11eEdUQmpRaGNwX044ZWdkbTFuWQ?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "Denny Hamlin on the Hendrick \"Snickers\" photo and Hendrick commenting on his podcast takes. @NASCARONFOX - X — Denny Hamlin on the Hendrick \"Snickers\" photo and Hendrick commenting on his podcast takes. @NASCARONFOX X",
-   "excerpt": "Denny Hamlin on the Hendrick \"Snickers\" photo and Hendrick commenting on his podcast takes. @NASCARONFOX X"
-  },
-  {
-   "title": "Mars to invest $1.4B in US manufacturing, operations in 2027",
-   "url": "https://www.fooddive.com/news/mars-invest-us-manufacturing-operations-snacking-kellanova-acquisition/874254/",
-   "source": "Food Dive",
-   "category": "🤝 Mars Corporate & M&A",
-   "date": "2026-11-10",
-   "ai_summary": "Mars to invest $1.4B in US manufacturing, operations in 2027 — The M&Ms maker said the investment, the largest made by the company in a single year, will help grow its snacking portfolio following its $36 billion acquisition of Kellanova.",
-   "excerpt": "The M&Ms maker said the investment, the largest made by the company in a single year, will help grow its snacking portfolio following its $36 billion acquisition of Kellanova."
-  },
-  {
-   "title": "Buy 3 Packs of These Holiday M&M's and Get a Christmas Classic to Watch - Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSmMyR3l4Y05jTWw4VTF0b3pMT2l0M3ZkbzdTLWFwTUtlUnhuZkNvV2RvZGNOaFk1Q3FEam1IVlJpVkJ3aURFUUlZN0xVeG1jVlhoeHJHT0MxQ1JDeEY5V3UyMmhNbGQ3UVhrVmFWdXV1amhLZHBtT3FzeXFLNkpfd2VGbw?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "Buy 3 Packs of These Holiday M&M's and Get a Christmas Classic to Watch - Yahoo — Buy 3 Packs of These Holiday M&M's and Get a Christmas Classic to Watch Yahoo",
-   "excerpt": "Buy 3 Packs of These Holiday M&M's and Get a Christmas Classic to Watch Yahoo"
-  },
-  {
-   "title": "NASCAR Champ Kyle Larson Gets Honest on Hendrick’s Snickers Dig at Denny Hamlin - Heavy.com",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNzFHRlF2bzBKbk9hOUtwYVlEaFpxd2lVVEJRY0toSU44czU4NkNvUnR0Zk5YdkVRblBrUW8yV0ktdXh6UUpXUFJsNWdpS0VwTkstdl9maW9xS09GbmctTjRqeUFybm9NU281T0pFcWFmVFJuaTNUTXUwS3VzTUZYeA?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "NASCAR Champ Kyle Larson Gets Honest on Hendrick’s Snickers Dig at Denny Hamlin - Heavy.com — NASCAR Champ Kyle Larson Gets Honest on Hendrick’s Snickers Dig at Denny Hamlin Heavy.com",
-   "excerpt": "NASCAR Champ Kyle Larson Gets Honest on Hendrick’s Snickers Dig at Denny Hamlin Heavy.com"
-  },
-  {
-   "title": "Kyle Larson on this Snickers post that was throwing shade on some Denny Hamlin's comments earlier this year, how Rick Hendrick takes things personally and sees the clips on TikTok, which he uses to send Larson funny videos. @NASCARONFOX - X",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53RzhoWHVTMHJfX19VSnFxVFpmdFNfbUdOa21iUzF4V253VkZrbXZEd1lZQUlaUVdzOFdjMmp4eE1uVXpKWFpfVXhiUTZqaFlsaEh2UjNQMWhySEZsSktOQmRWczFZU05qdm1Gbw?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "Kyle Larson on this Snickers post that was throwing shade on some Denny Hamlin's comments earlier this year, how Rick Hendrick takes things personally and sees the clips on TikTok, which he uses to send Larson funny videos. @NASCARONFOX - X discusses Kyle Larson’s reaction to a Snickers post, the personal impact on Rick Hendrick, and the use of TikTok clips for humorous exchanges.",
-   "excerpt": "Kyle Larson on this Snickers post that was throwing shade on some Denny Hamlin's comments earlier this year, how Rick Hendrick takes things personally and sees the clips on TikTok, which he uses to send Larson funny vide…"
-  },
-  {
-   "title": "M&M'S® MAKES HOLIDAY MOVIE NIGHTS SWEETER WITH LIMITED-EDITION HOLIDAY BLEND PACKS INSPIRED BY CLASSIC FILMS - PR Newswire",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOVhVTHF3TjItcG8tblpMLXFUTUZBdTNyTThVMEpsTWlNQTBuNktQc2RBWm5zb3lkVFhwU1NzcktDVTBaOHVUUlJFVEpmZjA3ek1FUEJ0eTJQSV9mTmwxd290QmZKRENIeG82dTMyeWxhWktpRVJrUUxxRjE4bUgtNUxQa29yRTU5WHBTVDk3WFBVaUl1V0hnWnRCdnhvVVR1d0hmSnNYV3FjanhEWkp6QkZwVkhNaUNucVFyZ0dwWkdvUGRWdm9vcDlGYm45WUlYSFBOcW85RElBNjlqZzNBbFZTdDBuR28ydlhueEhmbm1peEE?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "M&M'S® MAKES HOLIDAY MOVIE NIGHTS SWEETER WITH LIMITED-EDITION HOLIDAY BLEND PACKS INSPIRED BY CLASSIC FILMS - PR Newswire — M&M'S® MAKES HOLIDAY MOVIE NIGHTS SWEETER WITH LIMITED-EDITION HOLIDAY BLEND PACKS INSPIRED BY CLASSIC FILMS PR Newswire",
-   "excerpt": "M&M'S® MAKES HOLIDAY MOVIE NIGHTS SWEETER WITH LIMITED-EDITION HOLIDAY BLEND PACKS INSPIRED BY CLASSIC FILMS PR Newswire"
-  },
-  {
-   "title": "Denny Hamlin Responds to Hendrick’s Snickers Photo Jab - Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWUwNU01Z3JDM20yeWhtbFVNUi1jTVBlRFc2elZOd3Z5dk1DZmFNS1B3WVhJYy1BUnBXRk9heERfc3VRaXpFUWRtbW4ydV9iOHdwOHN0aWMtLUJNQkViRG1kbkJnUm80QW02c0tkaHJ6UzIxNkpWUm9PR3YyTk9IblNsdmc2MWpMRUlFVnFMTmV6Zw?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-10",
-   "ai_summary": "Denny Hamlin Responds to Hendrick’s Snickers Photo Jab",
-   "excerpt": "Denny Hamlin Responds to Hendrick’s Snickers Photo Jab Yahoo Sports"
   }
  ]
 }
