@@ -1,18 +1,54 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-11T17:48:00Z",
+ "updated": "2026-12-12T09:16:00Z",
  "briefing": {
-  "date": "2026-12-11",
-  "hook": "Today’s highlights show fintech funding surging, regulators easing cannabis rules, and banks tightening cyber defenses.",
+  "date": "2026-12-12",
+  "hook": "Today’s highlights show fintech innovation, strategic shifts, market adjustments, regulatory moves, and evolving payment dynamics.",
   "categories": {
-   "💡 Innovation & Fintech": "Goldman Sachs beats its $750 billion sustainable finance target, while Rogo raises $400 million for banking AI, Summit Credit Union partners with Mahalo Banking, and Affirms secures FDIC deposit insurance to launch a bank next summer.",
-   "📈 Market": "The FDIC cuts staff amid budget cuts, FinCEN relaxes cannabis transaction reporting, the Fed trims Basel G‑SIB surcharges, and China’s rare‑earth dominance underscores supply risks.",
-   "💳 Payments & Digital": "AmEx rejects a 10% rate cap, Southwest opens a large airport lounge, Fiserv and Walmart launch real‑time pay‑by‑bank, and BNPL use rises as consumers juggle credit amid higher essentials costs.",
-   "⚖️ Regulation": "Affirm gains an industrial bank charter, a Delaware court blocks Western Union’s termination of International Money Express, the EU moves toward a 2029 digital euro, and regulators are urged to focus on AI risks.",
-   "🤝 Strategy & M&A": "Banks like JPMorgan and Wells Fargo boost cyber defenses, Citi and Schwab target game‑changing AI, Mesh expands crypto payments with Brazil’s pix, Goldman Sachs exits its Bitcoin ETF, and Santander, BBVA and CaixaBank share fraud data."
+   "💡 Innovation & Fintech": "Fintech firms push core banking upgrades, open banking expansion, and sustainable finance milestones, while digital trust remains a focus.",
+   "📈 Market": "Market moves include FDIC staff cuts, new cannabis banking guidance, cyber defense budgets, rare‑earth supply concerns, Fed Basel rule tweaks, and BofA leadership focus.",
+   "💳 Payments & Digital": "Payments news covers American Express opposing a 10% rate cap and Southwest Airlines launching a major lounge to boost its premium card.",
+   "⚖️ Regulation": "Regulatory updates feature a BNPL charter approval, a Delaware court ruling on Western Union, GeniosAI’s security hire, EU digital euro progress, and a push to prioritize AI risks.",
+   "🤝 Strategy & M&A": "Strategic moves include Goldman Sachs abandoning a Bitcoin ETF, banks bolstering cyber defenses, major banks prioritizing trustworthy AI, Mesh expanding crypto payments, a Swiss rule delay, and a forecast of shifting fintech investment."
   }
  },
  "articles": [
+  {
+   "title": "How GRCUB Rebuilt its Core Banking System in 520 Days - Huawei",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GN2pEU1VSbGNKWG50R2M4SnctUDdpV1FyNEVtT3gycjQtVktzMTJVT3dra2o3cmVXX2RsenpDVWNReGEySkhFc1k3Ml8yM2lydmJhV0tkZk9VZnNuQVVLQzVndmd4b2M2dVdBYmtBNXIyZWhN?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-12",
+   "ai_summary": "How GRCUB Rebuilt its Core Banking System in 520 Days - Huawei",
+   "excerpt": "How GRCUB Rebuilt its Core Banking System in 520 Days Huawei"
+  },
+  {
+   "title": "TrueLayer Brings Open Banking to Claude - Finovate",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4UWdjRnBVNENLQ3NoVkFvOVE5R0xNZWNRdnhNR0VFWTRaOW1FaGNCX3BhWVlHTzk3aEFfYVBSOF81MkY5alo5cXhmRjRqX1ZLVmhQQXowM1pjTUJGZjFFZHJ5STIzdDBacnM5a1JB?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "TrueLayer Brings Open Banking to Claude",
+   "excerpt": "TrueLayer Brings Open Banking to Claude Finovate"
+  },
+  {
+   "title": "Protecting trust at digital banking scale - IBM",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JTXpSd0s1c2ZTd0M0NkNobEZKdHlBTkU5NkFSMWVNbzVlcTZDcDZob250TmRJcnBaLUNRdTFDejh1WEpaX21uOG5NS1BKZmlrNW1R?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Protecting trust at digital banking scale",
+   "excerpt": "Protecting trust at digital banking scale IBM"
+  },
+  {
+   "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition - The Block",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZXFOOFBkLTh0RG8tMUY5dWJ6UFdNcjd1R0gyazEzRk9FdU9tMURWSElGUk1oT3dhUGlYVENVWEs5VG1tR0ZpT2JON2NROXpMVkl1RkQyVTBVRjRPZ2txQkNqUGhCa01mTGRjRVM1VjZ5dk9PaG1ORTh2bmtYMTZQXzJVV205Z3dpNDl2UFpZaE9qNnhGV2RVa0QzRE1FMjR2VTNLWnNxcWNlN21pdDE4VlBsUjM5UzlsTkxKb0lydjlRZlE0T1BoZHNn?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+   "excerpt": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition The Block"
+  },
   {
    "title": "Goldman Sachs hits $750B sustainable finance goal early - Banking Dive",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFc0bUk0OHZzaWdqYk1GOHJkN1FDU19NZU9SeWV4LWVpZTRNMG1yc3lsZWNYWm5hZkIyVHVGcmw5QmV0M0V0b25BMDVvaUFKYkwzVy1YdE90dVdWR19oVXJLNkRGZEE5bGpJdHk1OWpBdGJUdHhPdDRaSVRWb0Fvb0NrRTdRekpEaUlIZ1hJU25aOUZKbzVJVzhIbmtYT0hMMmpidw?oc=5",
@@ -149,6 +185,15 @@
    "excerpt": "Crypto payments network Mesh has acquired Aurex Capital in a deal that give it a foothold in Brazil and enables it to connect stablecoins to the country's Pix system. Terms were not disclosed."
   },
   {
+   "title": "Swiss Parliament Delays Debate on UBS Capital Rules Until March - Global Banking & Finance Review",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS2xVMlV1UjAtTnRLbmtaOE11MVJTcFVQeUdIQnRJNHNScGViRXkzZ3dRMl8tcnhBaFl5ZlhRWG5VYVhXZkh2cGpDeU9OS3E2VVhaZEIzV0JjVHMxbFBnTHJlR1NObnMyWTRldnJrT1gwSVllczUtdnpPbzNZUUdsQjcxMjFlVlhmTUNFTW5McUp4eTNyeDFUREdYVDJ0b3M?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "Swiss Parliament Delays Debate on UBS Capital Rules Until March",
+   "excerpt": "Swiss Parliament Delays Debate on UBS Capital Rules Until March Global Banking & Finance Review"
+  },
+  {
    "title": "Reserve Bank of New Zealand takes site offline to fix potential vulnerabilities",
    "url": "https://www.finextra.com/newsarticle/48887/reserve-bank-of-new-zealand-takes-site-offline-to-fix-potential-vulnerabilities?utm_medium=rssfinextra&utm_source=finextrafeed",
    "source": "Finextra",
@@ -282,6 +327,15 @@
    "date": "2026-12-11",
    "ai_summary": "The final results of JPMorgan’s Japanese IT project are reported on TradingView.",
    "excerpt": "REG - JPMorgan Japanese IT - Final Results TradingView"
+  },
+  {
+   "title": "Abu Dhabi’s Mbank Selects Temenos SaaS to Accelerate Digital Banking Growth - ABF Journal",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1M1NHBhY0NzUFdsZnpLY0dna29IbUpDTmk2ek90VmRkZk55ZHVuSDQwWFdLanRfYWJIc2VUQzk3RjNVZzNBemowNzVURDZTWVUxUkVDamxSaWxBamQ2LWZEdkkwQkQySzlxLWpua2hiQmxaUFBxb2lRTVFwRF9FUUQwcmgzaVZFS000a2pZODlYemI2ZzZvdEtlUk5BcVVRSGM5OA?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Abu Dhabi’s Mbank Selects Temenos SaaS to Accelerate Digital Banking Growth - ABF Journal",
+   "excerpt": "Abu Dhabi’s Mbank Selects Temenos SaaS to Accelerate Digital Banking Growth ABF Journal"
   },
   {
    "title": "GXS Group takes a holistic approach to making digital banking more intuitive - The Digital Banker",
@@ -543,6 +597,15 @@
    "date": "2026-12-10",
    "ai_summary": "Slice raises $100m to build AI-native bank and expand digital banking IBS Intelligence",
    "excerpt": "Slice raises $100m to build AI-native bank and expand digital banking IBS Intelligence"
+  },
+  {
+   "title": "Exclusive | A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus - WSJ",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWFXVU1CQk0zZUdJVEk4VDlVREJIbnNPVi1tN29YVGtodFJiNXJTd3JoQWhWc1BFQVZjQkhudVFYTmc4MDJlTEpfNkU1enEtR3VpYjlBWVBJem1pNU92bzNJTGhxNV83OEZzX0lfOGVNOVJUX3pqLXYtdGxoV0h3UW01dUFzYndfQWIxejBGbVVtbXQxa09STkllLVladloxTHNxcjgzLVhmN2tzQ2ZnX3JJQmdyc3Z5eEhwU0RXWQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "Exclusive | A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
+   "excerpt": "Exclusive | A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus WSJ"
   },
   {
    "title": "JPMorgan creates AI lab to develop foundation models for financial markets",

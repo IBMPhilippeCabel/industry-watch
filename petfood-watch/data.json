@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-11T17:48:00Z",
+ "updated": "2026-12-12T09:16:00Z",
  "briefing": {
-  "date": "2026-12-11",
-  "hook": "Pet food trends focus on postbiotics, alternative omega‑3s, and global education, amid steady market growth and evolving regulations.",
+  "date": "2026-12-12",
+  "hook": "Today’s pet food news highlights postbiotic trends, rising fish‑oil sourcing shifts, Mars holiday launches, and steady market growth amid regulatory curiosity.",
   "categories": {
-   "📈 Market": "Growth in cat nutrition and fresh‑frozen products is driving positive sales, while raw pet food distribution expands into new regions.",
-   "⚖️ Regulation": "Asia’s pet sector faces new standards, customs rules and tax incentives, while EU production shifts toward Germany, Poland and Italy.",
-   "💡 Innovation": "Postbiotics and alternative omega‑3 sources are reshaping pet supplements, with new education initiatives aiming to strengthen global expertise.",
-   "🤝 M&A": null
+   "📈 Market": "Chewy and Petco report modest sales growth while Fressnapf nears €1 billion revenue, indicating steady demand across e‑commerce and retail channels.",
+   "⚖️ Regulation": "A quiz on mealworms, mushrooms and cultivated meat underscores growing regulatory scrutiny over novel protein sources.",
+   "💡 Innovation": "Postbiotics, microalgae oil, functional mushrooms and a new Petfood Academy signal a shift toward advanced nutrition and education.",
+   "🤝 M&A": "Mars Petcare’s holiday product rollouts and Brazil’s exporter expansion illustrate continued activity in product launches and international growth."
   }
  },
  "articles": [
+  {
+   "title": "UK pet care retailer Pets at Home announces revenue growth",
+   "url": "https://www.petfoodindustry.com/regions/europe/article/16581261/uk-pet-care-retailer-pets-at-home-announces-revenue-growth",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-11",
+   "ai_summary": "UK pet care retailer Pets at Home announces revenue growth — The retailer recorded an increase for the first half of its fiscal year; plus Enifer of Finland shared results of trials of pet...",
+   "excerpt": "The retailer recorded an increase for the first half of its fiscal year; plus Enifer of Finland shared results of trials of pet..."
+  },
   {
    "title": "How postbiotics are reshaping pet health and wellness",
    "url": "https://www.petfoodindustry.com/pet-supplements-pro/industry-voices/article/16579785/how-postbiotics-are-reshaping-pet-health-and-wellness",
@@ -1757,87 +1766,6 @@
    "date": "2026-11-12",
    "ai_summary": "TikTok Shop is experiencing rapid growth in the pet care sector, with nearly one million pet products sold in a month in the US, fueled by viral product potential.",
    "excerpt": "TikTok Shop is gaining traction in the pet care sector on both sides of the Atlantic. Although growth varies between markets, data from the US and UK shows that the platform is benefiting from products with viral potenti…"
-  },
-  {
-   "title": "Pet’s Table expands Mexico’s fresh pet food market with new plant",
-   "url": "https://www.petfoodindustry.com/regions/latin-america-carribean/article/16425359/pets-table-expands-mexicos-fresh-pet-food-market-with-new-plant",
-   "source": "Petfood Industry",
-   "category": "📈 Market",
-   "date": "2026-11-11",
-   "ai_summary": "Pet’s Table expands Mexico’s fresh pet food market with new plant — The producer of freshly cooked and frozen pet food has grown from a small startup kitchen to a 6,000-square-meter facility near...",
-   "excerpt": "The producer of freshly cooked and frozen pet food has grown from a small startup kitchen to a 6,000-square-meter facility near..."
-  },
-  {
-   "title": "Expand, redesign or end? Deciding the fate of a pet food sustainability program",
-   "url": "https://www.petfoodindustry.com/business-strategy/article/16425330/expand-redesign-or-end-deciding-the-fate-of-a-pet-food-sustainability-program",
-   "source": "Petfood Industry",
-   "category": "💡 Innovation",
-   "date": "2026-11-11",
-   "ai_summary": "Pet food industry leaders discussed how they weigh environmental versus financial priorities when deciding which sustainability...",
-   "excerpt": "Pet food industry leaders discussed how they weigh environmental versus financial priorities when deciding which sustainability..."
-  },
-  {
-   "title": "Sustainable pet food needs more than environmental claims to sell",
-   "url": "https://www.petfoodindustry.com/pet-food-marketing-and-branding/article/16425210/sustainable-pet-food-needs-more-than-environmental-claims-to-sell",
-   "source": "Petfood Industry",
-   "category": "💡 Innovation",
-   "date": "2026-11-11",
-   "ai_summary": "Sustainable pet food needs more than environmental claims to sell — Pet food industry executives say nutrition, price, accessibility and brand recognition play larger roles in consumer purchasing.",
-   "excerpt": "Pet food industry executives say nutrition, price, accessibility and brand recognition play larger roles in consumer purchasing..."
-  },
-  {
-   "title": "Exhibitors encouraged to secure booth space early for IBIE 2028",
-   "url": "https://www.petfoodprocessing.net/articles/21069-exhibitors-encouraged-to-secure-booth-space-early-for-ibie-2028",
-   "source": "Pet Food Processing",
-   "category": "📈 Market",
-   "date": "2026-11-11",
-   "ai_summary": "Exhibitors encouraged to secure booth space early for IBIE 2028 — The event provided information about deadlines and getting the best booth selection.",
-   "excerpt": "The event provided information about deadlines and getting the best booth selection."
-  },
-  {
-   "title": "HPAI dairy outbreak leads to death in Washington",
-   "url": "https://www.petfoodprocessing.net/articles/21068-hpai-dairy-outbreak-leads-to-death-in-washington",
-   "source": "Pet Food Processing",
-   "category": "💡 Innovation",
-   "date": "2026-11-11",
-   "ai_summary": "HPAI dairy outbreak leads to death in Washington — The individual suffered severe illness after contracting HPAI following exposure at a dairy with infected cattle.",
-   "excerpt": "The individual suffered severe illness after contracting HPAI following exposure at a dairy with infected cattle."
-  },
-  {
-   "title": "Spirited Paw launches on Chewy",
-   "url": "https://www.petfoodprocessing.net/articles/21067-spirited-paw-launches-on-chewy",
-   "source": "Pet Food Processing",
-   "category": "💡 Innovation",
-   "date": "2026-11-11",
-   "ai_summary": "Spirited Paw launches on Chewy — Spirited Paw offers targeted supplements for dogs and cats, including daily chews, powders and capsules.",
-   "excerpt": "Spirited Paw offers targeted supplements for dogs and cats, including daily chews, powders and capsules."
-  },
-  {
-   "title": "Melton council says Mars investment is 'a huge vote of confidence in our town' - Melton Times",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbk14aTU2cjM1TWJLT1B6clNpeTlWTVF4MDBSVUFxdFdyLWdRZGhZV2tyYlJmWU5HVm1tNkplaUg4aTJONF9CZXNENExjczFxLTJ3Zkp1N2VTSWRJRjNGM0hDVTFVOFV6Mms0NFE1Z3VTX0V0RzkzSWJkRldLcXhwRmNrY0xMNmhJZmxWbkJESktjeVU5YkJNTFgzR0Z4dVB1LXN5MVZxUlpEM1FzRFJxX0t2cVJ2cDhodzhQa2VXdENucGpKZGc?oc=5",
-   "source": "Mars Petcare (Google News)",
-   "category": "🤝 M&A",
-   "date": "2026-11-11",
-   "ai_summary": "Melton council praises Mars investment as a significant vote of confidence for the town. The statement highlights the positive impact on the local community.",
-   "excerpt": "Melton council says Mars investment is 'a huge vote of confidence in our town' Melton Times"
-  },
-  {
-   "title": "Fressnapf expands urban concept as Europe’s pet retailers test new store formats",
-   "url": "https://globalpetindustry.com/news/fressnapf-maxi-zoo-to-expand-urban-store-concept-in-vienna-berlin-and-hamburg/",
-   "source": "Global Pet Industry",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-11",
-   "ai_summary": "Fressnapf expands urban concept as Europe’s pet retailers test new store formats — Pet retailers in the region are exploring ways to expand their physical presence. Recent developments in France, Germany, Italy and the Netherlands highlight how players are adapting their store networks to reach customers.",
-   "excerpt": "Pet retailers in the region are exploring ways to expand their physical presence. Recent developments in France, Germany, Italy and the Netherlands highlight how players are adapting their store networks to reach custome…"
-  },
-  {
-   "title": "Hill’s puts cat food at the center of growth strategy",
-   "url": "https://globalpetindustry.com/news/hills-puts-cat-food-at-the-center-of-growth-strategy/",
-   "source": "Global Pet Industry",
-   "category": "📈 Market",
-   "date": "2026-11-11",
-   "ai_summary": "Hill’s Pet Nutrition focuses on cat food as a key growth area, reporting a 5.6% YoY increase in net sales to $1.2 billion in Q3 FY2026. The segment accounts for 22% of the group’s total net sales, highlighting its importance to the company’s strategy.",
-   "excerpt": "Hill’s Pet Nutrition recorded a 5.6% year-over-year (YoY) increase in net sales to $1.2 billion (€1.04B) in the third quarter (Q3) of fiscal year (FY) 2026, accounting for 22% of the group’s total net sales. Organic sale…"
   }
  ]
 }
