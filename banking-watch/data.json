@@ -1,18 +1,36 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-13T01:52:00Z",
+ "updated": "2026-12-13T15:42:00Z",
  "briefing": {
   "date": "2026-12-13",
-  "hook": "Banks pivot to digital trust amid regulatory shifts and fintech innovation.",
+  "hook": "Banks pivot to AI, crypto, and cyber resilience amid regulatory shifts and market consolidation.",
   "categories": {
-   "💡 Innovation & Fintech": "Open banking and digital trust gains momentum as TrueLayer, GRCUB, and Goldman Sachs push sustainable finance and member experience.",
-   "📈 Market": "FDIC cuts staff, Fed eases Basel surcharges, and FinCEN relaxes cannabis reporting, reflecting a mix of regulatory tightening and operational cost cuts.",
-   "💳 Payments & Digital": "American Express resists rate caps while Southwest Airlines launches a premium lounge to boost cardholder appeal, highlighting competitive card strategies.",
-   "⚖️ Regulation": "EU moves toward digital euro launch, BNPL gains charter approval, and Western Union faces court protection, signaling expanding regulatory frameworks.",
-   "🤝 Strategy & M&A": "Goldman Sachs pivots from Bitcoin ETF to focus on sustainable finance, while banks strengthen cyber defenses and pursue selective AI projects."
+   "💡 Innovation & Fintech": "GRCUB rebuilt its core banking system in 520 days, TrueLayer brings open banking to Claude, and Goldman Sachs hits its $750 billion sustainable finance goal early.",
+   "📈 Market": "The FDIC cuts staff, FinCEN relaxes cannabis transaction reporting, and the Fed finalizes Basel and G‑SIB surcharge rules, easing capital for big banks.",
+   "💳 Payments & Digital": "American Express rejects a 10% rate cap while Southwest Airlines launches a premium lounge to attract cardholders.",
+   "⚖️ Regulation": "EU lawmakers agree on a digital euro launch plan for 2029, BNPL provider affirm gains an industrial bank charter, and a Delaware court blocks Western Union’s termination of International Money Express.",
+   "🤝 Strategy & M&A": "Goldman Sachs shelves Bitcoin ETFs after the NEOS acquisition, JPMorgan and Wells Fargo boost cyber defenses, and Mesh acquires Aurex Capital to link stablecoins with Brazil’s pix system."
   }
  },
  "articles": [
+  {
+   "title": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave - TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVVVHT0JwWnRMOHAwakJEQ1FrMU9nU2NRVnQxdk40aDVlanZlZE5fZzkwNDRCR2t6SG13aWpHbTk0OG1oalY0OUZYZS1OZHB3Z19xNDRhbURYcEt4dndJbl9kR2piLWJycjFhX2o2X1BhdnZNWEVvbG9SZ2JFRXZmSjA2bE1sTzYtajE1cGg5dTcxQS1ySGZWNmdTQ0cwZldUd2k3V0FPRVFVQnduSmY3VlUtSFZKN2tuOFFZZ2tnMnZNdFFTYWJhUDBMRVZfeHhPQTE3cjZDNUtYMnp3WklESVdNcmN6OTV5VFNWdGNiUGNlcXphUEdxbi00Rkh3VGYtSmRkbEpR?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-13",
+   "ai_summary": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave - TIKR.com",
+   "excerpt": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave TIKR.com"
+  },
+  {
+   "title": "Goldman Sachs (GS) Shelves Bitcoin ETF After $2.25 Billion Acquisition - Simply Wall St",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGE5blQwcHgwdURxOUR0QU43OVgwVjdFaGZUem5ESXFyclNHWmI3NVhoYU1Xbm9nV3pFRnNQckQ5S2dkS25Yb0RjX1BQX2syNVdNQ2dBUGd4VjhhRGY1NEhaOHRQeUJ1SDhMZlBwLWxUcmtGeGRYbThPSkRfQ01VMVIxNnEzaE1YUkdpb0tNWnVQR3RXZFFlSHdHb3FwUnh5ZnNndk5LUG5NbnFkcHd6Y3VDakxSVG01REtGWU5rdjV5ZXRMcTlNa3NyQXRhRGJGUk1fdjVud1YybWtCdkc2akZ30gHnAUFVX3lxTE9vdnBJdkxVMVJvMnBnRkNMQ2VENmdrd25RZTBSSjFWYXZpRVBjbGlCVzNoTmZzTXgzb1dpX3RfVTJaSnd4SS1jX0FwemlOQkNMRFNoTkx4Si1PNnlvUzdRbHV0QWc3a1BvQlFoX0hxQ3FFRzJIZ1kzUXZibmlGbVBLZkQxUE55c0UtM19haHdmT1lRNUVSb2VOWUYzV2ROcDhybDZOZHdrcnpaVlZaeERLM09XeVNWdGp2cjFXdHpEMUhDTENoVFJFbWZRN0Q3Q2VDeTdBVTJ2dE1ibmhQcHRrRDAwSlRiZw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-13",
+   "ai_summary": "Goldman Sachs (GS) Shelves Bitcoin ETF After $2.25 Billion Acquisition - Simply Wall St",
+   "excerpt": "Goldman Sachs (GS) Shelves Bitcoin ETF After $2.25 Billion Acquisition Simply Wall St"
+  },
   {
    "title": "How GRCUB Rebuilt its Core Banking System in 520 Days - Huawei",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GN2pEU1VSbGNKWG50R2M4SnctUDdpV1FyNEVtT3gycjQtVktzMTJVT3dra2o3cmVXX2RsenpDVWNReGEySkhFc1k3Ml8yM2lydmJhV0tkZk9VZnNuQVVLQzVndmd4b2M2dVdBYmtBNXIyZWhN?oc=5",
@@ -329,6 +347,15 @@
    "excerpt": "Goldman Sachs Scraps Bitcoin Income ETF Launch Weeks After NEOS Acquisition BigGo Finance"
   },
   {
+   "title": "Mbank taps Temenos SaaS to modernise core and digital banking capabilities - FinTech Futures",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRUtsNUttYWRaMFQ3QWV6WlZjOE4xYXZNN0N4WElUcUFUR2xXVmFZU2VzRk00OHVNVVVXSlhacGFBSmVxWUkxOEx3NFY4bDlCYVdwazBVVi04M09ycVg3MTBTQktJT1JfaHlQWjcwRTVyelRnc3E2VWRLdG13aDNSNmlfZkZlR1NB?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Mbank taps Temenos SaaS to modernise core and digital banking capabilities - FinTech Futures",
+   "excerpt": "Mbank taps Temenos SaaS to modernise core and digital banking capabilities FinTech Futures"
+  },
+  {
    "title": "REG - JPMorgan Japanese IT - Final Results - TradingView",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNal9mb3p5cnFHZzA4cm9CX2tsQjFydndKTGRrZDQxR1M5SEVMTGhqVXNhT2k3cVFfbGFLUDlwaFlsUnYtOVdkMlpDLVpOcU9MQ1NuZTB5V2pSUEQzR1hxM2UyUWJQYXZZQW94ZUJnTHY1emwwNzhWSkdRZFRUOFpvZUpESlNTbEZGS2ZBUXNpS2ltVFd6eXlNWVdRTnE0OEFGc2hQcGdTeEM2bkU2SzkzUXNZZ0s?oc=5",
    "source": "Banking M&A & Strategy (Google News)",
@@ -561,6 +588,15 @@
    "date": "2026-12-10",
    "ai_summary": "Activity related to producing equipment and constructing buildings for artificial intelligence is surging, delivering immediate benefits to the local areas where it takes place, and the economic boom’s spread is being examined.",
    "excerpt": "Activity related to producing equipment and constructing buildings for artificial intelligence is surging, delivering immediate benefits to the local areas where it takes place. How well this economic boom spreads across…"
+  },
+  {
+   "title": "JPMorgan’s new top team try to build a cheaper Jane Street - eFinancialCareers",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CQTJUUmlFd2w4SzZ4ZXpkR280Y1NSN2JGS192QUQyT2l2SC1GSmVtTC1zQzk5a3dWbXRGUHpfY3ZoR0I5MU56UFVTbUg0Y3IwdVNKcXdRa0wwMGhBUi05b1c5Vml0eDdRRkJXUFdn?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "JPMorgan’s new top team try to build a cheaper Jane Street - eFinancialCareers",
+   "excerpt": "JPMorgan’s new top team try to build a cheaper Jane Street eFinancialCareers"
   },
   {
    "title": "Qatar Central Bank rolls out open banking framework - FinTech Futures",

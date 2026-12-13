@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/pernod-ricard/",
- "updated": "2026-12-13T01:52:00Z",
+ "updated": "2026-12-13T15:42:00Z",
  "briefing": {
   "date": "2026-12-13",
-  "hook": "Pernod Ricard India announces new board chairman, signaling governance shift and growth focus.",
+  "hook": "Pernod Ricard expands leadership and digital reach across Africa and India while boosting local partnerships and streamlining finance in Brazil.",
   "categories": {
-   "🤝 Strategy & M&A": "Pernod Ricard India appoints Shantanu Khosla as board chairman and expands its board, underscoring a governance shift toward growth.",
+   "🤝 Strategy & M&A": "India’s appointment of Shantanu Khosla as board chairman signals a governance shift, while Nigeria’s triple honours at SISA 2026 highlight regional success.",
    "🥃 Spirits & Brands": null,
    "📈 Market": null,
-   "💡 Innovation & RTD": null
+   "💡 Innovation & RTD": "Automated receivables reconciliation in Brazil shows Pernod Ricard’s push for digital efficiency."
   }
  },
  "articles": [
+  {
+   "title": "Pernod Ricard Nigeria earns triple honours at SISA 2026 - Business News Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHd5NUlvVThUMWJpbURaWUNhMHUxTGRQcFp6czFVc1dpdEt4b1ZGNHp6ODU1Q3JLVG5QejlHWDRBN2R1ZlF6Rk1fdTFFaW9TUC1CTkFUeHRROExOUk1SWFAtb1FxQW9fLVpzdUdyNkhmZ3J0X2FoM0x0bl94ZXRGRkFQeVhDMVE0OGlaRTdsMWJKelpHV0xN?oc=5",
+   "source": "Pernod Ricard Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-13",
+   "ai_summary": "Pernod Ricard Nigeria earns triple honours at SISA 2026",
+   "excerpt": "Pernod Ricard Nigeria earns triple honours at SISA 2026 Business News Nigeria"
+  },
   {
    "title": "NFL Week 14 player props: Bet on Jameson Williams, Jonathan Taylor to have big days - New York Post",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaDJfSzhQbVJkSnZlMVRMZzl6SmxoSTZUVDRUNVRuREpwdE9JVHpRQmlZVXNxMzdkVjhJaFpjeWJUbXI1ZzY5a0txSFlWcEE5UDdIXy1KeFM0emJobVo3Nm4yU2tzcTJMQloyWkxtVW1xT1RnSzFiMW5jNnRDY1hRZmdXY3UwZlRGbC11M1BEbnhRQUlQenctb3BqSm5FZmNWQTZqRmdSbHpDdC1sR1Vfc3czZXBqLUhaLTk4dw?oc=5",
@@ -47,6 +56,15 @@
    "date": "2026-12-12",
    "ai_summary": "Jameson Williams Week 14 Outlook for Fantasy Football (2026) - RotoBaller — Jameson Williams Week 14 Outlook for Fantasy Football (2026) RotoBaller",
    "excerpt": "Jameson Williams Week 14 Outlook for Fantasy Football (2026) RotoBaller"
+  },
+  {
+   "title": "San Diego weather: Brooke Martell's weather forecast for December 12, 2026 - NBC 7 San Diego",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUUJKNGVNM1B1b3hiU3pjTFlWb3VtQmk4MVpRbHhZTzhxX0MxWXNrZGhMUTdZdEZIeURobHVXZUxSUDFVMFJ5V0dCRUFfd2NxYVZ6Y19LSWN2bVJMQXVlUnBkY2xxOUtUR0RRTXVwX0xjTHRKSzBnY2w2UVlSM01IZFRmLXROQjEtN2VVcERtSHBJZzkzeEd5ZGwzdDhyUExMRl84ZWNYZ0RhM0g4NDlGZElSWmtSTUdEWXllVmttONIBxwFBVV95cUxQRjVOWE56RjlTN3BoU3JydU9lY2FDYl9YSkswYTM4M2xRcG8zNzgxdEhjNzE5RnNFN2FGaWZLNkV5SGZoNDFWUWs3dGZiTGNCbzN6Sk50Tl9GUGFGUUN2SWlxbHQta2dxNnJOdlRzSUtpYW5XUVpnUmNjbnl2TnBxWkxabW1nQ2ZEVXpUZXVWXzJ1SGhISkNEQ0Nrb3p0NHZKTk1aaG5pQnJ1VDZPQzM1VXhsek5SVHNfaUZ2UWJ1TEpPeEF0TXhF?oc=5",
+   "source": "Pernod Ricard Premium Brands (Google News)",
+   "category": "🥃 Spirits & Brands",
+   "date": "2026-12-12",
+   "ai_summary": "San Diego weather: Brooke Martell's weather forecast for December 12, 2026",
+   "excerpt": "San Diego weather: Brooke Martell's weather forecast for December 12, 2026 NBC 7 San Diego"
   },
   {
    "title": "Why Jameson Williams could go big against Tennessee - Yahoo Sports",
