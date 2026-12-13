@@ -1,10 +1,15 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-12T09:16:00Z",
+ "updated": "2026-12-13T01:52:00Z",
  "briefing": {
-  "date": "2026-12-12",
-  "hook": "9 new articles today — 4 📈 Market, 3 💡 Innovation & Regulation, 2 🤝 Strategy & M&A.",
-  "categories": {}
+  "date": "2026-12-13",
+  "hook": "Europe’s plastic import surge and new beauty trends signal a shifting market landscape.",
+  "categories": {
+   "📈 Market": "Europe’s reliance on imported plastics grows as local production declines, stressing the sector’s strategic importance.",
+   "💄 Brands & Retail": "Lola Blankets’ collaboration with Rare Beauty turns a simple blanket into a coveted accessory, reflecting trend of everyday items becoming fashion statements.",
+   "🤝 Strategy & M&A": "Inessens is in exclusive talks to acquire Carestia from Arcade Beauty, expected to close early 2027, bolstering its portfolio.",
+   "💡 Innovation & Regulation": "Arbelle’s research shows 87% of makeup brands still leave foundation shade matching to shoppers, highlighting a gap in online shade guidance."
+  }
  },
  "articles": [
   {
@@ -132,6 +137,15 @@
    "date": "2026-12-11",
    "ai_summary": "The Beauty Tech Group is capitalising on the LED mask boom to invest in anti‑aging technology.",
    "excerpt": "Invest in looking younger: How the Beauty Tech Group cashes in on the LED mask boom Oninvest"
+  },
+  {
+   "title": "Beaza Connects Skincare Innovation and Manufacturing as a China Top Face Cream Moisturizer Supplier - The National Law Review",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcncxX29kY3dScHdWbTNzV2VrUDBYa2t2cWp1NGF0ZW9lM0NnMHhydUhxQW9nMlBTUDI1REhEVEhSRUszaXktRElGd2RmWS1rOXdlTVZab09xWWNCbEpWTlRhN0l4Wk1nMGEtcDNLZDhpa3ZCU1R6dUlhcEtBOHJkeTVrRWNlZW53ZDNsdzVJMm83aVhzOUY1b0hUUHpnT0pFVkwtc3ZZdWhnNXpHdjk5QjRtVQ?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-11",
+   "ai_summary": "Beaza Connects Skincare Innovation and Manufacturing as a China Top Face Cream Moisturizer Supplier. The National Law Review reports on the company's role in the skincare market.",
+   "excerpt": "Beaza Connects Skincare Innovation and Manufacturing as a China Top Face Cream Moisturizer Supplier The National Law Review"
   },
   {
    "title": "Beaza Connects Skincare Innovation and Manufacturing as a China Top Face Cream Moisturizer Supplier - EIN News",
@@ -5127,258 +5141,6 @@
    "date": "2026-11-13",
    "ai_summary": "Sol de Janeiro partners with Brazilian racing driver Aurelia Nobels to launch a limited-edition fragrance inspired by her roots and motorsport.",
    "excerpt": "Sol de Janeiro has partnered with rising Brazilian racing driver Aurelia Nobels to launch Aurelia Perfume Mist , a limited-edition fragrance inspired by her Brazilian roots and the adrenaline of motorsport. A rising tale…"
-  },
-  {
-   "title": "Victoria Beckham’s Hands-on Approach Shapes Her Beauty Brand’s Middle East Debut",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/victoria-beckham-beauty-middle-east-debut-1239412525/",
-   "source": "WWD Beauty",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "Victoria Beckham’s Hands-on Approach Shapes Her Beauty Brand’s Middle East Debut — The designer talks wear-testing, kajal and how beauty and fashion feed each other ahead of the Nov. 20 launch with Ounass and Bloomingdales.ae.",
-   "excerpt": "The designer talks wear-testing, kajal and how beauty and fashion feed each other ahead of the Nov. 20 launch with Ounass and Bloomingdales.ae."
-  },
-  {
-   "title": "Fragonard Hosts Centenary Birthday Exhibition at the Paris Mint",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/fragonard-hosts-centenary-birthday-exhibition-paris-mint-1239413451/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-12",
-   "ai_summary": "Fragonard hosts a centenary birthday exhibition at the Paris Mint, showcasing 250 artworks and objects from the house’s heritage collection.",
-   "excerpt": "It brings together 250 artworks and objects from the house’s heritage collection."
-  },
-  {
-   "title": "Brands are banking on live shopping this holiday season",
-   "url": "https://www.glossy.co/beauty/the-holiday-playbook-how-brands-are-banking-on-live-shopping-this-holiday-season/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Glossy",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-12",
-   "ai_summary": "Brands are banking on live shopping this holiday season — This year, more brands are gravitating toward live shopping, a growing channel that is set to play an outsized influence on shopping trends.",
-   "excerpt": "This year, more brands are gravitating toward live shopping, a growing channel that is set to play an outsized influence on shopping trends."
-  },
-  {
-   "title": "Toly and Eastman introduce Gemini, a new standard in sustainable luxury packaging",
-   "url": "https://www.cosmeticsbusiness.com/toly-and-eastman-introduce-gemini-a-new-standard",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "Toly and Eastman introduce Gemini, a new standard in sustainable luxury packaging — Cosmetics compact from Toly is the first to feature Eastman Cristal™ One Renew IM812",
-   "excerpt": "Cosmetics compact from Toly is the first to feature Eastman Cristal™ One Renew IM812"
-  },
-  {
-   "title": "Eight specialty PET resins from Eastman receive RecyClass Approval",
-   "url": "https://www.cosmeticsbusiness.com/eight-specialty-pet-resins-from-eastman-receive-recyclass",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-12",
-   "ai_summary": "Eight specialty PET resins from Eastman receive RecyClass Approval — Eastman copolyester resins earn RecyClass Approval, with six grades fully compatible with Europe's PET bottle recycling processes",
-   "excerpt": "Eastman copolyester resins earn RecyClass Approval, with six grades fully compatible with Europe's PET bottle recycling processes"
-  },
-  {
-   "title": "World’s first recombinant PDRN powers award-winning skincare innovation - Cosmetics Business",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQkJxTVdnbGJVSm9VeUpUYWI2WWgzRm5zWmRCenE5b25UaW9xMWxRQ3R0MkJWYWYyZVRKY1EyaTdQQS1sUnYxV1dlcTREQUFVOF9GVTRxU21oV2ZGNDU4cmxZVEFKUHEwVmZ3U0JQUzNIOG9hYkVfZFZncGtpSTZheXJxUWMzLXREUE9VMHQwOEFKeVRN?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "World’s first recombinant PDRN powers award-winning skincare innovation. The article discusses the breakthrough in cosmetic technology.",
-   "excerpt": "World’s first recombinant PDRN powers award-winning skincare innovation Cosmetics Business"
-  },
-  {
-   "title": "The Business of Beauty Advent Calendars Today",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-advent-calendars-skims-1239411273/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-12",
-   "ai_summary": "The Business of Beauty Advent Calendars today highlights that consumers are becoming increasingly discerning about value propositions.",
-   "excerpt": "Consumers are becoming increasingly discerning when it comes to value propositions."
-  },
-  {
-   "title": "PPWR compliance for cosmetics: what to ask your manufacturer",
-   "url": "https://www.cosmeticsbusiness.com/ppwr-compliance-for-cosmetics-what-to-ask-your",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "PPWR compliance for cosmetics: what to ask your manufacturer — As the EU Packaging and Packaging Waste Regulation begins to reshape cosmetics packaging, having a manufacturer that follows the legislation closely is becoming a practical advantage",
-   "excerpt": "As the EU Packaging and Packaging Waste Regulation begins to reshape cosmetics packaging, having a manufacturer that follows the legislation closely is becoming a practical advantage"
-  },
-  {
-   "title": "Activon introduces magnolia-derived actives for next-generation skincare",
-   "url": "https://www.cosmeticsbusiness.com/activon-introduces-magnolia-derived-actives-for-next-generation",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "Activon introduces magnolia-derived actives for next-generation skincare — Harnessing the natural power of magnolia for antimicrobial protection and skin benefits",
-   "excerpt": "Harnessing the natural power of magnolia for antimicrobial protection and skin benefits"
-  },
-  {
-   "title": "How is the beauty-tech world adapting as healthy hair outshines glossy hair - Emirates Woman",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdVpjWFMybGFqcExDWTA0eFJmcEhLQ2drZ1RQLW5lRFZ0STlxcVU4SlczbmtGa016N180aVFtWk9MTVFiRGMxalYxbHBuY0dNTWZtQlhDcW1qeVpsQ0d5OURORTJ4QlNFMEYwa3BKQktIY1VTNXdTandBRlpWRDNadnR5Qk5BWlV5N3ByVHZPb3lPck9PalJHY05maHJNN3NyUmxOZQ?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "How is the beauty-tech world adapting as healthy hair outshines glossy hair - Emirates Woman — How is the beauty-tech world adapting as healthy hair outshines glossy hair Emirates Woman",
-   "excerpt": "How is the beauty-tech world adapting as healthy hair outshines glossy hair Emirates Woman"
-  },
-  {
-   "title": "Are we going back to the 2000s celebrity fragrance wardrobe era?",
-   "url": "https://www.cosmeticsbusiness.com/return-to-the-2000s-celebrity-fragrance-wardrobe",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-12",
-   "ai_summary": "Are we going back to the 2000s celebrity fragrance wardrobe era? — With a plethora of celebrities entering fragrance, from rappers Megan Thee Stallion and Ice Spice to singer Tate McRae, perfume collections are beginning to reflect the A-list-founded wardrobes of the early 2000s. But ca…",
-   "excerpt": "With a plethora of celebrities entering fragrance, from rappers Megan Thee Stallion and Ice Spice to singer Tate McRae, perfume collections are beginning to reflect the A-list-founded wardrobes of the early 2000s. But ca…"
-  },
-  {
-   "title": "Are we nearing peak K-beauty? Industry experts weigh in…",
-   "url": "https://www.cosmeticsbusiness.com/k-beauty-nearing-peak-fatigue-industry-experts-views",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "Are we nearing peak K-beauty? Industry experts weigh in… — With K-beauty brands entering numerous US retailers, and Western brands tapping into innovation from Korea – from packaging to ingredients – Cosmetics Business asked industry experts if we are nearing K-beauty saturation…",
-   "excerpt": "With K-beauty brands entering numerous US retailers, and Western brands tapping into innovation from Korea – from packaging to ingredients – Cosmetics Business asked industry experts if we are nearing K-beauty saturation…"
-  },
-  {
-   "title": "Symrise names Martin Huber new CFO to support ‘next phase of durable growth’",
-   "url": "https://www.cosmeticsbusiness.com/symrise-names-martin-huber-new-cfo-to-support",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-12",
-   "ai_summary": "Symrise names Martin Huber new CFO to support ‘next phase of durable growth’ — Former Aryzta and Nestlé executive, Martin Huber, will succeed Olaf Klinger as CFO of Symrise from 1 April 2027",
-   "excerpt": "Former Aryzta and Nestlé executive, Martin Huber, will succeed Olaf Klinger as CFO of Symrise from 1 April 2027"
-  },
-  {
-   "title": "L'Oréal leads funding round for Chinese biotech company PAM2L",
-   "url": "https://www.cosmeticsbusiness.com/lor%C3%A9al-leads-funding-round-for-biotech-company-PAM2L",
-   "source": "Cosmetics Business",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-12",
-   "ai_summary": "L'Oréal leads funding round for Chinese biotech company PAM2L — L'Oréal’s strategic corporate venture capital fund BOLD said it will leverage its beauty and formulation expertise to explore the broader scientific value of innovative bio-actives via a minority investment in PAM2L Biot…",
-   "excerpt": "L'Oréal’s strategic corporate venture capital fund BOLD said it will leverage its beauty and formulation expertise to explore the broader scientific value of innovative bio-actives via a minority investment in PAM2L Biot…"
-  },
-  {
-   "title": "World’s first recombinant PDRN powers award-winning skincare innovation",
-   "url": "https://www.cosmeticsbusiness.com/world-s-first-recombinant-pdrn-powers-award-winning-skincare",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "World’s first recombinant PDRN powers award-winning skincare innovation — Uniproma’s PDRN Soothing Repair Cream earns recognition in the Technology & Disruption category at the 2026 Laura Marshall Awards",
-   "excerpt": "Uniproma’s PDRN Soothing Repair Cream earns recognition in the Technology & Disruption category at the 2026 Laura Marshall Awards"
-  },
-  {
-   "title": "Live shopping is boosting beauty, converting digital discovery to in-store sales",
-   "url": "https://www.cosmeticsbusiness.com/live-shopping-is-boosting-beauty-in-store-sales",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-12",
-   "ai_summary": "Live shopping is boosting beauty, converting digital discovery to in-store sales — Data from TikTok Shop UK has revealed how live shopping streams are pushing consumers to return to the high street and shop in-store, with the beauty category among the strongest performers",
-   "excerpt": "Data from TikTok Shop UK has revealed how live shopping streams are pushing consumers to return to the high street and shop in-store, with the beauty category among the strongest performers"
-  },
-  {
-   "title": "Colgate-Palmolive fined $930,000 by US authorities over ‘violations’ of chemical reporting",
-   "url": "https://www.cosmeticsbusiness.com/colgate-palmolive-fined-930-000-chemical-reporting",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-12",
-   "ai_summary": "Colgate-Palmolive fined $930,000 by US authorities over ‘violations’ of chemical reporting — Colgate-Palmolive, the owner of Sanex, failed to report numerous chemical substances imported between 2016 and 2019, and has reached a settlement with the US Environmental Protection Agency over violations of its chemica…",
-   "excerpt": "Colgate-Palmolive, the owner of Sanex, failed to report numerous chemical substances imported between 2016 and 2019, and has reached a settlement with the US Environmental Protection Agency over violations of its chemica…"
-  },
-  {
-   "title": "Neom Wellbeing CEO Isabel Malbois exits the business after five years",
-   "url": "https://www.cosmeticsbusiness.com/neom-wellbeing-ceo-isabel-malbois-exits-the-business",
-   "source": "Cosmetics Business",
-   "category": "📈 Market",
-   "date": "2026-11-12",
-   "ai_summary": "Neom Wellbeing CEO Isabel Malbois exits the business after five years. Oliver Mennell, co-founder, returns to lead the company as Executive Chair.",
-   "excerpt": "Malbois will depart the British wellbeing and home fragrance brand this month, with Neom Wellbeing co-founder Oliver Mennell returning to lead the company as Executive Chair"
-  },
-  {
-   "title": "Stress-resilient skin",
-   "url": "https://www.cosmeticsbusiness.com/stress-resilient-skin",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "Stress-resilient skin — Derived from the resilient plant Waltheria indica, PhytoCellTec™ Aloha is based on stem cell technology to protect the skin from the visible impact of psychological stress.",
-   "excerpt": "Derived from the resilient plant Waltheria indica, PhytoCellTec™ Aloha is based on stem cell technology to protect the skin from the visible impact of psychological stress"
-  },
-  {
-   "title": "EXCLUSIVE: Express Is Reentering Fragrance",
-   "url": "https://wwd.com/beauty-industry-news/fragrance/express-fragrance-relaunch-love-loyalty-mist-1239411787/",
-   "source": "WWD Beauty",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "Express is reentering the fragrance market by reviving nostalgic heroes and adding new scents and formats for a comeback.",
-   "excerpt": "The fashion retailer is bringing back nostalgic heroes alongside new scents and formats as it gears up for a comeback in the category."
-  },
-  {
-   "title": "How Did Beauty Perform During the Third Quarter of 2026?",
-   "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-sales-2026-q3-skin-care-hair-fragrance-1239411003/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-12",
-   "ai_summary": "Prestige skincare rebounds in Q3 2026, while lip color and eye shadows also return to growth, according to Circana data.",
-   "excerpt": "Data from Circana shows that prestige skin care is rebounding following a softer 2025, while lip color and eye shadows have also returned to growth."
-  },
-  {
-   "title": "POV Beauty’s Mikayla Nogueira unpacks her creator-brand playbook with CEO and co-founder Ani Hadjinian",
-   "url": "https://www.glossy.co/podcasts/pov-beautys-mikayla-nogueira-unpacks-her-creator-brand-playbook-with-ceo-and-co-founder-ani-hadjinian/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Glossy",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-12",
-   "ai_summary": "POV Beauty’s founder Mikayla Nogueira discusses her creator-brand strategy with CEO Ani Hadjinian on the Glossy Beauty Podcast during the annual Beauty & Wellness Summit.",
-   "excerpt": "In this special episode of the Glossy Beauty Podcast, we are taking you directly to the main stage of Glossy's annual Beauty & Wellness Summit for a conversation between POV Beauty founder Mikayla Nogueira, POV Beauty CE…"
-  },
-  {
-   "title": "Fashion Briefing: How Zara Larsson, Charli XCX and burning suitcases drove a boom in Away’s aluminum luggage business",
-   "url": "https://www.glossy.co/fashion/fashion-briefing-how-zara-larsson-charli-xcx-and-burning-suitcases-drove-a-boom-in-aways-aluminum-luggage-business/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-   "source": "Glossy",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-12",
-   "ai_summary": "Zara Larsson, Charli XCX, and burning suitcases have spurred a 20% sales increase in Away’s aluminum luggage, making it the brand’s best-selling and fastest-growing category.",
-   "excerpt": "Sales of aluminum products at Away have increased 20% from 2025 to 2026, making aluminum Away's best-selling and fastest-growing category."
-  },
-  {
-   "title": "EXCLUSIVE: Rina Lipa Lands First Beauty Campaign as Face of GCDS Morso Fragrance",
-   "url": "https://wwd.com/beauty-industry-news/fragrance/rina-lipa-first-beauty-campaign-gcds-morso-fragrance-calza-1239408394/",
-   "source": "WWD Beauty",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-12",
-   "ai_summary": "Rina Lipa becomes the face of GCDS Morso Fragrance, sharing her collaboration experience and mutual interests with the brand’s founder.",
-   "excerpt": "Lipa and the brand’s founder Giuliano Calza talked with WWD about how the collaboration came up, their favorite moments from the set and mutual interests, spanning from Britney Spears to “La La Land.”"
-  },
-  {
-   "title": "EXCLUSIVE: Belgian Beauty House Very Edie Is Born",
-   "url": "https://wwd.com/beauty-industry-news/color-cosmetics/belgian-beauty-house-very-edie-launch-1239410392/",
-   "source": "WWD Beauty",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "EXCLUSIVE: Belgian Beauty House Very Edie Is Born — It launches with a first drop of lipsticks that come in sculptural, swirling, wearable packaging.",
-   "excerpt": "It launches with a first drop of lipsticks that come in sculptural, swirling, wearable packaging."
-  },
-  {
-   "title": "One/Size’s $140M Financing Deal, Nia Long Eyes Fragrance, Spencer Hedges Launches Brand And More Indie Beauty Dish",
-   "url": "https://www.beautyindependent.com/one-size-financing-deal-nia-long-fragrance-spencer-hedges-brand-indie-beauty-dish/",
-   "source": "Beauty Independent",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-12",
-   "ai_summary": "One/Size’s $140M Financing Deal, Nia Long Eyes Fragrance, Spencer Hedges Launches Brand And More Indie Beauty Dish — With makeup brand exits proving difficult, One/Size has opted for another way to provide liquidity to its owners. Founded by Patrick Starrr in partnership with Luxury Brand Partners, it’s completed a $140 million dividen…",
-   "excerpt": "With makeup brand exits proving difficult, One/Size has opted for another way to provide liquidity to its owners. Founded by Patrick Starrr in partnership with Luxury Brand Partners, it’s completed a $140 million dividen…"
-  },
-  {
-   "title": "From Rhode To Shark, What’s On Beauty Shoppers’ Holiday Wishlists",
-   "url": "https://www.beautyindependent.com/rhode-shark-beauty-shoppers-holiday-wishlists/",
-   "source": "Beauty Independent",
-   "category": "💄 Brands & Retail",
-   "date": "2026-11-12",
-   "ai_summary": "From Rhode To Shark, What’s On Beauty Shoppers’ Holiday Wishlists – With Americans worried about everything from grocery prices to housing costs, a $349.99 face mask might seem like an unlikely item to find under the Christmas tree, yet Shark’s CryoGlow LED Face Mask is among the beauty products on shoppers’ wishlists.",
-   "excerpt": "With Americans worried about everything from grocery prices to housing costs, a $349.99 face mask might seem like an unlikely item to find under the Christmas tree. Yet Shark’s CryoGlow LED Face Mask is among the beauty …"
-  },
-  {
-   "title": "Silab unveils Metallomia, a detoxifying active ingredient for menopausal skin",
-   "url": "https://www.premiumbeautynews.com:8443/en/silab-unveils-metallomia-a,28529",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "Silab introduces Metallomia, a detoxifying ingredient derived from marshmallow roots that targets iron regulation in menopausal skin to ensure controlled iron release.",
-   "excerpt": "Derived from the roots of marshmallow, Silab's new natural active ingredient targets the body's iron regulation process to ensure the controlled release of iron in menopausal skin. Thus, Metallomia combats “metal-linked-…"
   }
  ]
 }

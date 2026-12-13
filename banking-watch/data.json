@@ -1,15 +1,15 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-12T09:16:00Z",
+ "updated": "2026-12-13T01:52:00Z",
  "briefing": {
-  "date": "2026-12-12",
-  "hook": "Today’s highlights show fintech innovation, strategic shifts, market adjustments, regulatory moves, and evolving payment dynamics.",
+  "date": "2026-12-13",
+  "hook": "Banks pivot to digital trust amid regulatory shifts and fintech innovation.",
   "categories": {
-   "💡 Innovation & Fintech": "Fintech firms push core banking upgrades, open banking expansion, and sustainable finance milestones, while digital trust remains a focus.",
-   "📈 Market": "Market moves include FDIC staff cuts, new cannabis banking guidance, cyber defense budgets, rare‑earth supply concerns, Fed Basel rule tweaks, and BofA leadership focus.",
-   "💳 Payments & Digital": "Payments news covers American Express opposing a 10% rate cap and Southwest Airlines launching a major lounge to boost its premium card.",
-   "⚖️ Regulation": "Regulatory updates feature a BNPL charter approval, a Delaware court ruling on Western Union, GeniosAI’s security hire, EU digital euro progress, and a push to prioritize AI risks.",
-   "🤝 Strategy & M&A": "Strategic moves include Goldman Sachs abandoning a Bitcoin ETF, banks bolstering cyber defenses, major banks prioritizing trustworthy AI, Mesh expanding crypto payments, a Swiss rule delay, and a forecast of shifting fintech investment."
+   "💡 Innovation & Fintech": "Open banking and digital trust gains momentum as TrueLayer, GRCUB, and Goldman Sachs push sustainable finance and member experience.",
+   "📈 Market": "FDIC cuts staff, Fed eases Basel surcharges, and FinCEN relaxes cannabis reporting, reflecting a mix of regulatory tightening and operational cost cuts.",
+   "💳 Payments & Digital": "American Express resists rate caps while Southwest Airlines launches a premium lounge to boost cardholder appeal, highlighting competitive card strategies.",
+   "⚖️ Regulation": "EU moves toward digital euro launch, BNPL gains charter approval, and Western Union faces court protection, signaling expanding regulatory frameworks.",
+   "🤝 Strategy & M&A": "Goldman Sachs pivots from Bitcoin ETF to focus on sustainable finance, while banks strengthen cyber defenses and pursue selective AI projects."
   }
  },
  "articles": [
@@ -165,6 +165,15 @@
    "date": "2026-12-11",
    "ai_summary": "Tampa Bay Federal Credit Union selects Alkami to transform its digital banking experience.",
    "excerpt": "Tampa Bay Federal Credit Union Selects Alkami to Transform Its Digital Banking Experience PR Newswire"
+  },
+  {
+   "title": "Tampa Bay Federal Credit Union Selects Alkami to Transform Its Digital Banking Experience - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkRvSHF2UklHUGZreklQcGZZdXBIejZuemZpTVIwVXFpQVNMYkNuaFBqZm01SlZUTjl2bG84QlY0UXMtRFFJamFGMVRfZTYyeXYwQy1mN0RBTGlzcFQ5Yl9PTVNUc040aWZWZEhVVXpobllBU2pTOE9Ldmt4U2pJTEdralZyU1hQZ0NQTVlWYktmS2lZbEE?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-11",
+   "ai_summary": "Tampa Bay Federal Credit Union Selects Alkami to Transform Its Digital Banking Experience",
+   "excerpt": "Tampa Bay Federal Credit Union Selects Alkami to Transform Its Digital Banking Experience Yahoo Finance"
   },
   {
    "title": "How Citi, Ally and Charles Schwab gain value from AI investments",
@@ -867,6 +876,15 @@
    "date": "2026-12-09",
    "ai_summary": "Yuze partners Visa on digital payments for businesses in the UAE – Yuze, a Dubai-headquartered fintech platform, has announced a strategic partnership with Visa to enhance digital payment solutions for small and medium-sized enterprises in the UAE. The collaboration aims to improve payment services for businesses in the region.",
    "excerpt": "Yuze, a Dubai-headquartered fintech platform, has announced a strategic partnership with Visa, a world leader in digital payments, aimed at enhancing digital payment solutions for small and medium-sized enterprises (SMEs…"
+  },
+  {
+   "title": "Lululemon Stock Slides To April 2018 Levels After Q3 Results: Goldman Sachs Sees Limited Recovery Visibility - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcFBScnBLaGdldVhxZjFNaHAzY0hSOU9IZzJ3QWsxbE5FRlN0bHlyMGZldEFDOW1fNFlnR2ZsRFFBZHBCVWIzTkwzWHB5VWRhNUktM25pQ1k3c3hpc0pONEdPcHo5T3JFWFJKR3BiM3huUW1oazZYck5jcjJjdU5USndUMkstRFFqRjB3aG9QMFJuYW9ZYmZjdXpuTEFfbzg?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-09",
+   "ai_summary": "Lululemon Stock Slides To April 2018 Levels After Q3 Results: Goldman Sachs Sees Limited Recovery Visibility",
+   "excerpt": "Lululemon Stock Slides To April 2018 Levels After Q3 Results: Goldman Sachs Sees Limited Recovery Visibility Yahoo Finance"
   },
   {
    "title": "Truist aims to exit $7.5B insurance finance business",
@@ -3081,15 +3099,6 @@
    "date": "2026-11-16",
    "ai_summary": "JPMorgan is hiring to win smaller M&A business, as reported by Banking Dive.",
    "excerpt": "JPMorgan hires up to win smaller M&A business Banking Dive"
-  },
-  {
-   "title": "Digital banking is helping women to unlock their full potential - Gates Foundation",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BclREb0JMYThmZHFjaV9xanlMTHhZUlhmLUdWSnB1aGJvcEEtd3Fkb3B5N09Ia0VOcVZRbWZaeW15ZUdXQ3pHV1V2cFl5R0xrcE8tYU13UG5IbUhLRVY5SUlMc1BYRHJHYWtRZlRYM0I?oc=5",
-   "source": "Banking Tech & AI (Google News)",
-   "category": "💡 Innovation & Fintech",
-   "date": "2026-11-12",
-   "ai_summary": "Digital banking is helping women to unlock their full potential",
-   "excerpt": "Digital banking is helping women to unlock their full potential Gates Foundation"
   }
  ]
 }

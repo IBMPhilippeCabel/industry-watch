@@ -1,17 +1,35 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-12T09:16:00Z",
+ "updated": "2026-12-13T01:52:00Z",
  "briefing": {
-  "date": "2026-12-12",
-  "hook": "Today’s pet food news highlights postbiotic trends, rising fish‑oil sourcing shifts, Mars holiday launches, and steady market growth amid regulatory curiosity.",
+  "date": "2026-12-13",
+  "hook": "Today’s pet food news highlights market growth, regulatory curiosity, innovative trends, and a mix of M&A activity.",
   "categories": {
-   "📈 Market": "Chewy and Petco report modest sales growth while Fressnapf nears €1 billion revenue, indicating steady demand across e‑commerce and retail channels.",
-   "⚖️ Regulation": "A quiz on mealworms, mushrooms and cultivated meat underscores growing regulatory scrutiny over novel protein sources.",
-   "💡 Innovation": "Postbiotics, microalgae oil, functional mushrooms and a new Petfood Academy signal a shift toward advanced nutrition and education.",
-   "🤝 M&A": "Mars Petcare’s holiday product rollouts and Brazil’s exporter expansion illustrate continued activity in product launches and international growth."
+   "📈 Market": "Raw Dynamic food distribution expands to Northeast and Mid-Atlantic regions while Chewy and Petco report steady growth in Q3 sales.",
+   "⚖️ Regulation": "A quiz on mealworms, mushrooms, and cultivated meat underscores ongoing regulatory questions in the pet food sector.",
+   "💡 Innovation": "Postbiotics, microalgae oil, and new educational programs signal a shift toward advanced health and sustainability in pet supplements.",
+   "🤝 M&A": "Tariff proposals threaten U.S. food manufacturers, and Brazil’s second‑largest pet food producer plans further U.S. expansion."
   }
  },
  "articles": [
+  {
+   "title": "Meet the Winner of the 2026 AKC/Royal Canin National All-Breed Puppy & Junior Stakes - American Kennel Club",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdnI1TWpaSDA4WTZIWXR3WHB6TFhwQzJ0b3NHUFpoZ3l4NUV1RmxZS01xUnNCZko0aTg0UHRWQlQtQWc1ZmNnLVZzU0xhVGVxRlVoRW9VYll6d3E3NHVRbzBySXVzN21BM1lYeHNZZXU2bEw2SWRmMDVOOGZhUENsTjFuQzVFQm9ueGV3aG9odXA?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "🤝 M&A",
+   "date": "2026-12-12",
+   "ai_summary": "Meet the Winner of the 2026 AKC/Royal Canin National All-Breed Puppy & Junior Stakes - American Kennel Club announces the champion of the event.",
+   "excerpt": "Meet the Winner of the 2026 AKC/Royal Canin National All-Breed Puppy & Junior Stakes American Kennel Club"
+  },
+  {
+   "title": "AKC/Royal Canin National Championship Hound Best of Breed List – Day 1 Saturday, December 12, 2026 - Canine Chronicle |",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNnY4QjhPNFVONlU1cXBSZGJsdXRibVlVOWVsWjM2ZmJPMkJqZXBHMEprM3BOdmNIU2hXUURIMUFsRXdPYV9OMUhLWHJaZmlueU91R2EyekdmZ09iVmFKMnhWQnU3VTJuTFQ0SWhmUlUwdHI3Tm5ucTB2TzNLWmpNdWJnQldyb2dPQmZtb1BjRGJ3YmJXU203WWxQYi0ySkZ6WTU0SmY0bzRpMllLZ1RvR05aMGQwSTVLUDNBZUF0VE50aG5maDR1LXFuTzNjbFVaX214Qkh1VQ?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-12",
+   "ai_summary": "AKC/Royal Canin National Championship Hound Best of Breed List – Day 1 Saturday, December 12, 2026 - Canine Chronicle reports the list of top hound breeds for the day.",
+   "excerpt": "AKC/Royal Canin National Championship Hound Best of Breed List – Day 1 Saturday, December 12, 2026 Canine Chronicle |"
+  },
   {
    "title": "UK pet care retailer Pets at Home announces revenue growth",
    "url": "https://www.petfoodindustry.com/regions/europe/article/16581261/uk-pet-care-retailer-pets-at-home-announces-revenue-growth",
@@ -200,6 +218,15 @@
    "date": "2026-12-10",
    "ai_summary": "Pet food shoppers and feast-or-famine macroeconomic trends No description available.",
    "excerpt": "null"
+  },
+  {
+   "title": "How to Watch the 2026 AKC National Championship, Presented by Royal Canin - American Kennel Club",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96NkxWXzlPMU9QTkRHYy14em5aUWdhM2xLMmVjaDRQRWJZeHY1b3RfZ3M5Vl9Ed21RTE8wVjdsbWZkc2lvTHJtUUlWRm9ic2VfTDEyaDBHY1pxQjVFbjd2ZGlEcVZCbzNhbWp2MTJFdEdkUFk4YnFwRHBONA?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-10",
+   "ai_summary": "How to Watch the 2026 AKC National Championship, Presented by Royal Canin - American Kennel Club provides viewing instructions for the championship.",
+   "excerpt": "How to Watch the 2026 AKC National Championship, Presented by Royal Canin American Kennel Club"
   },
   {
    "title": "Treat pet obesity as a disease, prevent it with communication",
@@ -1712,60 +1739,6 @@
    "date": "2026-11-13",
    "ai_summary": "Are small dogs becoming a big opportunity for pet food? — Small breed dogs are gaining popularity among US pet owners and prospective adopters, according to Hill’s Pet Nutrition’s 2026 State of Shelter Pet Adoption Report. The survey, which polled 2,000 US consumers between in …",
    "excerpt": "Small breed dogs are gaining popularity among US pet owners and prospective adopters, according to Hill’s Pet Nutrition’s 2026 State of Shelter Pet Adoption Report. The survey, which polled 2,000 US consumers between in …"
-  },
-  {
-   "title": "Royal Canin Parent Company Mars Expands Presence in India, Opens Global Capability Center - Pet Age",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ubDJvbmRBQzBvWXRXTU9nd1hfZ3N3dTl0YUF0ZzdmNVY4YVkyZ3U2VTVPVTJTbmRrSGxrTzRCTEZRZEJoa2NxSDYwUmJZaWdYODktYmh6T1M2Wl9IWUUtaEozMFVmd3ZTSDBOa1dMOVBQVGR2RmRJUHF0Yw?oc=5",
-   "source": "Royal Canin (Google News)",
-   "category": "💡 Innovation",
-   "date": "2026-11-12",
-   "ai_summary": "Royal Canin Parent Company Mars Expands Presence in India, Opens Global Capability Center - Pet Age — Royal Canin Parent Company Mars Expands Presence in India, Opens Global Capability Center Pet Age.",
-   "excerpt": "Royal Canin Parent Company Mars Expands Presence in India, Opens Global Capability Center Pet Age"
-  },
-  {
-   "title": "VICTOR honors veterans with donation to service dog nonprofits",
-   "url": "https://www.petfoodprocessing.net/articles/21072-victor-honors-veterans-with-donation-to-service-dog-nonprofits",
-   "source": "Pet Food Processing",
-   "category": "📈 Market",
-   "date": "2026-11-12",
-   "ai_summary": "VICTOR honors veterans with donation to service dog nonprofits — The donation supports two nonprofits dedicated to providing military veterans living with PTSD with specially trained service dogs.",
-   "excerpt": "The donation supports two nonprofits dedicated to providing military veterans living with PTSD with specially trained service dogs."
-  },
-  {
-   "title": "Francis and Bee’s PETS launches on Chewy",
-   "url": "https://www.petfoodprocessing.net/articles/21071-francis-and-bees-pets-launches-on-chewy",
-   "source": "Pet Food Processing",
-   "category": "💡 Innovation",
-   "date": "2026-11-12",
-   "ai_summary": "Francis and Bee’s PETS launches on Chewy — The launch significantly expands access to the company’s natural treats to pet parents across the country.",
-   "excerpt": "The launch significantly expands access to the company’s natural treats to pet parents across the country."
-  },
-  {
-   "title": "Smallbatch Pets names VP of Operations",
-   "url": "https://www.petfoodprocessing.net/articles/21070-steven-moore-named-vp-of-operations-for-smallbatch-pets",
-   "source": "Pet Food Processing",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-12",
-   "ai_summary": "Smallbatch Pets names VP of Operations — During his career, Steven Moore has served in several food safety and quality assurance roles in the pet food industry.",
-   "excerpt": "During his career, Steven Moore has served in several food safety and quality assurance roles in the pet food industry."
-  },
-  {
-   "title": "Pet Valu lifts Q3 sales on higher retail and franchise revenue",
-   "url": "https://globalpetindustry.com/news/pet-valu-lifts-q3-sales-on-higher-retail-and-franchise-revenue/",
-   "source": "Global Pet Industry",
-   "category": "📈 Market",
-   "date": "2026-11-12",
-   "ai_summary": "Pet Valu reported a 3.5% year-over-year increase in Q3 revenue, driven by higher retail and franchise sales.",
-   "excerpt": "Pet Valu closed the third quarter (Q3) of fiscal year (FY) 2026 with revenue of CA$299.5 million ($209.7M/€185.7M), up 3.5% year over year (YoY). The Canadian pet retailer attributed the increase to higher retail sales a…"
-  },
-  {
-   "title": "TikTok Shop sells nearly one million pet products in a month in the US",
-   "url": "https://globalpetindustry.com/news/tiktok-shop-sells-nearly-one-million-pet-products-in-a-month-in-the-us/",
-   "source": "Global Pet Industry",
-   "category": "📈 Market",
-   "date": "2026-11-12",
-   "ai_summary": "TikTok Shop is experiencing rapid growth in the pet care sector, with nearly one million pet products sold in a month in the US, fueled by viral product potential.",
-   "excerpt": "TikTok Shop is gaining traction in the pet care sector on both sides of the Atlantic. Although growth varies between markets, data from the US and UK shows that the platform is benefiting from products with viral potenti…"
   }
  ]
 }
