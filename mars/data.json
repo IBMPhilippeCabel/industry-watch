@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-13T15:42:00Z",
+ "updated": "2026-12-14T06:10:00Z",
  "briefing": {
-  "date": "2026-12-13",
-  "hook": "Mars Corp moves across petcare, snacking, and sustainability, unveiling new M&M flavor, solar partnership, and Pringles upgrade while celebrating pet champions.",
+  "date": "2026-12-14",
+  "hook": "Mars Corp pushes sustainability with solar deals and paper packaging, while M&M’s expands flavors and Pringles upgrades plant.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Mars Petcare highlights holiday offerings for dogs and cats, while Pringles factory upgrade by Siemens and Kellanova shows operational expansion.",
-   "🐾 Petcare & Royal Canin": "Royal Canin wins AKC National All-Breed Puppy & Junior Stakes, and hound champions are listed, underscoring Mars Petcare’s active engagement in canine competitions.",
-   "🍫 Snacking & FMCG Market": "Mars Wrigley shifts to paper packaging, inks a California solar deal, and launches a new M&M flavor after 16 years, signaling a focus on sustainability and product innovation.",
-   "⚡ Tech & Operations": "Siemens and Kellanova upgrade the Pringles factory, enhancing production capabilities and aligning with Mars’s operational efficiency goals.",
-   "🌱 Sustainability & Sourcing": "Mars Wrigley’s paper packaging move and the solar partnership aim to reduce emissions, while the Pringles upgrade supports greener manufacturing practices."
+   "🤝 Mars Corporate & M&A": "Pringles is upgrading its factory with Siemens and Kellanova to improve production efficiency.",
+   "🐾 Petcare & Royal Canin": null,
+   "🍫 Snacking & FMCG Market": "M&M’s launches two new flavors for 2027, Mars Wrigley shifts to paper packaging, and the company signs a solar deal to cut emissions.",
+   "⚡ Tech & Operations": null,
+   "🌱 Sustainability & Sourcing": "Mars is cutting supply chain emissions with a California solar deal and moving to paper packaging to reduce environmental impact."
   }
  },
  "articles": [
+  {
+   "title": "M&M’s has 2 new flavors for 2027 (one can already be had now) - NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOE9jSVpjYzFsNDdfd0dYeVQ3RjBXUmpueDdCRXlUTlRCTXpxS3J2M3ZDbW1odXFoeThuQlNmQzNyOFpPNDlFcldwU2xXMWs1MGNuMDVnMGtqTTE5ekREV0UxcE9uRGQ0S3BQSnUtUHMwSm1rQm9PdFdRNW9EcjhEWWVOWER5eVp5ZThUUFVQUTc4T04tal9zTzFOeTIzREh0M2NCTXZTZmRaWDlfQ0U1ZUgwVi1pcVZRc3lSRThvVFNZQXlX?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-13",
+   "ai_summary": "M&M’s has 2 new flavors for 2027 (one can already be had now) – NewsBreak: Local News & Alerts",
+   "excerpt": "M&M’s has 2 new flavors for 2027 (one can already be had now) NewsBreak: Local News & Alerts"
+  },
   {
    "title": "Meet the Winner of the 2026 AKC/Royal Canin National All-Breed Puppy & Junior Stakes - American Kennel Club",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdnI1TWpaSDA4WTZIWXR3WHB6TFhwQzJ0b3NHUFpoZ3l4NUV1RmxZS01xUnNCZko0aTg0UHRWQlQtQWc1ZmNnLVZzU0xhVGVxRlVoRW9VYll6d3E3NHVRbzBySXVzN21BM1lYeHNZZXU2bEw2SWRmMDVOOGZhUENsTjFuQzVFQm9ueGV3aG9odXA?oc=5",
@@ -120,6 +129,15 @@
    "date": "2026-12-10",
    "ai_summary": "M&M’s introduces two new flavors: Dark Chocolate Pretzel and POP’d Brownie Crunch - WRNJ Radio — M&M’s introduces two new flavors: Dark Chocolate Pretzel and POP’d Brownie Crunch WRNJ Radio",
    "excerpt": "M&M’s introduces two new flavors: Dark Chocolate Pretzel and POP’d Brownie Crunch WRNJ Radio"
+  },
+  {
+   "title": "How to Watch the 2026 AKC National Championship, Presented by Royal Canin - American Kennel Club",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96NkxWXzlPMU9QTkRHYy14em5aUWdhM2xLMmVjaDRQRWJZeHY1b3RfZ3M5Vl9Ed21RTE8wVjdsbWZkc2lvTHJtUUlWRm9ic2VfTDEyaDBHY1pxQjVFbjd2ZGlEcVZCbzNhbWp2MTJFdEdkUFk4YnFwRHBONA?oc=5",
+   "source": "Mars & Brands Watch (Google News)",
+   "category": "🤝 Mars Corporate & M&A",
+   "date": "2026-12-10",
+   "ai_summary": "How to Watch the 2026 AKC National Championship, Presented by Royal Canin – American Kennel Club",
+   "excerpt": "How to Watch the 2026 AKC National Championship, Presented by Royal Canin American Kennel Club"
   },
   {
    "title": "Royal Canin Champions Strategic Roadmap for Indias Pet Care Ecosystem at PetBridge Industry Forum - TheWire.in",
@@ -1254,33 +1272,6 @@
    "date": "2026-11-15",
    "ai_summary": "The article discusses an illegal Chinese casino located on the roof of M&M’s World in London. It highlights concerns about the legality and potential impact on the surrounding area.",
    "excerpt": "The illegal Chinese casino on top of M&M’s World London Centric"
-  },
-  {
-   "title": "m&m's - Taxi — LBB - LBB - Little Black Book",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnSThsbmswUE9tMC03MnZsSEplUWR2dUFvZGlhcjJMLVJta1N6cUlRR3pWaU53Rk9TWkV5Y0Z3ZEV3Z1U5RF9uVg?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-13",
-   "ai_summary": "m&m's - Taxi — LBB - LBB - Little Black Book — m&m's - Taxi — LBB LBB - Little Black Book",
-   "excerpt": "m&m's - Taxi — LBB LBB - Little Black Book"
-  },
-  {
-   "title": "Rick Hendrick admits he waited months to answer Denny Hamlin Snickers jab - On3",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQkxNQldOUUdhY0tHOHZDbmxEWVRrV1A4RGJxOFJEQlBzWk9Kam5YUENuT29LZU9TN191WTVvdkdfMTZHMWFjUW5ud04tbWRSUUF4b2x5OGoyVjg3ZVQ0X3Y2a3JtbXlfZVFNQU1Pa25BN19xMEVYRUlPbkttTzk0WkMxT0VYODM4V3pDUmNEOTdBUW9uRldWLVFma0VvcUQ4cjZPRVBrNXZvdw?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-13",
-   "ai_summary": "Rick Hendrick admits he waited months to answer Denny Hamlin Snickers jab",
-   "excerpt": "Rick Hendrick admits he waited months to answer Denny Hamlin Snickers jab On3"
-  },
-  {
-   "title": "Yoon Snickers in Court, Refuting Allegations of Continuing Insurrection After Troop Withdrawal - news.sbs.co.kr",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByTmI4NVpqSVhaWnFybHY2ZGtXUXFfRGpqUWpVbHVFRzR2MWVRbzRuM19KUWwxeE1RRkRNVlVFdDBhRnNKZUlNVDlTanFUd0FjUjFtdmkxTlJ0WUE0MlRfaS1qSlNSVGhLb2ZWNU5B?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-13",
-   "ai_summary": "Yoon Snickers in Court, Refuting Allegations of Continuing Insurrection After Troop Withdrawal",
-   "excerpt": "Yoon Snickers in Court, Refuting Allegations of Continuing Insurrection After Troop Withdrawal news.sbs.co.kr"
   }
  ]
 }

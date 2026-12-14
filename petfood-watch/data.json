@@ -1,14 +1,14 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-13T15:42:00Z",
+ "updated": "2026-12-14T06:10:00Z",
  "briefing": {
-  "date": "2026-12-13",
-  "hook": "Today’s pet food news highlights market growth, regulatory curiosity, innovative trends, and a mix of M&A activity.",
+  "date": "2026-12-14",
+  "hook": "Today’s pet‑food news highlights tariff concerns, postbiotic innovation, and steady market growth amid new product launches.",
   "categories": {
-   "📈 Market": "Raw Dynamic food distribution expands to Northeast and Mid-Atlantic regions while Chewy and Petco report steady growth in Q3 sales.",
-   "⚖️ Regulation": "A quiz on mealworms, mushrooms, and cultivated meat underscores ongoing regulatory questions in the pet food sector.",
-   "💡 Innovation": "Postbiotics, microalgae oil, and new educational programs signal a shift toward advanced health and sustainability in pet supplements.",
-   "🤝 M&A": "Tariff proposals threaten U.S. food manufacturers, and Brazil’s second‑largest pet food producer plans further U.S. expansion."
+   "📈 Market": "Raw Dynamic food distribution and Chewy’s Q3 growth show steady market expansion.",
+   "⚖️ Regulation": "Proposed manufacturing tariffs could raise costs for US pet‑food producers.",
+   "💡 Innovation": "Postbiotics, fish‑oil sourcing shifts, and a new pet‑food academy signal fresh innovation.",
+   "🤝 M&A": "Tariff proposals threaten US agriculture, exposing pet‑food manufacturers to higher costs."
   }
  },
  "articles": [
@@ -47,6 +47,15 @@
    "date": "2026-12-11",
    "ai_summary": "How postbiotics are reshaping pet health and wellness — During a recent Ask the Petfood Pro, Jeff Alix with dsm-firmenich explained how postbiotics differ from probiotics and prebiotics.",
    "excerpt": "During a recent Ask the Petfood Pro, Jeff Alix with dsm-firmenich explained how postbiotics differ from probiotics and prebiotics..."
+  },
+  {
+   "title": "America’s Top Dogs Take Center Stage At The AKC National Championship Dog Show Presented By Royal Canin On ABC December 27th - Canine Chronicle |",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdGYwc3J3TjJjOHZCQzJ1YWFMM2VndHhSVzc0MnlkSUYtem5DcF95Zi1VMHBzWUNtM2lhR3lQMnlTWEFZMGJabUw5TEdWcUpTX3diYzl6eG5MUE1yQ0NsU1d0N2t1LUdEVWNaVlZPcTBseUs3REZUVmhfVVBrZ3MzR2ZsT3JaSlFScXdRNFdwRTJWRGRpdjdPVDZPTTZ6UXNxS2h2d0UwSUN4dE9YUnVaSFg3dnhqUVlvN2U3d0VYMW5YZFBhVW5oUk1KSUQ2bFdaQ2VzMVlPQXBqdEpRYkZCYXZQbFVpNWlUNTU3b3N3c2F3T1pJemtDOXJaeHdJZw?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-11",
+   "ai_summary": "America’s Top Dogs Take Center Stage At The AKC National Championship Dog Show Presented By Royal Canin On ABC December 27th highlights the premier canine competition showcased on national television. The event features top dogs competing for championship titles under the sponsorship of Royal Canin.",
+   "excerpt": "America’s Top Dogs Take Center Stage At The AKC National Championship Dog Show Presented By Royal Canin On ABC December 27th Canine Chronicle |"
   },
   {
    "title": "Manufacturing tariffs raise stakes for US agriculture",
@@ -1676,69 +1685,6 @@
    "date": "2026-11-16",
    "ai_summary": "Round-up: Alternative proteins drive new production investments — Pet players in the UK, Finland, France and Spain are expanding their production capabilities, with projects spanning alternative proteins, ingredients and animal nutrition. Meatly UK-based cultivated meat company Meatly …",
    "excerpt": "Pet players in the UK, Finland, France and Spain are expanding their production capabilities, with projects spanning alternative proteins, ingredients and animal nutrition. Meatly UK-based cultivated meat company Meatly …"
-  },
-  {
-   "title": "No single pet owner group dominates sustainability demand",
-   "url": "https://www.petfoodindustry.com/pet-food-marketing-and-branding/article/16425542/no-single-pet-owner-group-dominates-sustainability-demand",
-   "source": "Petfood Industry",
-   "category": "💡 Innovation",
-   "date": "2026-11-13",
-   "ai_summary": "Research identifies seven consumer segments with distinct motivations and purchasing priorities regarding sustainability. The study shows that no single pet owner group dominates the demand for sustainable products.",
-   "excerpt": "Research identifies seven consumer segments with different motivations, purchasing priorities and responses to sustainability..."
-  },
-  {
-   "title": "Redbarn launches functional treat line",
-   "url": "https://www.petfoodprocessing.net/articles/21076-redbarn-launches-functional-treat-line",
-   "source": "Pet Food Processing",
-   "category": "💡 Innovation",
-   "date": "2026-11-13",
-   "ai_summary": "Redbarn launches functional treat line — The ActiveGuard line pairs Redbarn’s signature Bully Slices and Collagen Slims with targeted, science-backed ingredients.",
-   "excerpt": "The ActiveGuard line pairs Redbarn’s signature Bully Slices and Collagen Slims with targeted, science-backed ingredients."
-  },
-  {
-   "title": "Citizens Pet strengthens leadership, expands California facility",
-   "url": "https://www.petfoodprocessing.net/articles/21075-citizens-pet-strengthens-leadership-expands-california-facility",
-   "source": "Pet Food Processing",
-   "category": "📈 Market",
-   "date": "2026-11-13",
-   "ai_summary": "Citizens Pet strengthens leadership, expands California facility — The company announced six new leadership appointments and a 40,000-square-foot expansion of its facility.",
-   "excerpt": "The company announced six new leadership appointments and a 40,000-square-foot expansion of its facility."
-  },
-  {
-   "title": "PSC presents Pet Sustainability Awards during Impact Unleashed",
-   "url": "https://www.petfoodprocessing.net/articles/21074-psc-presents-pet-sustainability-awards-during-impact-unleashed",
-   "source": "Pet Food Processing",
-   "category": "💡 Innovation",
-   "date": "2026-11-13",
-   "ai_summary": "PSC presents Pet Sustainability Awards during Impact Unleashed — The first-ever awards honor PSC-accredited companies for innovation, environmental excellence and leadership.",
-   "excerpt": "The first-ever awards honor PSC-accredited companies for innovation, environmental excellence and leadership."
-  },
-  {
-   "title": "Mars invests in modernization of UK pet food facility",
-   "url": "https://www.petfoodprocessing.net/articles/21073-mars-invests-in-modernization-of-uk-pet-food-facility",
-   "source": "Pet Food Processing",
-   "category": "🤝 M&A",
-   "date": "2026-11-13",
-   "ai_summary": "Mars invests in modernization of UK pet food facility — The Melton Mowbray plant was the birthplace of the WHISKAS and PEDIGREE brands.",
-   "excerpt": "The Melton Mowbray plant was the birthplace of the WHISKAS and PEDIGREE brands."
-  },
-  {
-   "title": "Trupanion lifts profits while Lemonade faces higher claims costs",
-   "url": "https://globalpetindustry.com/news/trupanion-lifts-profits-while-lemonade-faces-higher-claims-costs/",
-   "source": "Global Pet Industry",
-   "category": "🤝 M&A",
-   "date": "2026-11-13",
-   "ai_summary": "Trupanion lifts profits while Lemonade faces higher claims costs — US pet insurance providers Trupanion and Lemonade reported positive momentum in the third quarter of 2026, expanding their portfolios while pursuing investments in technology and customer acquisition. Trupanion: more rev…",
-   "excerpt": "US pet insurance providers Trupanion and Lemonade reported positive momentum in the third quarter of 2026, expanding their portfolios while pursuing investments in technology and customer acquisition. Trupanion: more rev…"
-  },
-  {
-   "title": "Are small dogs becoming a big opportunity for pet food?",
-   "url": "https://globalpetindustry.com/news/are-small-dogs-becoming-a-big-opportunity-for-pet-food/",
-   "source": "Global Pet Industry",
-   "category": "📈 Market",
-   "date": "2026-11-13",
-   "ai_summary": "Are small dogs becoming a big opportunity for pet food? — Small breed dogs are gaining popularity among US pet owners and prospective adopters, according to Hill’s Pet Nutrition’s 2026 State of Shelter Pet Adoption Report. The survey, which polled 2,000 US consumers between in …",
-   "excerpt": "Small breed dogs are gaining popularity among US pet owners and prospective adopters, according to Hill’s Pet Nutrition’s 2026 State of Shelter Pet Adoption Report. The survey, which polled 2,000 US consumers between in …"
   }
  ]
 }

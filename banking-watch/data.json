@@ -1,25 +1,52 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-13T15:42:00Z",
+ "updated": "2026-12-14T06:10:00Z",
  "briefing": {
-  "date": "2026-12-13",
-  "hook": "Banks pivot to AI, crypto, and cyber resilience amid regulatory shifts and market consolidation.",
+  "date": "2026-12-14",
+  "hook": "Banks pivot to AI, crypto, and regulatory shifts amid cyber focus.",
   "categories": {
-   "💡 Innovation & Fintech": "GRCUB rebuilt its core banking system in 520 days, TrueLayer brings open banking to Claude, and Goldman Sachs hits its $750 billion sustainable finance goal early.",
-   "📈 Market": "The FDIC cuts staff, FinCEN relaxes cannabis transaction reporting, and the Fed finalizes Basel and G‑SIB surcharge rules, easing capital for big banks.",
-   "💳 Payments & Digital": "American Express rejects a 10% rate cap while Southwest Airlines launches a premium lounge to attract cardholders.",
-   "⚖️ Regulation": "EU lawmakers agree on a digital euro launch plan for 2029, BNPL provider affirm gains an industrial bank charter, and a Delaware court blocks Western Union’s termination of International Money Express.",
-   "🤝 Strategy & M&A": "Goldman Sachs shelves Bitcoin ETFs after the NEOS acquisition, JPMorgan and Wells Fargo boost cyber defenses, and Mesh acquires Aurex Capital to link stablecoins with Brazil’s pix system."
+   "💡 Innovation & Fintech": "KTB pushes double‑digit ROE through tech and cybersecurity, while Koho builds a future bank, GRCUB revamps core banking, TrueLayer integrates open banking with Claude, and Goldman Sachs hits its sustainable finance target.",
+   "📈 Market": "FDIC trims staff amid consolidation, FinCEN relaxes cannabis transaction reporting, banks highlight cyber readiness, and China’s rare‑earth dominance underscores supply chain risks.",
+   "💳 Payments & Digital": null,
+   "⚖️ Regulation": "BNPL firm affirm gains industrial bank charter approval, while a Delaware court blocks Western Union from ending its International Money Express purchase.",
+   "🤝 Strategy & M&A": "Goldman Sachs foresees a Bank of England rate hike, drops its Bitcoin ETF after the NEOS deal, notes AI leverage outside banking, and banks boost cyber defenses."
   }
  },
  "articles": [
   {
+   "title": "Goldman Sachs Expects Bank of England Rate Hike This Week - Global Banking & Finance Review",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT3ZjR2F5S1FhZ1VDN2xmV0w1Qnd3M2swci15YzdtMmoyNU45U2pEU0c5cmVDYUVfRl94UjctTFJ2UTVwRkRBRkpoVldCMDRwN2ZlWDd4UzM5QURic2RyS2UxYk1PaFEwSzN3cHpGb3RJWjZ5aEdkR3dPYVRJWnJqa0VBRWlUbTd3QnJGM0ZUVHhkam91bThRZXNseXZTUFZN?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-14",
+   "ai_summary": "Goldman Sachs anticipates a Bank of England rate hike this week.",
+   "excerpt": "Goldman Sachs Expects Bank of England Rate Hike This Week Global Banking & Finance Review"
+  },
+  {
+   "title": "KTB Eyes Sustaining Double-Digit ROE, Advances Tech Integration and Cybersecurity to Power Digital Banking Evolution - kaohoon international",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBreWVGVEJ1QzJxUkROSlBTdUxjX0RmVXNCM0VHbDZWZThRM21TOXBqdlMwNzBOZkhTNjA1SE5xX3o5MTRYOUZBWmQ0TFN0dEtfV2F4RjZkczlYRUVZY3JCYQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "KTB aims to sustain double‑digit ROE and advance technology integration and cybersecurity to drive digital banking evolution.",
+   "excerpt": "KTB Eyes Sustaining Double-Digit ROE, Advances Tech Integration and Cybersecurity to Power Digital Banking Evolution kaohoon international"
+  },
+  {
+   "title": "Canadian fintech hires David Merriby as CEO of future Koho Bank",
+   "url": "https://www.finextra.com/newsarticle/48891/canadian-fintech-hires-david-merriby-as-ceo-of-future-koho-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "Canadian fintech Koho has assembled an executive team led by David Merriby for its planned future bank.",
+   "excerpt": "Canadian fintech Koho has put together an executive team, led by American Express and Capital One veteran David Merriby, for its planned future bank."
+  },
+  {
    "title": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave - TIKR.com",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVVVHT0JwWnRMOHAwakJEQ1FrMU9nU2NRVnQxdk40aDVlanZlZE5fZzkwNDRCR2t6SG13aWpHbTk0OG1oalY0OUZYZS1OZHB3Z19xNDRhbURYcEt4dndJbl9kR2piLWJycjFhX2o2X1BhdnZNWEVvbG9SZ2JFRXZmSjA2bE1sTzYtajE1cGg5dTcxQS1ySGZWNmdTQ0cwZldUd2k3V0FPRVFVQnduSmY3VlUtSFZKN2tuOFFZZ2tnMnZNdFFTYWJhUDBMRVZfeHhPQTE3cjZDNUtYMnp3WklESVdNcmN6OTV5VFNWdGNiUGNlcXphUEdxbi00Rkh3VGYtSmRkbEpR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY2dKOF9JTnY0MG9qbE4xR3U5azVkWlpDWk51T0tPWHk2Ym14VXM2cnN4RTE0d1pibFBjR204bmdnVndYNGdVOUdWUWdBYmNXNElPbnYwWXNmeUhtQWt1NllkNHdFRXN3bDViek5uWm1BamtEN0ZmcW5COFFSbTdaM3B2aC1MSWo4SldFSGxIa3Jla05zejJUVVVuamV1eklQc0RDZkJKU1lYSkp0d3l2RXpQSVNHM2FnUUQ5RmtEbEFQZ2p4Vmt6NFh5c2hiTmM?oc=5",
    "source": "Banking M&A & Strategy (Google News)",
    "category": "🤝 Strategy & M&A",
    "date": "2026-12-13",
-   "ai_summary": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave - TIKR.com",
+   "ai_summary": "AI leverage is described as outside the banking system, sparing JPMorgan but not CoreWeave.",
    "excerpt": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave TIKR.com"
   },
   {
