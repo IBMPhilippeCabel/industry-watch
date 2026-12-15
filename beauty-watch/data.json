@@ -1,12 +1,134 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-14T06:10:00Z",
+ "updated": "2026-12-15T04:40:00Z",
  "briefing": {
-  "date": "2026-12-14",
-  "hook": "9 new articles today — 5 💄 Brands & Retail, 4 💡 Innovation & Regulation.",
-  "categories": {}
+  "date": "2026-12-15",
+  "hook": "AI and sustainability dominate the beauty landscape today, as brands pivot to reusable formats, tech-driven talent, and strategic acquisitions.",
+  "categories": {
+   "📈 Market": "Reusable pop‑ups surge for L’Oréal, yet waste concerns persist as brands race to meet fragrance demand this festive season.",
+   "💄 Brands & Retail": "Biologique Recherche appoints a new CEO while New York or Nowhere expands into Rockefeller Center to capture local shoppers.",
+   "🤝 Strategy & M&A": "SuanNutra’s acquisition of IFF’s natural ingredients portfolio signals a shift toward diversified natural ingredient sourcing.",
+   "💡 Innovation & Regulation": "L’Oréal China’s second Beauty Techathon focuses on consumer‑AI, and the beauty tech market forecast to 2035 highlights AI, smart devices and online distribution as growth drivers."
+  }
  },
  "articles": [
+  {
+   "title": "L’Oréal China Taps Young Talent to Explore AI Consumer Potential",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/loreal-china-hackathon-ai-consumer-use-1239491167/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-14",
+   "ai_summary": "",
+   "excerpt": "Organized by the French beauty giant's local team, the second L’Oréal Beauty Techathon decidedly took a consumer-facing turn."
+  },
+  {
+   "title": "COSMOGEN & ASQUAN: one group online",
+   "url": "https://www.cosmeticsbusiness.com/cosmogen-asquan-one-group-online",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-14",
+   "ai_summary": "COSMOGEN & ASQUAN launch a new website as the group’s single point of entry, reflecting the integration of their resources after less than seven months of partnership.",
+   "excerpt": "Less than seven months after the two companies joined forces, the integration of their resources takes shape with the new website, now the group's single point of entry"
+  },
+  {
+   "title": "Biologique Recherche Naming New CEO, Sources Say",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/biologique-recherche-naming-new-ceo-sources-1239496491/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-14",
+   "ai_summary": "",
+   "excerpt": "Nathalie Berger-Duquene, currently CEO of Creed, is expected to take the reins of the French luxury clinical skin care brand in January."
+  },
+  {
+   "title": "Year in review 2026: Beauty’s top stories included AI dominance, billion-dollar deals and longevity’s evolution",
+   "url": "https://www.cosmeticsbusiness.com/year-in-review-2026-beauty-top-stories",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-14",
+   "ai_summary": "Year in review 2026 highlights AI dominance, billion-dollar deals, and longevity’s evolution, showcasing major changes in the beauty industry.",
+   "excerpt": "From artificial intelligence reshaping the industry to blockbuster M&A deals redefining brand portfolios (and the breakdown of the potential Puig x Estée Lauder Companies merger), 2026 has been a year of major change. Co…"
+  },
+  {
+   "title": "Glossy 50 2026: The people who shaped fashion and beauty this year",
+   "url": "https://www.glossy.co/announcement/glossy-50-2026-the-people-who-shaped-fashion-and-beauty-this-year/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-14",
+   "ai_summary": "",
+   "excerpt": "Marking a decade of the Glossy 50 list, our 10th annual edition honors the entertainers, innovators, disruptors and pop culture whisperers who redefined brand marketing, reshaped luxury and made shopping inspiring again …"
+  },
+  {
+   "title": "7 of 2026’s best beauty book launches: from Dr Sam Bunting to Caroline Hirons",
+   "url": "https://www.cosmeticsbusiness.com/7-of-2026s-best-beauty-book-launches",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-14",
+   "ai_summary": "The best beauty book launches of 2026 feature guides from Dr Sam Bunting, Caroline Hirons, and others, covering skincare, fragrance, wellness, and retail insights.",
+   "excerpt": "From skin care guides and insights into the world of fragrance, to wellness rituals and retail insights, discover 2026’s best beauty book launches from Caroline Hirons, Dr Sam Bunting, Lush’s Mark Constantine and more"
+  },
+  {
+   "title": "Beauty Tech Market To 2035 - AI Innovation, Smart Beauty Devices and Online Distribution Drive Growth - SNS Insider",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43RHJFRlNIdWlDbmY0dDFCNF9QejZyRG5aQ2tfdUhhenhUUHhXSlhHZ19DWXdNVmhfT3hwOW9iV2xCN0pENXNoUENHM2ZpWmNsLTRQNThGdEh6ZG04VmFJMFJlZ2t3MlhmWFlPMXZCNF9EZnRt?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-14",
+   "ai_summary": "Beauty Tech Market To 2035 - AI Innovation, Smart Beauty Devices and Online Distribution Drive Growth",
+   "excerpt": "Beauty Tech Market To 2035 - AI Innovation, Smart Beauty Devices and Online Distribution Drive Growth SNS Insider"
+  },
+  {
+   "title": "SuanNutra acquires portfolio of specialty natural ingredients businesses from IFF",
+   "url": "https://www.cosmeticsbusiness.com/suannutra-acquires-portfolio-of-specialty-natural-ingredients-businesses",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-14",
+   "ai_summary": "SuanNutra acquires IFF’s specialty natural ingredients portfolio, transforming from a nutraceutical specialist into a diversified natural ingredients group.",
+   "excerpt": "The acquisition of a portfolio of IFF’s specialty natural ingredients businesses sees SuanNutra transform from a nutraceutical ingredients specialist into a diversified natural ingredients group"
+  },
+  {
+   "title": "Westman Atelier names Sandrine Faye General Manager EMEA to build ‘sustainable growth’",
+   "url": "https://www.cosmeticsbusiness.com/westman-atelier-names-sandrine-faye-general-manager-emea",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-14",
+   "ai_summary": "Westman Atelier appoints Sandrine Faye as General Manager EMEA to drive sustainable growth across Europe, the Middle East, and Africa.",
+   "excerpt": "Faye, who previously served as General Manager EME for Selena Gomez’s brand Rare Beauty, will lead Westman Atelier’s luxury make-up business across Europe, the Middle East and Africa"
+  },
+  {
+   "title": "FDA issues update to sun bed regulations for first time in 41 years",
+   "url": "https://www.cosmeticsbusiness.com/fda-issues-update-to-sun-bed-regulations-for",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-14",
+   "ai_summary": "The FDA updates sun bed regulations for the first time in 41 years, requiring warnings about UV exposure risks such as skin cancer and premature ageing.",
+   "excerpt": "Warnings about the danger of ultraviolet (UV) light exposure, including skin cancer and premature ageing, will need to be displayed on sun beds under new rules announced by the US Food and Drug Administration (FDA)"
+  },
+  {
+   "title": "From YSL to Lancôme: inside L’Oréal’s shift to reusable pop-ups and brand activations",
+   "url": "https://www.cosmeticsbusiness.com/ysl-lanc%C3%B4me-inside-loreal-shift-reusable-pop-ups",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-14",
+   "ai_summary": "",
+   "excerpt": "Pop-ups have surged in 2026, but questions about waste remain. Philippe Van Ameyde, MD of Tecna Display, explains how L’Oréal has opted for reusable modular solutions"
+  },
+  {
+   "title": "Four Skin Care Trends Shaping the Future of Packaging",
+   "url": "https://www.cosmeticsbusiness.com/four-skin-care-trends-shaping-the-future-of",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-14",
+   "ai_summary": "",
+   "excerpt": "Skin care is evolving as consumers prioritise long-term skin health, science-backed benefits, innovative ingredients, and products that deliver both functional and emotional appeal. These shifting expectations are influe…"
+  },
+  {
+   "title": "Opinion: Fragrance is carrying beauty this festive season. Can the supply chain keep up?",
+   "url": "https://www.cosmeticsbusiness.com/fragrance-is-carrying-beauty-this-festive-season-can-supply-chain-keep-up",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-14",
+   "ai_summary": "",
+   "excerpt": "Fragrance is emerging as one of beauty’s biggest growth drivers this festive season, but surging demand is putting pressure on the supply chain. As brands race to capitalise on consumers’ appetite for scent, Darren Lavel…"
+  },
   {
    "title": "The Great American Perfumery Rush",
    "url": "https://www.beautyindependent.com/the-great-american-perfumery-rush/",
@@ -2528,6 +2650,15 @@
    "excerpt": "Best Black Friday beauty tech deals: Score on Shark and Dyson tools Mashable"
   },
   {
+   "title": "Puig acquires 75% of Artessence for 1.2 billion euros - FashionNetwork France",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMEhMYnl5MnhVdlpSdDVheEp5V2cySjVfVEhxd3I1bmdmcERuZTBPa2lkM0xaS1ZMM1pMRXVPU20tN3hSUTVOVGwwMjJSNGJSTjUtdWh0QVZqQWxjWW1ZVzdoWGExUEZDeGpxN1lIeGxZa0cxbnU4OUZiUFl0aW1nSGdiZ0hDSXRBXzZQb2VsdXUxcE5XVHJEWkdUOEVPQjlrYVE?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-28",
+   "ai_summary": "Puig acquires 75% of Artessence for 1.2 billion euros",
+   "excerpt": "Puig acquires 75% of Artessence for 1.2 billion euros FashionNetwork France"
+  },
+  {
    "title": "Puig to Acquire 75 Percent of Parfums de Marly, Initio for 1.2 Billion Euros - WWD",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1hwaVlPSWJiX3hXSWc3RXNScTNCSHZBT2l3Y1lyMjdUSExMTGhCNHdROU1TeWxiV3JGLWVvNnBGRHFacUwxVDBGU1YwZTRfeU11TkpMeDF4UVBtWG51QmpjMjEwNHFJUDg5U3MyYVJVM09QbktGSkp6dlk2Nmg5Umw5V1VILTNXT0VoNnJoT19hTUQ0a2tYMU5jb1d1VTMzMVU2RWFhNmYtVWY2b2VIMm5sbm9PUmJhSFE?oc=5",
    "source": "Beauty M&A & Corporate (Google News)",
@@ -2553,6 +2684,15 @@
    "date": "2026-11-27",
    "ai_summary": "CurrentBody Black Friday is here! Save on viral beauty tech today - Women's Health — CurrentBody Black Friday is here! Save on viral beauty tech today Women's Health",
    "excerpt": "CurrentBody Black Friday is here! Save on viral beauty tech today Women's Health"
+  },
+  {
+   "title": "Puig to Acquire 75% of Parfums de Marly, Initio in €1.2 Billion Deal - Modaes",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTUxNlYzMW9yaFNyZjBkNExicmxVRUswOHBsN0hmNmVKMDNzVWhWT2t6YlRxOGkzMW0zUDBZZS11Wjh2TFU5OFJBMGZNd2VvdTk4RjZDcWppXzJTYkU2Ym5YZHhYaEtzNnJoaHRNSVNiUXp5dnh5bXZYU2w1ZDltYk02TERHRmlBcnUxc3l0ckZUcFJBbTF5VW5MSlJsdw?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-27",
+   "ai_summary": "Puig to Acquire 75% of Parfums de Marly, Initio in €1.2 Billion Deal",
+   "excerpt": "Puig to Acquire 75% of Parfums de Marly, Initio in €1.2 Billion Deal Modaes"
   },
   {
    "title": "Puig to Acquire 75 Percent of Parfums de Marly, Initio for 1.2 Billion Euros",
@@ -5010,15 +5150,6 @@
    "date": "2026-11-15",
    "ai_summary": "Scent Taipei 2027 puts Taiwan's growing fragrance market in the spotlight — Scent Taipei 2027 will run from March 26 to 29, 2027, alongside Beautyworld Taipei, expanding its showcase of international and local fragrance brands. The event offers a platform to explore opportunities in Taiwan's fast-evolving fragrance market.",
    "excerpt": "Returning from March 26 to 29, 2027, alongside Beautyworld Taipei, Scent Taipei will expand its showcase of international and local fragrance brands, offering a platform to explore opportunities in Taiwan's fast-evolving…"
-  },
-  {
-   "title": "The Best Red Light Therapy Panels, Tested by WWD Editors Who Take Their Beauty Tech Seriously - WWD",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUkpNWllqM3h2SGZpREFtRXhJZnhJYTlnTDBsTDVHOTEtaENSRi1FY1g1bDFlSTBwM0J3YXA0NU9mWHg2VXh2d1A5dl83eXNIU2p4UlNlblRvZVZiTUdHbEFkOWZPZDNxNExRMW1BVFQ5ZnFfTTBKUmdGME0zbHd6MTBiNUNxUVBscUJreFFsSllxcXhHMkN3eXAxZ0YzT1FyazVzd2FEVQ?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-14",
-   "ai_summary": "WWD editors test and rank the best red light therapy panels for beauty tech enthusiasts.",
-   "excerpt": "The Best Red Light Therapy Panels, Tested by WWD Editors Who Take Their Beauty Tech Seriously WWD"
   }
  ]
 }

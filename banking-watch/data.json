@@ -1,18 +1,288 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-14T06:10:00Z",
+ "updated": "2026-12-15T04:40:00Z",
  "briefing": {
-  "date": "2026-12-14",
-  "hook": "Banks pivot to AI, crypto, and regulatory shifts amid cyber focus.",
+  "date": "2026-12-15",
+  "hook": "UK fintech hiring slows while digital banking gains traction and AI security investments rise.",
   "categories": {
-   "💡 Innovation & Fintech": "KTB pushes double‑digit ROE through tech and cybersecurity, while Koho builds a future bank, GRCUB revamps core banking, TrueLayer integrates open banking with Claude, and Goldman Sachs hits its sustainable finance target.",
-   "📈 Market": "FDIC trims staff amid consolidation, FinCEN relaxes cannabis transaction reporting, banks highlight cyber readiness, and China’s rare‑earth dominance underscores supply chain risks.",
-   "💳 Payments & Digital": null,
-   "⚖️ Regulation": "BNPL firm affirm gains industrial bank charter approval, while a Delaware court blocks Western Union from ending its International Money Express purchase.",
-   "🤝 Strategy & M&A": "Goldman Sachs foresees a Bank of England rate hike, drops its Bitcoin ETF after the NEOS deal, notes AI leverage outside banking, and banks boost cyber defenses."
+   "💡 Innovation & Fintech": "UK fintech hiring growth slows to 6% in 2026, while UnionBank, Tampa Bay Federal Credit Union, and Visa‑Fiserv push digital banking and AI‑secure tech.",
+   "📈 Market": "Federal Reserve limits former Bank of Hawaii and Frost Bank staff, Rocket Money settles for $27.5M, and a Minnesota credit union plans a bank acquisition.",
+   "💳 Payments & Digital": "Google’s YouTube direct checkout cuts friction but raises payment‑routing questions, and checkout is seen as more than a funnel end point.",
+   "⚖️ Regulation": "JPMorgan faces new Trump lawsuit claims and the EBA confirms credit‑rating mappings exclude government support.",
+   "🤝 Strategy & M&A": "Plaid targets a 2027 IPO, Ohio’s Civista expands, JPMorgan raises $21.8B in German deposits, and Monzo’s valuation jumps to $9.4bn after a $500m raise."
   }
  },
  "articles": [
+  {
+   "title": "UK fintech hiring growth slows in 2026",
+   "url": "https://www.finextra.com/newsarticle/48896/uk-fintech-hiring-growth-slows-in-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-15",
+   "ai_summary": "UK fintech hiring growth slows in 2026 — UK fintech vacancies are forecast to rise by just six per cent in 2026, a slowdown from growth of 28% in 2025, according to a report from Morgan McKinley and Vacancysoft Fintech.",
+   "excerpt": "UK fintech vacancies are forecast to rise by just six per cent in 2026, a slowdown from growth of 28% in 2025, according to a report from Morgan McKinley and Vacancysoft Fintech."
+  },
+  {
+   "title": "JPMorgan faces new claims in Trump banking lawsuit - Traders Union",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVHFKNzhsMk5EWUtqajNScGk1TVYtdE9SN3hpRFVtRXhYTENuVXprLXNKbDhBVFFxNjNmVFFCWHFZRDFUOWNkR19vb1NKXzNmOHY3SVUyOTdsYUZQLU1vdmtNUHI2ZHNyTUgxNVhqX3hrQlhjTGFXV2lPN0RFdU9JTDc1UVYzVHRrSmZDcGZxbWRLMzJLb3ctRFhXQQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-14",
+   "ai_summary": "JPMorgan faces new claims in a Trump banking lawsuit.",
+   "excerpt": "JPMorgan faces new claims in Trump banking lawsuit Traders Union"
+  },
+  {
+   "title": "Plaid eyes early 2027 IPO - WSJ",
+   "url": "https://www.finextra.com/newsarticle/48897/plaid-eyes-early-2027-ipo---wsj?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-14",
+   "ai_summary": "Plaid eyes early 2027 IPO - WSJ — Open finance fintech Plaid is targeting an initial public offering at a valuation of around $15 billion in early 2027, according to the Wall Street Journal.",
+   "excerpt": "Open finance fintech Plaid is targeting an initial public offering at a valuation of around $15 billion in early 2027, according to the Wall Street Journal."
+  },
+  {
+   "title": "Fed bans ex-Bank of Hawaii, Frost Bank employees",
+   "url": "https://www.bankingdive.com/news/fed-bans-ex-bank-hawaii-frost-bank-employees/877271/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-14",
+   "ai_summary": "The Federal Reserve prohibits former employees of Bank of Hawaii and Frost Bank from certain activities.",
+   "excerpt": "A former Frost Bank teller embezzled more than $130,000 from the bank, the Fed said."
+  },
+  {
+   "title": "Unlocking Easier Beginnings: UnionBank Simplifies the Digital Banking Journey - CFI.co | Capital Finance International",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWE2MldwMFhQUjZDdlZxeVJJWkpJVDRPSHhzUjJLRU5FOG1GSHhZU00xTkw3bkdVdlJMclZUVkNwbl9wZS1jRXdfU1c5LWJ3UXdTWUlTQW9yQWlucjhqUllSYlV2bVFYOE5MT2M2OXZHYTRpUnhXZ2tSTE9rRURoX2tCMTdMSmczRS1sRmtLZlpWYnNCMktnYW1fMWxMMFpuSUpQVXF5UDBZbHIt?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "UnionBank simplifies the digital banking journey, making it easier for new users to start banking online.",
+   "excerpt": "Unlocking Easier Beginnings: UnionBank Simplifies the Digital Banking Journey CFI.co | Capital Finance International"
+  },
+  {
+   "title": "Rocket Money to pay $27.5M over unwanted-subscription allegations",
+   "url": "https://www.bankingdive.com/news/rocket-money-pay-27-million-unwanted-subscription-allegations-ftc/877204/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-14",
+   "ai_summary": "Rocket Money faces a $27.5 million settlement over subscription cancellation and deceptive marketing claims.",
+   "excerpt": "The Federal Trade Commission and four state attorneys general allege the personal finance app made canceling subscriptions arduous and made deceptive claims about its product."
+  },
+  {
+   "title": "Tampa Bay Federal Credit Union Selects Alkami to Modernize Digital Banking Experience - FF News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcFZ4YW5DUjV2RThzMDB4enpfd0lSWU5pdWtPLXN5ZFBWZDk5WTdaOTNkaDBsX2FQZmcxcVpmX25oU2M4REdTM2VobUh4NkltcnpTcjg5cUJ3UUJKVl9US1FqT1hvaDdMbHE1dS1mUFFWUkkySXpuUzRNNzFWM211eWc5bGJOMGxEd0lCRUJtaFR5LXRSbTg4TnR0VXA5MzVaNnllRzIzeTRlUDhtamcwRmFBYw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "Tampa Bay Federal Credit Union selects Alkami to modernize its digital banking experience.",
+   "excerpt": "Tampa Bay Federal Credit Union Selects Alkami to Modernize Digital Banking Experience FF News"
+  },
+  {
+   "title": "Ohio’s Civista continues acquisitive streak",
+   "url": "https://www.bankingdive.com/news/civista-ohio-acquire-farmers-bank-milton-kentucky-indiana-33-million/877243/",
+   "source": "Banking Dive",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-14",
+   "ai_summary": "Ohio’s Civista expands its Louisville presence with a $33.75 million acquisition.",
+   "excerpt": "The Sandusky-based bank is bolstering its Louisville, Kentucky, area presence with a $33.75 million deal, roughly a year after expanding its footprint in northeast Ohio."
+  },
+  {
+   "title": "Minnesota credit union to buy in-state bank",
+   "url": "https://www.bankingdive.com/news/minnesota-credit-union-to-buy-in-state-bank/877237/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-14",
+   "ai_summary": "",
+   "excerpt": "Minnesota Power Employees Credit Union’s proposed purchase of First National Bank of Proctor marks the 14th credit union-bank deal proposed in 2026, and sixth announced in one month."
+  },
+  {
+   "title": "JPMorgan Garners $21.8B in Germany Deposits: Will Growth Continue? - The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObk5GOExOQ1FFeE9aMUhsandpbTlURTNfNXNMZjZ2bGh3X2FjRmp5TmV5eUZzZG5nWlQ2aDZKSkVGcVZnLWFaSDV3a1lfdFBFRnRrNDk4M1VwTFF1UzZWY0tjMjVZSWlQTmlnNUJEV2VHMmpud0ZBV1BoYnVCdDlnT3FieHY3UC1DT1VyM2IyLUJDMmFHN2JJdWZ6OWZZYXg1SU1iX2hOM0dBWE9XQV90VHlEOEQxXy1uWmlDcWdZQTVaOWROTnZZc2lCeW5iSWxTVTZzWlV4YnF2TGhIVTFz?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-14",
+   "ai_summary": "JPMorgan garners $21.8B in Germany deposits, raising questions about future growth prospects.",
+   "excerpt": "JPMorgan Garners $21.8B in Germany Deposits: Will Growth Continue? The Globe and Mail"
+  },
+  {
+   "title": "Visa, Fiserv react to cyberthreats",
+   "url": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
+   "source": "Payments Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "Visa and Fiserv are investing in AI threat-resistant and quantum-safe technology to protect against increasing cyberattacks.",
+   "excerpt": "The card network and processor are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks."
+  },
+  {
+   "title": "EBA E-mail alert 14 December, 2026",
+   "url": "https://www.eba.europa.eu/node/20360",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-14",
+   "ai_summary": "The EBA confirms that existing mappings apply to credit ratings excluding government support.",
+   "excerpt": "EBA E-mail alert 14 December, 2026 Date 14/12/2026 Anonymous (not verified) Mon, 12/14/2026 - 17:00 News & Press The EBA confirms that existing mappings apply to credit ratings excluding government support ​The EBA compl…"
+  },
+  {
+   "title": "Wells Fargo, Citi flag severance expectation for Q4",
+   "url": "https://www.bankingdive.com/news/wells-fargo-citi-bofa-bank-headcount-severance-ai/877216/",
+   "source": "Banking Dive",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-14",
+   "ai_summary": "",
+   "excerpt": "Workforce reductions and attrition are freeing up funds for investments in banker hiring, marketing and technology, big bank executives said at a Goldman Sachs conference last week."
+  },
+  {
+   "title": "Will payments flow on YouTube?",
+   "url": "https://www.paymentsdive.com/news/will-payments-flow-on-youtube/877215/",
+   "source": "Payments Dive",
+   "category": "💳 Payments & Digital",
+   "date": "2026-12-14",
+   "ai_summary": "Google’s direct checkout from YouTube ads reduces sales friction but may raise questions about where consumers send payments.",
+   "excerpt": "Google’s direct checkout from YouTube ads removes sales friction, but also may raise questions about where the consumer is sending payments."
+  },
+  {
+   "title": "Amazon and Santander launch BNPL options in Ireland",
+   "url": "https://www.finextra.com/newsarticle/48895/amazon-and-santander-launch-bnpl-options-in-ireland?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "Amazon and Santander launch BNPL options in Ireland — Amazon and Santander's digital consumer finance platform, Openbank Pay, have launched flexible instalment payment options for the US e-commerce giant's Irish customers.",
+   "excerpt": "Amazon and Santander's digital consumer finance platform, Openbank Pay, have launched flexible instalment payment options for the US e-commerce giant's Irish customers."
+  },
+  {
+   "title": "Interac sells 2Keys business to Identos",
+   "url": "https://www.finextra.com/newsarticle/48894/interac-sells-2keys-business-to-identos?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "Interac sells 2Keys business to Identos — Canadian debit network Interac has sold its digital identity unit 2Keys to Identos. Financial terms were not disclosed.",
+   "excerpt": "Canadian debit network Interac has sold its digital identity unit 2Keys to Identos. Financial terms were not disclosed."
+  },
+  {
+   "title": "Monzo hits $9.4bn valuation on $500m raise",
+   "url": "https://www.finextra.com/newsarticle/48893/monzo-hits-94bn-valuation-on-500m-raise?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-14",
+   "ai_summary": "Monzo hits $9.4bn valuation on $500m raise — Monzo has raised $500 million in a funding round that sees the UK digital bank's valuation jump more than 60%, to $9.4 billion (£7.2 billion), since a secondary share sale in late 2024.",
+   "excerpt": "Monzo has raised $500 million in a funding round that sees the UK digital bank's valuation jump more than 60%, to $9.4 billion (£7.2 billion), since a secondary share sale in late 2024."
+  },
+  {
+   "title": "AJ Bell reports customer data breach",
+   "url": "https://www.finextra.com/newsarticle/48892/aj-bell-reports-customer-data-breach?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-14",
+   "ai_summary": "AJ Bell reports customer data breach — UK investment platform AJ Bell says the personal information of a small number of customers has been compromised in a cyber-attack.",
+   "excerpt": "UK investment platform AJ Bell says the personal information of a small number of customers has been compromised in a cyber-attack."
+  },
+  {
+   "title": "Will Goldman Sachs Cut 10% of Junior Banker Roles Due to AI? - Disruption Banking",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3lFQlFjUnF1MnZJeTA1WTZKUGtRQzlMWkJxanZQZXF1NGZ4TG5RSWJDM3FBdTdZUWY4UmxkY1E0S0NFQVNoTEx4TjdZcXRSZ3g0UEtKNlp2bmdTUnBXY0M2NHhvdFNGVXFUeWM1YUdESVNWZ0RoUmtLZlZJMnlIN0haUGJuR0xieXo1YThtS0pNQzZCdUk1V1pTZGRyVDNZN1FCZGVBdw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-14",
+   "ai_summary": "Disruption Banking reports that Goldman Sachs may cut 10% of junior banker roles due to AI.",
+   "excerpt": "Will Goldman Sachs Cut 10% of Junior Banker Roles Due to AI? Disruption Banking"
+  },
+  {
+   "title": "Kotak Mahindra Bank restores digital banking services after cloud security scare - CNBC TV18 - LinkedIn",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZV9sNS1naEE4MFNrZGJSUnVCVzlqUm1DVVgxaG5OMTBuQ0dOaWt6QWJHRHRIQWNaZGF4bnRiMWM2U0Q0Y1JGdHlZZWREdDdXUFlRVEJuX0EzUjA1RzY5M3VZSkwzN1BmNHUzYkFaLVBEV0dWQ0VLZ0J4OVZ5SEhZRG1veFA2ZF9yOFktbGZNajlKSjJ3OXJVMGI0V3JlOFh2eHdtQjFZaDkxcVp0ODJxSVNTUXRtbWtvcHlr?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "Kotak Mahindra Bank resumes digital banking services following a cloud security scare.",
+   "excerpt": "Kotak Mahindra Bank restores digital banking services after cloud security scare - CNBC TV18 LinkedIn"
+  },
+  {
+   "title": "Tech consultancy Klarus launches FS and insurance practice",
+   "url": "https://www.finextra.com/pressarticle/111954/tech-consultancy-klarus-launches-fs-and-insurance-practice?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "Klarus establishes a new Financial Services & Insurance practice led by Gary Ellison.",
+   "excerpt": "Klarus, a specialist technology consultancy focusing on artificial intelligence (AI), has launched a dedicated Financial Services & Insurance (FS&I) practice, led by newly appointed Gary Ellison as Director."
+  },
+  {
+   "title": "Aurionpro wins order from Aoutheast Asian bank",
+   "url": "https://www.finextra.com/pressarticle/111953/aurionpro-wins-order-from-aoutheast-asian-bank?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "Aurionpro secures a $7 million contract with a Southeast Asian bank to deploy its iCashpro technology.",
+   "excerpt": "Aurionpro Solutions, a global leader in banking technology, today announced approximately US$7 million engagement with one of the leading regional banks in Southeast Asia for the deployment of its flagship iCashpro trans…"
+  },
+  {
+   "title": "PayTabs Egypt and Klivvr collaborate on flexible payments",
+   "url": "https://www.finextra.com/pressarticle/111952/paytabs-egypt-and-klivvr-collaborate-on-flexible-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "PayTabs Egypt partners with Klivvr to enhance flexible payment options through a digital financial ecosystem.",
+   "excerpt": "PayTabs Egypt, an award-winning provider of payment orchestration infrastructure and digital payment solutions, has announced the addition of Klivvr, an innovative digital financial ecosystem that empowers users with gre…"
+  },
+  {
+   "title": "A bank that speaks your language: A digital banking experience in six languages - The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLTFvbGVSWFE0THZOMUxKcHNJTFFLMDU1UFZ3ck5HbUlqRVFsRmN0NzlVZjlVSFl5cm1JenA2SnVLRUE2d3VETUNuQnlNRlBOd2NxQkFuYVloZzI5VzBQM0NZSkNfWEtnNmhaN2d0YjM1c0t1X1VYS0UwX2NERXY0M2Z6T1VDaEU?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "A bank offers a digital banking experience in six languages, aiming to cater to diverse customers.",
+   "excerpt": "A bank that speaks your language: A digital banking experience in six languages The Jerusalem Post"
+  },
+  {
+   "title": "Control, not another pilot: why banks should build their own AI agents",
+   "url": "https://www.bankingdive.com/spons/control-not-another-pilot-why-banks-should-build-their-own-ai-agents/876636/",
+   "source": "Banking Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "",
+   "excerpt": "Pilots abound. Production does not. Banks can build their own AI agents behind their firewall."
+  },
+  {
+   "title": "The next banking scandal won’t start with a hacker",
+   "url": "https://www.bankingdive.com/spons/the-next-banking-scandal-wont-start-with-a-hacker/876862/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-14",
+   "ai_summary": "",
+   "excerpt": "You have to own the platform the agent runs on, the data it touches and the record it leaves"
+  },
+  {
+   "title": "From wikis to curated context: How banks are rethinking knowledge management",
+   "url": "https://www.bankingdive.com/spons/from-wikis-to-curated-context-how-banks-are-rethinking-knowledge-managemen/877043/",
+   "source": "Banking Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-14",
+   "ai_summary": "",
+   "excerpt": "Banks are replacing scattered wikis with curated knowledge every employee and AI tool can trust."
+  },
+  {
+   "title": "Stop treating the payments page as the bottom of the funnel",
+   "url": "https://www.paymentsdive.com/spons/stop-treating-the-payments-page-as-the-bottom-of-the-funnel/876875/",
+   "source": "Payments Dive",
+   "category": "💳 Payments & Digital",
+   "date": "2026-12-14",
+   "ai_summary": "Viewing checkout as the bottom of the funnel overlooks its role in winning new customers.",
+   "excerpt": "Stop viewing checkout as the bottom of the funnel — it’s where your best new customers are won."
+  },
+  {
+   "title": "LatAm FinTech funding grew 29% YoY in Q3 driven by investors prioritising larger deals - FinTech Global",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0l5bnR6dERxZGlOb1F6M2l1Y3FYNGVaY0JabExLbU95OGhvQ3lkam1lM3ByOE5Wb2s4Y21DQWtRa0gwTG93Wm1BeVdwdWk1WHlnZGx3cEg0c09xcWdjYVBQUEItYThaY0lWNDFjZEgzZTR3THdzMWVvMzZWaF9SUFg3aUVEczJoNWFVZzRHTmV0WGhRdnJrV2UxYjZaS3ZKQlk1eG1EWVpfZGw1VXl5dy1JQVBQOVI0TFIzeg?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-14",
+   "ai_summary": "LatAm FinTech funding grew 29% YoY in Q3, driven by investors prioritising larger deals.",
+   "excerpt": "LatAm FinTech funding grew 29% YoY in Q3 driven by investors prioritising larger deals FinTech Global"
+  },
+  {
+   "title": "Goldman Sachs Drops Proposed Bitcoin Income ETF Following NEOS Investments Acquisition - Crowdfund Insider",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNFptcW9jUEkwbFk3ZzBfWXJRTlRONENxaHVNZDNTQXZNS0JRWkhidFZkejhmT0Q2NnExSWFaMVpoTWZpX3dTUDZkcnNFQ1RmX1dWTk5aX1pQcTVJZkh6WTJuUS1pcm1fb3pfc1JJaHk2cm1ycXRtNFkzU2hoN2I0Z2FXS1JHOVk0VFNraWM0V3d6TGpNS2xIODFiSWl0YUlBUUN5OG1jOXVVanBtem5DT1NsajVlU3pidWpDUW1aTE1aZGJxNzBlN2dWWVJ2dXdw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-14",
+   "ai_summary": "Goldman Sachs drops its proposed Bitcoin income ETF after acquiring NEOS Investments.",
+   "excerpt": "Goldman Sachs Drops Proposed Bitcoin Income ETF Following NEOS Investments Acquisition Crowdfund Insider"
+  },
   {
    "title": "Goldman Sachs Expects Bank of England Rate Hike This Week - Global Banking & Finance Review",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT3ZjR2F5S1FhZ1VDN2xmV0w1Qnd3M2swci15YzdtMmoyNU45U2pEU0c5cmVDYUVfRl94UjctTFJ2UTVwRkRBRkpoVldCMDRwN2ZlWDd4UzM5QURic2RyS2UxYk1PaFEwSzN3cHpGb3RJWjZ5aEdkR3dPYVRJWnJqa0VBRWlUbTd3QnJGM0ZUVHhkam91bThRZXNseXZTUFZN?oc=5",
@@ -39,6 +309,15 @@
    "date": "2026-12-14",
    "ai_summary": "Canadian fintech Koho has assembled an executive team led by David Merriby for its planned future bank.",
    "excerpt": "Canadian fintech Koho has put together an executive team, led by American Express and Capital One veteran David Merriby, for its planned future bank."
+  },
+  {
+   "title": "Goldman Sachs reveals its ‘up and over’ stock strategy for 2027 - TheStreet",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREVaS3QtQzV5TDdwTV9vOVpfWDBBWTk3b0g5TXpPWmNKeXhYbVQxTm1JOXJ4bGEwaVRBWHVJbUhDcGJqTktvbkpRV3k1MUxpQzhpMEtSckdoN3dmeWpPUGMwOWZER2d1ZE41V1I4dGRKQnM4YmFXdzRqUGN1VTU4a05YQUcyLUc0WEFfTm9rX1kyQQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-13",
+   "ai_summary": "Goldman Sachs outlines its 'up and over' stock strategy for 2027.",
+   "excerpt": "Goldman Sachs reveals its ‘up and over’ stock strategy for 2027 TheStreet"
   },
   {
    "title": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave - TIKR.com",
@@ -354,6 +633,15 @@
    "date": "2026-12-11",
    "ai_summary": "Temenos Named Best Core Banking System at Banking Tech Awards 2026",
    "excerpt": "Temenos Named Best Core Banking System at Banking Tech Awards 2026 Temenos"
+  },
+  {
+   "title": "Weekly Market Monitor - Goldman Sachs Asset Management",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54YmRzTi1fZTZwVmVxZGp3OHdNZ0t0RldQU2hyZUdCMmlFbnJ1amZhWmZPREg0bnRwSmJUMDVRd2hiLURzanlBSXJCN2hkM25lLVI5bkNPR0x0NlFLWk52Wk15dkZ5ZXV0MURHV2JacU1LQ1NBai1FeG5KZw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-11",
+   "ai_summary": "Weekly Market Monitor by Goldman Sachs Asset Management provides market updates.",
+   "excerpt": "Weekly Market Monitor Goldman Sachs Asset Management"
   },
   {
    "title": "Mbank selects Temenos SaaS to modernise core and digital banking in UAE - IBS Intelligence",
