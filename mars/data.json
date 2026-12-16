@@ -1,18 +1,72 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-15T04:40:00Z",
+ "updated": "2026-12-16T02:02:00Z",
  "briefing": {
-  "date": "2026-12-15",
-  "hook": "Mars expands M&M’s line with two new flavors while Royal Canin’s dog events continue to spotlight the brand.",
+  "date": "2026-12-16",
+  "hook": "Mars Corp sees new product launches and marketing moves amid M&A buzz.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Mars, Inc. expands M&M’s offerings with new flavors.",
-   "🐾 Petcare & Royal Canin": "Royal Canin hosts dog competitions and awards, highlighting its partnership with Mars.",
-   "🍫 Snacking & FMCG Market": "M&M’s announces two new candy flavors for 2027, one already available.",
-   "⚡ Tech & Operations": "No relevant tech or operations updates for Mars today.",
-   "🌱 Sustainability & Sourcing": "No sustainability or sourcing news reported today."
+   "🤝 Mars Corporate & M&A": "Mars Corp highlights Royal Canin’s AKC champion feature, appoints a new marketing head, and broadens M&M’s product range.",
+   "🐾 Petcare & Royal Canin": "Royal Canin showcases AKC champions, names a new marketing leader, and partners with Jesse Palmer for a dog‑champion TV event.",
+   "🍫 Snacking & FMCG Market": "Mars expands its snack lineup with new M&M’s flavors, a returning Snickers variant, a spicy ice‑cream bar, and Twix’s recent market gain.",
+   "⚡ Tech & Operations": "Pringles’ factory upgrade by Siemens and Kellanova boosts production efficiency.",
+   "🌱 Sustainability & Sourcing": null
   }
  },
  "articles": [
+  {
+   "title": "M&M’s x Marvel Comic Book Available at Select Theaters for “Avengers: Doomsday” Opening Weekend - LaughingPlace.com",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGtyYTk0dVVLblowUnlBM1BKV09mSElTSVN2ejV4Y3o0VHhmZW9ETTVWMjY0M0ZfanB0d1R4Y0JpRUhCR1UtaXl5SGFPRlUzd0ZOWEhfQUx5UTBHMmhIWWtYRWVuR0t3ZXR6bHRadmZwTFBiV3dGazJYQU9DdHBDdy14Yw?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-16",
+   "ai_summary": "M&M’s x Marvel Comic Book Available at Select Theaters for “Avengers: Doomsday” Opening Weekend LaughingPlace.com",
+   "excerpt": "M&M’s x Marvel Comic Book Available at Select Theaters for “Avengers: Doomsday” Opening Weekend LaughingPlace.com"
+  },
+  {
+   "title": "Royal Canin presents ABC special on AKC champions - PetfoodIndustry",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTG9UNU9HVUM5YnlKTkNsUHdUOFEyMkF6Nm1FckdsLVdXdGRJcnZ6dFMwSmZuVFgtbzlha18zckZBUmJlT2YwaTR0TG44TzV2UVpwWW1nUmJFQUpTbVBHUGQ0YmJ3TDl2Nk5fdjRheG5BelljZ0s1aktCZktDS1N3RWg5dUFJckZvNERCUndnQWJpb3RUdk1XRzQyZmhhMXowb0J2WHo0ZHVSVXNXZ3ROamRvWG11NmYzLThfQ2NHX0doalJHZGc?oc=5",
+   "source": "Mars & Brands Watch (Google News)",
+   "category": "🤝 Mars Corporate & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Royal Canin presents ABC special on AKC champions PetfoodIndustry",
+   "excerpt": "Royal Canin presents ABC special on AKC champions PetfoodIndustry"
+  },
+  {
+   "title": "New marketing leader for Mars Petcare - Retail World Magazine",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OcDhlNXhkeXVwQllBSjhXOE92ZzJ1NzBFa294Y0pRX3Utei1ScmVoUFZGZjN4OUQySnEwd3JNZEljYXZmdnhsa1NVN29jWkhoa0t2VjE2U3BGVGMydGQ1VlBvQXRiM3VDcmR5dzJXMEhOY3NIdDFyQnZUMWNCUQ?oc=5",
+   "source": "Mars & Brands Watch (Google News)",
+   "category": "🤝 Mars Corporate & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "New marketing leader for Mars Petcare Retail World Magazine",
+   "excerpt": "New marketing leader for Mars Petcare Retail World Magazine"
+  },
+  {
+   "title": "This Fan-Favorite Snickers Flavor Is Finally Back - Sporked",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY0xmYkZPQWdQOUh1azFiR3N2NUZWdDFFSGZoM25iWDRobGZSeVFnNzdjMzA0WTh0ZlFwNHN5TjJqWjVSRUpadlVydTUzWmEyVzV2cEZGUy1CeHV3R1ozZDV0S3dCeV9BaGU4X1RIWmJaWWFKWE51UUpOVmZfWU9LMmNpazk?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-15",
+   "ai_summary": "This Fan-Favorite Snickers Flavor Is Finally Back Sporked",
+   "excerpt": "This Fan-Favorite Snickers Flavor Is Finally Back Sporked"
+  },
+  {
+   "title": "Snickers Is About To Release A New Spicy Ice Cream Bar - Sporked",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ga3Rsa0xQQWxVOFUtYWN5S1BkbFA5NUtnTjE4VmpkMTVEMms2aEs0VkZUSTRTZWQwOXhVem45RW1oYS1sZ3pPQ1dJaFlFclRHazZUUlcxUGRCZi11b3BxcE94dnktTVh5WGJaWEFrZElqSTA?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-15",
+   "ai_summary": "Snickers Is About To Release A New Spicy Ice Cream Bar Sporked",
+   "excerpt": "Snickers Is About To Release A New Spicy Ice Cream Bar Sporked"
+  },
+  {
+   "title": "How Twix overtook Mars and Snickers by giving us two fingers - The Drum",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODJZM0xmeG1LUTZPc0ZYa2ZXMmNsc044Y2xydG1mWUdhWEIzUENWLXJTQ3ZtZDctdHV4cFlyTlZzcjZGajRXeVczZlpoZXNKZlNXNVN1QUNpM2VoRWtYVTJfNzgxUlVQVUN1UEJ1eE5ycTE1MW5GMnhwNW5fMW43bTh1eUoxcTlCbktycVFWQTQzZVplVUY0MGhR?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-15",
+   "ai_summary": "How Twix overtook Mars and Snickers by giving us two fingers The Drum",
+   "excerpt": "How Twix overtook Mars and Snickers by giving us two fingers The Drum"
+  },
   {
    "title": "M&M'S Just Announced 2 New Candy Flavors - Yahoo",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaE1hS2pYT1pmMHc3S0sxLUhTUGdwNzZpYVBaX24tcVdETnE3TnRkRUFaWXBqYjk0ZlRiUDZidEhIV2lvZ2tjV2NHamN3amZ3cGtWNFZwbm5Cb3c4blhtRGVkU29JeHo2S1Y5dUt1Vm9ydU1ucDFCVW8tcE5WeVdNRnIxaXNYOW1BdHFsbC0tOVA4UQ?oc=5",
@@ -1290,33 +1344,6 @@
    "date": "2026-11-16",
    "ai_summary": "Pringles Japan turns up the flavor with wire stunts, all-yellow ‘Cheese World’ for new ‘Hi! CHEESE!’ push",
    "excerpt": "Pringles Japan turns up the flavor with wire stunts, all-yellow ‘Cheese World’ for new ‘Hi! CHEESE!’ push marketech apac"
-  },
-  {
-   "title": "M&M’S Brings Three Classic Christmas Movies to Life With New Holiday Collection - Men's Journal",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1FaRW1Sc1c5ZExWdWwwWjdGcmQtR0dSaUpodEdLTWJ4N2g5OUktcmVUTEtNWkZVZHBOeThDR2lSdjZ0ck9rNXJsZHJ4aVhQbW1HS1YyN1FXUTJRcXd5VkRTa2FvcWVwQTZPeXJPdmxUSFJqZXFvZ0tuWFM5eGxJM0JaUEk2REtjelB3a2thM3V1Nm85cEZZNjdzbTc1T2dQM2JCUG9BMWh5TG5NWXBJ?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-15",
-   "ai_summary": "M&M’S introduces a new holiday collection featuring three classic Christmas movies. The collection is highlighted in Men's Journal.",
-   "excerpt": "M&M’S Brings Three Classic Christmas Movies to Life With New Holiday Collection Men's Journal"
-  },
-  {
-   "title": "M&M’S Brings Three Classic Christmas Movies to Life With New Holiday Collection - Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORGxycXcwR3hZYnhpQ0pWMEc4eGM3TlZDQm5tb2pFX1VpZDhJRExmRHVBMFRoUEJucWNGVFBQc3VCVXRxdjdMTDdDR2UycncwWHlZdFYwZjJ5Y2EtQXZCN1gtbU43QzA1LVNiZlNWUUFBOFRDc1NjaHRVSXRMRG5ZMlBSVS11d1RPYk1lNkpjTQ?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-15",
-   "ai_summary": "M&M’S introduces a new holiday collection featuring three classic Christmas movies. The collection brings these movies to life in a festive way.",
-   "excerpt": "M&M’S Brings Three Classic Christmas Movies to Life With New Holiday Collection Yahoo"
-  },
-  {
-   "title": "The illegal Chinese casino on top of M&M’s World - London Centric",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Zbi1keWJSYVJOSEVpNjhrd25IT25ydjd3RXZpV1BwYllRdWxQMjVBajNTQnJIaHpGT0lBdlA5N1ozYlpjRHNHbkFLM3lOWEdwcEVNaWRGQkV0Nk80SDM4QnJFVlpBWXVvOUpyVkRtWDh2RU01Y09qNmJn?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-15",
-   "ai_summary": "The article discusses an illegal Chinese casino located on the roof of M&M’s World in London. It highlights concerns about the legality and potential impact on the surrounding area.",
-   "excerpt": "The illegal Chinese casino on top of M&M’s World London Centric"
   }
  ]
 }

@@ -1,18 +1,99 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-15T04:40:00Z",
+ "updated": "2026-12-16T02:02:00Z",
  "briefing": {
-  "date": "2026-12-15",
-  "hook": "Sports highlights and beverage market shifts shape today's briefing.",
+  "date": "2026-12-16",
+  "hook": "Heineken Brazil’s HeiForest project earns a top sustainability rating while Pernod Ricard divests Mumm assets in Argentina.",
   "categories": {
-   "🤝 Strategy & M&A": null,
-   "📈 Market": "Pernod Ricard is selling its Mumm assets in Argentina while aged spirits focus on Asia to offset a US slump.",
-   "🍸 Spirits & Premium": null,
-   "🍺 Beer & Brewing": null,
-   "💡 Innovation & No-Low": "Heineken partners with Magnum, Kashif & Shanghai for the 2026 football tournament."
+   "🤝 Strategy & M&A": "Heineken Brazil’s HeiForest project earns a top sustainability rating while Pernod Ricard divests Mumm assets in Argentina.",
+   "📈 Market": "Raisio faces oat dairy impairment, PepsiCo eyes a new CEO, and Ontario’s LCBO restores online ordering after a security glitch.",
+   "🍸 Spirits & Premium": "Aged spirits shift focus to Asia and travel retail to counter US downturn.",
+   "🍺 Beer & Brewing": "Heineken Brazil’s HeiForest project receives a top sustainability rating.",
+   "💡 Innovation & No-Low": "Coca-Cola partners with Mankind to launch Nyte Don men’s wellness drinks in India."
   }
  },
  "articles": [
+  {
+   "title": "Evidence sent for DNA testing in Lisa Jameson case, Gilbert woman disappeared 35 years ago - ABC15 Arizona",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObEw0UGw3dy04a1RBQTc3SzExMVp1ZXJmbkhQR2JwT0dTaUpwR0IxZzhWVG54cGx1N21pMFdWemhaUjRudmN3UlFobV9tVVJJaG9SYnFUb3hwQ0QzVGVWOUduZk5GZnJLREFUNENMZjRwcFZTMi1oMzdVWFpvYzl6YWFCdV81U1V0WkVTa3BFMEpLTktpbm1DSzNPLVJmLWpWV21DMXdnSmVHT1VWc1hsbzcwR3dHaGtxNXg1MjFCU0hvVjRDV21neHlxcDJvR3Y5NVQ5T09laXEyZw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "Evidence sent for DNA testing in Lisa Jameson case, Gilbert woman disappeared 35 years ago - ABC15 Arizona — Evidence sent for DNA testing in Lisa Jameson case, Gilbert woman disappeared 35 years ago ABC15 Arizona",
+   "excerpt": "Evidence sent for DNA testing in Lisa Jameson case, Gilbert woman disappeared 35 years ago ABC15 Arizona"
+  },
+  {
+   "title": "Jameson Williams Facing Tough Volume vs. Vikings - Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa1F3YU9maVZpUWlnTnNHZlBmYTkwQTZoX1c2M1lCNmZ4WWZXWE5pMWdRLTlyWXNhbG9BWG51WkVsNGZzWWNoMmwyRndyN0d3Z2JYME9uRl9ObE9fbWFNUEJ0aHI4amVFVnZrUHBzdGkzR2thX3BOekxtTTBKV29lbEhKOUNlZEhPeTRxMW1sYVExeElrLWc?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Jameson Williams Facing Tough Volume vs. Vikings - Yahoo Sports — Jameson Williams Facing Tough Volume vs. Vikings Yahoo Sports",
+   "excerpt": "Jameson Williams Facing Tough Volume vs. Vikings Yahoo Sports"
+  },
+  {
+   "title": "Heineken Brazil's HeiForest project receives second-highest rating from BeZero Carbon - marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNejNJVktnVnNPaXR3N2RiOVpSbTRadXk1U0dyZGx0cTRoUDR1M0FJUk41d0dsVDBISTNyeng3NGl4bzFOWlNJNlR5VXRvNnRJSUtkcDJYekhzZFZ0YTcxM1RYVURfV0c3NHdVdkVjbDkwd3kwU1l2NzNlalB6SzNHVk9yWHFJY0lHYVAwaWkxYWNEZTRza1NNaEhBTHUzZ3ZyOEVCYTBsRGJPa05mT1l2V1RZem94VXh4TVR1TGRTN1V3NDBOaGt1Nkx5aGJfSVkydE5Rcw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Heineken Brazil's HeiForest project receives second-highest rating from BeZero Carbon marketscreener.com",
+   "excerpt": "Heineken Brazil's HeiForest project receives second-highest rating from BeZero Carbon marketscreener.com"
+  },
+  {
+   "title": "Jameson Williams’ Week 14 boom can’t trick managers going into fantasy playoffs - SideLion Report",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2VtREZTbXNhalAwOHhnNkNEWk1aOGhNRTItTURRY3FMYmRrRktMU0lUY290ZmczUWpubFBzZEwtdWpXaDE3UGc0alh3amJyTUxpUmZBVVE0cVhpcUZ5VzhJZzhnU05wWWFSYmNEeHkwMGNHV0tjcW9tZG5aY1VHc3ROYjhVQTJWWjBHRHBZc1p0OWpHWVVfcU44N3BacGcyak8zNWZOd0tlbXZoVTNPZmNUT3c0SC1HVlE?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Jameson Williams’ Week 14 boom can’t trick managers going into fantasy playoffs - SideLion Report — Jameson Williams’ Week 14 boom can’t trick managers going into fantasy playoffs SideLion Report",
+   "excerpt": "Jameson Williams’ Week 14 boom can’t trick managers going into fantasy playoffs SideLion Report"
+  },
+  {
+   "title": "Coca-Cola, condom brand Manforce launch “men’s wellbeing” drink",
+   "url": "https://www.just-drinks.com/news/coca-cola-manforce-wellbeing-drink/",
+   "source": "Just Drinks",
+   "category": "💡 Innovation & No-Low",
+   "date": "2026-12-15",
+   "ai_summary": "Coca-Cola has teamed up with Mankind Consumer Products to launch men's wellness drinks under the Nyte Don brand in India",
+   "excerpt": "Coca-Cola has teamed up with Mankind Consumer Products to launch men's wellness drinks under the Nyte Don brand in India."
+  },
+  {
+   "title": "Ireland dairy co-ops Lakeland Dairies, Tirlán enter merger talks",
+   "url": "https://www.just-drinks.com/news/ireland-dairy-co-ops-lakeland-dairies-tirlan-enter-merger-talks/",
+   "source": "Just Drinks",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Ireland dairy co-operatives Tirlán and Lakeland Dairies are exploring a possible combination of the two businesses",
+   "excerpt": "Ireland dairy co-operatives Tirlán and Lakeland Dairies are exploring a possible combination of the two businesses."
+  },
+  {
+   "title": "Home - The HEINEKEN Company",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPclpsUG5aeUtGamlONV9vLXo2dGZzZmd3eDVZTlgwYUI5S2ljLWVONFlvS21vcVV2Y0Q1ckY5azN3UEdYV2R4UVJXN25FNHY2eV96ekdub1ZhWXVvQkR4NmFTY2pwYUh5MG4wVmltWkR0eEdTVF93TWtkd2twOUxVWHltN0hBMlFXY3NzWklMQTJaQmNnYTl0X3BUcGkxeF81anhrcjRYYU5qRnVxbUd5SXBwNkEtbnpjUFRWTFZYNWxxd1ppRTlpRC1FNC0yWEtRNHJLeGhUanJFOWhiR1lVdTFYaFRueTA1UEp5ZU93YWtBdTVoY3dNSHh1Y2xQZFUtbDZfX1I1emQ?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Home - The HEINEKEN Company — Home The HEINEKEN Company",
+   "excerpt": "Home The HEINEKEN Company"
+  },
+  {
+   "title": "Oat dairy overcapacity triggers write-down at Raisio",
+   "url": "https://www.just-drinks.com/news/oat-dairy-overcapacity-triggers-write-down-at-raisio/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-15",
+   "ai_summary": "Raisio says it will record an impairment loss on its oat dairy facility this year amid \"structural overcapacity in the market for oat-based products\"",
+   "excerpt": "Raisio says it will record an impairment loss on its oat dairy facility this year amid \"structural overcapacity in the market for oat-based products\"."
+  },
+  {
+   "title": "Pernod Ricard India $1 Billion IPO Docs May Be Filed This Month - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYjZ6VWhiZ3RWSEtYMFlKd2xQbVRkcHVlOWtScXFNRi1laVpXajZKS1YxZ0ExT3lVbUFiNmVKSWR0dkQzSTVUWER1XzJXdG12ekdvSV96VXRHdVQ4RDJoWEZ1R3p2ZE5INHFodzZHSGR0TTJuMWthY3loYkx5QTh0aG51UkRpNXJ6aWxDem9IZDE2YjhtUlV2X05GQnduUFVSckJ6OWtrclA5S1RtbEFEZFlSYw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Pernod Ricard India $1 Billion IPO Docs May Be Filed This Month - Bloomberg — Pernod Ricard India $1 Billion IPO Docs May Be Filed This Month Bloomberg",
+   "excerpt": "Pernod Ricard India $1 Billion IPO Docs May Be Filed This Month Bloomberg"
+  },
   {
    "title": "NFC Notes: Christian Watson, Jameson Williams, Bears, Lions, Packers - NFLTradeRumors.co",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0hVOUFVOF9PSDZ5TWhiNUNKSHRTeEZ3VElzdjJhdTI4VUZFcnhnYm1Zb2xCR1NfMWRqSXh3bkxKS2JUR1RQWFRoOGxnLXBOa21ScUZUaVJkcVZRVng0RXBVXzVUdlE2aTZwMFlzc1duRXp1dS1yc1FVNExHaEIteEtGUWY4Tm9Xekd5OTFBaFlfdUNM?oc=5",
@@ -219,6 +300,15 @@
    "date": "2026-12-13",
    "ai_summary": "Jameson Williams scores twice as Lions hold off Titans 31-24 - CBS Sports",
    "excerpt": "Jameson Williams scores twice as Lions hold off Titans 31-24 CBS Sports"
+  },
+  {
+   "title": "Jameson Williams' best plays from 2-TD, 135-yard game vs. Titans | Week 14 - NFL.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMXZ5M1ZPeHl1bXhCdnhST281aHNreUh1Uk8zalFzRm1XTkNXenExbksyY1RVUHVDMWMxTU9xRmJSbjdGMU1oa3dQUWNrWEZzVVdZdEIwMmUtZFVwOTJtZzQzWjlfYnpSRkhsZWF2VENXRmxwN2I3c1lYSmRBeUlxTVJJT1JJXzFVZEhleVM1SkNSTEJ5TFRyTlE0NTU?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-13",
+   "ai_summary": "Jameson Williams' best plays from 2-TD, 135-yard game vs. Titans | Week 14 - NFL.com — Jameson Williams' best plays from 2-TD, 135-yard game vs. Titans | Week 14 NFL.com",
+   "excerpt": "Jameson Williams' best plays from 2-TD, 135-yard game vs. Titans | Week 14 NFL.com"
   },
   {
    "title": "Detroit Lions winners and losers: Jameson Williams finds redemption - Detroit Free Press",
@@ -3432,105 +3522,6 @@
    "date": "2026-11-16",
    "ai_summary": "'Getting too comfortable': Pernod Ricard India CMO on why Initiative replaces Wavemaker.",
    "excerpt": "'Getting too comfortable': Pernod Ricard India CMO on why Initiative replaces Wavemaker Storyboard18"
-  },
-  {
-   "title": "Jameson Williams goes for 50 yards in Week 10 win - FantasyPros",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLUhUa2pkNm1tNU8wZ1d6OWQ0STZRLU5XaE44QzV5UUFENU00b0RrVDRJYkpzbU81YXlPajVEVy01UlphdVdRNzlUb25BcDBJV3BRNi1WTkdkX2RkU2pVNVZNcHVaWTlzRy1fVDlZdFFrTDhQNzFsS1oxcTlpRWxTcmlqSVRPc2VHQ0wwZEp5SFNHVUoy0gGaAUFVX3lxTE54emRCT1VJTUpjZEx0UVRYMFI0TEdtNUVQalZIMFFydmJYd1N1dUZPTTFDWEpQZkFrZlVHRHhsZ3NxYWpiak55YnJHdnpoWW01b1lHalQ2QnNCY2xzeXBxZktfSHV6T01RTk1DOElRUWdwMDVwNzIxbHZYRFFpMDc5aXBtcnJ2S2tMQkdyNkkwZVFXS1QxNUdxb3c?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-15",
-   "ai_summary": "Jameson Williams aimed for 50 yards during a Week 10 victory, noted by FantasyPros.",
-   "excerpt": "Jameson Williams goes for 50 yards in Week 10 win FantasyPros"
-  },
-  {
-   "title": "Sam Holcomb, Jameson Davis lead Brother Rice past Normal into 7A semifinals - Southwest Regional Publishing",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSElzbU5rRVJVMC1fZDJURG9fVlFEZE5od1JSNkcxRHEybk9BNk1OS0pXMno0UGQweGEzTEV5Z0JsTktTWERoaGpUWVFpeXJUVFVuRUJ2em1aVXFMaTYwOURWVkdGNEh0cHVYc3dUcEgyR2x3YXBPTUlYLVFDRnliZnpHVHBsbEJWV2pDNTFVdnNxWXJPMGRPdk9PbDB2SG5KX2h3RDE4dTctRGZYc0dKcGJvclZrNlBRRks2M3lRWHZ3dXpI?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-15",
-   "ai_summary": "Sam Holcomb and Jameson Davis led Brother Rice to a 7A semifinal win over Normal, as covered by Southwest Regional Publishing.",
-   "excerpt": "Sam Holcomb, Jameson Davis lead Brother Rice past Normal into 7A semifinals Southwest Regional Publishing"
-  },
-  {
-   "title": "Jameson Williams Four grabs in win over Pats - Fantasy Footballers Podcast",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXRYdXlzc05PbTdCdjVRZm9VQl9Ob2VPWUJia1lfSWVkT3N6azRwVEllZFZJMGJ3aWsxSk1yUkJpc2FBdGxIWGx2YURvU05kd3EteUJyRldPZ2EzSTBLbjZUVjYyUEVjNExmTmhDSEJraWx3YWtqa3lBaDZWdml6RFBsLVloN0NITGFZelJMNFlyekk0OEN4cC1OMA?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-15",
-   "ai_summary": "Jameson Williams achieved four grabs in a victory over the Patriots, highlighted in a podcast discussion.",
-   "excerpt": "Jameson Williams Four grabs in win over Pats Fantasy Footballers Podcast"
-  },
-  {
-   "title": "Lions' Jameson Williams: Four grabs in win over Pats - CBS Sports",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUzVWTTZBeVlISEs1SW9iLVA4TEE0RkVRYUtQbktsQ0h1RERHRzc3cC1TOXVOTEliRFpYdnZ6OGV2emlxd21VeWFlbUlYTUdPRGI0MkJJZi05dWxGSV96Mjg0RzhxeVdLSl8tNWZVSnE1LWtZNjAzQ2NWR1QzT0lFbndFMzV0RUNuNnc1UFYxdE9tMGRWeWJKc19MOTlvZDhN?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-15",
-   "ai_summary": "Jameson Williams recorded four grabs in a win against the Patriots, reported by CBS Sports.",
-   "excerpt": "Lions' Jameson Williams: Four grabs in win over Pats CBS Sports"
-  },
-  {
-   "title": "Jameson Williams News: Four grabs in win over Pats - RotoWire",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcVV5TFAtQ1lkR0Jlb1pUSTRwdDlSZTRqemEyM0VoOExwRmg2T0JMRzNwWUlzUEowblF2bFdIek5wWktzRzhTMnJpenMtRjVqOGp6cHJJY1JUR1NrQ3hHTEhRN2xKZmJFb1E3TTBGcXJ3SWFaeFU2QV9VbEZ4c204aFVDWEVBQS02TF8yckctRE9ZMGJxN2U0LU5Eby1KajNyRnc?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-15",
-   "ai_summary": "Jameson Williams secured four grabs in a win over the Patriots, reported by RotoWire.",
-   "excerpt": "Jameson Williams News: Four grabs in win over Pats RotoWire"
-  },
-  {
-   "title": "Four grabs for Jameson Williams in Week 10 vs. Patriots - AOL.com",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR1ZtVU1zaWhVc0lncWw2UjUwNENxb2lvOVUzY1YxOGpmOVExWDJGTnFpRXJJUllOMUMxT1dwOXFmRGpoUG5TQXBYc2tXUHh1MnQxUms4RzF1Vm80aDFQcXNrYkM4cWFxVWZGNHVIekFaSklqY2ZWYk5kb1pUWjJBdEtB?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-15",
-   "ai_summary": "Four grabs for Jameson Williams in Week 10 vs. Patriots - AOL.com highlights Jameson Williams' four receptions in a Week 10 matchup against the Patriots.",
-   "excerpt": "Four grabs for Jameson Williams in Week 10 vs. Patriots AOL.com"
-  },
-  {
-   "title": "Toe-tap catch alert! Jameson Williams drags his feet to complete 19-yard snag against Patriots - NFL.com",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbkstZi16Y3N0alFnUE9lNW1JTlpZUUgtZEE1TnBFcVpvRG1pNXFWbXhOa3I2eFFqMkZfOHJDZFZxSHZUZzA3LXhUaTBEZUxuTUVGVng1amZ2c2lFT2JYUmJ1bERVcUtmNjAyaW5WNWpMOW1XNzJRSTg0WEhhSTNaREt1WHQ0TVUzcU5oZ3N5ajR5dWF1eWZQRlA2VFZ2T1FOTkd4ckFfR2t0a3NhbUhqcDBfTXVkX2paaXRvTw?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-15",
-   "ai_summary": "Toe-tap catch alert! Jameson Williams drags his feet to complete 19-yard snag against Patriots - NFL.com describes a notable catch by Jameson Williams during a game against the Patriots.",
-   "excerpt": "Toe-tap catch alert! Jameson Williams drags his feet to complete 19-yard snag against Patriots NFL.com"
-  },
-  {
-   "title": "Eagan overpowers two-time defending champ Lakeville South for Class 4A girls volleyball title - Star Tribune",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTXNPQ0g0MThRM1pwbC1XMkVyOHpPZ1dnaDVrVE9QVDgxMWtzcm5fX1ZkTm5YcGctYzNxNm56Q2RSZUhkSVlPeDZqZ0JIYUhmSG43UjV3OW9NdzJ6alU4c1VCaWZSWk43TWs1VzZjOGQ2MGZCUG5ORUxqa1ZlbzZxeEd6NHZ4YlVfX3FXbExlVmdEZ2dqbjVlYzVSckgtdERqSmF2THVEc0gzM3dwMEZIUlYwQk9aZVk?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-15",
-   "ai_summary": "Eagan overpowers two-time defending champ Lakeville South for Class 4A girls volleyball title - Star Tribune — Eagan overpowers two-time defending champ Lakeville South for Class 4A girls volleyball title Star Tribune",
-   "excerpt": "Eagan overpowers two-time defending champ Lakeville South for Class 4A girls volleyball title Star Tribune"
-  },
-  {
-   "title": "Girls Volleyball 2026: Mesa Jameson and crew power Eagan to Class AAAA title - Minnesota State High School League",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVGtvZl82NHlFYkxORFN3RjNNZFRvVFh4dnRVUFRMYjNQYmt3d1Nyak1CNk5sSGFhd1FDWUJXS29GbG1kVTFUWEZBUmtGaXhWdWdOUm1sYnNlbEpSa0RnQWd0TEkxRTUwaklLcWgzQlFmQnIxa0l1UjVRNzEyQkxwWlRGNHJKZk44NnVrWjVmTThyd09KaFRNcFk3NFIycUctNHJlLUk2OFVuVms2ZlEwaFdxY1pnajRYWTFhdGV3?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-15",
-   "ai_summary": "Girls Volleyball 2026: Mesa Jameson and crew power Eagan to Class AAAA title - Minnesota State High School League — Girls Volleyball 2026: Mesa Jameson and crew power Eagan to Class AAAA title Minnesota State High School League",
-   "excerpt": "Girls Volleyball 2026: Mesa Jameson and crew power Eagan to Class AAAA title Minnesota State High School League"
-  },
-  {
-   "title": "Jameson Williams Has Hilarious Message After Finding Lost ID in Germany - Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPazg1Y3dtZ0RxV3phVTlrY3ROQ0VuNjJQTU9wNl9VUFlLWWFqS1JXdUZOYlZaSVNxQ2NHa29jWU1UN0pNaXNHOXczM20ybGp1OFRoYkZVUTEtS2JneHd4c29SVVpsNWFCOTUtZDlCNVpJaGxPS1B5aUZRTExVQmpPR005a05DVng1MVJlbzJPZHhURFhQb2c?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-15",
-   "ai_summary": "Jameson Williams shares a funny note after locating his lost ID in Germany.",
-   "excerpt": "Jameson Williams Has Hilarious Message After Finding Lost ID in Germany Yahoo Sports"
-  },
-  {
-   "title": "Catherine Jameson Obituary (1960 - 2026) - Yelm, WA - Spokesman-Review - Legacy | Obituary",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONVJEb3owQVNBbVpQTUM3MFZYUE1abm1mdFBUbWM2d2xhMGF3R3lqZWJjVHRKbm5MdkUxZE95bVpfMlJYOUhjTlF5NUo5R0VwcW1sSnZQdDFtTVQySksweUxzWnJ5a2VkbDZicGRSRm5MREc5VVB5ZUpwY0N1eTREMlF3cWt6R2ZnM3RkNDV6SXlfN011?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-15",
-   "ai_summary": "Catherine Jameson, who passed away in 2026, is remembered in a Yelm, WA obituary.",
-   "excerpt": "Catherine Jameson Obituary (1960 - 2026) - Yelm, WA - Spokesman-Review Legacy | Obituary"
   }
  ]
 }

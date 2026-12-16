@@ -1,17 +1,233 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-15T04:40:00Z",
+ "updated": "2026-12-16T02:02:00Z",
  "briefing": {
-  "date": "2026-12-15",
-  "hook": "AI and sustainability dominate the beauty landscape today, as brands pivot to reusable formats, tech-driven talent, and strategic acquisitions.",
+  "date": "2026-12-16",
+  "hook": "Today’s highlights show strategic moves in acquisitions, a surge in ampoule popularity, and a focus on fragrance and wellness expansion.",
   "categories": {
-   "📈 Market": "Reusable pop‑ups surge for L’Oréal, yet waste concerns persist as brands race to meet fragrance demand this festive season.",
-   "💄 Brands & Retail": "Biologique Recherche appoints a new CEO while New York or Nowhere expands into Rockefeller Center to capture local shoppers.",
-   "🤝 Strategy & M&A": "SuanNutra’s acquisition of IFF’s natural ingredients portfolio signals a shift toward diversified natural ingredient sourcing.",
-   "💡 Innovation & Regulation": "L’Oréal China’s second Beauty Techathon focuses on consumer‑AI, and the beauty tech market forecast to 2035 highlights AI, smart devices and online distribution as growth drivers."
+   "📈 Market": "Skin care ampoules are emerging as a major trend for 2027, poised to go mainstream beyond K‑beauty.",
+   "💄 Brands & Retail": "New York or Nowhere is expanding into Rockefeller Center to attract locals and visitors with its New York‑inspired prints.",
+   "🤝 Strategy & M&A": "Puig plans to approve the acquisition of 100% of Artessence at shareholders’ meeting in January, while The Quality Group acquires Kourtney Kardashian‑Barker’s Lemme for a $1 billion deal to fuel global growth.",
+   "💡 Innovation & Regulation": "A 12‑month clinical study is underway to uncover molecular mechanisms behind youthful skin, reflecting a push toward science‑driven innovation."
   }
  },
  "articles": [
+  {
+   "title": "Is Kourtney Kardashian Barker’s Lemme A Good Buy At $1B?",
+   "url": "https://www.beautyindependent.com/is-kourtney-kardashian-barker-lemme-good-buy-1b/",
+   "source": "Beauty Independent",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "",
+   "excerpt": "The Kardashian-Jenner family has been a unicorn-minting consumer packaged goods machine, but the hefty valuations its members have commanded haven’t made it easy for their buyers to realize attractive returns. Seven year…"
+  },
+  {
+   "title": "All the Beauty Retail Expansions of 2026",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-wellness-retail-expansions-launch-1238467470/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-15",
+   "ai_summary": "The latest beauty retail expansions to know.",
+   "excerpt": "The latest beauty retail expansions to know."
+  },
+  {
+   "title": "Puig Puts Parfums de Marly Parent Artessence Acquisition to Shareholder Vote - Oui Speak Fashion",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTRtR3c4cWdnbC1ydEhxZm0yN19DalVUQnpCZXVOYkx1LXlJQ3dSTU9LMEt4UFI0QW0wSmRqRlpIbC1ueXg3NE9ER0xZTW9DbEVYT2lKandBZFNlblMxR0toUmtOaUZjMFUwU1RlcFVqa2lpOG1ZM1lxcVF1ekpBMDk2cl9nV2M3OVgxM3ZxTQ?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Puig Puts Parfums de Marly Parent Artessence Acquisition to Shareholder Vote - Oui Speak Fashion — Puig Puts Parfums de Marly Parent Artessence Acquisition to Shareholder Vote Oui Speak Fashion",
+   "excerpt": "Puig Puts Parfums de Marly Parent Artessence Acquisition to Shareholder Vote Oui Speak Fashion"
+  },
+  {
+   "title": "Estée Lauder Partners With Stanford Medicine to Advance Skin Longevity Science",
+   "url": "https://wwd.com/beauty-industry-news/skin-care/estee-lauder-partners-stanford-advance-skin-longevity-1239490700/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-15",
+   "ai_summary": "The 12-month clinical study aims to uncover molecular mechanisms behind youthful skin.",
+   "excerpt": "The 12-month clinical study aims to uncover molecular mechanisms behind youthful skin."
+  },
+  {
+   "title": "Virospack presents its dispensing solutions for the new era of hair care",
+   "url": "https://www.cosmeticsbusiness.com/virospack-presents-its-dispensing-solutions-for-the-new",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-15",
+   "ai_summary": "Virospack introduces dispensing solutions for hair care, including high dosage push button, roll‑on, and traditional dropper systems tailored for modern brands.",
+   "excerpt": "High Dosage push button, roll-on and traditional dropper systems designed to meet the needs of modern hair care brands"
+  },
+  {
+   "title": "Sephora reveals Sephoria 2027 location and ‘beauty metropolis’ theme",
+   "url": "https://www.cosmeticsbusiness.com/sephora-reveals-sephoria-2027-location-and-beauty-metropolis",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-15",
+   "ai_summary": "Sephora announces Sephoria 2027 at Magic Box in Los Angeles, featuring a cityscape theme and over 40 beauty brands.",
+   "excerpt": "Centred around a ‘cityscape’ of beauty-themed destinations, Sephora’s annual beauty event Sephoria will host more than 40 beauty brands at Magic Box at The Reef in Los Angeles, US, in 2027"
+  },
+  {
+   "title": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/melanie-martinez-portals-parfums-deluxe-collection-1239498311/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-15",
+   "ai_summary": "The singer-songwriter’s Portals Parfums is unveiling its Deluxe Collection, featuring Milk of the Siren, Powder and Pluto.",
+   "excerpt": "The singer-songwriter’s Portals Parfums is unveiling its Deluxe Collection, featuring Milk of the Siren, Powder and Pluto."
+  },
+  {
+   "title": "Puig to approve acquisition of 100% of Artessence at shareholders’ meeting in January - FashionNetwork France",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN3NDU1FKSFJsTTVxSXMydC1uM1YxS182ZTcySHBuQ0JkeHhvVmJ1Mm5SeFl4dXV4QmJpS3l1WU5OQjI2TUNEdnRQaVlBWVZkQk16aFgwRHJ3NDZxbFFhOGFiVmhZY1Z2a3pPSlQyY0U5Q19ncEJjeXFmSkt1eGVjRnkzMGM3SWRhQ3ZjTU1MNHcxTFNrSFlZdWNXX3h2MHJMWlJUYzVRYThaamFQazBwd1oxUm1keUlrZkdCcERGSmdnaFpuM09UZlFKZw?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Puig to approve acquisition of 100% of Artessence at shareholders’ meeting in January - FashionNetwork France — Puig to approve acquisition of 100% of Artessence at shareholders’ meeting in January FashionNetwork France",
+   "excerpt": "Puig to approve acquisition of 100% of Artessence at shareholders’ meeting in January FashionNetwork France"
+  },
+  {
+   "title": "Armani considers European Restructuring ahead of proposed stake sale",
+   "url": "https://www.cosmeticsbusiness.com/armani-considers-european-restructuring-ahead-of-proposed-stake",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Armani plans European restructuring to cut costs amid discussions to sell its stake after the founder’s death.",
+   "excerpt": "The alleged restructuring goals are said to save on costs and come amid talks to sell Armani’s stake following the death of its founder, designer Giorgio Armani"
+  },
+  {
+   "title": "How Facetheory is transforming its business under new ownership",
+   "url": "https://www.cosmeticsbusiness.com/how-facetheory-is-transforming-under-new-ownership",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Facetheory, after Esselle’s acquisition, is undergoing major transformation with significant investment and a new growth strategy.",
+   "excerpt": "Following its acquisition by Esselle in July 2025, Facetheory has undergone major transformation with more than £2m of investment. CEO Suraj Lalvani shares how the skin care brand is rebuilding for growth, taking its fir…"
+  },
+  {
+   "title": "Estée Lauder Companies Nadine Graf elected VP of Cosmetics Europe",
+   "url": "https://www.cosmeticsbusiness.com/est%C3%A9e-lauder-companies-nadine-graf-elected-vp-cosmetics-europe",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-15",
+   "ai_summary": "Nadine Graf of Estée Lauder Companies has been elected VP of Cosmetics Europe, joining the trade association’s leadership.",
+   "excerpt": "Cosmetics Europe is a European trade association that represents the cosmetics and personal care industry, with Estée Lauder Companies exec Nadine Graf now working alongside its President Oswald Barckhahn"
+  },
+  {
+   "title": "How Estée Lauder Companies Lachen plant is transforming into a ‘powerhouse of fragrance’",
+   "url": "https://www.cosmeticsbusiness.com/estee-lauder-lachen-plant-is-transforming-into-powerhouse-of-fragrance",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-15",
+   "ai_summary": "Estée Lauder’s Lachen plant is evolving into a fragrance powerhouse, producing 28 million units and aiming to increase its fragrance output.",
+   "excerpt": "Estée Lauder Companies manufacturing plant in Lachen, Switzerland, produces 28 million units across Estée Lauder, Tom Ford, Clinique and Aramis, with 60% of production fragrance. The plant is aiming to take its total sce…"
+  },
+  {
+   "title": "Kourtney Kardashian-Barker’s Lemme wellness brand acquired by The Quality Group for 'next chapter' of global growth",
+   "url": "https://www.cosmeticsbusiness.com/kourtney-kardashian-barker-lemme-wellness-brand-acquired-1billion",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "",
+   "excerpt": "The deal with Germany-based supplement company The Quality Group (TQG), reportedly worth $1 billion, will help Kardashian-Barker’s Lemme pursue international expansion"
+  },
+  {
+   "title": "Can CBD Wellness Brands Survive The Federal Hemp Ban?",
+   "url": "https://www.beautyindependent.com/can-cbd-wellness-brands-survive-federal-hemp-ban/",
+   "source": "Beauty Independent",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-15",
+   "ai_summary": "Brands that spent the better part of a decade building businesses around full-spectrum CBD are scrambling to reinvent themselves as a federal hemp ban that took effect last week threatens their survival.",
+   "excerpt": "Brands that spent the better part of a decade building businesses around full-spectrum CBD are scrambling to reinvent themselves as a federal hemp ban that took effect last week threatens their survival. Equilibria , whi…"
+  },
+  {
+   "title": "The top beauty conversations on Reddit in 2026 and why it matters",
+   "url": "https://www.cosmeticsbusiness.com/top-beauty-conversations-on-reddit-in-2026",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-15",
+   "ai_summary": "",
+   "excerpt": "Across Reddit, beauty product posts received 1.1 billion organic views from people in the UK in 2026, with communities asking about fragrance etiquette and how to update their make-up routines, developing their own taste…"
+  },
+  {
+   "title": "Dior Beauty Tops November Engagement — Who’s Next?",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/top-10-beauty-brands-media-impact-value-1239485038/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-15",
+   "ai_summary": "Dior Beauty Tops November Engagement — Who’s Next? — Here, the top 10 brands by Media Impact Value last month, according to Launchmetrics.",
+   "excerpt": "Here, the top 10 brands by Media Impact Value last month, according to Launchmetrics."
+  },
+  {
+   "title": "Shani Lechan’s Clients Spend Thousands On Custom Wigs. Her New Haircare Brand Éclair Protects Them.",
+   "url": "https://www.beautyindependent.com/shani-lechan-wigs-new-haircare-brand-eclair/",
+   "source": "Beauty Independent",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Shani Lechan’s clients typically spend about $9,000 on a custom human-hair wig and have asked the founder of Shani Wigs to recommend haircare products that could help protect their investment.",
+   "excerpt": "Shani Lechan’s clients typically spend about $9,000 on a custom human-hair wig. For years, they’ve asked the founder of Shani Wigs to recommend haircare products that could help protect their investment and that they cou…"
+  },
+  {
+   "title": "Blueland Is Nearing $200M In Revenue. Its Growth Strategy Is Knowing Where Not To Grow.",
+   "url": "https://www.beautyindependent.com/blueland-200m-sales-growth-strategy/",
+   "source": "Beauty Independent",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-15",
+   "ai_summary": "Blueland is borrowing from the beauty industry to build its household cleaning business, which is closing in on $200 million in revenue this year, but it’s pulled back from its own foray into beauty.",
+   "excerpt": "Blueland is borrowing from the beauty industry to build its household cleaning business, which is closing in on $200 million in revenue this year, but it’s pulled back from its own foray into beauty. Blueland has evolved…"
+  },
+  {
+   "title": "EXCLUSIVE: The Quality Group Acquires Kourtney Kardashian Barker’s Lemme in $1 Billion Deal",
+   "url": "https://wwd.com/beauty-industry-news/wellness/quality-group-acquires-kourtney-kardashian-barkers-lemme-1239487996/",
+   "source": "WWD Beauty",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "EXCLUSIVE: The Quality Group Acquires Kourtney Kardashian Barker’s Lemme in $1 Billion Deal — The German-based consumer platform is adding the celebrity-backed wellness brand to its portfolio, marking a significant milestone in its global expansion strategy.",
+   "excerpt": "The German-based consumer platform is adding the celebrity-backed wellness brand to its portfolio, marking a significant milestone in its global expansion strategy."
+  },
+  {
+   "title": "Tom Ford Beauty Taps Rising Film Star Emmanuel Macchia for Global Fragrance Spotlight",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/tom-ford-fragrance-emmanuel-macchia-1239487968/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-15",
+   "ai_summary": "Tom Ford Beauty Taps Rising Film Star Emmanuel Macchia for Global Fragrance Spotlight — The campaign centers around the brand’s latest scent, Noir Extreme L’Eau, launching Jan. 1 in the U.S.",
+   "excerpt": "The campaign centers around the brand’s latest scent, Noir Extreme L’Eau, launching Jan. 1 in the U.S."
+  },
+  {
+   "title": "USA Fencing is courting luxury brands ahead of the 2028 Olympics",
+   "url": "https://www.glossy.co/fashion/usa-fencing-luxury-brands-2028-olympics/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-15",
+   "ai_summary": "",
+   "excerpt": "With Brittny and Jenson Button as global ambassadors, USA Fencing is betting on luxury hospitality, an affluent audience, and athlete-led marketing to attract brand partners ahead of LA28."
+  },
+  {
+   "title": "Beauty Briefing: The divisive beauty of Jane Austen",
+   "url": "https://www.glossy.co/beauty/beauty-briefing-the-divisive-beauty-of-jane-austen/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-15",
+   "ai_summary": "",
+   "excerpt": "This week, I checked in on how the new era of Jane Austen adaptations are adding to the beauty discourse. Additionally, another niche fragrance boutique opens in New York City, and Glossy names the most influential names…"
+  },
+  {
+   "title": "EXCLUSIVE: Snif Teams Up With Ulta Beauty for Wellness Category Debut",
+   "url": "https://wwd.com/beauty-industry-news/wellness/snif-ulta-movement-mists-launch-1239485667/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-15",
+   "ai_summary": "EXCLUSIVE: Snif Teams Up With Ulta Beauty for Wellness Category Debut — The cult-favorite fragrance brand is launching Movement Mists, a trio of musk-based scents designed to be spritzed mid-workout.",
+   "excerpt": "The cult-favorite fragrance brand is launching Movement Mists, a trio of musk-based scents designed to be spritzed mid-workout."
+  },
+  {
+   "title": "Why skin care ampoules are emerging as a major beauty trend for 2027",
+   "url": "https://www.cosmeticsbusiness.com/why-skin-care-ampoules-are-emerging-as-a",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-14",
+   "ai_summary": "",
+   "excerpt": "Forget serums, ampoules are the high-performance format driving rapid growth in K-beauty, and they are about to go mainstream"
+  },
   {
    "title": "L’Oréal China Taps Young Talent to Explore AI Consumer Potential",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/loreal-china-hackathon-ai-consumer-use-1239491167/",
@@ -749,6 +965,15 @@
    "date": "2026-12-08",
    "ai_summary": "CJ ENM-backed beauty-tech firm suelo lands $606K government R&D grant - Dealroom — CJ ENM-backed beauty-tech firm suelo lands $606K government R&D grant Dealroom",
    "excerpt": "CJ ENM-backed beauty-tech firm suelo lands $606K government R&D grant Dealroom"
+  },
+  {
+   "title": "Argan Products International Expands ArganWholeSale.com Support for Clean-Beauty Brands With Custom Formulation - The Asheville Citizen Times",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdmZRWkVQOUpubk1PXzJnNmtnQlV5YWlMbXdIOG5HMUxzXzE0cUMzeUc4OXZNdnpDeUE4UHRDbG1YaUdhS2U2bENXOGJsejdvZ2F3Y0VIdEpvd0ZXdXltbEpDbEMxR3dHV1ZmWW84YmFmdklLaXNmT3F2SWRrdENydGVLM2tKN2FtNzA0N0Y2VFQzRDdUNzZQdmRfLXBQczA5LTMxcXprUG9VcU1DYXkyN2dDTURIMUxGTjJnU21TNHhrYmVjX2VSeEFJNDJicERhdFFaSy1PcmNmbjAwMm9adWdEWXR2dTRpS1J1WW1kQmphTFp6d2k4M01wN1lDdw?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-08",
+   "ai_summary": "Argan Products International expands its ArganWholeSale.com platform to support clean‑beauty brands with custom formulations.",
+   "excerpt": "Argan Products International Expands ArganWholeSale.com Support for Clean-Beauty Brands With Custom Formulation The Asheville Citizen Times"
   },
   {
    "title": "The Beauty Tech Group to join FTSE 250 just over a year after IPO - TheIndustry.beauty",
@@ -2450,6 +2675,15 @@
    "date": "2026-11-30",
    "ai_summary": "Your Responsible Person (RP) is vital for cosmetics compliance in the UK and EU – but what should brands actually expect from them? — Taylored Consultancy’s Bethany Dean explains what the role entails beyond the label",
    "excerpt": "Taylored Consultancy’s Bethany Dean explains what the role entails beyond the label"
+  },
+  {
+   "title": "Puig Sees DTC, Asia as Growth Paths for Parfums de Marly and Initio Parfums - WWD",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmtGZENxN3NST1AtVHYtcGU4Q0RnUkdGQi1lUEVIVGEzLTJQbGE0OV9MYl9GY3JxMTliYWF2R1VMaVU4RXNOUHZkaV9lWE1pV244dG92SHlYUFpCRHdnUUxGTm5iS0dOUjc3WkVtOG1kbDVaVXRNQU5obV9sNHlKUVRIVEdzaHlXV3dhUU5NeW5mQ2NrVFNpUGEzZzF5NjRhVVVIMmxpUjg?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-11-30",
+   "ai_summary": "Puig sees direct-to-consumer and Asian markets as growth avenues for its Parfums de Marly and Initio Parfums brands.",
+   "excerpt": "Puig Sees DTC, Asia as Growth Paths for Parfums de Marly and Initio Parfums WWD"
   },
   {
    "title": "What makes a beauty studio work? The practical setup behind going solo",
@@ -5105,51 +5339,6 @@
    "date": "2026-11-16",
    "ai_summary": "The 2026 in-cosmetics Asia Awards winners were announced on November 3 in Bangkok, Thailand, highlighting the latest developments in cosmetic science and formulation from over 160 entries.",
    "excerpt": "The winners of the 2026 in-cosmetics Asia Awards were announced on November 3 in Bangkok, Thailand, highlighting the latest developments in cosmetic science and formulation. With more than 160 entries, this year's compet…"
-  },
-  {
-   "title": "Mary Kay Reinvents Direct Selling with AI, Beauty Tech, and Innovation - BeautyMatter",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSUVNOEpwTWlrM0N0MTB6RUt1MGh1Q0VUWTRiNl95bjFVYTZ3V3FkSFJ5UEJja0l3TlVWemUyRTNNZUdIaFB3TDR0MmRoT0EtMlhFb1REVHVIVTVYcFNTQUNHNmoyWUtHblFfeHAyVy1INDFlMjVlU0FMVHhoNFpLeWxYb3NTdW9GU1NETFNQN21fN0Vl?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-15",
-   "ai_summary": "Mary Kay Reinvents Direct Selling with AI, Beauty Tech, and Innovation - BeautyMatter — The article covers Mary Kay's new approach to direct selling, incorporating AI, beauty technology, and innovation. It highlights how these elements are reshaping the company's sales strategy.",
-   "excerpt": "Mary Kay Reinvents Direct Selling with AI, Beauty Tech, and Innovation BeautyMatter"
-  },
-  {
-   "title": "Plum: Positioning Around “Being Good” in India’s Clean Beauty Market - MarkHub24",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQm9YRzdKVnU2OWZ2XzkyZ2luN25MSTVta095RngzVlF5SnlCVldXWV9rWVNpMWlVS3padGRua0V3cUJyajFCTHpkaUR5X2Frc3FUSjhxRG5LekpVaUc1U2lNbURLLUZPaVlPV3RwU1pDYjVndTdaTmVsN1d5aWRhNk5pRHMxUFZrS3doWTZXeEY5aDhJRTFhOGs2M20?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-15",
-   "ai_summary": "Plum focuses on the 'Being Good' narrative within India's clean beauty sector. The article explores how this positioning shapes consumer perception and market strategy.",
-   "excerpt": "Plum: Positioning Around “Being Good” in India’s Clean Beauty Market MarkHub24"
-  },
-  {
-   "title": "Technology: How AI is shaping the future of the perfume industry",
-   "url": "https://www.premiumbeautynews.com/en/technology-how-ai-is-shaping-the,28535",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-15",
-   "ai_summary": "Technology: How AI is shaping the future of the perfume industry — The article discusses how Artificial Intelligence is influencing new perfume creations, with hints of bergamot and sweet iris in the notes. It highlights the growing presence of AI in the traditional perfume world.",
-   "excerpt": "There may be a hint of bergamot in the top notes and sweet iris as a follow-up, but there is a noticeable dose of Artificial Intelligence emerging in new perfumes, according to industry specialists. The traditional world…"
-  },
-  {
-   "title": "Clariant puts hybrid sun care innovation in the spotlight at in-cosmetics Asia",
-   "url": "https://www.premiumbeautynews.com/en/clariant-puts-hybrid-sun-care,28537",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-15",
-   "ai_summary": "Clariant puts hybrid sun care innovation in the spotlight at in-cosmetics Asia — Clariant introduced three new personal care ingredients at the in-cosmetics Asia trade show in Bangkok. The company showcased a portfolio of innovative sun care solutions.",
-   "excerpt": "Clariant has unveiled three new personal care ingredients at the in-cosmetics Asia trade show, which took place November 3-5 in Bangkok, Thailand. The manufacturer of personal care ingredients exhibited a portfolio of in…"
-  },
-  {
-   "title": "Scent Taipei 2027 puts Taiwan's growing fragrance market in the spotlight",
-   "url": "https://www.premiumbeautynews.com/en/scent-taipei-2027-puts-taiwan-s,28538",
-   "source": "Premium Beauty News",
-   "category": "📈 Market",
-   "date": "2026-11-15",
-   "ai_summary": "Scent Taipei 2027 puts Taiwan's growing fragrance market in the spotlight — Scent Taipei 2027 will run from March 26 to 29, 2027, alongside Beautyworld Taipei, expanding its showcase of international and local fragrance brands. The event offers a platform to explore opportunities in Taiwan's fast-evolving fragrance market.",
-   "excerpt": "Returning from March 26 to 29, 2027, alongside Beautyworld Taipei, Scent Taipei will expand its showcase of international and local fragrance brands, offering a platform to explore opportunities in Taiwan's fast-evolving…"
   }
  ]
 }

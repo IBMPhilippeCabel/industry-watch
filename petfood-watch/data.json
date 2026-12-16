@@ -1,17 +1,89 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-15T04:40:00Z",
+ "updated": "2026-12-16T02:02:00Z",
  "briefing": {
-  "date": "2026-12-15",
-  "hook": "Today’s pet‑food buzz spans new product launches, regulatory findings, market scaling, and strategic acquisitions.",
+  "date": "2026-12-16",
+  "hook": "Today’s highlights show Royal Canin pushing product innovation, TRANSAVIA expanding production, and a labeling issue in mushroom supplements.",
   "categories": {
-   "📈 Market": "Bühler and Ever After Foods unveiled a modular platform to lower cultivated protein costs, while a Yummypets survey shows 83% of owners use flea and tick products online, underscoring e‑commerce importance.",
-   "⚖️ Regulation": "Researchers discovered that 7 of 11 mushroom‑based pet supplements were mislabeled, containing mycelium‑fermented grain instead of mushrooms.",
-   "💡 Innovation": "PetLabCo launched updated formulas for dental, mobility, cognitive and everyday wellness, while Royal Canin’s America’s Champion Dogs program spotlighted dogs vying for national titles.",
-   "🤝 M&A": "i‑Tail’s purchase of Phelps expands its treat manufacturing, Chewy’s Q3 sales rose 8.3% driven by toys and meds, and the AKC crowned a new puppy champion."
+   "📈 Market": "Pet Supplies Plus opens a fifth store in Indiana while 16 industry firms recover 50,000 lbs of plastic waste.",
+   "⚖️ Regulation": "Researchers found labeling discrepancies in most mushroom‑based pet supplements.",
+   "💡 Innovation": "Royal Canin launches a champion dog line, Giddy Kitty expands wholesale via Faire, and PetLabCo rolls out new wellness formulas.",
+   "🤝 M&A": "TRANSAVIA completes a 1,000‑tonne plant in Romania, i‑Tail acquires Phelps to grow treats, and Chewy reports 8.3% sales growth."
   }
  },
  "articles": [
+  {
+   "title": "Royal Canin presents ABC special on AKC champions - PetfoodIndustry",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTG9UNU9HVUM5YnlKTkNsUHdUOFEyMkF6Nm1FckdsLVdXdGRJcnZ6dFMwSmZuVFgtbzlha18zckZBUmJlT2YwaTR0TG44TzV2UVpwWW1nUmJFQUpTbVBHUGQ0YmJ3TDl2Nk5fdjRheG5BelljZ0s1aktCZktDS1N3RWg5dUFJckZvNERCUndnQWJpb3RUdk1XRzQyZmhhMXowb0J2WHo0ZHVSVXNXZ3ROamRvWG11NmYzLThfQ2NHX0doalJHZGc?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-15",
+   "ai_summary": "Royal Canin presents ABC special on AKC champions as reported by PetfoodIndustry.",
+   "excerpt": "Royal Canin presents ABC special on AKC champions PetfoodIndustry"
+  },
+  {
+   "title": "New marketing leader for Mars Petcare - Retail World Magazine",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OcDhlNXhkeXVwQllBSjhXOE92ZzJ1NzBFa294Y0pRX3Utei1ScmVoUFZGZjN4OUQySnEwd3JNZEljYXZmdnhsa1NVN29jWkhoa0t2VjE2U3BGVGMydGQ1VlBvQXRiM3VDcmR5dzJXMEhOY3NIdDFyQnZUMWNCUQ?oc=5",
+   "source": "Mars Petcare (Google News)",
+   "category": "🤝 M&A",
+   "date": "2026-12-15",
+   "ai_summary": "New marketing leader for Mars Petcare announced by Retail World Magazine.",
+   "excerpt": "New marketing leader for Mars Petcare Retail World Magazine"
+  },
+  {
+   "title": "TRANSAVIA completes construction of largest pet food plant in Romania",
+   "url": "https://www.petfoodprocessing.net/articles/21161-transavia-completes-construction-of-largest-pet-food-plant-in-romania",
+   "source": "Pet Food Processing",
+   "category": "🤝 M&A",
+   "date": "2026-12-15",
+   "ai_summary": "TRANSAVIA completes construction of largest pet food plant in Romania — The $215 million investment has a combined production capacity of approximately 1,000 tonnes of dry and wet dog and cat food per day.",
+   "excerpt": "The $215 million investment has a combined production capacity of approximately 1,000 tonnes of dry and wet dog and cat food per day."
+  },
+  {
+   "title": "Pet Supplies Plus opens new store in Indiana",
+   "url": "https://www.petfoodprocessing.net/articles/21160-pet-supplies-plus-opens-new-store-in-indiana",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-15",
+   "ai_summary": "Pet Supplies Plus opens new store in Indiana — The new location marks the Gutrich family’s fifth store.",
+   "excerpt": "The new location marks the Gutrich family’s fifth store."
+  },
+  {
+   "title": "Giddy Kitty launches on Faire Marketplace",
+   "url": "https://www.petfoodprocessing.net/articles/21159-giddy-kitty-launches-on-faire-marketplace",
+   "source": "Pet Food Processing",
+   "category": "💡 Innovation",
+   "date": "2026-12-15",
+   "ai_summary": "Giddy Kitty launches on Faire Marketplace — The move significantly expands the company’s wholesale accessibility.",
+   "excerpt": "The move significantly expands the company’s wholesale accessibility."
+  },
+  {
+   "title": "PSC, rePurpose Global spearhead another successful Plastic Recovery July",
+   "url": "https://www.petfoodprocessing.net/articles/21158-psc-repurpose-global-spearhead-another-successful-plastic-recovery-july",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-15",
+   "ai_summary": "PSC, rePurpose Global spearhead another successful Plastic Recovery July — In 2026, 16 pet industry companies funded the recovery of 50,000 lbs of plastic waste.",
+   "excerpt": "In 2026, 16 pet industry companies funded the recovery of 50,000 lbs of plastic waste."
+  },
+  {
+   "title": "Chew toys and scratchers fill French and British baskets",
+   "url": "https://globalpetindustry.com/news/chew-toys-and-scratchers-fill-french-and-british-baskets/",
+   "source": "Global Pet Industry",
+   "category": "📈 Market",
+   "date": "2026-12-15",
+   "ai_summary": "Chew toys and scratchers fill French and British baskets — Pet owners in France and the UK most commonly purchase accessories every three to six months, according to a survey by Yummypets, powered by Loop, and PETS International. This purchasing frequency was reported by 42% of …",
+   "excerpt": "Pet owners in France and the UK most commonly purchase accessories every three to six months, according to a survey by Yummypets, powered by Loop, and PETS International. This purchasing frequency was reported by 42% of …"
+  },
+  {
+   "title": "Royal Canin sets sights on tripling India business in five years",
+   "url": "https://globalpetindustry.com/news/royal-canin-sets-sights-on-tripling-india-business-in-five-years/",
+   "source": "Global Pet Industry",
+   "category": "🤝 M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Royal Canin sets sights on tripling India business in five years — Royal Canin plans to triple its business in India over the next five years, supported by investments in brand building, distribution and packaging capacity. In an interview with Indian business newspaper The Economic Tim…",
+   "excerpt": "Royal Canin plans to triple its business in India over the next five years, supported by investments in brand building, distribution and packaging capacity. In an interview with Indian business newspaper The Economic Tim…"
+  },
   {
    "title": "Jesse Palmer Has Some Advice For ‘The Bachelor’ Star Sam Hartman - Men's Journal",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVmstbGtQeGNvRHpoaUZLVjkzTy1pX1JEU3NlMVJ3QVNGek5YYmpJeUFxSnlpWGd4NmtyaUdGel92bHNnVC1xM1BMQjExTmFrNlhVRkprZGZLRTROZzEzV3FQRVktSTV6cWpZNGNwNVk5WlVLX00xOWJOLW9uUzB3eHltcG1iLUFmbTZyLWNsSkk5dTFkZU90dFVEMHFqTjN4d05oSEFCbw?oc=5",
