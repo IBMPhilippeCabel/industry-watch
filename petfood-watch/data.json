@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-16T13:27:00Z",
+ "updated": "2026-12-16T22:07:00Z",
  "briefing": {
   "date": "2026-12-16",
-  "hook": "Today’s pet food news highlights new product launches, leadership shifts, and regulatory approvals amid steady market growth.",
+  "hook": "Today’s pet‑food news highlights microbiome insights, new functional products, leadership shifts, sustainability wins, and expansion moves across the industry.",
   "categories": {
-   "📈 Market": "Pet industry leaders reshuffle boards and expand retail footprints while a joint platform aims to cut cultivated protein costs.",
-   "⚖️ Regulation": "Corbion’s algae-derived Omega‑3 oil gains GRAS approval, while mushroom supplement labeling inconsistencies are uncovered.",
-   "💡 Innovation": "Maev’s shelf‑stable bone broth toppers and Giddy Kitty’s marketplace launch broaden functional nutrition and wholesale access for pet owners.",
-   "🤝 M&A": "Mars and i‑Tail expand their footprints through new leadership and acquisitions, while Royal Canin targets a three‑fold growth in India."
+   "📈 Market": "Leadership reshuffles at major players and a focus on sustainability and modular production mark the day’s market activity.",
+   "⚖️ Regulation": "A GRAS approval for algae‑derived Omega‑3 DHA oil and labeling gaps in mushroom‑based supplements underscore regulatory attention.",
+   "💡 Innovation": "Research shows cat food type shapes gut microbiomes while new bone‑broth toppers and marketplace expansions bring functional nutrition to pets.",
+   "🤝 M&A": "Expansion moves dominate, with new marketing leaders, a large Romanian plant, India growth plans, and acquisitions boosting product lines."
   }
  },
  "articles": [
+  {
+   "title": "Dry, wet cat foods associated with distinct gut microbiomes",
+   "url": "https://www.petfoodindustry.com/nutrition/research-notes/article/16581699/dry-wet-cat-foods-associated-with-distinct-gut-microbiomes",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-16",
+   "ai_summary": "A reanalysis of feline microbiome data identified differences in bacterial diversity and abundance associated with commercial dry and wet cat foods. The study highlights distinct gut microbiomes linked to each type of cat food.",
+   "excerpt": "A reanalysis of feline microbiome data identified differences in bacterial diversity and abundance associated with commercial..."
+  },
   {
    "title": "Maev introduces shelf-stable bone broth toppers",
    "url": "https://www.petfoodprocessing.net/articles/21165-maev-introduces-shelf-stable-bone-broth-toppers",

@@ -1,17 +1,53 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-16T13:27:00Z",
+ "updated": "2026-12-16T22:07:00Z",
  "briefing": {
   "date": "2026-12-16",
-  "hook": "2027 looks set for new tech, sustainability, and strategic moves across beauty.",
+  "hook": "P&G re-enters skincare M&A while beauty tech and sustainability trends shape 2027.",
   "categories": {
-   "📈 Market": "2027 will see accessorisation, scalp screens, GLP‑1 influence, anti‑pollution hair care testing, and expanded on‑demand delivery reshaping markets.",
-   "💄 Brands & Retail": "Brands are leveraging digital engagement, luxury partnerships, and niche products, while fragrance faces e‑commerce challenges and new wellness‑focused underwear enters the market.",
-   "🤝 Strategy & M&A": "Strategic playbooks and acquisitions, such as Revieve’s 2027 agenda and Puig’s Artessence takeover, signal a focus on responsible AI, precision formulation, and expanding portfolios.",
-   "💡 Innovation & Regulation": "Innovation centers on peptides, personalized menstrual‑cycle skin care, and new leadership, while environmental policies continue to shape industry responsibility."
+   "📈 Market": "Cosmetics Business highlights five 2027 trends, from home accessorisation to GLP‑1 impacts, while Inolex deepens direct engagement in India and anti‑pollution hair care gains traction.",
+   "💄 Brands & Retail": "Brands pivot to digital engagement, with M.M.LaFleur using Slack, Aisle launching prebiotic underwear, and fragrance retailers tackling low e‑commerce penetration amid a growing online push.",
+   "🤝 Strategy & M&A": "P&G acquires Drmtlgy to boost derm‑backed skincare, Sodalis expands in France with Roger & Gallet, and Revieve outlines a 2027 strategic agenda for responsible AI and precision formulation.",
+   "💡 Innovation & Regulation": "A 2030 beauty tech report, Arbelle’s virtual try‑on, GRG’s Propel accelerator, peptide market shifts, and L’Oréal‑Deciem‑Estée Lauder environmental partnerships signal a tech‑driven, sustainability‑focused future."
   }
  },
  "articles": [
+  {
+   "title": "P&G Returns To Beauty M&A With Drmtlgy Deal As It Seeks To Regain Ground In Skincare",
+   "url": "https://www.beautyindependent.com/pg-drmtlgy-deal-skincare/",
+   "source": "Beauty Independent",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "Procter & Gamble returns to beauty M&A with a deal to acquire Drmtlgy, aiming to regain market share in skincare.",
+   "excerpt": "With its skincare business losing market share, Procter & Gamble is returning to beauty dealmaking for the first time since its acquisition of textured haircare brand Mielle nearly four years ago with an agreement to acq…"
+  },
+  {
+   "title": "EXCLUSIVE: P&G Beauty to Acquire Drmtlgy",
+   "url": "https://wwd.com/beauty-industry-news/skin-care/procter-gamble-beauty-acquire-drmtlgy-1239501587/",
+   "source": "WWD Beauty",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "The acquisition of Drmtlgy marks P&G Beauty's latest entry into the fast-growing derm-backed skincare market.",
+   "excerpt": "The acquisition marks P&G Beauty's latest move into the fast-growing derm-backed skin care market."
+  },
+  {
+   "title": "New report reveals beauty tech trends shaping industry through 2030 - TheIndustry.beauty",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPamtsMW12YU9PZFBXMWtkdjRtVGVhWUdOZGpCbmJya0xES1piOXBROXVMeHJVYkpVcW9HaDU5bE1OLUlfTUxxcG1BZjZkMHhkSTFsa29qcDczVHMzVVJ6enNNeHpBRzZyZnpvRkFaN0pmblA2UlVIckQyVFVpODJUczA5UEh0M0FKMVh3aExPdl9EU0pZeFQ4NTMydw?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-16",
+   "ai_summary": "A new report highlights beauty tech trends that will shape the industry through 2030.",
+   "excerpt": "New report reveals beauty tech trends shaping industry through 2030 TheIndustry.beauty"
+  },
+  {
+   "title": "Arbelle introduces Makeup Look Try-On to drive multi-product purchases",
+   "url": "https://www.cosmeticsbusiness.com/arbelle-introduces-makeup-look-try-on-to-drive",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-16",
+   "ai_summary": "Arbelle introduces a new Virtual Try-On feature that lets beauty brands create shoppable makeup looks using their own product catalogues.",
+   "excerpt": "With Arbelle's latest addition to its Virtual Try-On solution – the Full Makeup Look Try-On – beauty brands can create shoppable makeup looks using products from their own catalogue"
+  },
   {
    "title": "Beyond innovation: Revieve's new Beauty Playbook sets the strategic agenda for 2027 and beyond",
    "url": "https://www.cosmeticsbusiness.com/beyond-innovation-revieve-s-new-beauty-playbook-sets-the",
@@ -20,6 +56,15 @@
    "date": "2026-12-16",
    "ai_summary": "Beyond innovation: Revieve's new Beauty Playbook sets the strategic agenda for 2027 and beyond — From responsible AI and consumer psychology to connected retail and precision formulation, the report explores where beauty businesses should focus their next wave of investment",
    "excerpt": "From responsible AI and consumer psychology to connected retail and precision formulation, the report explores where beauty businesses should focus their next wave of investment"
+  },
+  {
+   "title": "Gorgeous Retail Group launches e-commerce accelerator: Propel by GRG",
+   "url": "https://www.cosmeticsbusiness.com/gorgeous-retail-group-launches-e-commerce-accelerator-propel",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-16",
+   "ai_summary": "Gorgeous Retail Group launches an e-commerce accelerator called Propel by GRG to help brands grow confidently and quickly across marketplaces.",
+   "excerpt": "The new e-commerce accelerator helps brands grow confidently and at pace across marketplaces - “Marketplaces are changing retail”"
   },
   {
    "title": "Matrixyl has a second life outside the jar, and peptide skincare brands should pay attention",
@@ -245,6 +290,15 @@
    "date": "2026-12-16",
    "ai_summary": "The Regulatory & Compliance Director/Senior Director position at Arthur Edward offers a salary of $140-185,000 plus benefits and requires expertise across US and EU/UK cosmetics markets to translate complex regulations into practical solutions.",
    "excerpt": "Arthur Edward Salary: $140-185,000 + generous package Are you a regulatory and compliance leader with expertise across US and EU/UK cosmetics and consumer product markets? Can you turn complex regulations into practical …"
+  },
+  {
+   "title": "L'Oréal pays tribute to Cacharel founder, Jean Bousquet",
+   "url": "https://www.premiumbeautynews.com/en/l-oreal-pays-tribute-to-cacharel,28726",
+   "source": "Premium Beauty News",
+   "category": "📈 Market",
+   "date": "2026-12-16",
+   "ai_summary": "L'Oréal pays tribute to the late Jean Bousquet, founder of Cacharel, honoring his vision that reshaped fashion and perfumery codes.",
+   "excerpt": "L'Oréal has paid tribute to Jean Bousquet, founder of Cacharel, who passed away on December 11 at the age of 94. The group honoured the vision of a designer who helped reshape the codes of fashion and perfumery, placing …"
   },
   {
    "title": "Is Kourtney Kardashian Barker’s Lemme A Good Buy At $1B?",
