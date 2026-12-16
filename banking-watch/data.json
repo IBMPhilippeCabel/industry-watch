@@ -1,18 +1,117 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-16T02:02:00Z",
+ "updated": "2026-12-16T13:27:00Z",
  "briefing": {
   "date": "2026-12-16",
-  "hook": "Innovation, regulation, and M&A moves shape banking landscape.",
+  "hook": "Open banking fraud drops, AI banking platforms rise, and regulatory AI tools expand as banks navigate cyber risks and market shifts.",
   "categories": {
-   "💡 Innovation & Fintech": "18 digital banking firms highlighted, with Lloyds partnering Gigs for travel eSIMs and Mambu-Trustfull boosting fraud intelligence.",
-   "📈 Market": "Fifth Third adds free tax filing via April partnership to deepen ties, while Rocket Money settles $27.5M over deceptive marketing.",
-   "💳 Payments & Digital": "Amex retains Platinum holders after fee hike, Google’s YouTube checkout cuts friction but raises payment destination questions.",
-   "⚖️ Regulation": "Nacha targets ACH fraud, Nasdaq launches agentic AI in AxiomSL, and EBA confirms credit rating mappings apply.",
-   "🤝 Strategy & M&A": "Yonder raises £38.6M to expand in Europe, Atlanticus plans to buy an Orlando bank, and Santander UK hires former HSBC exec for retail banking."
+   "💡 Innovation & Fintech": "Open banking fraud incidents fell 23% while banks modernise cores and adopt AI platforms, with firms like Summit Credit Union and OakNorth building digital and AI solutions.",
+   "📈 Market": "Israel’s new government faces economic recovery amid regional tensions, while U.S. banks grapple with data breaches and regulatory restrictions on former employees.",
+   "💳 Payments & Digital": "American Express retains Platinum holders despite fee hikes, merchants push for A2A rails, and Google’s YouTube checkout cuts friction but raises payment destination questions.",
+   "⚖️ Regulation": "Nacha targets ACH fraud, EBA expands RTS methodology, Nasdaq deploys agentic AI for regulatory reporting, and JPMorgan faces new lawsuit claims.",
+   "🤝 Strategy & M&A": "HSBC writes down $8.5B, Yonder raises £38.6M for European expansion, and UBS forecasts weaker Q4 for SLB amid North American weakness."
   }
  },
  "articles": [
+  {
+   "title": "Average Open Banking fraud value falls by 23% - Open Banking Expo",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG5COU1QWlBQdmhtdnpVclc5LXdnRzhFUzBJUWk1cHBZSGlTUE1OblQ4YXp3M2trY1JBb2tjUXRLQ0dEMFZxRzAtVHpOd1lZWDNNYXBwUzA0UlhnUFZ6LXRvNGNESXpFZmdaNGpYQVFDZDcyTXRPUFBRTmltSDZwZ0Q5ak43elByZnc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-16",
+   "ai_summary": "The average value of Open Banking fraud incidents has decreased by 23%, as noted by Open Banking Expo.",
+   "excerpt": "Average Open Banking fraud value falls by 23% Open Banking Expo"
+  },
+  {
+   "title": "Core banking systems: Why modernisation will underpin innovation in 2027 - Finextra Research",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUF9tdE9zdGNyS2s5a3QwV2p5cURrem1laE5vOUVZS0Z3SWZtcUZCUXhJUVlkQ0gwb1VUSXhaTHZQMEFoM1I3dWxCN1VGeDY3VV9Md2RuWWJ0cEdEZjhaM011M29Fa3p6a3RKazc0LV9mc3Vibk9XSVdQUEdCRDdNOWFCQ3lmcHdYb2Y4anNhaTdKMEJOMHRkNE1HQjd2aWZSaEgtNXFhYU1UcWRteHFkUkwzRnF4RUZ2SGQzVGhyYVlHdVNpajFYU3ZETXNnazhuTHhDYkcxQjg?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-16",
+   "ai_summary": "Modernising core banking systems is expected to drive innovation in 2027, according to Finextra Research.",
+   "excerpt": "Core banking systems: Why modernisation will underpin innovation in 2027 Finextra Research"
+  },
+  {
+   "title": "Summit Credit Union picks Mahalo Banking for digital banking - The Paypers",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVGlhVURJd2E3NFlxMWZzaG11RGN1aGl5UGpYck1QbU9WZVBRNHYzUnM5TmRFY0pkNUprRFg5N1hwRzZ2WmNOb3BoNExVcy1fVXMzeTctT3F6YTlHa3JUSVE2RFBNWmhTbzVaTUl4YVFhZV9kRDJoY1l1RzQ4bjM0S3pvMUV6UkhGRnVqZGhTRE8yeGFNeC01SDlucWxYSDRfZGRsOE1IRVNHdw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-16",
+   "ai_summary": "Summit Credit Union has chosen Mahalo Banking for its digital banking platform, reported by The Paypers.",
+   "excerpt": "Summit Credit Union picks Mahalo Banking for digital banking The Paypers"
+  },
+  {
+   "title": "How engineers at American Express, U.S. Bank own AI work",
+   "url": "https://www.bankingdive.com/news/american-express-us-bank-ai-engineers/885955/",
+   "source": "Banking Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-16",
+   "ai_summary": "How engineers at American Express, U.S. Bank own AI work — Accountability and judgment remain critical skills for engineers as their roles evolve toward managing AI outputs.",
+   "excerpt": "Accountability and judgment remain critical skills for engineers as their roles evolve toward managing AI outputs."
+  },
+  {
+   "title": "Mastercard and PaidBy set sights on mass adoption of cross-border Pay by Bank - Open Banking Expo",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX1cycEgyVGpPYktmUlRpN2hXVWFUWm9hTHZGM2wwRFF5aWNTSDBjeUZjTGZFSGN6NmgyY3l2a2hrSzZIZWhqYVlVTXhlR2lqazJzbGVtMUR6M2RYMDRVNnd1ekltUzdVTlVJYVloQnpqejR3T0JKRTRjNHgxSjhsakM4MWowdGpPdEJONElpNGVQOEtaZVZGOXNnRWJEdjJnMExfdkF5QXRKcUNqRFluS3RxY0lTQQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-16",
+   "ai_summary": "Mastercard and PaidBy set sights on mass adoption of cross-border Pay by Bank",
+   "excerpt": "Mastercard and PaidBy set sights on mass adoption of cross-border Pay by Bank Open Banking Expo"
+  },
+  {
+   "title": "HSBC to Write Down $8.5B from BoCom Accounting Change - Global Banking & Finance Review",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPazdZMDNHLTlaNzk0a2owb05Ea1oyZUdCZ0ctTERtRmJxSkpJLUFJSVpHQzNrMlBzSUQtRzdCdG5DRXNNR2dzTlBBQlpoT2JmTWdGdjR3YlR3Y0JBdFltbzZQOGxSb0VqUkhIUzZjZEU5elRjXzhDOGl2SWlqdDY5TGR3c1M4bmxpcExrN01hdkZvN2ZFVENsREJDYVJYaWdj?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "HSBC will record an $8.5B write‑down due to a BoCom accounting change, as reported by Global Banking & Finance Review.",
+   "excerpt": "HSBC to Write Down $8.5B from BoCom Accounting Change Global Banking & Finance Review"
+  },
+  {
+   "title": "Inside OakNorth: A conversation with chief product and technology officer Tom Harris",
+   "url": "https://www.finextra.com/newsarticle/48902/inside-oaknorth-a-conversation-with-chief-product-and-technology-officer-tom-harris?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-16",
+   "ai_summary": "Inside OakNorth: A conversation with chief product and technology officer Tom Harris — Speaking to Finextra as part of a new CXO interview series, OakNorth’s chief product and technology officer Tom Harris explains why the bank built its own AI platform, how employees outside engineering are building tools…",
+   "excerpt": "Speaking to Finextra as part of a new CXO interview series, OakNorth’s chief product and technology officer Tom Harris explains why the bank built its own AI platform, how employees outside engineering are building tools…"
+  },
+  {
+   "title": "Israel’s New Government and the Economics of Regional Stability",
+   "url": "https://internationalbanker.com/news/israels-new-government-and-the-economics-of-regional-stability/",
+   "source": "International Banker",
+   "category": "📈 Market",
+   "date": "2026-12-16",
+   "ai_summary": "Israel’s New Government and the Economics of Regional Stability — Gadi Eisenkot unseated incumbent Benjamin Netanyahu to become Israel’s prime minister on December 10, inheriting an economy in the midst of a solid recovery, despite the country’s involvement in conflicts with Iran, Gaza…",
+   "excerpt": "Gadi Eisenkot unseated incumbent Benjamin Netanyahu to become Israel’s prime minister on December 10, inheriting an economy in the midst of a solid recovery, despite the country’s involvement in conflicts with Iran, Gaza…"
+  },
+  {
+   "title": "BNP Paribas strengthens its support in the French defence sector - Groupe BNP Paribas",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSFBaZndXdjlpV1FnNTVSWl93SThUeTdNa3V5U21HZnpwSGo2aWFxUjBfN2JFaVdtaWViSHFlcTlXTFFlT2lWRXY3cTFrT3Q5OGpwQWNBdl8xUDJ6bmhUeUtrdGk3WlVnQklSdnBVbWJHamtISnNVVTdZLV80eDFPQTZ3em5qem9vZ2F2VlV4NmhQcE5tYm1fYWx0SW04WmszY3BhRTNkZGpNdw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "BNP Paribas strengthens its support in the French defence sector - Groupe BNP Paribas — BNP Paribas strengthens its support in the French defence sector Groupe BNP Paribas",
+   "excerpt": "BNP Paribas strengthens its support in the French defence sector Groupe BNP Paribas"
+  },
+  {
+   "title": "REG - JPMorgan India G&I - Final Results - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWG1GS3NUcGdRY1Z1TkkzZ2xYakM0cHY0OVJaeWg2SWgtN3NWZW1hQ3g2VW56S3R6enR6ajRBX1hoT2FwdVpQWUxNcTRZSy1IeHZiZC0xenFRUEYxM1RnTFVwUTZDYldUeWtuY2RWME9UOURFSEx6djFRbmVSTEZXSXh5eW5HbGRVQlloV3pNZmFfeUU3QzAxOUdoUGVHZzlKeWR1LUJ0MEpGMkN4Yk1HeVl3?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "REG - JPMorgan India G&I - Final Results - TradingView — REG - JPMorgan India G&I - Final Results TradingView",
+   "excerpt": "REG - JPMorgan India G&I - Final Results TradingView"
+  },
+  {
+   "title": "Goldman Sachs expects Hormuz disruption to spur global energy inv - Global Banking & Finance Review",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeV9Zc2xWc2lyYXpQQjN4UFhYSmxDWEllZFRnVXpsTHRHY2lkaVlOcGw3LXJ5T3lIbUtTNkItMkhIS1JFQlRXbnRhVjJ2X2MtcVdUaFFZd3d6ZzBTdDhIbk8za3JIOVpEUnVNV0xjbklfWnplcUdmcERPWmpJUDJXd2dFQ2pSMlY3Y1FvbnB3bGZIX2c2SXgzSzZrUTVYSWxB?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "Goldman Sachs expects Hormuz disruption to spur global energy inv - Global Banking & Finance Review — Goldman Sachs expects Hormuz disruption to spur global energy inv Global Banking & Finance Review",
+   "excerpt": "Goldman Sachs expects Hormuz disruption to spur global energy inv Global Banking & Finance Review"
+  },
   {
    "title": "Rewards challenger Yonder raises funds for European push",
    "url": "https://www.finextra.com/newsarticle/48903/rewards-challenger-yonder-raises-funds-for-european-push?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -48,6 +147,15 @@
    "date": "2026-12-15",
    "ai_summary": "The West Memphis, Arkansas-based bank reviewed only some of the files it believed to be compromised following a 2023-24 data breach, according to New York’s attorney general.",
    "excerpt": "The West Memphis, Arkansas-based bank reviewed only some of the files it believed to be compromised following a 2023-24 data breach, according to New York’s attorney general."
+  },
+  {
+   "title": "SLB's Q4 Results Likely at Low End of Guidance on North America Weakness, UBS Says - marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMUZ6NlJvNFBsTGJvUURxTmpMbUhzTWE3UUtLX1ZVbW5qMGRjZmNIVloxMTVKcEdrd1Zob1hMSE5jWnEtNzZWTEhNOWRwcmk3WXVGQ1paVnFaWnRPVXBfcVFBTDlMVWdIVVJMa3ZVSEpVTmg0SWRlM2xrTnhBNGlKM0RTdTV6VlZZOGloMFB4WF9jc0ZXbmdQV3J0YjlEbm9lVDhLNU5GQ3pQVXZwS0JzVlJBcTRMdEZBZjFIUHlwdU5hRkJsR1I4XzQzRlhOZXc?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "UBS predicts SLB's Q4 results will be at the lower end of guidance because of weakness in North America, according to marketscreener.com.",
+   "excerpt": "SLB's Q4 Results Likely at Low End of Guidance on North America Weakness, UBS Says marketscreener.com"
   },
   {
    "title": "Lloyds offers customers travel eSIMs",
@@ -363,6 +471,15 @@
    "date": "2026-12-15",
    "ai_summary": "State Street is exploring potential deals involving UBS businesses.",
    "excerpt": "State Street explores deals for UBS businesses Financial Times"
+  },
+  {
+   "title": "Amazon and Santander launch new instalment options for customers in Ireland - Banco Santander",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOUlyaUZMZjVFazE2S0trNFU2Snp4czlXNkxsWWNRYXN3TUoyNHd5Y0tYa29RWUlKWG54c196TUlJVThYRXpEbldFZFV1aWJZeGtMX3otT3RUOU5NUTFoSmp6NUF5bGlKLTBYT0NXR3NabkVSN25HcURhMk5UVW5Dd2piTmRsTTAwQTZiZDFyUTdlWk1hQjRtcG5ZT3RZQ18wbkU2U21UVm1wR1E1WTk0TTFzdEF2VWdjOEF5ckJWYzFSRG9tcVQ3ZVpiZmcyeWpaNFNGRg?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-15",
+   "ai_summary": "Amazon and Santander have introduced new installment options for customers in Ireland, as announced by Banco Santander.",
+   "excerpt": "Amazon and Santander launch new instalment options for customers in Ireland Banco Santander"
   },
   {
    "title": "UK fintech hiring growth slows in 2026",
@@ -993,6 +1110,15 @@
    "date": "2026-12-11",
    "ai_summary": "Weekly Market Monitor by Goldman Sachs Asset Management provides market updates.",
    "excerpt": "Weekly Market Monitor Goldman Sachs Asset Management"
+  },
+  {
+   "title": "Standard Chartered suspends digital banking; ECB reviews banks’ cyber plans - The Asian Banker",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0Z2aU5mYWJDUjVrRzJfZnhjVXViZlVPc0xyd0g5MVZILXd4aUhsRmVuT2tkUldEMzF2a3g4RXdvSExNblhxTV9tUEphZTNtTllhMU9Nc3lraWdyYTZnVkg5MDI2ekhLM1lhQXlfNGExUVF2dnB6ZExDUkFya0JUZi1xdzdmZnM4WDRCNzRsbDlVcktScXdhcUdNMHZaa3B4SWgxdlpoalJzU254YlE4bDBCTjZ2YnV2b3lkT216ZVk2MzA?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-11",
+   "ai_summary": "Standard Chartered suspends digital banking; ECB reviews banks’ cyber plans",
+   "excerpt": "Standard Chartered suspends digital banking; ECB reviews banks’ cyber plans The Asian Banker"
   },
   {
    "title": "Mbank selects Temenos SaaS to modernise core and digital banking in UAE - IBS Intelligence",

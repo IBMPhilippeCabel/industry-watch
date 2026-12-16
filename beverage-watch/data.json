@@ -1,18 +1,63 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-16T02:02:00Z",
+ "updated": "2026-12-16T13:27:00Z",
  "briefing": {
   "date": "2026-12-16",
-  "hook": "Heineken Brazil’s HeiForest project earns a top sustainability rating while Pernod Ricard divests Mumm assets in Argentina.",
+  "hook": "M&A moves, market shifts, and new wellness drinks shape the beverage landscape.",
   "categories": {
-   "🤝 Strategy & M&A": "Heineken Brazil’s HeiForest project earns a top sustainability rating while Pernod Ricard divests Mumm assets in Argentina.",
-   "📈 Market": "Raisio faces oat dairy impairment, PepsiCo eyes a new CEO, and Ontario’s LCBO restores online ordering after a security glitch.",
-   "🍸 Spirits & Premium": "Aged spirits shift focus to Asia and travel retail to counter US downturn.",
-   "🍺 Beer & Brewing": "Heineken Brazil’s HeiForest project receives a top sustainability rating.",
-   "💡 Innovation & No-Low": "Coca-Cola partners with Mankind to launch Nyte Don men’s wellness drinks in India."
+   "🤝 Strategy & M&A": "Pernod Ricard and Carlsberg are moving forward with their Indian IPO plans.",
+   "📈 Market": "2026 M&A deals, a Raisio impairment due to oat overcapacity, and Pernod Ricard selling Mumm assets highlight market adjustments.",
+   "🍸 Spirits & Premium": "Aged spirits are focusing on Asia and travel retail to counter a US slump.",
+   "🍺 Beer & Brewing": null,
+   "💡 Innovation & No-Low": "Coca-Cola partners with Mankind Consumer Products to launch Nyte Don men's wellness drinks in India."
   }
  },
  "articles": [
+  {
+   "title": "The drinks M&A deals that told the story of 2026",
+   "url": "https://www.just-drinks.com/features/the-drinks-ma-deals-that-told-the-story-of-2026/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-16",
+   "ai_summary": "The drinks M&A deals that told the story of 2026",
+   "excerpt": "From protein and low-and-no to RTDs and more disposals in spirits, the year’s drinks M&A highlighted the forces shaping the industry."
+  },
+  {
+   "title": "Pernod Ricard and Carlsberg advance Indian IPO plans - The Drinks Business",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHdkRjNKY3FxYXNaanRwLXl0ZTFPR1BGN2xIOGRFYjFfV1ByQjQ5YkZVejFGaUJtN2RjNG83SDZEU3MzNXJOMnY0YWxrSDRyTlRKQklUN1NDRVdmeEhTcEwtNHQwZHN3cm9CT0liS2tuZDJRWUw3WXN5bE1nZEUwbndTNnBXbjNxMXJvLXVqV0k4eVo5Ul9Ma0kxZw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "Pernod Ricard and Carlsberg advance Indian IPO plans",
+   "excerpt": "Pernod Ricard and Carlsberg advance Indian IPO plans The Drinks Business"
+  },
+  {
+   "title": "New flavours in the glass: three casks for a new Jameson - Falstaff",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3oxQXgyckh0a0VJdG1fVlJxUEpaamdvMmx4SFV0MzV4Wkl3UGJ3bExLTjdqdDdKdUtwNGp0ZlIyVnB0TnFlRU5rZGZtcXNIQ0JsZGhkNGRweUQwRERXcW0yRkNZZmVDbnhhYnpPNTJpS1NKNktkUmRzeURsX3pZMWh3TmtaUWJwRHVXRGh5Ml9HYzlPLVBRcw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "New flavours in the glass: three casks for a new Jameson",
+   "excerpt": "New flavours in the glass: three casks for a new Jameson Falstaff"
+  },
+  {
+   "title": "Ella Jameson flips her fortunes quickly, and Kennedy rolls past Xavier - The Gazette",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZHdtdGIzMVlpZlFaZVpxUWFkcktobnpvbk5wSWdRdWNwenlsTUlyS0VIRFZETjJ0bTVGZDlIa0VRcmxjbU1ZZ1k5dUVXRHRjaF9GUWhzU0FJb045RWQtaWY4a3NSanU0dWtfUDl5elJRQlV3Vmc4OUJuQ1VtQUVnOFY1TkFVejdsUDJnYWNSTnh3R1FHb3lxdVBvQURwMHJ0WUxSZk9TTTZiODI5YWN0SnlZdkpRRG01OUpBN2tHYkFEQlU0dGt2eHZ2bnllNWRpdGVzSzhQdUhCeURRMjhTSXBHN1pwMF95bXoxaDN6RlNuQ1dIX2dXMDd5OGFNbThMd2k4YnU4bw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "Ella Jameson flips her fortunes quickly, and Kennedy rolls past Xavier",
+   "excerpt": "Ella Jameson flips her fortunes quickly, and Kennedy rolls past Xavier The Gazette"
+  },
+  {
+   "title": "From Majerus to Alex Jensen: Veteran trainer Trevor Jameson keeps the Runnin’ Utes up and running - Deseret News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzM0enZFZE9SY3RULUxsaE5ZTkJPMGoyZkIzUEFTMmtQd1N5dzFVRUI2cDZ2Wmk5UGtkcXRxWUZ5a1pwM3FRcHBwQnhManpLRlB2VmlvYXNpbHp5bklaQlVuTHUtYW8wTzhzVHpEb0h2UWtqbWVxSUN3SVhoaHdnczQ5NV9OR3YxYndXVQ?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "From Majerus to Alex Jensen: Veteran trainer Trevor Jameson keeps the Runnin’ Utes up and running",
+   "excerpt": "From Majerus to Alex Jensen: Veteran trainer Trevor Jameson keeps the Runnin’ Utes up and running Deseret News"
+  },
   {
    "title": "Evidence sent for DNA testing in Lisa Jameson case, Gilbert woman disappeared 35 years ago - ABC15 Arizona",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObEw0UGw3dy04a1RBQTc3SzExMVp1ZXJmbkhQR2JwT0dTaUpwR0IxZzhWVG54cGx1N21pMFdWemhaUjRudmN3UlFobV9tVVJJaG9SYnFUb3hwQ0QzVGVWOUduZk5GZnJLREFUNENMZjRwcFZTMi1oMzdVWFpvYzl6YWFCdV81U1V0WkVTa3BFMEpLTktpbm1DSzNPLVJmLWpWV21DMXdnSmVHT1VWc1hsbzcwR3dHaGtxNXg1MjFCU0hvVjRDV21neHlxcDJvR3Y5NVQ5T09laXEyZw?oc=5",

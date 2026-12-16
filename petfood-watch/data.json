@@ -1,17 +1,71 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-16T02:02:00Z",
+ "updated": "2026-12-16T13:27:00Z",
  "briefing": {
   "date": "2026-12-16",
-  "hook": "Today’s highlights show Royal Canin pushing product innovation, TRANSAVIA expanding production, and a labeling issue in mushroom supplements.",
+  "hook": "Today’s pet food news highlights new product launches, leadership shifts, and regulatory approvals amid steady market growth.",
   "categories": {
-   "📈 Market": "Pet Supplies Plus opens a fifth store in Indiana while 16 industry firms recover 50,000 lbs of plastic waste.",
-   "⚖️ Regulation": "Researchers found labeling discrepancies in most mushroom‑based pet supplements.",
-   "💡 Innovation": "Royal Canin launches a champion dog line, Giddy Kitty expands wholesale via Faire, and PetLabCo rolls out new wellness formulas.",
-   "🤝 M&A": "TRANSAVIA completes a 1,000‑tonne plant in Romania, i‑Tail acquires Phelps to grow treats, and Chewy reports 8.3% sales growth."
+   "📈 Market": "Pet industry leaders reshuffle boards and expand retail footprints while a joint platform aims to cut cultivated protein costs.",
+   "⚖️ Regulation": "Corbion’s algae-derived Omega‑3 oil gains GRAS approval, while mushroom supplement labeling inconsistencies are uncovered.",
+   "💡 Innovation": "Maev’s shelf‑stable bone broth toppers and Giddy Kitty’s marketplace launch broaden functional nutrition and wholesale access for pet owners.",
+   "🤝 M&A": "Mars and i‑Tail expand their footprints through new leadership and acquisitions, while Royal Canin targets a three‑fold growth in India."
   }
  },
  "articles": [
+  {
+   "title": "Maev introduces shelf-stable bone broth toppers",
+   "url": "https://www.petfoodprocessing.net/articles/21165-maev-introduces-shelf-stable-bone-broth-toppers",
+   "source": "Pet Food Processing",
+   "category": "💡 Innovation",
+   "date": "2026-12-16",
+   "ai_summary": "Maev introduces shelf-stable bone broth toppers to provide dog parents a simple way to add functional nutrition, hydration, and flavor to their dogs’ meals.",
+   "excerpt": "The new offerings aim to offer dog parents a simple way to add functional nutrition, hydration and flavor to their dogs’ meals."
+  },
+  {
+   "title": "Corbion receives GRAS approval for algae-derived Omega 3 DHA oil",
+   "url": "https://www.petfoodprocessing.net/articles/21164-corbion-receives-gras-approval-for-algae-derived-omega-3-dha-oil",
+   "source": "Pet Food Processing",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-16",
+   "ai_summary": "Corbion receives GRAS approval for algae-derived Omega 3 DHA oil, with the FDA stating it has no questions regarding the substance’s GRAS status under intended use.",
+   "excerpt": "The FDA stated that it has no questions at this time regarding Corbion’s conclusion that the substance is GRAS under the intended conditions of use."
+  },
+  {
+   "title": "Simmons Foods transitions to next generation of board leadership",
+   "url": "https://www.petfoodprocessing.net/articles/21163-simmons-foods-transitions-to-next-generation-of-board-leadership",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-16",
+   "ai_summary": "Simmons Foods transitions to next generation of board leadership, with Todd Simmons taking on chairman responsibilities while his father, Mark Simmons, becomes chairman emeritus.",
+   "excerpt": "Todd Simmons adds chairman responsibilities to his CEO role as his father, Mark Simmons, steps into chairman emeritus position."
+  },
+  {
+   "title": "Women in the Pet Industry: Meet Jennifer Radosevich, Ph.D., of Hill’s Pet Nutrition",
+   "url": "https://www.petfoodprocessing.net/articles/21162-women-in-the-pet-industry-meet-jennifer-radosevich-phd-of-hills-pet-nutrition",
+   "source": "Pet Food Processing",
+   "category": "💡 Innovation",
+   "date": "2026-12-16",
+   "ai_summary": "Women in the Pet Industry: Meet Jennifer Radosevich, Ph.D., of Hill’s Pet Nutrition, who has helped advance scientific innovation while navigating evolving industry challenges and trends.",
+   "excerpt": "Through her decades serving the pet food industry, Radosevich has helped advance scientific innovation while navigating evolving industry challenges and trends."
+  },
+  {
+   "title": "HR alert: Pet players refresh leadership for the year ahead",
+   "url": "https://globalpetindustry.com/news/hr-alert-pet-players-refresh-leadership-for-the-year-ahead/",
+   "source": "Global Pet Industry",
+   "category": "📈 Market",
+   "date": "2026-12-16",
+   "ai_summary": "HR alert: Pet players refresh leadership for the year ahead, as pet manufacturers, retailers and trade bodies reshape their leadership teams, with Simmons Foods, Mars Petcare and Monic Group leading the latest changes.",
+   "excerpt": "As 2026 draws to a close, pet manufacturers, retailers and trade bodies are reshaping their leadership teams. Simmons Foods, Mars Petcare and Monic Group lead the latest round of changes, which follows earlier appointmen…"
+  },
+  {
+   "title": "Mars ANZ names Ange Cameron as new petcare marketing leader - Inside FMCG",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVXUweld5UV9zMDVIRTd1LXN3dURjTnBYamRPOUZsdFZibXpDYXhYYVRvZGd5ZmFJbGFEQy1UTThTUVk4V2dRWVRpamdTQXFaci1RQ3RoUURSM1ptYXI1NGpUS25ZUVNOQXp5Y2FscTJ4RDdYclNLVnlSZjdoemh3bGtYVlVPaWM5TkN5U2RoMngyTzRfZ0lBdXNZeHd2dw?oc=5",
+   "source": "Mars Petcare (Google News)",
+   "category": "🤝 M&A",
+   "date": "2026-12-16",
+   "ai_summary": "Mars ANZ names Ange Cameron as new petcare marketing leader, announcing her appointment within the FMCG sector.",
+   "excerpt": "Mars ANZ names Ange Cameron as new petcare marketing leader Inside FMCG"
+  },
   {
    "title": "Royal Canin presents ABC special on AKC champions - PetfoodIndustry",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTG9UNU9HVUM5YnlKTkNsUHdUOFEyMkF6Nm1FckdsLVdXdGRJcnZ6dFMwSmZuVFgtbzlha18zckZBUmJlT2YwaTR0TG44TzV2UVpwWW1nUmJFQUpTbVBHUGQ0YmJ3TDl2Nk5fdjRheG5BelljZ0s1aktCZktDS1N3RWg5dUFJckZvNERCUndnQWJpb3RUdk1XRzQyZmhhMXowb0J2WHo0ZHVSVXNXZ3ROamRvWG11NmYzLThfQ2NHX0doalJHZGc?oc=5",
