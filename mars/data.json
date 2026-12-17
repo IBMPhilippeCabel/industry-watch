@@ -1,18 +1,45 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-17T05:00:00Z",
+ "updated": "2026-12-17T12:36:00Z",
  "briefing": {
   "date": "2026-12-17",
-  "hook": "Mars Corp’s M&M’s launches new dark chocolate pretzel and POP’d brownie crunch, while Pringles factory upgrade signals operational expansion.",
+  "hook": "Local celebrations spotlight M&M’s while Mars expands its petcare and snack lines.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Pringles factory upgrade by Siemens and Kellanova signals operational expansion for Mars.",
-   "🐾 Petcare & Royal Canin": "Royal Canin presents ABC special on AKC champions and hosts America’s Champion Dogs event.",
-   "🍫 Snacking & FMCG Market": "M&M’s launches dark chocolate pretzel and POP’d brownie crunch, expanding into prepared foods.",
-   "⚡ Tech & Operations": "Pringles factory upgrade by Siemens and Kellanova indicates investment in technology and operations.",
-   "🌱 Sustainability & Sourcing": null
+   "🤝 Mars Corporate & M&A": "Mars, Inc. expands M&M’s offerings and upgrades a Pringles factory with Siemens and Kellanova.",
+   "🐾 Petcare & Royal Canin": "Royal Canin presents an ABC special on AKC champions and hosts America’s Champion Dogs.",
+   "🍫 Snacking & FMCG Market": "Hackettstown’s annual New Year’s Eve M&M’s Ball Drop continues to draw local crowds.",
+   "⚡ Tech & Operations": "No new signals reported for this category today.",
+   "🌱 Sustainability & Sourcing": "No new signals reported for this category today."
   }
  },
  "articles": [
+  {
+   "title": "Hackettstown’s New Year’s Eve M&M’S Ball Drop - TAPinto",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc1dzRERjZWVKT1g4MXI0MnlncGdtNHh5cmNVT1g5bjVLaElocmF6TkExUWhoUENGQ1NsbWRheUZxb0NfQ280dnpQQXRacF9QRHF4bHAtWS00aUtwbWc0emVocFJPM3lmUUdVUG5PLWI0VHZvNVdXZnhsNHZsVFMtQ0Y2WlcyRFMySlFyTTQ4REkzX1llMVhEODEyem5yaXpoT1luYnplVmMxb0xuZFhzVzVMVDMzakR5NVBNSGlFaG4?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-17",
+   "ai_summary": "Hackettstown’s New Year’s Eve M&M’S Ball Drop is a local celebration featuring a ball drop event for the holiday.",
+   "excerpt": "Hackettstown’s New Year’s Eve M&M’S Ball Drop TAPinto"
+  },
+  {
+   "title": "Oddly Satisfying Skittles Rainbow Water Diffusion Experiment - Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVFOZXgwRThTdWN1SmhnRWVjOGdfOGdIa1hSS0lEekZoeF9tdExrLXl2cU9xNXBqci1GTmRWU2lpWXJaYkpSblpJNllNZW11cEVMSG9rZVotYk4wN1JUcDZYb1FOUk5UamhZbElqZ182Y05oUUYwOGo1TzhCR2V0TWZFaFZrd3N2QzRxMmhkWHIwb25HSUh3c3l2dTFGZXZZOGpLZnZEaXVfUQ?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-17",
+   "ai_summary": "Oddly Satisfying Skittles Rainbow Water Diffusion Experiment showcases a visual experiment with Skittles and water.",
+   "excerpt": "Oddly Satisfying Skittles Rainbow Water Diffusion Experiment Yahoo"
+  },
+  {
+   "title": "Hackettstown to ring in 2027 with fourth annual NYE Blast featuring M&M’S® Ball Drop - Bergen Record",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWm02bnpLYnl5c0F5ZE92cU91MHlZMVZzdU13eGlJX1oxajE5V1VUaXVrYWVfNXZLdWVQNWVJWGlEU2FtYTVJUk5VYUpHXzBla29RVjdBUHpjZE1UNzU0VmJnQ2g0YnFCUENSQjAtU3NMODZibVVValI0N3RKZWJRRHBWaUVoZm50Y0xRMzFGZ2ZnY0hQU1J4Wnc0Z2lfcFJydkNWSEp6a3lpYWFtWHBBem9vMVZtT0pKVmtvZmdsTjc0NXJoOTFOMmpnelFsVl9UMEw4?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-16",
+   "ai_summary": "Hackettstown to ring in 2027 with fourth annual NYE Blast featuring M&M’S® Ball Drop announces a recurring New Year’s Eve event with a ball drop.",
+   "excerpt": "Hackettstown to ring in 2027 with fourth annual NYE Blast featuring M&M’S® Ball Drop Bergen Record"
+  },
   {
    "title": "Hackettstown to ring in 2027 with fourth annual NYE Blast featuring M&M’S® Ball Drop - Milwaukee Journal Sentinel",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOR1Z1SWxlYjB5T1d3N1dCYkhHb05UT0JZckJBemNyVjBnb3llbkxuYVBxOU96eGxuSURJY2VxQzNTYkVZVjVjdlN2MUppdHhweERaX3VxOUxIbmFJbHJJUDk4Q3U3dFFKQUFYeGtZNEJzbFVEM0hzckR2cWNKclpyVUh4UUNMQ29zVjVHbXA1Snp0S1o4NjRfZGQ4TDVhUnJ5ZkdwZm9RRWFoVnZSeHowQl9ZM0E5SEZpVkk2cTFyQUhvZHZ1VDFRMUJBc0tkTlE?oc=5",

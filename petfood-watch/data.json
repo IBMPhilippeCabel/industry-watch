@@ -1,17 +1,35 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-17T05:00:00Z",
+ "updated": "2026-12-17T12:36:00Z",
  "briefing": {
   "date": "2026-12-17",
-  "hook": "Today’s highlights show leadership shifts, new plant capacity, and microbiome insights shaping the pet food landscape.",
+  "hook": "Pet food industry sees leadership shifts, new product launches, and regulatory approvals amid growing market and innovation activity.",
   "categories": {
-   "📈 Market": "Leadership changes at Simmons Foods, Mars Petcare and Monic Group signal a broader industry reshuffle.",
-   "⚖️ Regulation": "Corbion’s algae‑derived Omega‑3 oil received GRAS approval while mushroom‑based supplements show labeling inconsistencies.",
-   "💡 Innovation": "A feline microbiome study links gut diversity to dry versus wet foods, and Maev’s bone broth toppers add functional nutrition to dog meals.",
-   "🤝 M&A": "TRANSAVIA’s new Romanian plant and i‑Tail’s acquisition of Phelps expand production and treat market reach."
+   "📈 Market": "Pet companies are reshuffling leadership and expanding retail presence while advancing sustainability initiatives.",
+   "⚖️ Regulation": "Corbion’s algae-derived Omega‑3 oil gains GRAS approval, while mushroom‑based supplements face labeling scrutiny.",
+   "💡 Innovation": "New bone broth toppers, microbiome insights, and AI‑driven market analysis highlight evolving pet nutrition and consumer trends.",
+   "🤝 M&A": "Mars ANZ appoints a new marketing head, TRANSAVIA builds a large Romanian plant, and i‑Tail expands its treats footprint through acquisition."
   }
  },
  "articles": [
+  {
+   "title": "Which pet players are winning the AI search race?",
+   "url": "https://globalpetindustry.com/news/which-pet-players-are-winning-the-ai-search-race/",
+   "source": "Global Pet Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-17",
+   "ai_summary": "AI search results for pet companies in the US show a dichotomy: in key categories such as food and insurance, a handful of companies dominate mentions, backed by distinct strategies, while niche sub-sectors remain fragmented.",
+   "excerpt": "AI search results for pet companies in the US show a dichotomy: in key categories such as food and insurance, a handful of companies dominate mentions, backed by distinct strategies, while niche sub-sectors remain fragme…"
+  },
+  {
+   "title": "Treats, toys and travel: Pets get a bigger holiday slice",
+   "url": "https://globalpetindustry.com/news/treats-toys-and-travel-pets-get-a-bigger-holiday-slice/",
+   "source": "Global Pet Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-17",
+   "ai_summary": "Higher spending forecasts and changing shopping habits are shaping this year’s holiday season. In the US, retail sales during the holiday season are forecast to grow by 4.2% year over year, reaching over $1 trillion.",
+   "excerpt": "Higher spending forecasts and changing shopping habits are shaping this year’s holiday season. In the US, retail sales during the holiday season are forecast to grow by 4.2% year over year (YoY), reaching over $1 trillio…"
+  },
   {
    "title": "Mars ANZ brings Ange Cameron home to lead Petcare marketing - Pet Industry News",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR1IyM2FaZG5rVDVmSm5QSU5qX3dhOWVPLVhwNEFfUVh3dWJOcFdoN0xia3FBSERyRDlaMENuVmlTSmFWVVNNSTcwQnFMV1o5eXk4bmJoVXE3cmE0cEU3azFUamdST2hFQjdCY1ZSV0hoSTZzNDduck52S2pYd2ZKdVhjQVdwT0M3WGtZ?oc=5",
@@ -227,6 +245,15 @@
    "date": "2026-12-14",
    "ai_summary": "A survey by Yummypets, powered by Loop and PETS International, found that 83% of pet owners used flea and tick products in the past year, highlighting the importance of online sales for pet stores.",
    "excerpt": "More than eight in 10 (83%) pet owners have used flea and tick products in the past year, according to a survey by Yummypets, powered by Loop, and PETS International. Conducted in February 2026, the survey included 3,525…"
+  },
+  {
+   "title": "Jesse Palmer Hosts \"America's Champion Dogs\" presented by Royal Canin, Giving an Exclusive Look at the Dogs Competing for National Champion Title - StreetInsider",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPdUxKeWtONXZ6RVZVdmdlaGdFak42anpjMXNjQWZWMlA3cmFyd0xQemhoX0lheHFsRGJKZlFtN3ZONFJaOWVhT2lldmI1V2EzRnFYSUNTQWF4T0FieFJLRm9Scmg3M0o2SzZISkh4NlcyOFBpTE5ieTJQT0VxMURWN2paY1JLU0lFNWFwNFZDU3o0b0FyNG1rMXpicVRKU3NTdklHeGFWTzJNWGZTS2dHdlc5dUlZUDMxY0I1UTdUNWc5Z2lTOGRJU1VBay16aktJN0gyenpIb0Fjd0xjbDl4eDBMUWg2MFQ2bHZnLTZqVi12ZUU1dGI0UDNLRXBWOVgyQXlmRnZEb2JaSFdhaVpWanRJMlVkcW14eUJPcHE1dFNZa051YXhERzJtQ3lNMjJ5UHBvaVlJT0R4MTZ2N3Vtb0Z6TGg?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-14",
+   "ai_summary": "Jesse Palmer hosts 'America's Champion Dogs' presented by Royal Canin, giving an exclusive look at the dogs competing for the national champion title. The event is covered by StreetInsider.",
+   "excerpt": "Jesse Palmer Hosts \"America's Champion Dogs\" presented by Royal Canin, Giving an Exclusive Look at the Dogs Competing for National Champion Title StreetInsider"
   },
   {
    "title": "Meet the Winner of the 2026 AKC/Royal Canin National All-Breed Puppy & Junior Stakes - American Kennel Club",

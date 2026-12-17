@@ -1,18 +1,63 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-17T05:00:00Z",
+ "updated": "2026-12-17T12:36:00Z",
  "briefing": {
   "date": "2026-12-17",
-  "hook": "Digital banking expansion, AI-driven payments, and regulatory scrutiny shape the banking landscape today.",
+  "hook": "Banking moves from digital upgrades to regulatory scrutiny as fintechs expand and regulators tighten oversight.",
   "categories": {
-   "💡 Innovation & Fintech": "SME Bank rolls out SaaScada core banking to grow in Europe, Google’s Gemini AI agent gains purchase capability, and Ramp secures a $3 billion financing round.",
-   "📈 Market": "Senator Warren criticizes the OCC for approving World Liberty Financial’s license, and a West Memphis bank’s data breach has pushed its stock to an 18‑month low.",
-   "💳 Payments & Digital": "Consumers increasingly use BNPL, Klarna settles a $16 million FTC case, and Google’s direct checkout from YouTube ads cuts sales friction.",
-   "⚖️ Regulation": "Pirro claims JPMorgan and Capital One broke no laws over debanking Trump, and the Department of Housing and Urban Development warns SouthState Bank’s plan may violate the Fair Housing Act.",
-   "🤝 Strategy & M&A": "Citigroup hires JPMorgan’s Alex To to lead Asia banking, HSBC takes an $8.5 billion equity hit on its BoCom stake, and Coinflow raises $42 million."
+   "💡 Innovation & Fintech": "Umnia Bank partners with Backbase and Atos to modernise its digital banking platform, while SME Bank adopts SaaScada to grow in Europe.",
+   "📈 Market": "Senator Warren criticises the OCC for approving a license for World Liberty Financial, highlighting regulatory concerns in the market.",
+   "💳 Payments & Digital": "Consumers across all income levels increasingly turn to BNPL providers as credit card spending remains flat during the holidays.",
+   "⚖️ Regulation": "The Department of Housing and Urban Development warns SouthState Bank’s $8.3 billion plan may violate the Fair Housing Act, adding regulatory pressure.",
+   "🤝 Strategy & M&A": "Skaleet powers core banking for Crédit Agricole Deutschland, and Citigroup hires JPMorgan’s Alex To to lead Asia banking, signalling strategic talent moves."
   }
  },
  "articles": [
+  {
+   "title": "Skaleet powers core banking for Crédit Agricole Deutschland - The Paypers",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOazVqRjhpTTBOMjZMeWYwOHFGRHJLYzUxS2plbXJIUGdybG1KTHBLWDZmMG9aUmxDbkNpZEI1T1ZnT1ZJR0ZzRkJtZ3VUZDdyVThkSHdESUZnQU9VLWQ4MmcxVmduM1puMWJWZlVaYzRFTkFKTHJsWVpQaFNYS0wyZ2lfWDR5VFNPbFNIMW10X1RZY3F4NTYyR0YwTW80QQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "Skaleet is powering core banking for Crédit Agricole Deutschland.",
+   "excerpt": "Skaleet powers core banking for Crédit Agricole Deutschland The Paypers"
+  },
+  {
+   "title": "Linxo cyberattack may have exposed banking data belonging to 400,000 users in France - Plataforma Media",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQjFIODhhaTY2cVVYelY4RUI5MDBIUlV0US05U1NwVnltMENpRGVyczRaX01CTU5tb1NCbDFHVFBzbkZFXy1ac1VPQkdyMnYzQnI5RHM0N1ZZTmt4RHQwUGdwZW9WMjE2alZWTlZjMU9wRTFVMlQ4ZVJWMVBqR0cySnJ6TEVSODNLaTkwQzVicGNTa1lpYkd0YllEZFAyTHp6cVVRNWlCbnFjZkdYLTVERkpCaVp0MERfRzV1TEV3ZGxHV19HWTB1cEJ3?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "Linxo's cyberattack may have exposed banking data belonging to 400,000 users in France.",
+   "excerpt": "Linxo cyberattack may have exposed banking data belonging to 400,000 users in France Plataforma Media"
+  },
+  {
+   "title": "Umnia Bank partners Backbase and Atos to modernise its digital banking platform - FinTech Futures",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWkRvc2hPcG14T3F1YUF1bEgwajRheFlreldsUi1qZC1KWXo2MDdlUXU0QWp1NW5zZzVXNmtzQVVvYkhpSkE3dGNwaWdzVmpUWXNPc0NSUGNhTU43WHNaaklvd1FwTU84a1RrT1M4emJ3RjVDcHpxc3I3TnNRdEctNzQxeDZ3elh0bjB2Mw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-17",
+   "ai_summary": "Umnia Bank has partnered with Backbase and Atos to modernise its digital banking platform.",
+   "excerpt": "Umnia Bank partners Backbase and Atos to modernise its digital banking platform FinTech Futures"
+  },
+  {
+   "title": "Santander receives ECB approval for Danish Compromise - Banco Santander",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1pobmg1RFRKNmt6T21JVTZydWdzOE5NTU5vbHJEQXFsazBJSlRiZmt2d2VwZGt2a3U1bEwxNXNqZ2x3T3VEZUNxVzEwVi1tT3phVmlfZXotZFREdHoyMmZEazhYc0RDWkF3d1BLS2l6amMzb21UcFNPUHVJY1lhRWs0bC00XzNyRFM0Q1VadnNHT3dyMHZod1ZEVjNvdmUtNEE?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "Santander has received ECB approval for its Danish Compromise.",
+   "excerpt": "Santander receives ECB approval for Danish Compromise Banco Santander"
+  },
+  {
+   "title": "SBS Wins Best-in-Class Enterprise AI Platform Award for Sovereign Banking AI - FF News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd2tENzFUN1c0bnNNOExrTUpId212QmFfZHc0eXUzU1BpVDE4ZEZFOVVKX1BRNDczbHQ0aHNiRDBCLVVfX1kyeTdNWk9qQVU0d3YySTU2dDVLV2kzT0d0LU95OW5aRFJRalo2aHBHVk9jb2M4NEpNWXFPeC1WX0pRZjhJWjhBSV9WNzBib2trdW1pc0xYN0NjMGl1dnlMRVoyb0JiR21QUzgtTGpWY0dYeTc4TQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-17",
+   "ai_summary": "SBS has received the Best-in-Class Enterprise AI Platform Award for its Sovereign Banking AI solution. The award highlights the platform's excellence in enterprise AI for sovereign banking.",
+   "excerpt": "SBS Wins Best-in-Class Enterprise AI Platform Award for Sovereign Banking AI FF News"
+  },
   {
    "title": "SME Bank adopts SaaScada core banking platform to expand in Europe - IBS Intelligence",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOEdTVjloZzQxRlRyblpycnlMV3d5bldrZVJyMDlHbENpNWtaQlgyblJlZHhvc19aNUM3a0d3VDdyMUcyQjc4QTZqXzNDcmlGNDJvSUljWXR0MzFXSW1QU19mcVpRWXNzZ2Jld2tTSzN2Z1lZeWJqWFRfUkVzdXhkNWg3QmlEMmQxWUZITEwwcEVoWGsyeVJuWjBIUEhJNkw5N1VuRVZRMEk?oc=5",
@@ -192,6 +237,15 @@
    "date": "2026-12-16",
    "ai_summary": "HSBC Takes $8.5 Billion Equity Hit on BoCom Stake With Fair-Value Accounting Shift — HSBC incurs an $8.5 billion equity hit due to a shift to fair‑value accounting for its BoCom stake.",
    "excerpt": "HSBC Takes $8.5 Billion Equity Hit on BoCom Stake With Fair-Value Accounting Shift Disruption Banking"
+  },
+  {
+   "title": "Capital.com secures Canadian registration",
+   "url": "https://www.finextra.com/pressarticle/111983/capitalcom-secures-canadian-registration?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "Capital.com has registered its Canadian entity, Capital Com Canada Inc., as a global financial group operating a technology-led trading platform designed to support better decisions.",
+   "excerpt": "Capital.com, the global financial group which operates a technology-led trading platform designed to support better decisions, today announced that its Canadian entity, Capital Com Canada Inc., has been registered as an …"
   },
   {
    "title": "Klarna pays $16M in FTC case",
@@ -669,6 +723,15 @@
    "date": "2026-12-15",
    "ai_summary": "State Street is looking into transactions related to UBS businesses.",
    "excerpt": "State Street explores deals for UBS businesses SWI swissinfo.ch"
+  },
+  {
+   "title": "Why has HSBC shrunk its share buybacks from $3bn to $1bn at a time? - Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdHg4NXNxc2I5UThjY0llaUcydVJ0WUFmeDMzT3MzMUlyZmxqeXZET1k5TWt3c0ZvcmxwM01KR0RTWXdObXdMVDh6V3V5VEx2LTQyM0QzbEllNHpONENVdVFPUlRfdnpfVTZDOG9SY3lLLUhZLUhVZjRLYnlOT1RlbGNTdFBTZw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "HSBC has reduced its share buybacks from $3bn to $1bn at a time.",
+   "excerpt": "Why has HSBC shrunk its share buybacks from $3bn to $1bn at a time? Yahoo Finance UK"
   },
   {
    "title": "FT: State Street reportedly explores a deal with UBS - finews.com",

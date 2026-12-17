@@ -1,17 +1,125 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-17T05:00:00Z",
+ "updated": "2026-12-17T12:36:00Z",
  "briefing": {
   "date": "2026-12-17",
-  "hook": "P&G re-enters skincare M&A while beauty tech and sustainability trends shape 2027.",
+  "hook": "P&G re-enters skincare M&A, while L’Oréal and Estée Lauder pursue strategic stakes in niche dermocosmetics.",
   "categories": {
-   "📈 Market": "Five trends, from home accessorisation to GLP‑1 impact, are set to reshape beauty in 2027.",
-   "💄 Brands & Retail": "Luxury brands are courting Olympic audiences and new fragrance boutiques are opening in New York.",
-   "🤝 Strategy & M&A": "P&G acquires Drmtlgy to boost derm‑backed skincare, and Sodalis expands in France with Roger & Gallet, Lierac and Phyto Paris.",
-   "💡 Innovation & Regulation": "Virtual try‑on tech, peptide research, and environmental partnerships are driving innovation and regulatory focus in 2026."
+   "📈 Market": "Olive Young opens a third U.S. store, reflecting growing American demand for K‑beauty.",
+   "💄 Brands & Retail": "Resale platforms push holiday promotions, and new influencer‑led hair care launches target bold curls.",
+   "🤝 Strategy & M&A": "P&G acquires Drmtlgy to regain skincare share, L’Oréal takes a minority stake in Giorgio Armani, and Estée Lauder eyes La Rosée.",
+   "💡 Innovation & Regulation": "Activon plans 2027 growth through portfolio innovation, while Estée Lauder partners with Stanford for a skin‑aging study."
   }
  },
  "articles": [
+  {
+   "title": "Procter & Gamble to acquire Drmtlgy expanding dermocosmetics presence",
+   "url": "https://www.cosmeticsbusiness.com/procter-gamble-to-acquire-drmtlgy-expanding-dermocosmetics",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "Procter & Gamble will add Drmtlgy to its beauty brands, supporting the professional skin care brand’s research and development in dermocosmetics.",
+   "excerpt": "Procter & Gamble (P&G) will add Drmtlgy to its portfolio of beauty brands, supporting the professional skin care brand’s research and development in the fast-growing area of dermocosmetics"
+  },
+  {
+   "title": "L’Oréal to acquire 10% stake and board seat in Giorgio Armani Group",
+   "url": "https://www.cosmeticsbusiness.com/loreal-to-acquire-10-stake-giorgio-armani-group",
+   "source": "Cosmetics Business",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "L’Oréal will take a minority stake in the Giorgio Armani Group as part of a succession plan, with the remaining 5% stake on sale being split between eyewear company EssilorLu…",
+   "excerpt": "The French beauty giant will take a minority stake in the Giorgio Armani Group as part of a succession plan outlined by the late designer, with the remaining 5% stake on sale being split between eyewear company EssilorLu…"
+  },
+  {
+   "title": "ACTIVON: advancing sustainable ingredient solutions and expanding global ambitions",
+   "url": "https://www.cosmeticsbusiness.com/activon-advancing-sustainable-ingredient-solutions-and-expanding-global",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-17",
+   "ai_summary": "ACTIVON is preparing for a new phase of growth in 2027, driven by portfolio innovation, global expansion, and its commitment to sustainability.",
+   "excerpt": "Building on this foundation, ACTIVON is preparing for a new phase of growth in 2027, driven by portfolio innovation, global expansion, and its commitment to sustainability"
+  },
+  {
+   "title": "Estée Lauder partners with Stanford School of Medicine on study to advance skin longevity research",
+   "url": "https://www.cosmeticsbusiness.com/est%C3%A9e-lauder-partners-with-stanford-school-of-medicine",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-17",
+   "ai_summary": "Estée Lauder will collaborate with Stanford School of Medicine’s Department of Dermatology on a new 12-month study to further understand how skin ages at the molecular level.",
+   "excerpt": "Estée Lauder will collaborate with Stanford School of Medicine’s Department of Dermatology on a new 12-month study that will seek to further understand how skin ages at the molecular level to advance research in the area…"
+  },
+  {
+   "title": "Olive Young to open third US store as retailer ramps up plans to crack America",
+   "url": "https://www.cosmeticsbusiness.com/olive-young-to-open-third-us-store",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-17",
+   "ai_summary": "The K-beauty retailer Olive Young opens its third US store at Irvine Spectrum Center in California as it accelerates its strategy to meet growing demand for K-beauty among American consumers.",
+   "excerpt": "The K-beauty retailer’s third US store at Irvine Spectrum Center in California opens this month as Olive Young accelerates its strategy to meet the growing demand among American beauty consumers for K-beauty"
+  },
+  {
+   "title": "Cosmetics Business picks: 16 of our favourite beauty launches from 2026",
+   "url": "https://www.cosmeticsbusiness.com/cosmetics-business-our-favourite-beauty-launches-2026",
+   "source": "Cosmetics Business",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-17",
+   "ai_summary": "Cosmetics Business’s editorial team reveal their favourite beauty launches of 2026, including new SPFs, launches for men and dogs, and a hair growth-boosting LED baseball cap.",
+   "excerpt": "From new SPFs from Clinique and Medicube, to new launches for man and dog by Jo Malone London and a hair growth-boosting LED baseball cap by Arq, Cosmetics Business’s editorial team reveal their favourite beauty launches…"
+  },
+  {
+   "title": "Fragrance in 2027: the rise of perfume as skin care and jewellery",
+   "url": "https://www.cosmeticsbusiness.com/fragrance-in-2027-the-rise-of-perfume-as",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-17",
+   "ai_summary": "",
+   "excerpt": "The way we wear fragrance is evolving, and in 2027 perfume will double as a skin care gesture, a portable accessory or a piece of jewellery, writes Louise Whitbread"
+  },
+  {
+   "title": "Estée Lauder Circles La Rosée As French Pharmacy Beauty Brands Become Hot Dealmaking Targets",
+   "url": "https://www.beautyindependent.com/estee-lauder-circles-la-rosee-french-pharmacy-beauty-brands-hot-dealmaking-targets/",
+   "source": "Beauty Independent",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "",
+   "excerpt": "The Estée Lauder Cos. is reportedly closing in on an acquisition of La Rosée as dealmaking involving French pharmacy beauty brands heats up and a new generation of consumers makes the storied retail channel its own. The …"
+  },
+  {
+   "title": "EXCLUSIVE: With Tossi, the Kalogeras Sisters Want to Be Curl Care’s Next Big Thing",
+   "url": "https://wwd.com/beauty-industry-news/hair/kalogeras-sisters-curly-hair-care-brand-tossi-target-1239502245/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-17",
+   "ai_summary": "",
+   "excerpt": "The Canadian influencer-sisters, who have more than 60 million combined followers across platforms, are leveraging their signature bold locks into a hair care range at Target."
+  },
+  {
+   "title": "Fashion Briefing: How lifestyle products and apparel are helping Adidas outshine its rivals",
+   "url": "https://www.glossy.co/fashion/fashion-briefing-how-lifestyle-products-and-apparel-are-helping-adidas-outshine-its-rivals/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-17",
+   "ai_summary": "",
+   "excerpt": "This week, a look at how Adidas has managed to outperform its rivals thanks to the success of its lifestyle, apparel and Adidas Originals collabs with big names like Pharrell Williams, Oasis and Grace Wales Bonner."
+  },
+  {
+   "title": "Poshmark, ThredUp, Fashionphile ramp up holiday promotions as shoppers turn to resale",
+   "url": "https://www.glossy.co/fashion/poshmark-thredup-fashionphile-ramp-up-holiday-promotions-as-shoppers-turn-to-resale/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-17",
+   "ai_summary": "",
+   "excerpt": "Resale players like Poshmark, ThredUp and Fashionphile are using deals, live selling and pop-ups to push resale as a holiday gifting option."
+  },
+  {
+   "title": "Lalique Group sells sun care brand Ultrasun to private equity firm ArchiMed",
+   "url": "https://www.premiumbeautynews.com/en/lalique-group-sells-sun-care-brand,28729",
+   "source": "Premium Beauty News",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "",
+   "excerpt": "The Swiss luxury goods group is divesting its Ultrasun brand, a dermocosmetic sun care specialist founded in 1992 by a Swiss chemist seeking reliable sun protection for his brother's highly sensitive skin. The transactio…"
+  },
   {
    "title": "P&G Returns To Beauty M&A With Drmtlgy Deal As It Seeks To Regain Ground In Skincare",
    "url": "https://www.beautyindependent.com/pg-drmtlgy-deal-skincare/",
