@@ -1,14 +1,14 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-17T18:52:00Z",
+ "updated": "2026-12-17T23:25:00Z",
  "briefing": {
   "date": "2026-12-17",
-  "hook": "Pet food industry sees grant funding, leadership shifts, and new product launches amid regulatory scrutiny.",
+  "hook": "Pet food sector sees grant boosts, leadership shifts, and new product launches amid regulatory scrutiny.",
   "categories": {
-   "📈 Market": "Campfire Treats receives a $19,000 grant to expand operations in Rocklin, Calif.",
-   "⚖️ Regulation": "Corbion gains FDA GRAS approval for algae‑derived Omega‑3 DHA oil while researchers uncover labeling discrepancies in mushroom‑based pet supplements.",
-   "💡 Innovation": "PetGev launches daily‑dose longevity chews for dogs and Maev offers shelf‑stable bone broth toppers, expanding functional nutrition options.",
-   "🤝 M&A": "TRANSAVIA completes construction of its largest pet food plant in Romania, adding significant production capacity for dog and cat food."
+   "📈 Market": "Campfire Treats receives a grant to expand operations while pet food contamination lawsuits and leadership changes reshape the market landscape.",
+   "⚖️ Regulation": "Corbion gains GRAS approval for algae‑derived Omega‑3 DHA oil and researchers uncover labeling discrepancies in mushroom‑based pet supplements.",
+   "💡 Innovation": "PetGev launches daily‑dose longevity chews, Maev offers shelf‑stable bone broth toppers, and new research links cat food types to distinct gut microbiomes.",
+   "🤝 M&A": "TRANSAVIA completes a large plant in Romania, i‑Tail acquires Phelps to grow its treats segment, and Royal Canin targets tripling its India business over five years."
   }
  },
  "articles": [
@@ -767,6 +767,15 @@
    "date": "2026-12-07",
    "ai_summary": "Rabobank predicts global protein production will decrease — Supply shortages, rising costs and market uncertainty are expected to limit global animal protein production growth to 0.3% in 2027.",
    "excerpt": "Supply shortages, rising costs and market uncertainty are expected to limit global animal protein production growth to 0.3% in 2027."
+  },
+  {
+   "title": "Taiwan startup upcycles food waste into functional pet food proteins - PetfoodIndustry",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU0pRTFFEZGhsa3RtOUVxYzVqT3JHeTJFblNlclRobEdSczhrU1hvUm5lUS15Q3JacTl4Z0hidGJLS3IwNXRfV3YyTGhpcmJyVUlWT2VrUVBrVHUyeXJkU3d5TjZGTXZhZkpYWlpkdXMyRXE4VzFrREJ3R3BzbnNjMWU4MlBaYXhmUm52ZER4LXVsQzJMdU81Q3J1Y093czZYTzNqbF9MSzdRcU5ybkhMc1JIcnRFYTgyVU16REE5ekRYVFJqQUlSd2VwOFE?oc=5",
+   "source": "Mars Petcare (Google News)",
+   "category": "🤝 M&A",
+   "date": "2026-12-07",
+   "ai_summary": "Taiwan startup upcycles food waste into functional pet food proteins. The company focuses on creating pet food ingredients from repurposed food waste.",
+   "excerpt": "Taiwan startup upcycles food waste into functional pet food proteins PetfoodIndustry"
   },
   {
    "title": "Round-up: Pet health and technology draw fresh investment",
