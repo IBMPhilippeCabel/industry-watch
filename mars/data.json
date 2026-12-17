@@ -1,15 +1,15 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-16T22:07:00Z",
+ "updated": "2026-12-17T05:00:00Z",
  "briefing": {
-  "date": "2026-12-16",
-  "hook": "Mars Corp’s day highlights M&M’s product expansion, a new marketing hire, and a pet‑care partnership, underscoring growth across food, petcare and brand collaborations.",
+  "date": "2026-12-17",
+  "hook": "Mars Corp’s M&M’s launches new dark chocolate pretzel and POP’d brownie crunch, while Pringles factory upgrade signals operational expansion.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Mars appoints a new marketing leader and expands M&M’s product line while partnering with Royal Canin for a champion dog event.",
-   "🐾 Petcare & Royal Canin": "Royal Canin showcases AKC champions and hosts a dog‑competition program, reinforcing its pet‑care brand presence.",
-   "🍫 Snacking & FMCG Market": "M&M’s launches a dark chocolate pretzel and a brownie crunch line, expanding into prepared foods and partnering with Marvel for a comic book tie‑in.",
-   "⚡ Tech & Operations": "No significant operational or tech updates reported for Mars Corp today.",
-   "🌱 Sustainability & Sourcing": "No sustainability or sourcing developments reported today."
+   "🤝 Mars Corporate & M&A": "Pringles factory upgrade by Siemens and Kellanova signals operational expansion for Mars.",
+   "🐾 Petcare & Royal Canin": "Royal Canin presents ABC special on AKC champions and hosts America’s Champion Dogs event.",
+   "🍫 Snacking & FMCG Market": "M&M’s launches dark chocolate pretzel and POP’d brownie crunch, expanding into prepared foods.",
+   "⚡ Tech & Operations": "Pringles factory upgrade by Siemens and Kellanova indicates investment in technology and operations.",
+   "🌱 Sustainability & Sourcing": null
   }
  },
  "articles": [
@@ -21,6 +21,15 @@
    "date": "2026-12-16",
    "ai_summary": "Hackettstown to ring in 2027 with fourth annual NYE Blast featuring M&M’S® Ball Drop – Milwaukee Journal Sentinel",
    "excerpt": "Hackettstown to ring in 2027 with fourth annual NYE Blast featuring M&M’S® Ball Drop Milwaukee Journal Sentinel"
+  },
+  {
+   "title": "Hackettstown to ring in 2027 with fourth annual NYE Blast featuring M&M’S® Ball Drop - The Detroit News",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVTRxcEJrdm9zeTVBOG84TE9rM2NBUmgwMDQ2S0RBbFVrTlF4cjhPX1BxbjJ4R0xZdVEwYXNtLUYzVjdfbW9haHg3RWV6OFg4TldJekdwTGJmdlY1ZDJrVlRJdHZxMjM3VEJxbE02dkZEY0loZ1h0M1F3Y3FQYS1Na0hvX0ZLV3BvRmlNX1dhYnNfVXMza3FsWU5pMnNfbWpMZzB0ajFsQmJPc2E5RjdQNFUtbzNkcmpkQlJ5czZsRFZaai0yVXhXOGcwb3FPWUc3bkk0?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-16",
+   "ai_summary": "Hackettstown to ring in 2027 with fourth annual NYE Blast featuring M&M’S® Ball Drop - The Detroit News — Hackettstown to ring in 2027 with fourth annual NYE Blast featuring M&M’S® Ball Drop The Detroit News",
+   "excerpt": "Hackettstown to ring in 2027 with fourth annual NYE Blast featuring M&M’S® Ball Drop The Detroit News"
   },
   {
    "title": "“They Do Exist”: The M&M’s Christmas Commercial Turns 30 - Digital Boom",
@@ -1317,69 +1326,6 @@
    "date": "2026-11-17",
    "ai_summary": "Royal Canin's Cécile Coutens emphasizes that scaling a business requires standardisation to maintain consistency and efficiency across operations.",
    "excerpt": "Royal Canin's Cécile Coutens: \"Scalability Requires Standardisation\" Business Leader"
-  },
-  {
-   "title": "Following the Big Mac Index, the Pringles Index Emerges... Where Does South Korea Rank? - SBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QMlgwTGhLQ3lTZ3IyUUtvWGdSdVRWYUYzUmdUeXRtMWF5aG9BQVpKaUsxV25wbEdwYkJ5cjZzYndkc29wc0V2RUp3YXMzZnh2bmNfU2VpVTByTDdUOU9RTmRTZ09DSkpKa3drQjJB0gFmQVVfeXFMT2w1di1DaE9aRFRzRU9aVlNybktvZzl2ZVRsOGFqZi1ESUI3WTV1SzZJdUNuRWZKSm42OC1lZ3B3RUtPekE0ZHlfSkdjM21Tem5peHNNYXlhMHllYjBxMUw0UmRpaUxR?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-16",
-   "ai_summary": "The Pringles Index is introduced following the Big Mac Index, and the article discusses South Korea's ranking in this new index.",
-   "excerpt": "Following the Big Mac Index, the Pringles Index Emerges... Where Does South Korea Rank? SBS 뉴스"
-  },
-  {
-   "title": "More Than 5,500 Dogs Set to Compete at the 26th AKC National Championship Presented by Royal Canin - markets.businessinsider.com",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY29GTFZqRDF6ME5kNS1Td2hWNWRkVy16X0wtZUNiSnhNdjZYdndyeHBLTDdQVXdJYnYtTnhfaUFrMm8xUmw5TWxwSjNuc013d1RLVVhSXzZhSkN6Y1NyOVFaN25XRDU4M0M4WGlvNEZ4aWEyRlFxbkZNeGx1UFJCODduRENJQXRIc0Y4dXZ4SDFRLWFlNDZ5dFQ5NUI0eERkM2tuNGJXX1daS0ZKRllHZl82cndYaFNmbWxHZnlDLW53Ym55NnZia3ZfZzBuLXVlalFfczhwTUx1S3ptSmcyem1pT2EwM3pwOXBoUG9n?oc=5",
-   "source": "Mars & Brands Watch (Google News)",
-   "category": "🤝 Mars Corporate & M&A",
-   "date": "2026-11-16",
-   "ai_summary": "More Than 5,500 Dogs Set to Compete at the 26th AKC National Championship Presented by Royal Canin",
-   "excerpt": "More Than 5,500 Dogs Set to Compete at the 26th AKC National Championship Presented by Royal Canin markets.businessinsider.com"
-  },
-  {
-   "title": "'Y'all need a Snickers': Justin Thomas responds after tweet angers golf fans - Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUmY0T1c4MDY4QXBWVmFkQi00Z0xjZ3NaMWxTeDA5Y2M0YmFHNjBjZlM4NmZWWFBxazd3MkZVQnJvNVdRUXlFRWxpZlJocWRqZHVtaXdrbzllSzVFaWR2dzdqY3ZxTGlIZ0ZpbV9xLUMzN0dBcDVsUHd5SFlkU2NSTDVzbmRmUEMzbnc?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-16",
-   "ai_summary": "Justin Thomas responds to a tweet that angered golf fans, addressing the controversy with a brief statement.",
-   "excerpt": "'Y'all need a Snickers': Justin Thomas responds after tweet angers golf fans Yahoo Sports"
-  },
-  {
-   "title": "‘Y’all need a Snickers’: Justin Thomas responds after tweet angers golf fans - Golf Digest",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MWUppZHQzRF9ULVh5dTVZcUY2SlV6akl2Nk4tbmRqVW81VlA5OWY3b2M5UTRSN0toVXZkdURsbzBVMjc0NVdQb1RUMnRPYjMza2ZweXBKMjE3azFlVDljQzJaQjl1NVZxZnFReC1YNTNycGpaVThoRHltU1g?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-16",
-   "ai_summary": "Justin Thomas reacts to a tweet that upset golf fans, addressing the controversy in a brief statement. The response highlights his perspective on the incident and its impact on the golfing community.",
-   "excerpt": "‘Y’all need a Snickers’: Justin Thomas responds after tweet angers golf fans Golf Digest"
-  },
-  {
-   "title": "More Than 5,500 Dogs Set to Compete at the 26th AKC National Championship Presented by Royal Canin - GlobeNewswire",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONEtYaGs3LXNtck5xLXZoUk1fclcyS0J3djdfajNIbGtWbVZEWVFBZTEzSDMtaUI4TjdUYkQycEFLR29TS3ZOTkFza0g3Zl9TaEtqY283dThDeXl2OWN0aElTZ012aGZ5RDhxMzFTU2FIbVgzMl9BSVlzV3dTY0gzakdjcUNoZTNrNXpTTDcwRHlfNEg5YzEyZXQtUHJYZFltbnpUUS1jOGdVNGVLMW84SWdSeE9jMkxHaEhCeG1UbTRYeU9tUTZDMWZPU3J2QV83ZkpoQVo4Zm5vODBIUnZBak5pMlZLRWhDNDlLUDBzcTQ2dXJoc04weHh4MFFnZEk?oc=5",
-   "source": "Mars & Brands Watch (Google News)",
-   "category": "🤝 Mars Corporate & M&A",
-   "date": "2026-11-16",
-   "ai_summary": "More Than 5,500 Dogs Set to Compete at the 26th AKC National Championship Presented by Royal Canin",
-   "excerpt": "More Than 5,500 Dogs Set to Compete at the 26th AKC National Championship Presented by Royal Canin GlobeNewswire"
-  },
-  {
-   "title": "Mars Snacking builds out leadership after Kellanova acquisition - FoodNavigator.com",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajRyMlBPRUtNbVFsLVlnNW5UWXo4RDdESVd0SUM1ZVNvVlJxV1lEUTQ2aFdadDQ3UmRXQWg1T2FiejZKLVpnMFBtR0VJWmhMQ1VuZ05ZVDY5X0JDQmJ0aEQ3eWM5TXlBOVVJVXlna2kwZDRiWVVsbVRxcXFBYVZiZllXY0FSaVBLQVkzTmViWmlheVZKZGdIa3d6anJRNXdud09VT0NISEhCMlZITkJVVDV1cXJyZw?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🤝 Mars Corporate & M&A",
-   "date": "2026-11-16",
-   "ai_summary": "Mars Snacking builds out leadership after Kellanova acquisition",
-   "excerpt": "Mars Snacking builds out leadership after Kellanova acquisition FoodNavigator.com"
-  },
-  {
-   "title": "Pringles Japan turns up the flavor with wire stunts, all-yellow ‘Cheese World’ for new ‘Hi! CHEESE!’ push - marketech apac",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZXVNbWVZRU51NURhaTRDVnU4VUlBMzBJR25qb3BDV2hEdmpRNkN1X2FyeTZWb1Rjd29OSndORFNqQXYxVUw5dE1CTE9yS0ZmcTljZ2dqTlVjTGhOYWktWUE5VlZpRTVNcUctbzBmMURub2NvalpibS1lYTJzSENCazRPVTQxTkNrb1hRX0N5bU5Ob3JMR0ZTQWJReFFQcWNMd3p6VTg4VW1HQnR1TGhCSXFNS3ZiTm0yaUJiRldTRnM3Yk02?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-16",
-   "ai_summary": "Pringles Japan turns up the flavor with wire stunts, all-yellow ‘Cheese World’ for new ‘Hi! CHEESE!’ push",
-   "excerpt": "Pringles Japan turns up the flavor with wire stunts, all-yellow ‘Cheese World’ for new ‘Hi! CHEESE!’ push marketech apac"
   }
  ]
 }
