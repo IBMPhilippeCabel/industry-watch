@@ -1,17 +1,53 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-17T12:36:00Z",
+ "updated": "2026-12-17T18:52:00Z",
  "briefing": {
   "date": "2026-12-17",
-  "hook": "P&G re-enters skincare M&A, while L’Oréal and Estée Lauder pursue strategic stakes in niche dermocosmetics.",
+  "hook": "Today’s highlights show brands expanding through influencer ties, tech‑driven retail, and strategic acquisitions, while innovation focuses on dermatology and sustainability.",
   "categories": {
-   "📈 Market": "Olive Young opens a third U.S. store, reflecting growing American demand for K‑beauty.",
-   "💄 Brands & Retail": "Resale platforms push holiday promotions, and new influencer‑led hair care launches target bold curls.",
-   "🤝 Strategy & M&A": "P&G acquires Drmtlgy to regain skincare share, L’Oréal takes a minority stake in Giorgio Armani, and Estée Lauder eyes La Rosée.",
-   "💡 Innovation & Regulation": "Activon plans 2027 growth through portfolio innovation, while Estée Lauder partners with Stanford for a skin‑aging study."
+   "📈 Market": "Olive Young opens a third U.S. store, signaling growing K‑beauty demand in America.",
+   "💄 Brands & Retail": "Biodance’s founder shares the brand’s viral rise, while Tossi partners with Kalogeras Sisters to launch a curl‑care line at Target.",
+   "🤝 Strategy & M&A": "L’Oréal acquires Innovist Modaes in India and takes a minority stake in Giorgio Armani, while Estée Lauder targets La Rosée amid French pharmacy brand interest.",
+   "💡 Innovation & Regulation": "Estée Lauder partners with Stanford Dermatology for a 12‑month skin‑aging study, and a dermatologist‑founded brand launches nationwide at Ulta Beauty."
   }
  },
  "articles": [
+  {
+   "title": "Biodance’s founder on the brand’s viral rise and expansion",
+   "url": "https://www.glossy.co/sponsored/biodances-founder-on-the-brands-viral-rise-and-expansion/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-17",
+   "ai_summary": "Biodance’s founder discusses the brand’s viral rise and expansion, highlighting the personal origin story behind the beauty brand.",
+   "excerpt": "Partner insights from Biodance For many strong beauty brands, the origin story is incredibly personal. While recovering from facial scars following a serious car accident in 2013, Biodance founder and Chief Product Offic…"
+  },
+  {
+   "title": "EXCLUSIVE: Prequel to Launch at Ulta Beauty Nationwide",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/prequel-skin-care-ulta-beauty-nationwide-launch-1239503111/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-17",
+   "ai_summary": "A dermatologist-founded skincare brand will launch nationwide at Ulta Beauty, entering more than 1,500 doors on December 26.",
+   "excerpt": "The dermatologist-founded skin care brand will enter more than 1,500 doors on Dec. 26."
+  },
+  {
+   "title": "Loops Raises $5M As The K-Beauty Boom Fuels Demand For Face Masks",
+   "url": "https://www.beautyindependent.com/loops-raises-5m-funding-face-masks/",
+   "source": "Beauty Independent",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "Loops raises $5M to fuel demand for face masks amid the K-Beauty boom, expanding its hydrogel mask brand’s retail footprint.",
+   "excerpt": "Loops , the hydrogel face mask brand that’s grown its revenue 12-fold and its retail footprint from 500 to more than 16,000 doors over the past four years, has secured $5 million in funding as it looks to capitalize on t…"
+  },
+  {
+   "title": "L’Oréal Expands in India With Acquisition of Beauty Startup Innovist - Modaes",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRk1Sb1c2VGNRT0lTNnY4MlJCZ25KbnVSa2Q5YURwU3hMQ25VVlNLVFZaUXQ2NzFCaFBfUEZXNmxNOWFHYkFTQmtseExkWVE5UC00VklYNHlxSzQ0eV9iOEdvVUdON1U1VnBIclNMVW4tQXpDZ0ptT1ozU1VlTUpYRDIxR3NmVzZ5cEFKdHhOamF6cVdPYWllM0xGTkNIc0IzejU5bWlJMExGQUxyT1NXeUJYTV9uMDlRRFpzcXpaWFM?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "L’Oréal expands in India by acquiring beauty startup Innovist Modaes.",
+   "excerpt": "L’Oréal Expands in India With Acquisition of Beauty Startup Innovist Modaes"
+  },
   {
    "title": "Procter & Gamble to acquire Drmtlgy expanding dermocosmetics presence",
    "url": "https://www.cosmeticsbusiness.com/procter-gamble-to-acquire-drmtlgy-expanding-dermocosmetics",
@@ -74,6 +110,15 @@
    "date": "2026-12-17",
    "ai_summary": "",
    "excerpt": "The way we wear fragrance is evolving, and in 2027 perfume will double as a skin care gesture, a portable accessory or a piece of jewellery, writes Louise Whitbread"
+  },
+  {
+   "title": "Shahnaz Husain: The Visionary Who Saw the Future of Beauty Before the World Caught On - Republic World",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcWMtb2hnRkd6Uzlwb3FmLXZDdTM4SVAzWmZlb0w0bkxXSHVvNG1JUDJ5Wi1IWk44LUZjSE03aXY2czhlaW0zRTh6VFhHOXAwejM2UXcyLWNZQXNDYTAtNDEtazFDYmd3VEV4em1fZ0VQRUlnMzNQQ29XODZoNEMxdkk2U200dGhuREhwZ1c5S0E2TEhLd2FUVkJkdmJSQlFJWXJXNFlDWngweHFnWHNkSWdNTDdPR2xqZFgwaEx0Vm91XzdFRExxQjlCLWh3ZEpMNWpweDNrUHBQS3hGRjRRak5LY9IB6AFBVV95cUxOYnNTZHhpY3hLTm5JWXVaTEZHaEVYUTRndkpCNS1zcEJLaTFrVGd0VXRiQzdOSF9NNmxUTDMtVEEwZ3EzNjd1MG1GeDlMSm5GUkQzc2FrU3hseUJBdDBUdHYteE1pcWZYU002cVJ0NEFaQk13OTNickRUZnNMcm4xZnVfYy1zUFFNb3lmNmdLY1czcUdTZUh2TkdOODl4Q0dEcG5QOTRGWnppc1g2aW0zY1pJRy01WVUyOWhCalVmXy1zQTNjU0NXUFdkZUFvTnBFVWpyZ3hJcU5ZaTlqQ052NXp4b0t5Um1w?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-17",
+   "ai_summary": "Shahnaz Husain is celebrated as a visionary who foresaw the future of beauty before it gained global attention.",
+   "excerpt": "Shahnaz Husain: The Visionary Who Saw the Future of Beauty Before the World Caught On Republic World"
   },
   {
    "title": "Estée Lauder Circles La Rosée As French Pharmacy Beauty Brands Become Hot Dealmaking Targets",

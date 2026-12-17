@@ -1,18 +1,72 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-17T12:36:00Z",
+ "updated": "2026-12-17T18:52:00Z",
  "briefing": {
   "date": "2026-12-17",
-  "hook": "Heineken’s new jacket collab and Carlsberg’s sanctioned hop source headline the day.",
+  "hook": "Pernod Ricard eyes a $1B India IPO while CCEP plans a 2029 bottling takeover, amid a wave of M&A and premiumisation moves across the drinks sector.",
   "categories": {
-   "🤝 Strategy & M&A": "Heineken partners with Jeff Hamilton to launch a limited‑edition jacket celebrating New York basketball culture.",
-   "📈 Market": "Carlsberg has sourced hops from a supplier in a US‑sanctioned Xinjiang entity, raising regulatory concerns.",
-   "🍸 Spirits & Premium": "Rémy Cointreau is shutting down its Westland Distillery facility in Seattle.",
-   "🍺 Beer & Brewing": "Germany’s competition watchdog cleared Radeberger and Dinkelacker Brauerei Beteiligung’s Stuttgart joint venture.",
-   "💡 Innovation & No-Low": "Coca‑Cola teams with Mankind Consumer Products to launch Nyte Don men’s wellness drinks in India."
+   "🤝 Strategy & M&A": "Pernod Ricard will file confidential IPO papers in India on Friday, aiming for a $1 billion valuation, while CCEP prepares to take over Coca-Cola bottling rights in Denmark and Finland from Carlsberg in 2029.",
+   "📈 Market": "RTD alcohol brand owners should focus on premiumisation and product quality rather than price cuts to protect margins and drive long-term value.",
+   "🍸 Spirits & Premium": "Coca-Cola has teamed up with Mankind Consumer Products to launch men’s wellness drinks under the Nyte Don brand in India.",
+   "🍺 Beer & Brewing": "Carlsberg has sourced hops from a US‑sanctioned Xinjiang entity, while Radeberger and Dinkelacker Brauerei Beteiligung have received German watchdog approval for a Stuttgart‑based venture.",
+   "💡 Innovation & No-Low": "Heineken is set to host the 2026 Las Vegas Grand Prix, signalling continued investment in high‑profile events."
   }
  },
  "articles": [
+  {
+   "title": "Pernod Ricard to file confidential IPO papers in India on Friday, eyes $1 billion - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOS1oyTHU2UEtiMEJTRE9IZlVVaGJpZmQ1SFZOUkhUdzJuOVVMdGNpR2lMLTZkYnBRMkJXSGpGSEdpQ1pSX3JCUnZNYVZTWnloNUU0WkpOQ3pMTlBLdVJJWDlMV2NGM255eEpueXowZHhJRWE4bkVHNTVEbk14YmdzcnNweDRPbUZHdnNJSEhrQURLYkZWcm53SkFxd0Y1Q0ZKWkNtY0dGd0VOeEJGLUNKOU1Ra0VtSzhidmhUZEluUW9obEZlakdsNVJzUDJ1QWYxVDh2S1FYWkJOZGo4aURUaGozVHlUeC03Q3UwTDZkUzZqQVg5cVHSAfsBQVVfeXFMTzhFSGNZV2VzLXBzck9vY2dBLXJ2am9uY1VnaEtGUUJnV1YxaTlINXhRcFFnTnlJWEZiS0NhS2g5aXp1MWVGTTJlT1RhcVhfTTgwS2o1aS05YUVqN25sSHBCRV8tSWx2cG5CQWZCU0dCeDY1elR4SDItZ3p0UTJsNGZlM3pkbGhpS2JfUXQxY1VUWjJfMTRKRFgyei10cV84M2YtVjF4dTlqbjlwdmdzMVRrWTZaQ0NlTjZTOF94TjIxbV9oc1pROTBBam5nSU1fNmZoODBhekQzVk9OMTdlWkdSLUMyTzdTQndRSFRWSUllTUdHbFZjMTFZekE?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "Pernod Ricard will file confidential IPO papers in India on Friday, aiming for a $1 billion valuation.",
+   "excerpt": "Pernod Ricard to file confidential IPO papers in India on Friday, eyes $1 billion The Economic Times"
+  },
+  {
+   "title": "CCEP lines up Coca-Cola bottling takeover in Denmark, Finland",
+   "url": "https://www.just-drinks.com/news/ccep-coca-cola-denmark-finland-franchise/",
+   "source": "Just Drinks",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "CCEP is preparing to take over Coca-Cola bottling rights in Denmark and Finland from Carlsberg in 2029.",
+   "excerpt": "Coca-Cola Europacific Partners signs a letter of intent to take over Coca-Cola bottling rights for Denmark and Finland from Carlsberg in 2029."
+  },
+  {
+   "title": "Unibrew buys Haus Cramer brewery for export production",
+   "url": "https://www.just-drinks.com/news/unibrew-warsteiner-brewery-export-production/",
+   "source": "Just Drinks",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "Royal Unibrew is acquiring the Paderborn brewery in Germany from Warsteiner owner Haus Cramer Group.",
+   "excerpt": "Royal Unibrew is acquiring the Paderborn brewery in Germany from Warsteiner owner Haus Cramer Group."
+  },
+  {
+   "title": "EU wine consumption to decline 1.2% a year until 2035, Brussels forecasts",
+   "url": "https://www.just-drinks.com/news/eu-wine-consumption-to-decline-annually-until-2035-report/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-17",
+   "ai_summary": "EU wine consumption is projected to decline year-on-year to 2035, according to a new European Commission report.",
+   "excerpt": "Wine consumption in the EU is estimated to continue declining year-on-year to 2035, a new report from the European Commission suggests."
+  },
+  {
+   "title": "Premiumisation, not price cuts, to power RTD growth – analyst",
+   "url": "https://www.just-drinks.com/news/rtd-alcohol-growth-factors/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-17",
+   "ai_summary": "RTD alcohol brand owners should focus on premiumisation and product quality rather than price cuts to protect margins and drive long-term value.",
+   "excerpt": "RTD alcohol brand owners must prioritise premiumisation and product quality over price cuts to protect margins and drive long-term value."
+  },
+  {
+   "title": "Belgium’s Duvel Moortgat acquires local water kefir brand Kult",
+   "url": "https://www.just-drinks.com/news/belgiums-duvel-moortgat-acquires-local-water-kefir-brand-kult/",
+   "source": "Just Drinks",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "Belgian brewer Duvel Moortgat has acquired the local water kefir brand Kult Kefir for an undisclosed sum.",
+   "excerpt": "Belgian brewer Duvel Moortgat has acquired the local water kefir brand Kult Kefir for an undisclosed sum."
+  },
   {
    "title": "Lunar New Year Marketing Campaigns: 8 From Apple to Heineken - Everything-PR",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15bWlpQVhLckhtMG9nWVlVWGYtWlhMbEtHX0wzbjl1WDkwZDVnQ1N4b3htNEgtcXhCQlAydzJQOWI1VFFGSllVY01aMHZ4eDBacmlBdzJ4dWdIX05uN0ZvWWNXNFFqS2RobTIyVg?oc=5",

@@ -1,17 +1,53 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-17T12:36:00Z",
+ "updated": "2026-12-17T18:52:00Z",
  "briefing": {
   "date": "2026-12-17",
-  "hook": "Pet food industry sees leadership shifts, new product launches, and regulatory approvals amid growing market and innovation activity.",
+  "hook": "Pet food industry sees grant funding, leadership shifts, and new product launches amid regulatory scrutiny.",
   "categories": {
-   "📈 Market": "Pet companies are reshuffling leadership and expanding retail presence while advancing sustainability initiatives.",
-   "⚖️ Regulation": "Corbion’s algae-derived Omega‑3 oil gains GRAS approval, while mushroom‑based supplements face labeling scrutiny.",
-   "💡 Innovation": "New bone broth toppers, microbiome insights, and AI‑driven market analysis highlight evolving pet nutrition and consumer trends.",
-   "🤝 M&A": "Mars ANZ appoints a new marketing head, TRANSAVIA builds a large Romanian plant, and i‑Tail expands its treats footprint through acquisition."
+   "📈 Market": "Campfire Treats receives a $19,000 grant to expand operations in Rocklin, Calif.",
+   "⚖️ Regulation": "Corbion gains FDA GRAS approval for algae‑derived Omega‑3 DHA oil while researchers uncover labeling discrepancies in mushroom‑based pet supplements.",
+   "💡 Innovation": "PetGev launches daily‑dose longevity chews for dogs and Maev offers shelf‑stable bone broth toppers, expanding functional nutrition options.",
+   "🤝 M&A": "TRANSAVIA completes construction of its largest pet food plant in Romania, adding significant production capacity for dog and cat food."
   }
  },
  "articles": [
+  {
+   "title": "Campfire Treats receives $19,000 grant to expand operations",
+   "url": "https://www.petfoodprocessing.net/articles/21169-campfire-treats-receives-19-000-grant-to-expand-operations",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-17",
+   "ai_summary": "Campfire Treats receives $19,000 grant to expand operations — The grant will help fund the company’s planned expansion of its operations in Rocklin, Calif.",
+   "excerpt": "The grant will help fund the company’s planned expansion of its operations in Rocklin, Calif."
+  },
+  {
+   "title": "PetGev introduces daily-dose longevity supplements for dogs",
+   "url": "https://www.petfoodprocessing.net/articles/21168-petgev-introduces-daily-dose-longevity-supplements-for-dogs",
+   "source": "Pet Food Processing",
+   "category": "💡 Innovation",
+   "date": "2026-12-17",
+   "ai_summary": "PetGev introduces daily-dose longevity supplements for dogs — PetGev Longevity Chews contain 14 active ingredients.",
+   "excerpt": "PetGev Longevity Chews contain 14 active ingredients."
+  },
+  {
+   "title": "New Jersey sues RAAW Energy due to pet food contamination",
+   "url": "https://www.petfoodprocessing.net/articles/21167-new-jersey-sues-raaw-energy-due-to-pet-food-contamination",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-17",
+   "ai_summary": "New Jersey sues RAAW Energy due to pet food contamination — The complaint asked a court to temporarily shut down all manufacturing and distribution of pet food until violations at its facility are corrected.",
+   "excerpt": "The complaint asked a court to temporarily shut down all manufacturing and distribution of pet food until violations at its facility are corrected."
+  },
+  {
+   "title": "Nulo hires CPG veteran as CMO",
+   "url": "https://www.petfoodprocessing.net/articles/21166-nulo-hires-cpg-veteran-as-cmo",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-17",
+   "ai_summary": "Nulo hires CPG veteran as CMO — Ben Johnson joins the premium pet food brand at a time of increased retail expansion across North America and Europe.",
+   "excerpt": "Ben Johnson joins the premium pet food brand at a time of increased retail expansion across North America and Europe."
+  },
   {
    "title": "Which pet players are winning the AI search race?",
    "url": "https://globalpetindustry.com/news/which-pet-players-are-winning-the-ai-search-race/",
