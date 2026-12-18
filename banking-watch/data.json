@@ -1,18 +1,63 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-18T04:28:00Z",
+ "updated": "2026-12-18T12:11:00Z",
  "briefing": {
   "date": "2026-12-18",
-  "hook": "Today’s highlights show fintech firms expanding reach, banks facing regulatory scrutiny, and markets reacting to cyber incidents and new leadership moves.",
+  "hook": "Today’s banking pulse shows AI, regulatory shifts, and fintech growth reshaping the industry.",
   "categories": {
-   "💡 Innovation & Fintech": "Lloyds partners with Vodafone and others to give refurbished phones to digitally excluded people, while JPMorgan and Mercury dominate startup banking with 74% share.",
-   "📈 Market": "A cyber incident at a West Memphis bank drove its stock to an 18‑month low, prompting a review of compromised files.",
-   "💳 Payments & Digital": "Consumers across income levels are shifting to BNPL services as credit card spending stays flat during the holidays.",
-   "⚖️ Regulation": "Regulators and intelligence agencies are collaborating to share information with banks to strengthen cyber resilience.",
-   "🤝 Strategy & M&A": "JPMorgan launches a $250 million JUSE ETF on Nasdaq, while Santander secures ECB approval to use a Danish compromise for its operations."
+   "💡 Innovation & Fintech": "Agentic AI highlights Canada’s open banking delays while software firms expand into finance, prompting banks to adopt new digital platforms like Lumin Digital and partnerships such as Lloyds‑Vodafone.",
+   "📈 Market": "Regulatory scrutiny rises as the DOJ probes JPMorgan’s Trump account closures, while the West Memphis bank’s data breach drives its stock to an 18‑month low.",
+   "💳 Payments & Digital": "Consumers shift to BNPL amid flat credit card spending, and Klarna settles FTC claims while Amex navigates cardholder retention after fee hikes.",
+   "⚖️ Regulation": "Regulators forecast AI rules, collaborate on cyber resilience, and push quantum‑readiness for smaller banks amid debates over debanking practices.",
+   "🤝 Strategy & M&A": "JPMorgan launches a $250 M ETF, Santander secures ECB approval for a Danish compromise, and Coinflow raises $42 M to expand internationally."
   }
  },
  "articles": [
+  {
+   "title": "Opinion: Agentic AI is exposing the cost of Canada’s open banking delays - BetaKit",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkgxV0Y3Y1Zta1ZhOWYxcGJKb3ZyUnhMd2hnXzFBNzJHV0c1bHR5Z0JiaUlHWnFDbXlYOXFwZ2pzU214bHBNbjJuNjB6dTd5cnAycDNJYUY1YllqVWl4ZGpVU0xKM0tiSEFTaVl3emxxaWxmMjdCaG5NbGFlcEc2VmhRUzV4dEJhaHhB?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-18",
+   "ai_summary": "Opinion: Agentic AI is exposing the cost of Canada’s open banking delays - BetaKit — Opinion: Agentic AI is exposing the cost of Canada’s open banking delays BetaKit",
+   "excerpt": "Opinion: Agentic AI is exposing the cost of Canada’s open banking delays BetaKit"
+  },
+  {
+   "title": "Why Tomorrow’s Financial Institutions May Begin Life as Software Companies",
+   "url": "https://internationalbanker.com/technology/why-tomorrows-financial-institutions-may-begin-life-as-software-companies/",
+   "source": "International Banker",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-18",
+   "ai_summary": "Why Tomorrow’s Financial Institutions May Begin Life as Software Companies — Software companies are expanding beyond business services into financial services, broaching markets traditionally controlled by financial institutions. This setup also lets banks connect with clients through current bus…",
+   "excerpt": "Software companies are expanding beyond business services into financial services, broaching markets traditionally controlled by financial institutions. This setup also lets banks connect with clients through current bus…"
+  },
+  {
+   "title": "Ten predictions for banking AI regulation: what we got right and wrong - TheBanker.com",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wXzBmTTB2TWtmQi0yc1I2cTBBNUtxZWNKVExUeTVENnhQelBWYWlILVhHOTJNSzVGWi1NSEtHa3JWRmptRjBBWW80R2NtNmtYbDhBTXhVTURVUnRZSEwyNGJhVHkyelc3Ym1BdkxCaEdXVlRjN1dZS2pR?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-18",
+   "ai_summary": "Ten predictions for banking AI regulation: what we got right and wrong - TheBanker.com — Ten predictions for banking AI regulation: what we got right and wrong TheBanker.com",
+   "excerpt": "Ten predictions for banking AI regulation: what we got right and wrong TheBanker.com"
+  },
+  {
+   "title": "Finextra & Volante release the sixth edition of The Payments Modernisation Survey",
+   "url": "https://www.finextra.com/newsarticle/48914/finextra--volante-release-the-sixth-edition-of-the-payments-modernisation-survey?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-18",
+   "ai_summary": "Finextra & Volante release the sixth edition of The Payments Modernisation Survey — This year’s 'Payments Modernisation Survey 2026’, offering a 2026 snapshot of the banking industry's payments modernisation agenda, is now available to download.",
+   "excerpt": "This year’s 'Payments Modernisation Survey 2026’, offering a 2026 snapshot of the banking industry's payments modernisation agenda, is now available to download."
+  },
+  {
+   "title": "Lumin Digital launches banking platform at 8 financial institutions - IBS Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlJqQ2gwbFFGSVUyUVlFQWNhZzhrVG44WjY1NUNMcTFCWUJZQ3h3akhqUUd6WHlkTTd4YVNzekUxbnFpcGQ1VGJ1eHp6VkZBazdGSk11YU0xZjc3UVYxdkc0YTZ5bk1rd3ZPdGdnRTdrRzhRQVNVLWZpeE9Sd2ptTUREU3pEOW01MC1vOVFROExzQjQ5MVY1bkowRUFEamwyVGJ6MDNVTjdydw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-18",
+   "ai_summary": "Lumin Digital launches banking platform at 8 financial institutions - IBS Intelligence — Lumin Digital launches banking platform at 8 financial institutions IBS Intelligence",
+   "excerpt": "Lumin Digital launches banking platform at 8 financial institutions IBS Intelligence"
+  },
   {
    "title": "Lloyds tackles data poverty with refurbished phones to help people access online services",
    "url": "https://www.finextra.com/newsarticle/48916/lloyds-tackles-data-poverty-with-refurbished-phones-to-help-people-access-online-services?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -255,6 +300,15 @@
    "date": "2026-12-17",
    "ai_summary": "Three Mobile partners with Cardlytics to launch bank-linked rewards scheme",
    "excerpt": "Three Mobile partners with Cardlytics to launch bank-linked rewards scheme Open Banking Expo"
+  },
+  {
+   "title": "PSD3 Adopted: Open Banking's 21-Month Countdown Begins - FinanceX Magazine",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmN5bHZJODJaNnlvTUVlN2hrN1Nud2FQWUJ5a2ExVFJsWllMY21rQ1QtWHU4VFhjSmtHN3JhQWZla1VXVDFUY1FILWJNRFJudnpyMXhqWjc4WnczdnBCNkFuY0U0Um9rMHZ5T2RFaFJURzE0X2pOSmQ4R2dUU292LUtoSldLZXltSG8xTEstQThrM0RWVXVJZnViWXp5YzBmVHR1bk1BYWJVcFhTcURPUXFKUkIwV1hjdkYtMXJB?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-17",
+   "ai_summary": "PSD3 Adopted: Open Banking's 21-Month Countdown Begins - FinanceX Magazine — PSD3 Adopted: Open Banking's 21-Month Countdown Begins FinanceX Magazine",
+   "excerpt": "PSD3 Adopted: Open Banking's 21-Month Countdown Begins FinanceX Magazine"
   },
   {
    "title": "Linxo cyberattack may have exposed banking data belonging to 400,000 users in France - Plataforma Media",
