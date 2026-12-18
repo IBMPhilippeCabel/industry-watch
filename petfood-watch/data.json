@@ -1,17 +1,71 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-18T12:11:00Z",
+ "updated": "2026-12-18T18:42:00Z",
  "briefing": {
-  "date": "2026-12-17",
-  "hook": "Pet food sector sees grant boosts, leadership shifts, and new product launches amid regulatory scrutiny.",
+  "date": "2026-12-18",
+  "hook": "Pet food news highlights tourism, new product launches, and regulatory approvals amid market expansion and M&A activity.",
   "categories": {
-   "📈 Market": "Campfire Treats receives a grant to expand operations while pet food contamination lawsuits and leadership changes reshape the market landscape.",
-   "⚖️ Regulation": "Corbion gains GRAS approval for algae‑derived Omega‑3 DHA oil and researchers uncover labeling discrepancies in mushroom‑based pet supplements.",
-   "💡 Innovation": "PetGev launches daily‑dose longevity chews, Maev offers shelf‑stable bone broth toppers, and new research links cat food types to distinct gut microbiomes.",
-   "🤝 M&A": "TRANSAVIA completes a large plant in Romania, i‑Tail acquires Phelps to grow its treats segment, and Royal Canin targets tripling its India business over five years."
+   "📈 Market": "Pet Supplies Plus opens a new store while Finfare expands seafood treats, reflecting retail growth and product diversification.",
+   "⚖️ Regulation": "Corbion gains FDA GRAS approval for algae-derived Omega‑3 DHA oil.",
+   "💡 Innovation": "Governments boost pet‑friendly tourism, new biscuit line debuts, longevity chews launch, and microbiome study links cat food types to gut diversity.",
+   "🤝 M&A": "TRANSAVIA completes Romania plant construction, and Royal Canin plans to triple its India business, signaling continued investment in pet food capacity."
   }
  },
  "articles": [
+  {
+   "title": "Brazilian and Mexican governments step up efforts to promote pet-friendly tourism",
+   "url": "https://globalpetindustry.com/news/brazilian-and-mexican-governments-step-up-efforts-to-promote-pet-friendly-tourism/",
+   "source": "Global Pet Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-18",
+   "ai_summary": "Brazilian and Mexican governments step up efforts to promote pet-friendly tourism — Traveling with pets is becoming an increasingly important consideration for consumers, creating new opportunities for the tourism and hospitality industries. Across the Americas, governments are introducing initiatives t…",
+   "excerpt": "Traveling with pets is becoming an increasingly important consideration for consumers, creating new opportunities for the tourism and hospitality industries. Across the Americas, governments are introducing initiatives t…"
+  },
+  {
+   "title": "Pet Supplies Plus announces new store in North Carolina",
+   "url": "https://www.petfoodprocessing.net/articles/21173-pet-supplies-plus-announces-new-store-in-north-carolina",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-18",
+   "ai_summary": "Pet Supplies Plus announces new store in North Carolina — The husband-wife team plans to open two additional Pet Supplies Plus locations in the Charlotte area.",
+   "excerpt": "The husband-wife team plans to open two additional Pet Supplies Plus locations in the Charlotte area."
+  },
+  {
+   "title": "Natoo introduces new Vitta by Natoo portfolio",
+   "url": "https://www.petfoodprocessing.net/articles/21172-natoo-introduces-new-vitta-by-natoo-portfolio",
+   "source": "Pet Food Processing",
+   "category": "💡 Innovation",
+   "date": "2026-12-18",
+   "ai_summary": "Natoo introduces new Vitta by Natoo portfolio — The new line will debut with its oven-baked Crunchy Biscuits for dogs.",
+   "excerpt": "The new line will debut with its oven-baked Crunchy Biscuits for dogs."
+  },
+  {
+   "title": "Finfare brings seafood-based treats to Hollywood Feed stores",
+   "url": "https://www.petfoodprocessing.net/articles/21171-finfare-brings-seafood-based-treats-to-hollywood-feed-stores",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-18",
+   "ai_summary": "Finfare brings seafood-based treats to Hollywood Feed stores — The expansion reflects the company’s commitment to making premium seafood-based nutrition more accessible to pet parents across the US.",
+   "excerpt": "The expansion reflects the company’s commitment to making premium seafood-based nutrition more accessible to pet parents across the US."
+  },
+  {
+   "title": "Oklahoma State University unveils upgrades to food processing center",
+   "url": "https://www.petfoodprocessing.net/articles/21170-oklahoma-state-university-unveils-upgrades-to-food-processing-center",
+   "source": "Pet Food Processing",
+   "category": "🤝 M&A",
+   "date": "2026-12-18",
+   "ai_summary": "Oklahoma State University unveils upgrades to food processing center — Through $6 million in funding, the facility holds new opportunities for food and agricultural industries.",
+   "excerpt": "Through $6 million in funding, the facility holds new opportunities for food and agricultural industries."
+  },
+  {
+   "title": "Evolving pet nutrition needs drive pet food M&A opportunities",
+   "url": "https://www.petfoodindustry.com/blogs-columns/pet-food-insights/article/16274692/evolving-pet-nutrition-needs-drive-pet-food-ma-opportunities",
+   "source": "Petfood Industry",
+   "category": "📈 Market",
+   "date": "2026-12-18",
+   "ai_summary": "Evolving pet nutrition needs drive pet food M&A opportunities — null",
+   "excerpt": "null"
+  },
   {
    "title": "Campfire Treats receives $19,000 grant to expand operations",
    "url": "https://www.petfoodprocessing.net/articles/21169-campfire-treats-receives-19-000-grant-to-expand-operations",

@@ -1,18 +1,108 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-18T12:11:00Z",
+ "updated": "2026-12-18T18:42:00Z",
  "briefing": {
   "date": "2026-12-18",
-  "hook": "Today’s banking pulse shows AI, regulatory shifts, and fintech growth reshaping the industry.",
+  "hook": "Banking moves amid cyber threats, AI costs, and regulatory shifts shape the day.",
   "categories": {
-   "💡 Innovation & Fintech": "Agentic AI highlights Canada’s open banking delays while software firms expand into finance, prompting banks to adopt new digital platforms like Lumin Digital and partnerships such as Lloyds‑Vodafone.",
-   "📈 Market": "Regulatory scrutiny rises as the DOJ probes JPMorgan’s Trump account closures, while the West Memphis bank’s data breach drives its stock to an 18‑month low.",
-   "💳 Payments & Digital": "Consumers shift to BNPL amid flat credit card spending, and Klarna settles FTC claims while Amex navigates cardholder retention after fee hikes.",
-   "⚖️ Regulation": "Regulators forecast AI rules, collaborate on cyber resilience, and push quantum‑readiness for smaller banks amid debates over debanking practices.",
-   "🤝 Strategy & M&A": "JPMorgan launches a $250 M ETF, Santander secures ECB approval for a Danish compromise, and Coinflow raises $42 M to expand internationally."
+   "💡 Innovation & Fintech": "Block settles for $964 M over AML lapses, while Amex and Fiserv push new card services and AI costs rise for Bank of America.",
+   "📈 Market": "Senator Warren criticizes OCC over a new banking license, and Chime hires Adam Meister as CFO amid equity incentives.",
+   "💳 Payments & Digital": "Consumers shift to BNPL as card spending flat, Klarna settles $16 M FTC case, and Meta faces Senate scrutiny over scam protection.",
+   "⚖️ Regulation": "EBA simplifies reporting and probes ESG credit risk, FCA fines Equifax for data access, and regulators collaborate with intelligence to boost cyber resilience.",
+   "🤝 Strategy & M&A": "Byline Bank expands with $66.5 M acquisition, Goldman Sachs launches a credit fund, and JPMorgan considers higher security spending amid rising cyber threats."
   }
  },
  "articles": [
+  {
+   "title": "Chicago’s Byline Bank set to vault over $10B mark with 2 deals",
+   "url": "https://www.bankingdive.com/news/byline-fnbc-66-million-acquisition-10-billion-assets-paracchini-chicago-illinois-wealth/886317/",
+   "source": "Banking Dive",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-18",
+   "ai_summary": "Byline Bank in Chicago is set to surpass $10 B in assets after acquiring FNBC Bank & Trust for $66.5 M and previously announced an $87.9 M deal. The acquisitions expand the bank’s presence in the western suburbs.",
+   "excerpt": "The lender will acquire FNBC Bank & Trust, in the city’s western suburbs, for $66.5 million. That’s on top of an $87.9 million deal the bank announced in October."
+  },
+  {
+   "title": "EBA E-mail alert 18 December, 2026",
+   "url": "https://www.eba.europa.eu/node/20379",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-18",
+   "ai_summary": "The EBA issued an email alert on 18 December 2026 about simplifying reporting requirements and inviting consultations.",
+   "excerpt": "EBA E-mail alert 18 December, 2026 Date 18/12/2026 Anonymous (not verified) Fri, 12/18/2026 - 17:00 News & Press The EBA delivers simpler, smarter and more proportionate reporting requirements Consultations Consultation …"
+  },
+  {
+   "title": "FCA fines Equifax for failing to protect consumer credit data",
+   "url": "https://www.finextra.com/newsarticle/48918/fca-fines-equifax-for-failing-to-protect-consumer-credit-data?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-18",
+   "ai_summary": "The FCA fined Equifax £781,000 for allowing an unregulated overseas firm access to UK consumer data. The fine reflects the regulator’s enforcement of data protection standards.",
+   "excerpt": "The UK's Financial Conduct Authority has fined Equifax £781,000 after it gave an unregulated overseas firm access to UK consumers’ data."
+  },
+  {
+   "title": "Block agrees $964m settlement over Cash App AML failures",
+   "url": "https://www.finextra.com/newsarticle/48917/block-agrees-964m-settlement-over-cash-app-aml-failures?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-18",
+   "ai_summary": "Block agreed to a $964 million settlement with the DOJ over allegations that Cash App failed to maintain effective anti‑money laundering measures. The settlement addresses violations of the Bank Secrecy Act.",
+   "excerpt": "Block has agreed a $964 million settlement with the US Department of Justice over allegations that its Cash App payments service violated the Bank Secrecy Act by willfully failing to maintain an effective anti-money laun…"
+  },
+  {
+   "title": "Amex, Fiserv expand ties",
+   "url": "https://www.paymentsdive.com/news/amex-fiserv-expand-ties/886303/",
+   "source": "Payments Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-18",
+   "ai_summary": "Amex and Fiserv plan to launch new card services and deepen integration for businesses, including through Clover.",
+   "excerpt": "The card company and the processor plan to introduce new card services and deepen the integration of Amex and Fiserv services for businesses, including via Clover."
+  },
+  {
+   "title": "Educational Systems Federal Credit Union Goes Live on Alkami's Digital Sales & Service Platform - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOVNhSUg2TnVOdkRsd2xyQVFsVlNCeWpkY2J6dlIycGhEMWV1eHllZld5b1kyUVBzQ3FIZnVEa3o4YkZTUXlkWHZ0R0ZNX1FTX0t2eWZnQmFpZDV6TFRBUHhKcVktN2VfamhhWWFCYzJyamFlTHNqRVdacTJXWjQxSkpuZ2EwVjNBaDBXSkxjQWUzSWxOUlNKbE5takZmbUE3cmh0UnhGNF82bFBBZmQ5RUhpMHI0UTlYMTZ4SDRqX0FwUUk5bFRLbTBsc2MxNnpwQ29NdzJSNm5ZSzIyVldVdzRJdWVUQVZpOGc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-18",
+   "ai_summary": "Educational Systems Federal Credit Union has launched Alkami’s digital sales and service platform. The rollout aims to enhance member experience and streamline operations.",
+   "excerpt": "Educational Systems Federal Credit Union Goes Live on Alkami's Digital Sales & Service Platform TradingView"
+  },
+  {
+   "title": "Goldman Sachs' Hope: Debut credit fund latest step in buildout of leading multi-strategy business - PEI Secondaries Investor",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM284OC1kTUJKSkgyczU1VXltaUNRQnZmV2RrY0JuZU5UU0tocXFYY21lUzJCQ25zcGRUUndLRUIzRjV0R0gwY1VYR2ZKU3RHWnRLQVYwZnc3cFI5NGpBdi1EZVYtNWZBVzQ4YjFKTUhiWTdPSkJMdWVoajh1Z3FIVENsZkpLMFhvVW52emh3dTZUUUpOWnlUaFpKdkZfSDg1ekFFVGlzVnBPWEtENkQtRXZnbVI3NERMT29BNWROMzlxUTNYbXFJYTgyeEtmaDVGdXc?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-18",
+   "ai_summary": "Goldman Sachs announced the launch of a credit fund as part of its multi‑strategy business expansion.",
+   "excerpt": "Goldman Sachs' Hope: Debut credit fund latest step in buildout of leading multi-strategy business PEI Secondaries Investor"
+  },
+  {
+   "title": "Post-Quantum Cryptography and Digital Banking Security: A Conversation with Q2’s CTO & COO | Investor Briefing - Business Wire",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQTQ0NjNSMnpJMVVUR0lHM0pDNy1ndGhfRTctRzN1akpsTmYtNlRCUlVObVVpMG54V013eVI2X3Q2VWJIWlpSaVN5UmJGbjNpR1N1VjlMM3hsVkxPS0RZX09HUUFELS1mTnVsUjJtbE1jdXIxN2d1VEF3dldkOTkwV19Jb1lrcEN6NXREZDU2UkZ6cE12MFBlb3l5UHdkZVltYVJ4Yk94QnVuMTlScFZTMzM4OExiekxuNVp3RW4wX2cwQlJKV3FkWkZCMVBPcEU0RFp1bHN6OXpjU3F3dU5WVEZwZ2EydnFmck1jWUg0OFVBcnc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-18",
+   "ai_summary": "A conversation with Q2’s CTO and COO discusses post-quantum cryptography and its impact on digital banking security. The interview explores strategic priorities for protecting banking infrastructure.",
+   "excerpt": "Post-Quantum Cryptography and Digital Banking Security: A Conversation with Q2’s CTO & COO | Investor Briefing Business Wire"
+  },
+  {
+   "title": "BofA’s Moynihan: AI delivers, but defending against it costs",
+   "url": "https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279/",
+   "source": "Banking Dive",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-18",
+   "ai_summary": "Bank of America’s CEO Brian Moynihan noted that AI delivers benefits but defending against it costs about $1 for every $3 spent. He highlighted the challenge of balancing AI adoption with cost control.",
+   "excerpt": "Bank of America is “spending about $1 on every three defending ourselves,” CEO Brian Moynihan said this week, adding that’s “not the greatest business model.”"
+  },
+  {
+   "title": "ICYMI fintech funding round-up: GoDutch, Acclaim, Starlight, and more - FinTech Futures",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjhnN2ZYODNvTEV3dEE3ZmpMdDBWcWZRWEpaUEpXRmRkNDByVE1HNVA5WmJ1VGkwWTZoWnM3NExXNmVpblprb3hWQUhIQm5mMTlmUUdWSDU1LUNkMUdSenZNdS1aRm1PcEtsVHdpdU9Xb25qc2Qtc3NidE9Zay1vQ1JfRl9CUlRJdERuZEJIdXZBcGNuTm5adHl5SnU0LXVDSlVwVEFqWVFDd2I0c3YtMzZabWVoRHVnR05hWA?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-18",
+   "ai_summary": "The fintech funding round-up covers recent investments in companies such as GoDutch, Acclaim, and Starlight. The article summarizes key deals and trends in the fintech investment landscape.",
+   "excerpt": "ICYMI fintech funding round-up: GoDutch, Acclaim, Starlight, and more FinTech Futures"
+  },
   {
    "title": "Opinion: Agentic AI is exposing the cost of Canada’s open banking delays - BetaKit",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkgxV0Y3Y1Zta1ZhOWYxcGJKb3ZyUnhMd2hnXzFBNzJHV0c1bHR5Z0JiaUlHWnFDbXlYOXFwZ2pzU214bHBNbjJuNjB6dTd5cnAycDNJYUY1YllqVWl4ZGpVU0xKM0tiSEFTaVl3emxxaWxmMjdCaG5NbGFlcEc2VmhRUzV4dEJhaHhB?oc=5",
@@ -57,6 +147,33 @@
    "date": "2026-12-18",
    "ai_summary": "Lumin Digital launches banking platform at 8 financial institutions - IBS Intelligence — Lumin Digital launches banking platform at 8 financial institutions IBS Intelligence",
    "excerpt": "Lumin Digital launches banking platform at 8 financial institutions IBS Intelligence"
+  },
+  {
+   "title": "JPMorgan Targets July 2024 for Post-Quantum Encryption Amid AI Threats - Global Banking & Finance Review",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYndob01BMURWVTdqVkNGYXJycWFDZl93YWJrMmhtSDRjZ19ZLUlFc0t3U09ndWRVQU5jRUd3ZDBXSl8wUWZVRWZfWmxsaGNnM0dPR3ZfN1ZNSjBzYTZuTWZkUzZpSGxkT29RTFc1aUdJa0UtQmROaDIxd3RnNkdsYW1kbm5ueUlWRG5SZzBzVGtDZzBkZWVGZUpaVQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-18",
+   "ai_summary": "JPMorgan plans to implement post-quantum encryption by July 2024 to address AI-driven security risks. The move reflects a proactive stance on emerging cryptographic threats in global banking.",
+   "excerpt": "JPMorgan Targets July 2024 for Post-Quantum Encryption Amid AI Threats Global Banking & Finance Review"
+  },
+  {
+   "title": "Goldman Sachs Poised to Close Out 2026’s M&A Boom on Top - The Daily Upside",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSjdzbmFucWRDV1RudGJVWXhaRmxOdFNkdHZyQzNaNThlR0VtWFpkUTdsU1QxLW00NEJZMWpXWkp4S25FZ0ZtTG16S0ROUzR0NWxLV0hrN0h3ZHgydHRRdkRURjhJVzFTVlFYdnZKSTd1dVBSVmF0WmVmc002Zm5ORjg2NHZsclp6Q3RRejJpMUhnZ0lYLS1KWGVmR1dPcHdJbDc4OA?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-18",
+   "ai_summary": "Goldman Sachs is positioned to conclude the 2026 M&A boom at a high level.",
+   "excerpt": "Goldman Sachs Poised to Close Out 2026’s M&A Boom on Top The Daily Upside"
+  },
+  {
+   "title": "China-linked cyber threats put US banks on edge, JPMorgan ready to spend more on security: Report - Firstpost",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN1l4dXBNSUl1Vm41cTFiUC1PbzFfT1VrQkNTamhzNjZmaS0yRkJ6bnozaU5YOUE0czdneFRTN3dfejE0TDhrRjVZNWxaSWJ6SXBYLTFjNDV2NU5GNjZkcWpHbEZSYjRMMWpVNWtUaDhrbmYyXzhkNlJ3N3hqSUxuMThsbTFDREdPVjYwSVFtZjhxdDZkTTJ6UlFrS09neXBSZHZRajZhX1RsZS1fdlZiNWhIVlRwSzY0YzN1OFJnS3BQNmNOamg2eWtaNkYzNk1TX05zWWdMWdIB3AFBVV95cUxPQXVjWV9TSGNtcFlxTzRiczNQOFo2UkNDZlZFR0JhTk9IMUpsZTN5LThhZWVQcl9kcDFWdFFvc0hCSlpqd3VjNEJmcDlpdHVhOFgxajAtWkRVQ0tDRFhKRmZlTURrdFY2ZDhWSkVxQ2pheFdqQnVGUWhPb2NadGRtTngzMnFHT1dBcDUxdWJRYTZWVzRQOE52Mm56OF9WSlpRbTVpOGk0WG9EMFBQdGZQZmVVaEhZdEstcGFJNzQ2cUxJYl9Fbjc0MFhuV2RWcGhDQmVDRmFod3QzNGFW?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-18",
+   "ai_summary": "China-linked cyber threats are increasing pressure on U.S. banks, prompting JPMorgan to consider higher security spending. A report highlights the growing concern over foreign cyber activity in the financial sector.",
+   "excerpt": "China-linked cyber threats put US banks on edge, JPMorgan ready to spend more on security: Report Firstpost"
   },
   {
    "title": "Lloyds tackles data poverty with refurbished phones to help people access online services",
@@ -203,6 +320,15 @@
    "excerpt": "Revolut has launched its first credit cards in the UK as it continues its assault on traditional high street lenders."
   },
   {
+   "title": "Meta slammed over scam ads",
+   "url": "https://www.paymentsdive.com/news/meta-slammed-over-scam-ads/886176/",
+   "source": "Payments Dive",
+   "category": "💳 Payments & Digital",
+   "date": "2026-12-17",
+   "ai_summary": "Meta was criticized at a Senate hearing for insufficient action against scammers using its platform.",
+   "excerpt": "The social media company was dinged at a Senate hearing for not taking more steps to stop scammers committing fraud via its platforms."
+  },
+  {
    "title": "Tampa Bay Federal Credit Union picks Alkami platform - The Paypers",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaC16QXFYZmowc0RSWXZPY3RXWXlKTXVwWkQwRmgxbkE5NnQ5YTBtVVg3eXBjSjhsZ3hjWG4yRG5VY0k3MS1UektXc0dETmV3UFAyZXk4dXFmNXN3UWdQaWo0ZzFjZWFRa0R0QWhLX0FqYVJ3OUN2VTYwRGVhS3ctMV9FTzJZUEVDeWV3LUJmbFdzWGU5bUVvVnVjZ0tBNDRMOG9z?oc=5",
    "source": "Banking Tech & AI (Google News)",
@@ -210,6 +336,15 @@
    "date": "2026-12-17",
    "ai_summary": "Tampa Bay Federal Credit Union picks Alkami platform - The Paypers",
    "excerpt": "Tampa Bay Federal Credit Union picks Alkami platform The Paypers"
+  },
+  {
+   "title": "Codebase secures $5m Shorooq facility to expand digital banking and AI - Retail Banker International",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLWdrSkJyZEZQQjVaTFVFaFhMb0NhVksyWTlFRzNreUkxT1lTNm83SlZySXpOZUVILTNMLTZObEttbkFpakkyb0JXSzgzYms2d1VqYUFEU2NlWE5DbVRyZk1XeUUyMzk1N2t4cjE5WGZ2Y2UyR2hJQlB4Q0FES3AyV0t5dnctWmdBVkFsb29kZEpQOUJtbnJwcEQ3amlDSTVFTWtfNFhlXzBKc1JVc2dCZDdlMG5oX09v?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-17",
+   "ai_summary": "Codebase has secured a $5 million facility from Shorooq to expand its digital banking and AI initiatives. The funding supports the company’s growth and technology development efforts.",
+   "excerpt": "Codebase secures $5m Shorooq facility to expand digital banking and AI Retail Banker International"
   },
   {
    "title": "Can HSBC's Simplification Strategy Strengthen Its Financial Reporting? - TradingView",
@@ -255,6 +390,24 @@
    "date": "2026-12-17",
    "ai_summary": "Klover Holdings plans to launch Dap (Divide Any Purchase), a new buy‑now‑pay‑later service that extends BNPL beyond the checkout page.",
    "excerpt": "Klover Holdings, Inc. (“Klover”), a financial technology company focused on helping consumers manage their everyday finances, today announced plans to launch Dap (Divide Any Purchase), a new buy now, pay later (“BNPL”) p…"
+  },
+  {
+   "title": "NatWest opens Nectar credit card to new customers",
+   "url": "https://www.finextra.com/pressarticle/111998/natwest-opens-nectar-credit-card-to-new-customers?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-17",
+   "ai_summary": "NatWest launched a new Nectar credit card for customers, emphasizing small extras that enhance the Christmas experience. The initiative is part of the bank’s strategy to attract new clients.",
+   "excerpt": "From festive lighting and decorations to a favourite seasonal treat, it’s often the little extras that help make Christmas special. New research from NatWest reveals the small touches Brits value most, and how building N…"
+  },
+  {
+   "title": "Latvijas Banka issues payment institution license to Baltic Pay SIA",
+   "url": "https://www.finextra.com/pressarticle/111997/latvijas-banka-issues-payment-institution-license-to-baltic-pay-sia?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-17",
+   "ai_summary": "Latvijas Banka issued a payment institution license to Baltic Pay SIA, allowing the company to operate as a payment institution. The decision was made by the Supervision Committee on 15 December.",
+   "excerpt": "On 15 December, the Supervision Committee of Latvijas Banka decided to issue a licence to Baltic Pay SIA to operate as a payment institution."
   },
   {
    "title": "Woori Bank joins CLSSettlement",
@@ -867,6 +1020,15 @@
    "date": "2026-12-15",
    "ai_summary": "Lloyds Banking Group and Ordnance Survey are developing an AI-powered property address matching system to streamline mortgage applications and onboarding.",
    "excerpt": "Lloyds Banking Group has teamed up with UK mapping agency Ordnance Survey to develop an AI-powered property address matching system designed to smooth mortgage applications and customer onboarding."
+  },
+  {
+   "title": "Innovating with our ecosystem - Groupe BNP Paribas",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53YUZUQThEN2pLQUxpSlZtb2Y3a09VbG9fbll2Z3E2RnJJMVRfdURsQ2ZVenJ3MndvX280MnNlcVpTU3RaNGRzaU1FV3p0MGllWFp0bm44QTBDajd3X0RodDJPS1RlNmc2Y0tKQ3pLSVR4OXZ4bVBqQnQ0c2tQUQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-15",
+   "ai_summary": "Groupe BNP Paribas focuses on innovation within its ecosystem.",
+   "excerpt": "Innovating with our ecosystem Groupe BNP Paribas"
   },
   {
    "title": "Sudan Litigation: Key points of BNP Paribas' position - Groupe BNP Paribas",
