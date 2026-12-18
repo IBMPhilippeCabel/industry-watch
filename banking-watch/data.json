@@ -1,18 +1,36 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-18T18:42:00Z",
+ "updated": "2026-12-18T23:30:00Z",
  "briefing": {
   "date": "2026-12-18",
-  "hook": "Banking moves amid cyber threats, AI costs, and regulatory shifts shape the day.",
+  "hook": "AI, regulation, and cyber threats dominate banking headlines as firms navigate growth, compliance, and security challenges.",
   "categories": {
-   "💡 Innovation & Fintech": "Block settles for $964 M over AML lapses, while Amex and Fiserv push new card services and AI costs rise for Bank of America.",
-   "📈 Market": "Senator Warren criticizes OCC over a new banking license, and Chime hires Adam Meister as CFO amid equity incentives.",
-   "💳 Payments & Digital": "Consumers shift to BNPL as card spending flat, Klarna settles $16 M FTC case, and Meta faces Senate scrutiny over scam protection.",
-   "⚖️ Regulation": "EBA simplifies reporting and probes ESG credit risk, FCA fines Equifax for data access, and regulators collaborate with intelligence to boost cyber resilience.",
-   "🤝 Strategy & M&A": "Byline Bank expands with $66.5 M acquisition, Goldman Sachs launches a credit fund, and JPMorgan considers higher security spending amid rising cyber threats."
+   "💡 Innovation & Fintech": "Glia’s new board hire signals AI revenue growth, while Block’s $964 million settlement underscores anti‑money‑laundering scrutiny.",
+   "📈 Market": "Regulators target banks, with the OCC and FCA tightening oversight, as cyber incidents push stocks lower and new leadership moves reshape the market.",
+   "💳 Payments & Digital": "BNPL use rises as credit card spending stalls, and Klarna settles FTC claims, reflecting shifting consumer payment preferences.",
+   "⚖️ Regulation": "Dutch neobank bunq clears Canadian hurdles, the EBA simplifies reporting, and regulators tighten data protection and cyber resilience measures.",
+   "🤝 Strategy & M&A": "Byline Bank’s acquisitions expand its footprint, Goldman Sachs launches a credit fund, and JPMorgan considers higher security spending amid rising cyber threats."
   }
  },
  "articles": [
+  {
+   "title": "Glia Appoints CX Pioneer Paul Jarman to Board as Banking AI Revenue Surpasses $100M - FF News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUlJRms4LVd1UURuUlotUk5HYnQxLVdpdHBHamJ0NkFya3lhZzIyWHBMQWZVREsydk1sb3lYUmw3bUFHcnVMMXVNanY2M2d0VVlETWowRHJ1V3ZvZ2pmSGZRbmZ5TkZNMzdHX0J5YlFySmNGS3cyS0tHNkdNUXZrRlVxUjcya1RfZmdiV3NwaXN0d2hXUzB5Z1JwdlVwU3lYVlZHdEktSFRjZUo4bnFReWZHYw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-18",
+   "ai_summary": "Glia has appointed CX pioneer Paul Jarman to its board as its banking AI revenue surpasses $100 million.",
+   "excerpt": "Glia Appoints CX Pioneer Paul Jarman to Board as Banking AI Revenue Surpasses $100M FF News"
+  },
+  {
+   "title": "Bunq wins regulatory green light in Canada",
+   "url": "https://www.finextra.com/newsarticle/48919/bunq-wins-regulatory-green-light-in-canada?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-18",
+   "ai_summary": "Dutch neobank bunq has cleared its first regulatory hurdles in Canada and is preparing to enter the Canadian market.",
+   "excerpt": "Dutch neobank bunq is preparing to enter the Canadian market having cleared its first regulatory hurdles in the country."
+  },
   {
    "title": "Chicago’s Byline Bank set to vault over $10B mark with 2 deals",
    "url": "https://www.bankingdive.com/news/byline-fnbc-66-million-acquisition-10-billion-assets-paracchini-chicago-illinois-wealth/886317/",
@@ -39,6 +57,15 @@
    "date": "2026-12-18",
    "ai_summary": "The FCA fined Equifax £781,000 for allowing an unregulated overseas firm access to UK consumer data. The fine reflects the regulator’s enforcement of data protection standards.",
    "excerpt": "The UK's Financial Conduct Authority has fined Equifax £781,000 after it gave an unregulated overseas firm access to UK consumers’ data."
+  },
+  {
+   "title": "HSBC: Porsche AG's New Strategy 'Cause for Optimism' Amid 'Tough' FY27 - marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWEIwX0o5M0ZpMjZfV2VNZWVhSzlEamZzLVViWklVTS1CSHI4Wm9jalVKNTVsSm9wd0VoWkRJWVhKODN6dDE4VXJEY1BvQy1HSXRkTFp2Znd6WnBWRjdyTXZyNzVJM29xdGhmVHgzalFxTDBPMmRKS3ZrazFaV2lYVjl3dlhFRWNPekRpTjZPTjFKYm1tYnM0MGt1dDJVQklPanVvOXRDWm45RkVXYThqY1VXZ2hKaDM4bEE?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-18",
+   "ai_summary": "HSBC reports that Porsche AG’s new strategy is a cause for optimism despite a tough FY27 outlook.",
+   "excerpt": "HSBC: Porsche AG's New Strategy 'Cause for Optimism' Amid 'Tough' FY27 marketscreener.com"
   },
   {
    "title": "Block agrees $964m settlement over Cash App AML failures",

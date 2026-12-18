@@ -1,14 +1,14 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-18T18:42:00Z",
+ "updated": "2026-12-18T23:30:00Z",
  "briefing": {
   "date": "2026-12-18",
-  "hook": "Mars Corp focuses on agency review for Kellanova and launches limited‑edition M&M’s comic promotion today.",
+  "hook": "Mars Corp focuses on agency review for Kellanova and expands Pringles production while M&M’s launches a limited‑edition comic promotion.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Mars Snacking is reviewing its creative agency for Kellanova brands in the U.S., assessing performance and output.",
-   "🐾 Petcare & Royal Canin": null,
-   "🍫 Snacking & FMCG Market": "M&M’s is distributing 10,000 limited‑edition 'Avengers: Doomsday' comic books at selected theaters as a film‑linked promotion.",
-   "⚡ Tech & Operations": null,
+   "🤝 Mars Corporate & M&A": "Mars Snacking is reviewing its creative agency for Kellanova brands in the U.S. to assess performance and output.",
+   "🐾 Petcare & Royal Canin": "Royal Canin showcased an ABC special on AKC champions.",
+   "🍫 Snacking & FMCG Market": "M&M’s is distributing 10,000 limited‑edition 'Avengers: Doomsday' comic books at selected theaters as part of a film tie‑in promotion.",
+   "⚡ Tech & Operations": "Pringles factory upgrade by Siemens and Kellanova is underway.",
    "🌱 Sustainability & Sourcing": null
   }
  },
@@ -21,6 +21,15 @@
    "date": "2026-12-18",
    "ai_summary": "Mars Snacking has announced a review of its creative agency for Kellanova brands in the United States. The initiative focuses on evaluating agency performance and creative output for the Kellanova portfolio.",
    "excerpt": "Mars Snacking launches creative agency review for Kellanova brands Campaign US"
+  },
+  {
+   "title": "How To Make Giant Levain-Style M&M's Cookies At Home - Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcjNPRzZQR19ZczBuZURqRHZMcXd6LUVJZnNhRTJpY0JTTXNxYTNSc2JkTF9zWlo3eEhCcjZuWlZ0LUxNcENNRWtlZ19GV0ZhWEU1b2lXcC1qZzVxVnp0V0FubXc2LWxKbjRKQWtaYXEwV3JpZktraHNlQ1dRTnkwU3ZpWQ?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-18",
+   "ai_summary": "This article explains how to bake large Levain-style cookies with M&M's. It provides step-by-step instructions for creating the cookies at home.",
+   "excerpt": "How To Make Giant Levain-Style M&M's Cookies At Home Yahoo"
   },
   {
    "title": "M&M's Is Giving Away 10,000 Limited-Edition 'Avengers: Doomsday' Comic Books at Just 5 Theaters - Yahoo",
