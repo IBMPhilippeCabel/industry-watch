@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-17T23:25:00Z",
+ "updated": "2026-12-18T04:28:00Z",
  "briefing": {
-  "date": "2026-12-17",
-  "hook": "AI‑driven banking shifts, from startup dominance to regulatory scrutiny, while fintech expands and payments evolve.",
+  "date": "2026-12-18",
+  "hook": "Today’s highlights show fintech firms expanding reach, banks facing regulatory scrutiny, and markets reacting to cyber incidents and new leadership moves.",
   "categories": {
-   "💡 Innovation & Fintech": "JPMorgan and Mercury lead startup banking, Airwallex opens a UK hub, Nubank launches AI agents, HSBC blocks AI access to accounts.",
-   "📈 Market": "Senator Warren criticizes OCC over a new bank license, Chime hires a CFO with a large equity award, a bank’s cyber breach drops its stock.",
-   "💳 Payments & Digital": "Consumers favor BNPL as card spending stalls, Klarna settles FTC claims, Amex retains Platinum holders amid fee hikes, Google’s YouTube checkout raises payment questions.",
-   "⚖️ Regulation": "Regulators collaborate with intelligence to boost cyber resilience, DOJ reports debanking of Trump without legal violations, Senator Warner pushes quantum‑readiness for banks.",
-   "🤝 Strategy & M&A": "JPMorgan launches a $250M ETF, Santander secures ECB approval for a strategy, HSBC considers simplification, and a bank faces a complaint citing OCC findings."
+   "💡 Innovation & Fintech": "Lloyds partners with Vodafone and others to give refurbished phones to digitally excluded people, while JPMorgan and Mercury dominate startup banking with 74% share.",
+   "📈 Market": "A cyber incident at a West Memphis bank drove its stock to an 18‑month low, prompting a review of compromised files.",
+   "💳 Payments & Digital": "Consumers across income levels are shifting to BNPL services as credit card spending stays flat during the holidays.",
+   "⚖️ Regulation": "Regulators and intelligence agencies are collaborating to share information with banks to strengthen cyber resilience.",
+   "🤝 Strategy & M&A": "JPMorgan launches a $250 million JUSE ETF on Nasdaq, while Santander secures ECB approval to use a Danish compromise for its operations."
   }
  },
  "articles": [
+  {
+   "title": "Lloyds tackles data poverty with refurbished phones to help people access online services",
+   "url": "https://www.finextra.com/newsarticle/48916/lloyds-tackles-data-poverty-with-refurbished-phones-to-help-people-access-online-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-18",
+   "ai_summary": "Lloyds Banking Group partners with Vodafone, Crisis, and Madlug to provide refurbished smartphones and mobile connectivity to help digitally excluded individuals access online services.",
+   "excerpt": "Lloyds Banking Group is working with Vodafone, Crisis and Madlug to help people facing digital exclusion get online and stay connected, providing around 500 refurbished smartphones alongside six months of mobile connecti…"
+  },
   {
    "title": "JPMorgan and Mercury Dominate Startup Banking with 74% Market Share, Kruze Research Finds - FF News",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQanh6TjhXSVlKdTNxOHU0OHVFMUdlQ2RSMWNYbFN1UUxUSzZHWlNyQlZUYXYtclhNSHhvd21ZOGZQVkRXd2xiOV9UTlBUdVpzN1pZdmpqLWtjZ2Z2cnoxX1Y0aF85dzNjak9qN2RZMmRHNkMzSlBFbzlabTZ3MUtmX25DX1BTNVpDeEpBVTI3blNlSkxibm5wZEhEcEtURFpLU1pXUGI3MW5LcW80X1p3MUt3RQ?oc=5",
@@ -4395,24 +4404,6 @@
    "date": "2026-11-18",
    "ai_summary": "",
    "excerpt": "EBA E-mail alert 18 November, 2026 Date 18/11/2026 Anonymous (not verified) Wed, 11/18/2026 - 17:00 News & Press ​The EBA reports growing market share of third-country bank subsidiaries in the EU and reduced foreign curr…"
-  },
-  {
-   "title": "Digital Banking Must Keep Pace With Changing Customer Expectations - Forrester",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaVJabXFNaVM1YUw2Z3c3YWR2QVBPd0lFUWF4bjJSUk5WN3lKNjg5SWdiU3dTSVJVMFBSRDk2VVFTUDFLM2JsN0doeHJGSGhSZjJkdkQ5T2ptdnBKN095dlNvems0ZmgxM2tRWTJtQTBRVnIzdzVBT2FwX0Fpa2hDNFRDVF92Ql9iY2hYN2hCdmNWSkxDVTFIS2hjdkJvM2NB?oc=5",
-   "source": "Banking Tech & AI (Google News)",
-   "category": "💡 Innovation & Fintech",
-   "date": "2026-11-17",
-   "ai_summary": "Digital Banking Must Keep Pace With Changing Customer Expectations",
-   "excerpt": "Digital Banking Must Keep Pace With Changing Customer Expectations Forrester"
-  },
-  {
-   "title": "JPMorgan names next CFO - Banking Dive",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFN6eHA4R21PNGxxMEt4VzBza3JacUlVMEFnMURNVVFOXzIya3EyLTlqazcxSlhSNnZzV09ITERRSkMtNjVhQXYzTGdVbzIzekhacjdzNHFRVVNnSXdCY3QzV0l3bWItRFVFSWRtdjdyX0RaZE1lWDd1c3ZqNjhmTHVjdFJVWmpNS01vTGxwT2VfdDFUWjRvODFBdDh5Ym8?oc=5",
-   "source": "Banking M&A & Strategy (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-17",
-   "ai_summary": "JPMorgan has announced the appointment of a new Chief Financial Officer, as reported by Banking Dive. The move marks a leadership change within the bank’s finance department.",
-   "excerpt": "JPMorgan names next CFO Banking Dive"
   }
  ]
 }
