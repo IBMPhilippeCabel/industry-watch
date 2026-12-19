@@ -1,15 +1,15 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-19T04:21:00Z",
+ "updated": "2026-12-19T11:39:00Z",
  "briefing": {
-  "date": "2026-12-18",
-  "hook": "AI, regulation, and cyber threats dominate banking headlines as firms navigate growth, compliance, and security challenges.",
+  "date": "2026-12-19",
+  "hook": "AI growth, regulatory shifts, and strategic moves shape banking landscape.",
   "categories": {
-   "💡 Innovation & Fintech": "Glia’s new board hire signals AI revenue growth, while Block’s $964 million settlement underscores anti‑money‑laundering scrutiny.",
-   "📈 Market": "Regulators target banks, with the OCC and FCA tightening oversight, as cyber incidents push stocks lower and new leadership moves reshape the market.",
-   "💳 Payments & Digital": "BNPL use rises as credit card spending stalls, and Klarna settles FTC claims, reflecting shifting consumer payment preferences.",
-   "⚖️ Regulation": "Dutch neobank bunq clears Canadian hurdles, the EBA simplifies reporting, and regulators tighten data protection and cyber resilience measures.",
-   "🤝 Strategy & M&A": "Byline Bank’s acquisitions expand its footprint, Goldman Sachs launches a credit fund, and JPMorgan considers higher security spending amid rising cyber threats."
+   "💡 Innovation & Fintech": "Glia’s board addition and $100m AI revenue highlight banking AI’s rapid growth, while Block’s $964m settlement underscores AML compliance challenges.",
+   "📈 Market": "Senator Warren’s critique of OCC’s license approval and Adam Meister’s CFO move at Chime signal regulatory scrutiny and talent shifts amid market uncertainty.",
+   "💳 Payments & Digital": "Meta faces Senate scrutiny over scam protection, BNPL use rises as card spending flat, and Klarna settles FTC case for $16m.",
+   "⚖️ Regulation": "Dutch neobank bunq clears Canadian hurdles, while regulators push reporting simplification, data protection fines, and cyber resilience collaboration amid AI regulation debates.",
+   "🤝 Strategy & M&A": "Byline Bank’s asset surge from acquisitions, Goldman Sachs’ credit fund launch, and JPMorgan’s cyber‑spending concerns illustrate a dynamic M&A and security landscape."
   }
  },
  "articles": [
@@ -669,6 +669,15 @@
    "date": "2026-12-16",
    "ai_summary": "Google’s Gemini AI agent now has the capability to make purchases for users as part of a broader update to compete with Meta’s Muse and OpenAI’s Dots.",
    "excerpt": "Google has given its Gemini AI agent the ability to make purchases for users as part of a wider revamp designed to help it compete with Meta's Muse and OpenAI's Dots."
+  },
+  {
+   "title": "U.S. Attorney's Office Releases Debanking Report Finding President Trump and Other Americans Lost Financial Services Based on Political or Religious Views - Department of Justice (.gov)",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1RsbG1PLWhrcWdhVWM5OUw0NWg1MWpIMEh1VGlLTk5oMGttZGpra2ZvTjg4OHJqYnJPdTJ6alJhRlpOQ3k4c3FkMWJ2Nlc0N2h0aWpQU3NHZXktMXZjRm9scjE0QkxEME1SblBZTTh3RDRqdTJzRGlLYVdTOHEzM2tKRTBrSVU1WGd3SUYzenZZeTd6bjZoSzFpbDlGUFVuY05pdkFIUFVGZ0lhY3N3dm9aWHY?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-16",
+   "ai_summary": "The U.S. Attorney's Office released a debanking report indicating that President Trump and other Americans lost financial services due to political or religious views. The report was issued by the Department of Justice and highlights concerns about discrimination in banking services.",
+   "excerpt": "U.S. Attorney's Office Releases Debanking Report Finding President Trump and Other Americans Lost Financial Services Based on Political or Religious Views Department of Justice (.gov)"
   },
   {
    "title": "Klarna pays $16m to settle FTC buyer protection case",
