@@ -1,18 +1,90 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-19T16:41:00Z",
+ "updated": "2026-12-19T20:59:00Z",
  "briefing": {
   "date": "2026-12-19",
-  "hook": "Global beverage market sees cross‑border deals, regulatory shifts and premium focus amid rising health scrutiny.",
+  "hook": "Day sees Heineken deepen F1 ties, a bulk Scotch deal, and Tilray’s Canadian takeover amid regulatory shifts.",
   "categories": {
    "🤝 Strategy & M&A": null,
-   "📈 Market": "Tilray’s acquisition of Carlsberg’s Canadian business, Dutch sugar tax overhaul, EU wine decline, Carlsberg hops sanctions and a German JV approval highlight regulatory and consolidation pressures.",
-   "🍸 Spirits & Premium": "Kanematsu’s bulk Scotch tie‑up with ThaiBev and Cobblestone’s launch of Akasha signal growth in premium whisky markets.",
-   "🍺 Beer & Brewing": "Carlsberg’s Canadian buy, hops sourcing controversy, and Radeberger’s Stuttgart JV approval underscore brewing sector consolidation and supply‑chain scrutiny.",
-   "💡 Innovation & No-Low": "Heineken’s pit‑wall bar contest and new whisky initiatives illustrate brand‑experience innovation and premium positioning."
+   "📈 Market": "Tilray’s purchase of Carlsberg’s Canadian business, Dutch sugar tax rollouts, EU wine consumption decline, RTD premium focus, Carlsberg hops sanctions, and a German JV approval shape the market.",
+   "🍸 Spirits & Premium": null,
+   "🍺 Beer & Brewing": "Carlsberg’s Canadian buy, a German Stuttgart joint venture, and a bulk Scotch tie‑up with Kanematsu illustrate brewing sector moves.",
+   "💡 Innovation & No-Low": "Heineken boosts F1 engagement with season tickets and a pit‑wall bar contest, while Kanematsu partners with ThaiBev for bulk Scotch sales and Cobblestone launches an Indian single malt."
   }
  },
  "articles": [
+  {
+   "title": "Lions star Jameson Williams was alleged victim of extortion plot by woman who brought assault case - New York Post",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN0ZmZmNmLXNRWlhUWnhoYVprbEZFUDJyZUduYkdwVGVGa0hEUXJ3eWYtSUFJU19aWWR5TzlIYUttT2kwNzU2RDg5czNkbm9FRHdWRm1mR2FyV0tJSExfaUJoQTlVSDhWUlM4ellTSDhJay1Yb2VzZ0wzNlpmNzU1cjlORU1XQzM0WVVNd1NkUUFkYXlsVThQTFhLeHVaOGlIUFBmSFhVaw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-19",
+   "ai_summary": "Lions star Jameson Williams was alleged victim of extortion plot by woman who brought assault case",
+   "excerpt": "Lions star Jameson Williams was alleged victim of extortion plot by woman who brought assault case New York Post"
+  },
+  {
+   "title": "Jameson Williams Still Expected to Play Sunday Night - NFL News | Fantasy Football - RotoBaller",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSjdOZmVTTWhlYVFDUDk0aGJ1N0F4MWI1Z2ZPQkt6QThlcXNvWkFTSEt0dkpCR2lIdklMQlJrdGJySnI4RURUSUJTQllJTkhhYk5kNklSRGg3UmkzMzgyUE5RMUpIbFJCT1dkeFo1YTRpSktuclNqQnM4aWktVVhaLWN4bnczU3U0UlpzTWczbHBUZFFLTEcyMVJMMlY2MXB2VTQ1cGFib29LMGlHdGtRYkd4ZlRKaHFpWnpPVFJ1STk4WjdGM0RQM3V3?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-19",
+   "ai_summary": "Jameson Williams Still Expected to Play Sunday Night",
+   "excerpt": "Jameson Williams Still Expected to Play Sunday Night - NFL News | Fantasy Football RotoBaller"
+  },
+  {
+   "title": "Jameson Williams’ Lawyer Claims the Lions WR Was Victim of a $10M Extortion Plot - EssentiallySports",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ25uSnN3N2RDalk1aHFzN0gtdUwzSElrWDltN0VaSTNUWGI5ZXlCQWhjM3d5X0h1TE44bzJZelhkVl8xNmRPUVR3UzNuTFRtYVE1amJKd2VqMzZaQ3hqTHpLSTVPNTVFZmRLU2ZYNnFtN3JZQzVZS0JvTkswV2ZnNUlrS2ZDMEhuVERrbmpNWHlsVTZxVTQ3ZFpfOHR4ZnF0N1UtaHAwXzVGR2E2YnVQYmVyZGN4S1Y0REp5U0hNS0ZSczJOZ0c5TFdDdkJhYjJiOG5Bbmg1TnpYeWxGbHpYYWhPRjY?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-19",
+   "ai_summary": "Jameson Williams’ lawyer claims the Lions WR was a victim of a $10 million extortion plot.",
+   "excerpt": "Jameson Williams’ Lawyer Claims the Lions WR Was Victim of a $10M Extortion Plot EssentiallySports"
+  },
+  {
+   "title": "Jameson Williams Reportedly The Victim Of Extortion, S-x Tape Released - NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONHJ2dTRrNG5CemlLMjBXQnI2WHBSZlc0SlJtd3FRdmlPVEhDMC1rNi1mdG1qVlJjZ2lwZldCQ0tROUVkTnhoM3FTVmxFLTVlUThTWmJYdHllcTdWeHRnUWc1Y0tZblV0MUtIcnZ4VTdXbFNuMWk2UWVRS1RGSkVFcVZ6bFNwZzRlR2Y0aVFtdl84VjMxTXI1TFJaUFVtNkZxbmtJTzltRXZ6aXVNQ1JuVFgxTU44SG5YMHE3NXMtVVAzb1NPM2ZpN1BEdThoNzZxdlE?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-19",
+   "ai_summary": "Jameson Williams Reportedly The Victim Of Extortion, S-x Tape Released",
+   "excerpt": "Jameson Williams Reportedly The Victim Of Extortion, S-x Tape Released NewsBreak: Local News & Alerts"
+  },
+  {
+   "title": "Lions WR Jameson Williams at the Center of Alleged $10 Million Extortion Case - Heavy.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1VDZ2dZeW1Pa1h1LUNVNGdYQUFfdDBSbFV6NHZ5djRyN284aW16M1F5ekJ3MGNaVzNrOFdZRVY0elNEc0hnRS1BYTA5MERCU1hMc2FhZDEyX1pDS2pIeXYtQnNfcEVkWkM1Q3hxdm0xOXB1MFhxbEpxdEg3TThkY1ZzTmFaWmFhOVFsYWtQaERKSVZR?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-19",
+   "ai_summary": "Lions WR Jameson Williams is at the center of an alleged $10 million extortion case.",
+   "excerpt": "Lions WR Jameson Williams at the Center of Alleged $10 Million Extortion Case Heavy.com"
+  },
+  {
+   "title": "Lions WR Jameson Williams Allegedly Victim of Sextortion Plot - Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdm01Ul9rOTZCSU1yOEJ1ZXFfXzJlX1lTZktnQUtDTHZtd1RvaGUxa0dJUFRfbDVxVk1IdXc1WEpxYXFvbzdlOEZJaVUxX09JUjNKdkZPRnJfNGhMazM2UDZJdHNNN3k0YzN0NEQxc1FqSTl4QmZuN0VoVDJwNnRHOXZKbWN6NWFpWncwUUNCZmFOaG1w?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-19",
+   "ai_summary": "Lions WR Jameson Williams is allegedly a victim of a sextortion plot.",
+   "excerpt": "Lions WR Jameson Williams Allegedly Victim of Sextortion Plot Yahoo Sports"
+  },
+  {
+   "title": "Jameson Williams sex video released in alleged sextortion plot - The Oakland Press",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQzgyU2ktWmp6QkowNC1fc2Z5QjUwbEowMTlnUXNhRXQ5XzlOa283bjhoWGtiUHdzSkJZby1TT3Q2QXUxblhmLWxvWEF6aGpVdzJ2Q3BQakZjQ3Fidi1aNVYtTHh1bTNob19UWXdPNDRjeUdOckljUnRzWVRncmM5alpQSnozR1JUbElWVnRhOGRRZGdhVnJ3Q3YyUHl4UnRJODh2TUYtYUxlUQ?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-19",
+   "ai_summary": "Jameson Williams sex video released in alleged sextortion plot",
+   "excerpt": "Jameson Williams sex video released in alleged sextortion plot The Oakland Press"
+  },
+  {
+   "title": "Lawyer of Lions’ Jameson Williams alleges extortion amid assault investigation - MLive.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON1loQkIzZ3Jxb09CY19UNFJUT0wyX3g1T0NuQVZWNTZMTW9McGhlT3BWYnFubzJXN2tLemZHRi1UaFpGdXdZQ3MxNTNjM0lERG5YMmd4MDRlR1I3MnpuWHRmU1hQUEJKYnJrM2o4aFZCeExyYTgxZUJIUVNTelFCSWpfZWFjN0ZNdkpZME95R1M0S0MwLTRnUzJQdWZWSnFaTjRz?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-19",
+   "ai_summary": "Lawyer of Lions’ Jameson Williams alleges extortion amid assault investigation",
+   "excerpt": "Lawyer of Lions’ Jameson Williams alleges extortion amid assault investigation MLive.com"
+  },
   {
    "title": "Lawyer Alleged Extortion in Jameson Williams Assault Probe - RG.org",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVkdGcDZ0c2JuV2NJdFdRWW92MTl5dnEwb01GOVl3Nzk1azFDWW9ULWoxUUZfYjh0TXNoOE5XUjVtV0hzbGphcXVLaUs4djZTRHFic1BtQktzU2VETkJoZE85Z0lsVmdZMWJYZU0yLXA5OTdqM3Fsa0QtOFl5TmFZTGs4X3hQLWR2bThEbWFEZHNvRVpRNE5NQkJVRVJoRDJOV0ZtejhpUQ?oc=5",
@@ -59,6 +131,15 @@
    "excerpt": "Jameson Williams’ Attorney Makes Explosive Allegation in New Report Yahoo Sports"
   },
   {
+   "title": "I’m backing the great British pub — by buying 300 of them - The Times",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUWc3bVN1Z3RPTjJyM3BVTFNwSTJNaS1weTJ0VFd0V0o1aFQtS21haWJob3lBR1Y3YWNabTktd0lhWGd4UUdVVjFoa3JoT3V4MWpDMlFqbGNKdUQ4eDA5cllmazFIOTR5ZXZPZXZyVTZhLWlpMlNBckFNaHpqSnY1MTE4blZ0TEpXNnVmUS10QTc1ZWF6eDl0QkdqR01EVG1qNmcxTjdJejhMeEx4cXpPVHBBRzVZdnQ4cXh5czVBZw?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-19",
+   "ai_summary": "The article discusses backing the great British pub by buying 300 of them.",
+   "excerpt": "I’m backing the great British pub — by buying 300 of them The Times"
+  },
+  {
    "title": "Lawyer says Detroit Lions WR Jameson Williams was victim of sextortion - Detroit Free Press",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSGxScHBmVlZaM2IydzF2c3NjcmRTZ3VwUV9xZFJHX0oyTF9uSXBINnpub2MtTFB6b3hjZVNwdG1VdlRtbjRnb1IxVEdmcHFNLUpfMWRzSGNPM29ta09VNThNZ29YNHJqbkRoUVdCXzFiaGh0NVdMSG1USEJnbE92Y2RaaVVlQnpQMDN0QnM4OW5mcjNCaUgwZnhJS2lLUlIwZzBxZVBBYjktd0hHY19IajRVaklDSUthSnBjYlAzQllYTXVBcHc?oc=5",
    "source": "Pernod Ricard & Heineken Watch (Google News)",
@@ -66,6 +147,15 @@
    "date": "2026-12-19",
    "ai_summary": "Lawyer says Detroit Lions WR Jameson Williams was victim of sextortion",
    "excerpt": "Lawyer says Detroit Lions WR Jameson Williams was victim of sextortion Detroit Free Press"
+  },
+  {
+   "title": "Win the F1® 2027 Season Ticket with Heineken - Formula 1",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ0Foa2NNTFQ3dThzSVVtNjNpV3dVZ3pNRl9rd2phbzJpa0lYbzNTSXM5VXVWXzlUcEliakQtMGp5anpUYzIzdGNiczlpUExzYTdXRzhtOUJELXNTVWw0WEpsLWN5TGY3WGJHTjdNM1plVnIwZFc2b0lvRmN4QXpvUHN5RHVGSXVnbkpVakprMThKWEhPYjBpQUhBZnFzc0hlLXc?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "💡 Innovation & No-Low",
+   "date": "2026-12-19",
+   "ai_summary": "Win the F1® 2027 Season Ticket with Heineken",
+   "excerpt": "Win the F1® 2027 Season Ticket with Heineken Formula 1"
   },
   {
    "title": "Week 15 Fantasy Football Start 'Em, Sit 'Em: Jameson Williams or DeVonta Smith? - Sports Illustrated",
