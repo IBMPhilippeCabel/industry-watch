@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-20T00:34:00Z",
+ "updated": "2026-12-20T07:44:00Z",
  "briefing": {
-  "date": "2026-12-19",
-  "hook": "AI, regulation, and strategic moves dominate the banking landscape today.",
+  "date": "2026-12-20",
+  "hook": "Today’s banking news highlights regulatory tightening, fintech settlements, and strategic moves across the industry.",
   "categories": {
-   "💡 Innovation & Fintech": "Glia’s new board hire signals a push toward AI‑driven banking revenue, while Block’s settlement underscores the cost of compliance in fintech.",
-   "📈 Market": "Senator Warren’s criticism of the OCC highlights ongoing scrutiny of banking licenses amid political shifts.",
-   "💳 Payments & Digital": "BNPL usage rises as consumers seek alternatives to flat credit card spending, while Klarna settles FTC claims for $16M.",
-   "⚖️ Regulation": "Dutch neobank bunq clears Canadian regulatory hurdles, and the EBA invites consultation on simplified reporting, reflecting a trend toward easing compliance.",
-   "🤝 Strategy & M&A": "Byline Bank’s acquisitions expand its suburban footprint, and Goldman Sachs’ credit fund launch signals continued strategic expansion."
+   "💡 Innovation & Fintech": "US banks face new Section 1033 rules on Open Banking APIs while Block settles a $964M anti‑money‑laundering case.",
+   "📈 Market": null,
+   "💳 Payments & Digital": "Meta was criticized at a Senate hearing for insufficient action against scammers using its platform.",
+   "⚖️ Regulation": "Regulators push simplification and enforcement, with bunq clearing Canadian hurdles and the FCA fining Equifax for data breaches.",
+   "🤝 Strategy & M&A": "Byline Bank expands with acquisitions, Goldman launches a credit fund, and JPMorgan targets post‑quantum encryption amid a robust M&A cycle."
   }
  },
  "articles": [
+  {
+   "title": "Open Banking APIs in the US: What Section 1033 Means for Banks, Aggregators and Apps - TechBullion",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2SzZHMUNQbjhWV2I0NDZOWlJrR0FZbWhIOTNSbG5ubC1tTjVRX1VvQlhFa2RNUjZ6em1rMzFkUXoxRE5wSjEyZ3p2ZU02Ym5CN09sTmd6VnZkY1IzTlh5alNKcXhyZGJId3c?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-19",
+   "ai_summary": "Open Banking APIs in the US: What Section 1033 Means for Banks, Aggregators and Apps",
+   "excerpt": "Open Banking APIs in the US: What Section 1033 Means for Banks, Aggregators and Apps TechBullion"
+  },
   {
    "title": "Glia Appoints CX Pioneer Paul Jarman to Board as Banking AI Revenue Surpasses $100M - FF News",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUlJRms4LVd1UURuUlotUk5HYnQxLVdpdHBHamJ0NkFya3lhZzIyWHBMQWZVREsydk1sb3lYUmw3bUFHcnVMMXVNanY2M2d0VVlETWowRHJ1V3ZvZ2pmSGZRbmZ5TkZNMzdHX0J5YlFySmNGS3cyS0tHNkdNUXZrRlVxUjcya1RfZmdiV3NwaXN0d2hXUzB5Z1JwdlVwU3lYVlZHdEktSFRjZUo4bnFReWZHYw?oc=5",
