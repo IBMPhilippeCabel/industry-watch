@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-20T14:09:00Z",
+ "updated": "2026-12-20T19:51:00Z",
  "briefing": {
   "date": "2026-12-20",
-  "hook": "Today’s banking news highlights regulatory tightening, fintech settlements, and strategic moves across the industry.",
+  "hook": "Today’s focus: fintech growth stalls amid cyber concerns, regulators streamline reporting, and banks pursue strategic acquisitions to boost market presence.",
   "categories": {
-   "💡 Innovation & Fintech": "US banks face new Section 1033 rules on Open Banking APIs while Block settles a $964M anti‑money‑laundering case.",
+   "💡 Innovation & Fintech": "Cybersecurity worries halted Sonali Bank’s digital launch while Glia’s AI revenue tops $100 million, and Block’s $964 million settlement underscores AML compliance gaps.",
    "📈 Market": null,
-   "💳 Payments & Digital": "Meta was criticized at a Senate hearing for insufficient action against scammers using its platform.",
-   "⚖️ Regulation": "Regulators push simplification and enforcement, with bunq clearing Canadian hurdles and the FCA fining Equifax for data breaches.",
-   "🤝 Strategy & M&A": "Byline Bank expands with acquisitions, Goldman launches a credit fund, and JPMorgan targets post‑quantum encryption amid a robust M&A cycle."
+   "💳 Payments & Digital": "Meta faced Senate criticism for inadequate action against scammers using its platform.",
+   "⚖️ Regulation": "The EBA’s December 18 alert invites consultation on simplified reporting, while regulators tighten data protection and cyber resilience measures.",
+   "🤝 Strategy & M&A": "Byline Bank’s acquisitions push it past $10 B in assets, and Goldman Sachs expands with a new credit fund amid a robust 2026 M&A cycle."
   }
  },
  "articles": [
+  {
+   "title": "Cybersecurity concerns halt Sonali Bank's digital banking - The Financial Express",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2laWjN2eVQ4eTlVbVdqbnUyYWs1WmdqcmhXUXpOT0JHSl9XeDRnbFIzaHh3d2pUak02WlBqaVJGV29TU0NlQ1lpSEdBTUlSdkpCMFF4YV84RFpXX0pvNGc1NkViYUdRQVR6bXNRVHN2enotd0ZCdm5wcVFScnJVbVBReGtMR2FGMlJPWDhCLVF2Sm1WWFhZblVYVGlrRTZZWmc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-20",
+   "ai_summary": "Cybersecurity concerns have stopped Sonali Bank from launching its digital banking services.",
+   "excerpt": "Cybersecurity concerns halt Sonali Bank's digital banking The Financial Express"
+  },
   {
    "title": "Open Banking APIs in the US: What Section 1033 Means for Banks, Aggregators and Apps - TechBullion",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2SzZHMUNQbjhWV2I0NDZOWlJrR0FZbWhIOTNSbG5ubC1tTjVRX1VvQlhFa2RNUjZ6em1rMzFkUXoxRE5wSjEyZ3p2ZU02Ym5CN09sTmd6VnZkY1IzTlh5alNKcXhyZGJId3c?oc=5",
