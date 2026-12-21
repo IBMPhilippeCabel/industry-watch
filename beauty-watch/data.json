@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-21T14:33:00Z",
+ "updated": "2026-12-21T22:53:00Z",
  "briefing": {
   "date": "2026-12-21",
-  "hook": "Today’s highlights span fragrance outsourcing, strategic M&A shifts, retail expansion, and regulatory updates reshaping the beauty landscape.",
+  "hook": "Beauty tech and regulatory updates dominate the day, while P&G’s acquisition of DRMTLGY signals a focus on science-backed skincare.",
   "categories": {
-   "📈 Market": "Fragrance startups are turning concepts into scalable brands with outsourcing partners, while Mary Kay strengthens its supply chain with a new chief officer.",
-   "💄 Brands & Retail": "Retail growth is driven by Bala’s Ulta partnership, a British brand’s expanding U.S. presence, Von Dutch’s New York flagship, and premium hand care becoming a holiday gifting hit.",
-   "🤝 Strategy & M&A": "Strategic moves include Five Seasons focusing on science-backed products, P&G’s acquisition of Drmtlgy, and the FTSE 250 addition of Beauty Tech Group, amid BHV’s liquidation and Nudestix’s bankruptcy.",
-   "💡 Innovation & Regulation": "Innovation trends feature OluKai’s silo‑breaking marketing, Pick N Dazzle’s personalization tech, AI‑driven beauty predictions, and FDA’s draft guidance on modernizing recall provisions."
+   "📈 Market": "Fragrance startups are turning concepts into scalable brands with outsourcing partners.",
+   "💄 Brands & Retail": "Bala’s partnership with Ulta expands its reach to 1,000 stores and online channels.",
+   "🤝 Strategy & M&A": "P&G’s purchase of dermatologist-backed DRMTLGY highlights a shift toward science-driven skincare brands.",
+   "💡 Innovation & Regulation": "The FDA’s draft guidance clarifies recall provisions under the Modernization of Cosmetics Regulation Act, while beauty tech firms emphasize personalization and AI."
   }
  },
  "articles": [
+  {
+   "title": "Beauty Tech Market Growth, Devices and Trends - SNS Insider",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yX0NHVm5YNkdQN3lfcUxabEFqYnB0TXhhdENpeXV0SmFHYV96U01mel9tT1RodzZEUWhNMmVsYXFTLXV1Y0JyZHRmeVgyRnduR0s3X3NFV3B5U2Q0dXliTHBTYw?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-21",
+   "ai_summary": "Beauty Tech Market Growth, Devices and Trends - SNS Insider — Beauty Tech Market Growth, Devices and Trends SNS Insider",
+   "excerpt": "Beauty Tech Market Growth, Devices and Trends SNS Insider"
+  },
   {
    "title": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey",
    "url": "https://www.cosmeticsbusiness.com/from-first-scent-to-first-sale-start-ups",
@@ -20,6 +29,15 @@
    "date": "2026-12-21",
    "ai_summary": "Creating a distinctive fragrance is only the beginning, and outsourcing partners can help start-ups turn concepts into commercially viable, scalable brands.",
    "excerpt": "Creating a distinctive fragrance is only the beginning. Emma Verkaik, CEO of the BCMPA, explains how outsourcing partners can help start-ups turn concepts into commercially viable, scalable brands"
+  },
+  {
+   "title": "Coty puts sense of place in focus with Marc Jacobs JFK launch - TRBusiness",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRklIU1FWVE44VHhHN1NqNnAzVG5SV2FzU2Y1VVZ4bjFnanVIbXZqSlh6VXNuNzlobTQ2c1ptZTVnbDBkS3hIdTFIZkNaNWxxUW9WWDEtZTY1Q2JObV9hU0JtYjVCb3A2NXpZbmh6TnFTSFJxSkxJcklFTjBCd0NqT2RtVktZR1NkSWQ4cmh4QlZmTlVFamdmYkN1X04yQS1ESnhsQXRzVGZIa2lIWEFONzN2UzdqX3VDUFRmcGRhSQ?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-21",
+   "ai_summary": "Coty puts sense of place in focus with Marc Jacobs JFK launch - TRBusiness — Coty puts sense of place in focus with Marc Jacobs JFK launch TRBusiness",
+   "excerpt": "Coty puts sense of place in focus with Marc Jacobs JFK launch TRBusiness"
   },
   {
    "title": "Investor Sam Kaplan On SPV Risks, AI-Native Brands And Why He Favors Creative Founders Over MBAs",
@@ -74,6 +92,15 @@
    "date": "2026-12-21",
    "ai_summary": "The Beauty Tech Group plc was added to the FTSE 250 (Ex Investment Companies) Index. The addition was reported on marketscreener.com.",
    "excerpt": "The Beauty Tech Group plc(LSE:TBTG) added to FTSE 250 (Ex Investment Companies) Index www.marketscreener.com"
+  },
+  {
+   "title": "P&G acquires U.S. dermatologist-backed skin care brand DRMTLGY",
+   "url": "https://www.premiumbeautynews.com/en/p-g-acquires-u-s-dermatologist,28737,en",
+   "source": "Premium Beauty News",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "P&G acquires U.S. dermatologist-backed skin care brand DRMTLGY — Procter & Gamble (P&G) is expanding its skincare portfolio with the acquisition of DRMTLGY, a U.S. brand specializing in products developed in collaboration with dermatologists. Financial terms of the transaction were no…",
+   "excerpt": "Procter & Gamble (P&G) is expanding its skincare portfolio with the acquisition of DRMTLGY, a U.S. brand specializing in products developed in collaboration with dermatologists. Financial terms of the transaction were no…"
   },
   {
    "title": "France: Iconic Paris department store BHV faces liquidation",

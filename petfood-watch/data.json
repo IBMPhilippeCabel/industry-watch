@@ -1,17 +1,53 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-21T14:33:00Z",
+ "updated": "2026-12-21T22:53:00Z",
  "briefing": {
   "date": "2026-12-21",
-  "hook": "Pet food day sees new cultivated meat launch, regulatory easing, and tourism push, while market growth in Asia and US retail expansions continue.",
+  "hook": "Today’s highlights show pet food firms expanding into new markets, regulatory support easing donations, and fresh innovations in plant‑based and specialty treats.",
   "categories": {
-   "📈 Market": "Retail sees a cultivated meat dog food debut, General Mills reports Q2 headwinds but cat growth, Visa data shows rising domestic pet spending, Thailand exports grow, and new US store openings expand reach.",
-   "⚖️ Regulation": "The BARK Act passes, easing pet food donations to shelters and organizations.",
-   "💡 Innovation": "The Rendering Symposium will explore global markets and aquaculture, while governments boost pet-friendly tourism and a new line of oven‑baked dog biscuits launches.",
-   "🤝 M&A": null
+   "📈 Market": "Retail launches of Forza10 cultivated‑meat dog food, General Mills’ Q2 sales dip amid cat growth, Visa data on rising pet spending, Thailand’s export growth, new Pet Supplies Plus store, and Finfare’s seafood treats all signal a dynamic market.",
+   "⚖️ Regulation": "The BARK Act’s passage eases pet‑food donations to shelters, a welcomed change for the industry.",
+   "💡 Innovation": "Nutrire’s new automated plant in Brazil, Natoo’s oven‑baked dog biscuits, the rendering symposium, and pet‑friendly tourism initiatives illustrate a surge in product and service innovation.",
+   "🤝 M&A": "Royal Canin and Roquette’s co‑investment in regenerative wheat signals a strategic partnership in the pet‑food supply chain."
   }
  },
  "articles": [
+  {
+   "title": "Nutrire expands in Brazil with new pet food facility",
+   "url": "https://www.petfoodindustry.com/regions/latin-america-carribean/article/16582637/nutrire-expands-in-brazil-with-new-pet-food-facility",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-21",
+   "ai_summary": "Nutrire expands in Brazil with a new automated plant to produce natural pet food formulations, supported by its new owner Unicharm.",
+   "excerpt": "With the support of its new owner, Japan’s Unicharm, Nutrire is investing in a new, automated plant to produce natural formulations..."
+  },
+  {
+   "title": "Jesse Palmer Dishes on New Hosting Role Ahead of ‘The Bachelor’s Return - IMDb",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qTlI4VG1HUWh5RGVMMEtzNnVpZlBlT2pGU0NxU1V1YWxqaE1ITlBvcHpVNEhiWTBJTkl5WXRGRUhKUEoydEJ5UE8yR1lMN1FxaWtTelFaTGcyYXhzOHFyZFpWaGQ3QQ?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-21",
+   "ai_summary": "Jesse Palmer Dishes on New Hosting Role Ahead of ‘The Bachelor’s Return IMDb.",
+   "excerpt": "Jesse Palmer Dishes on New Hosting Role Ahead of ‘The Bachelor’s Return IMDb"
+  },
+  {
+   "title": "Inside Royal Canin and Roquette’s Co-Investment in Regenerative Wheat - ESG News",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcjJhSFdMamoxZXlLVkFzOVItbGNrYVA0TG81RWFDM2J6RUF0d1hfVEV5Y2xmNTBOZWdkZnRIUmNnWDFWN3J5ajhuX1Y5aFFzQnN6anhCWEZnTHd4QUdEY1RnNF9MX2ZIc3JfUVVLNE9CWGpMOV9MRFNGTDF2cURROFllemdrV3YyM0E?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "🤝 M&A",
+   "date": "2026-12-21",
+   "ai_summary": "Inside Royal Canin and Roquette’s Co-Investment in Regenerative Wheat ESG News.",
+   "excerpt": "Inside Royal Canin and Roquette’s Co-Investment in Regenerative Wheat ESG News"
+  },
+  {
+   "title": "'Bachelor' Host Jesse Palmer Dishes on New Hosting Gig - TV Insider",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMjUtdGFGYmZ4ZTNiU3lWR0J4aWtwLTFtR0pKMVl4RGdUNUd3bmNVQUEwRGtOaXdwcXZxakVCMVVqd2hHNlVrb0dmMzZrNzZyR3VKakVDMExISk44Q2NZd0pxYlhpMGpJVi1lS2JTY1NaemFkRFNRZU9TYWprQkxkaG5sbDZNaGZkUktzWDVCRnVjYXExUmc?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-21",
+   "ai_summary": "'Bachelor' Host Jesse Palmer Dishes on New Hosting Gig TV Insider.",
+   "excerpt": "'Bachelor' Host Jesse Palmer Dishes on New Hosting Gig TV Insider"
+  },
   {
    "title": "International Rendering Symposium program announced",
    "url": "https://www.petfoodprocessing.net/articles/21177-international-rendering-symposium-program-announced",

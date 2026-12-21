@@ -1,18 +1,45 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-21T14:33:00Z",
+ "updated": "2026-12-21T22:53:00Z",
  "briefing": {
   "date": "2026-12-21",
-  "hook": "Pernod Ricard eyes IPO while Tilray expands in Canada and Heineken boosts F1 engagement amid market headwinds.",
+  "hook": "US spirits sales dipped in November while key distribution and acquisition moves signal shifting dynamics.",
   "categories": {
-   "🤝 Strategy & M&A": "Pernod Ricard’s Indian subsidiary confidentially files for an IPO, signalling a strategic move in the region.",
-   "📈 Market": "Macro headwinds and leadership changes dominate the market, with Tilray acquiring Carlsberg’s Canadian business amid broader industry shifts.",
-   "🍸 Spirits & Premium": "Cobblestone launches the Indian single malt Akasha next year, targeting international growth in the premium category.",
-   "🍺 Beer & Brewing": "Tilray’s purchase of Carlsberg’s Canadian business marks the second North American deal between the two brewers this year.",
-   "💡 Innovation & No-Low": "Heineken promotes F1 2027 season tickets and a pit wall bar contest, while Kanematsu expands bulk Scotch sales in Japan."
+   "🤝 Strategy & M&A": null,
+   "📈 Market": "US spirits sales softened in November, DreamBrew secured UK RTD distribution, Berentzen licensed a functional water brand, and Tilray acquired Carlsberg’s Canadian business amid macro headwinds and leadership shifts.",
+   "🍸 Spirits & Premium": null,
+   "🍺 Beer & Brewing": "Tilray Brands acquires Carlsberg’s Canadian business, marking a second North American deal between the two brewers this year.",
+   "💡 Innovation & No-Low": "Heineken promotes its 2027 F1 season ticket and pit wall bar contest, while Kanematsu and ThaiBev expand bulk Scotch sales in Japan and Cobblestone launches an Indian single malt brand, Akasha."
   }
  },
  "articles": [
+  {
+   "title": "US spirits sales “softened” in November – NABCA",
+   "url": "https://www.just-drinks.com/news/us-spirits-sales-softened-in-november-nabca/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-21",
+   "ai_summary": "US spirits sales “softened” in November – NABCA",
+   "excerpt": "US spirits sales in control states declined in November, according to the latest data from The National Alcohol Beverage Control Association."
+  },
+  {
+   "title": "Jameson Williams' Attorney Alleges Detroit Lions Star Was Targeted In $10 Million Extortion Plot By Former Partner - BroBible",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYURyMEVpYUV4Wnc5TnJMZEpNVjVGMkhYTC1qMkRGLTBtT3RsZ3gwa250LXlJdVpreUx6TktLUzFqRHdTVFRrRXo4Z0hrakx4S1RrZjNqZEY5ZlE0bFBYZG1uMTBzN0UxdE5NNkc0NXh4dHpKRWVackJLbFQzOVBtZkNvX24yTzdCMlM4bFQwOA?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "Jameson Williams' Attorney Alleges Detroit Lions Star Was Targeted In $10 Million Extortion Plot By Former Partner",
+   "excerpt": "Jameson Williams' Attorney Alleges Detroit Lions Star Was Targeted In $10 Million Extortion Plot By Former Partner BroBible"
+  },
+  {
+   "title": "Supreme secures UK distribution for DreamBrew coffee RTDs",
+   "url": "https://www.just-drinks.com/news/supreme-secures-uk-distribution-for-dreambrew-coffee-rtds/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-21",
+   "ai_summary": "Supreme secures UK distribution for DreamBrew coffee RTDs",
+   "excerpt": "UK-based FMCG group Supreme has struck an agreement to distribute the iced coffee RTD brand DreamBrew in its home market."
+  },
   {
    "title": "Jameson Williams Sextortion Claims: Lions Attorney Speaks Out - Hoodline",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbWNoM19HbHNIUGJHNnhnaUFnRmpFdjhYdlEzYXQ2LWhOLUg3YmpsdXV4UFd6bnJEcmU1T2x6Q2lmZGxPNGVWT2Q1LXFTX2RObXM2bkV2NndYeElWV293QzdNR0NRU3liMENDQzJrOTNSOFNlZkU2Q0pOZHNoVlFQb1hjbkhoT3RiaHZrYU1ldHpQU28zZW5JU2xWN1lxWWVZ?oc=5",
@@ -21,6 +48,15 @@
    "date": "2026-12-21",
    "ai_summary": "Jameson Williams Sextortion Claims: Lions Attorney Speaks Out - Hoodline",
    "excerpt": "Jameson Williams Sextortion Claims: Lions Attorney Speaks Out Hoodline"
+  },
+  {
+   "title": "Berentzen strikes licence deal for functional water brand",
+   "url": "https://www.just-drinks.com/news/berentzen-functional-water-brand-licence/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-21",
+   "ai_summary": "Berentzen strikes licence deal for functional water brand",
+   "excerpt": "Berentzen has secured the licence to produce and sell a functional waters brand called Skull Liquid across Germany, Austria and Switzerland."
   },
   {
    "title": "Macro headwinds, leadership changes and evolving demand: our most-read analysis of 2026",
@@ -57,6 +93,15 @@
    "date": "2026-12-21",
    "ai_summary": "Jameson Williams Six catches as St. Brown exits early - Fantasy Footballers Podcast",
    "excerpt": "Jameson Williams Six catches as St. Brown exits early Fantasy Footballers Podcast"
+  },
+  {
+   "title": "Jameson Williams Ties for Target Lead After St Brown Exits - Draft Sharks",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX3RfdE5MVVNkaTUwU2NSWnB6WXI1Y3gyUlVsV1Q3VzI2M3Y1cmtoUWx6T1F6dmVvck92ZlRMdkg0T245eHZGeVRadWJ0R1p6Y0FnUzFKMS12TmlCdDk5aVpUSnBlNC1fRm90WDdvaEtSZFlNTllJMExkcTByeVZJRHVGbjkxODFiQWZKdTFqS0ZxZ3RZRTJnVFlWS0dpQ1dQVV83dDYyT2s4T3RYRE5qZDIycUg?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "Jameson Williams Ties for Target Lead After St Brown Exits",
+   "excerpt": "Jameson Williams Ties for Target Lead After St Brown Exits Draft Sharks"
   },
   {
    "title": "Jameson Williams locker room interview after win over Vikings - FOX 2 Detroit",
