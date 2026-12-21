@@ -1,17 +1,71 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-21T04:35:00Z",
+ "updated": "2026-12-21T14:33:00Z",
  "briefing": {
   "date": "2026-12-21",
-  "hook": "Market shifts and brand exits signal a dynamic beauty sector.",
+  "hook": "Today’s highlights span fragrance outsourcing, strategic M&A shifts, retail expansion, and regulatory updates reshaping the beauty landscape.",
   "categories": {
-   "📈 Market": "Mary Kay appoints a new Chief Supply Chain Officer, signalling a focus on operational efficiency.",
-   "💄 Brands & Retail": "Premium hand care has become a holiday gifting hit, driving growth for beauty brands and retailers.",
-   "🤝 Strategy & M&A": "L’Oréal is acquiring a 10% stake in Giorgio Armani, expanding its luxury portfolio.",
-   "💡 Innovation & Regulation": "The FDA released draft guidance to clarify the Modernization Of Cosmetics Regulation Act recall provision."
+   "📈 Market": "Fragrance startups are turning concepts into scalable brands with outsourcing partners, while Mary Kay strengthens its supply chain with a new chief officer.",
+   "💄 Brands & Retail": "Retail growth is driven by Bala’s Ulta partnership, a British brand’s expanding U.S. presence, Von Dutch’s New York flagship, and premium hand care becoming a holiday gifting hit.",
+   "🤝 Strategy & M&A": "Strategic moves include Five Seasons focusing on science-backed products, P&G’s acquisition of Drmtlgy, and the FTSE 250 addition of Beauty Tech Group, amid BHV’s liquidation and Nudestix’s bankruptcy.",
+   "💡 Innovation & Regulation": "Innovation trends feature OluKai’s silo‑breaking marketing, Pick N Dazzle’s personalization tech, AI‑driven beauty predictions, and FDA’s draft guidance on modernizing recall provisions."
   }
  },
  "articles": [
+  {
+   "title": "From first scent to first sale, start-ups need the right outsourcing partner for their fragrance journey",
+   "url": "https://www.cosmeticsbusiness.com/from-first-scent-to-first-sale-start-ups",
+   "source": "Cosmetics Business",
+   "category": "📈 Market",
+   "date": "2026-12-21",
+   "ai_summary": "Creating a distinctive fragrance is only the beginning, and outsourcing partners can help start-ups turn concepts into commercially viable, scalable brands.",
+   "excerpt": "Creating a distinctive fragrance is only the beginning. Emma Verkaik, CEO of the BCMPA, explains how outsourcing partners can help start-ups turn concepts into commercially viable, scalable brands"
+  },
+  {
+   "title": "Investor Sam Kaplan On SPV Risks, AI-Native Brands And Why He Favors Creative Founders Over MBAs",
+   "url": "https://www.beautyindependent.com/investor-sam-kaplan-five-seasons-ventures/",
+   "source": "Beauty Independent",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "Sam Kaplan funds habits as much as brands, and the Paris-based partner at Five Seasons Ventures gravitates toward products that consum…",
+   "excerpt": "Sam Kaplan funds habits as much as brands. The Paris-based partner at Five Seasons Ventures , a European consumer investment firm with about $535 million in assets under management, gravitates toward products that consum…"
+  },
+  {
+   "title": "What Beauty Investors Got Right And Wrong About 2026",
+   "url": "https://www.beautyindependent.com/beauty-investors-right-wrong-2026/",
+   "source": "Beauty Independent",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "What investor thought the year in beauty M&A would be capped by Procter & Gamble agreeing to acquire Drmtlgy, but more foresaw the centrality of science-backed brands, the growing prominence of privat…",
+   "excerpt": "What investor thought the year in beauty M&A would be capped by Procter & Gamble agreeing to acquire Drmtlgy ? Probably very few. But more foresaw the centrality of science-backed brands, the growing prominence of privat…"
+  },
+  {
+   "title": "Bala Teams Up With Ulta Beauty",
+   "url": "https://wwd.com/beauty-industry-news/wellness/bala-teams-up-ulta-beauty-1239505877/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-21",
+   "ai_summary": "Fitness accessory brand Bala joins forces with Ulta Beauty to bring its products to about 1,000 stores and online starting Dec. 26.",
+   "excerpt": "Fitness accessory brand Bala joins forces with Ulta Beauty to bring its products to about 1,000 stores and online starting Dec. 26."
+  },
+  {
+   "title": "Land, air, sea and screen: Why Elemis was everywhere in 2026",
+   "url": "https://www.glossy.co/beauty/land-air-sea-screen-why-elemis-was-everywhere-in-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-21",
+   "ai_summary": "The British brand is rapidly growing its stateside presence through partnerships that span hospitality, sports, luxury, airlines, subscription boxes and more, as part of a larger strategy shift that includes narrowing …",
+   "excerpt": "The British brand is rapidly growing its stateside presence through partnerships that span hospitality, sports, luxury, airlines, subscription boxes and more. It’s part of a larger strategy shift that includes narrowing …"
+  },
+  {
+   "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years",
+   "url": "https://www.glossy.co/fashion/how-von-dutchs-new-owners-have-taken-the-brand-from-25-million-to-350-million-in-2-years/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-21",
+   "ai_summary": "On Friday, Von Dutch opened a New York City flagship store, the brand's first store in New York, and the company has started to show up at cultural events like Coachella and Stagecoach, with revenue growth backing up CEO Ja…",
+   "excerpt": "On Friday, Von Dutch opened a New York City flagship store, the brand's first store in New York. The company has started to show up at cultural events like Coachella and Stagecoach, and its revenue growth backs up CEO Ja…"
+  },
   {
    "title": "The Beauty Tech Group plc(LSE:TBTG) added to FTSE 250 (Ex Investment Companies) Index - www.marketscreener.com",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3MwQnpERUpyUl8yb2xqVmkyQUhlTU95NDQtRDFVQ2E2U2w1VE1aTm9DeGNZSElEb1Zha09mNm9leFg1M19jTUdKdWpyNmk4UkVtWk1DYTh0NDh1TlNMYW14RjIxX0RNUVRyWW9ncnZ5bVQ4U2hmWkNhRm0yTV9BOXJaakNfbDJoc25qb1h2OXN4VUFrbDl0Z1h2dC1sVjcyNE5CdXNXNVNWMGFuSmlQdVN1WHQ5U1JQY0EyeEJ0VmJRdGxhNFVTTExlYTZwUjln?oc=5",

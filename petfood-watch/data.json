@@ -1,17 +1,71 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-21T04:35:00Z",
+ "updated": "2026-12-21T14:33:00Z",
  "briefing": {
-  "date": "2026-12-20",
-  "hook": "Today’s pet‑food news highlights expansion, regulatory scrutiny, and fresh product innovations shaping the market.",
+  "date": "2026-12-21",
+  "hook": "Pet food day sees new cultivated meat launch, regulatory easing, and tourism push, while market growth in Asia and US retail expansions continue.",
   "categories": {
-   "📈 Market": "New store openings, seafood treats, a grant, a lawsuit, and a new CMO signal continued expansion and regulatory attention in the pet‑food market.",
-   "⚖️ Regulation": "A New Jersey lawsuit seeks to shut down a pet‑food manufacturer over contamination, underscoring heightened regulatory scrutiny.",
-   "💡 Innovation": "New pet‑friendly tourism initiatives, a biscuit line, longevity chews, AI‑driven market insights, and holiday spending forecasts illustrate diverse innovation trends.",
-   "🤝 M&A": "Evolving pet nutrition needs are driving M&A opportunities in the pet‑food sector."
+   "📈 Market": "Retail sees a cultivated meat dog food debut, General Mills reports Q2 headwinds but cat growth, Visa data shows rising domestic pet spending, Thailand exports grow, and new US store openings expand reach.",
+   "⚖️ Regulation": "The BARK Act passes, easing pet food donations to shelters and organizations.",
+   "💡 Innovation": "The Rendering Symposium will explore global markets and aquaculture, while governments boost pet-friendly tourism and a new line of oven‑baked dog biscuits launches.",
+   "🤝 M&A": null
   }
  },
  "articles": [
+  {
+   "title": "International Rendering Symposium program announced",
+   "url": "https://www.petfoodprocessing.net/articles/21177-international-rendering-symposium-program-announced",
+   "source": "Pet Food Processing",
+   "category": "💡 Innovation",
+   "date": "2026-12-21",
+   "ai_summary": "The International Rendering Symposium program announced will be a day-long event during IPPE, exploring global markets, aquaculture, and rendering innovation.",
+   "excerpt": "The day-long symposium during IPPE will explore global markets, aquaculture and innovation in rendering."
+  },
+  {
+   "title": "PFI welcomes passage of the BARK Act",
+   "url": "https://www.petfoodprocessing.net/articles/21176-pfi-welcomes-passage-of-the-bark-act",
+   "source": "Pet Food Processing",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-21",
+   "ai_summary": "The BARK Act passage is welcomed by PFI, making it easier for businesses to donate usable pet food and supplies to shelters and organizations.",
+   "excerpt": "The legislation will make it easier for businesses to donate usable pet food and supplies to shelters and organizations."
+  },
+  {
+   "title": "FORZA10 dog food featuring BeneMeat cultivated meat enters retail",
+   "url": "https://www.petfoodprocessing.net/articles/21175-forza10-dog-food-featuring-benemeat-cultivated-meat-enters-retail",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-21",
+   "ai_summary": "FORZA10 dog food featuring BeneMeat cultivated meat enters retail as Coolty Meat’s first nutritionally complete wet dog food made with cultivated meat.",
+   "excerpt": "Coolty Meat is the world’s first nutritionally complete wet dog food made with cultivated meat."
+  },
+  {
+   "title": "General Mills pet business faces Q2 headwinds",
+   "url": "https://www.petfoodprocessing.net/articles/21174-general-mills-pet-business-faces-q2-headwinds",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-21",
+   "ai_summary": "General Mills pet business faces Q2 headwinds, reporting declines in sales and operating profit while noting strong cat food growth and plans to strengthen its dog food portfolio.",
+   "excerpt": "Despite declines in sales and operating profit, the company reported strong cat food growth and outlined plans to strengthen its dog food portfolio."
+  },
+  {
+   "title": "Pet spending can account for up to 8% of card bills, Visa data shows",
+   "url": "https://globalpetindustry.com/news/pet-spending-can-account-for-up-to-8-of-card-bills-visa-data-shows/",
+   "source": "Global Pet Industry",
+   "category": "📈 Market",
+   "date": "2026-12-21",
+   "ai_summary": "Visa data shows pet spending can account for up to 8% of card bills, indicating an increase in the ‘couch economy’ across Europe, America, the Middle East and Australia, reflecting more domestic spending from e-commerce sites.",
+   "excerpt": "Data from card player Visa showed an increase in what it defines as the ‘couch economy’ across Europe, America, the Middle East and Australia, meaning the share of domestic spending coming from e-commerce websites, mobil…"
+  },
+  {
+   "title": "What are Thailand’s next targets in the global pet food trade?",
+   "url": "https://globalpetindustry.com/news/what-are-thailands-next-targets-in-the-global-pet-food-trade/",
+   "source": "Global Pet Industry",
+   "category": "📈 Market",
+   "date": "2026-12-21",
+   "ai_summary": "Thailand is strengthening its position as a leading pet food exporter, with shipments continuing to grow despite economic pressures linked to the cost of living and production expenses.",
+   "excerpt": "Thailand is strengthening its position as a leading pet food exporter, with shipments continuing to grow despite economic pressures linked to the cost of living and production expenses. According to the Department of Int…"
+  },
   {
    "title": "German Shepherd Dog “Merri” Wins AKC Royal Canin National All-Breed Puppy And Junior Stakes - Canine Chronicle |",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTXZvcVE0LTVtSlBHaE5aTjBjb09fLVROU1ZnVm1QcjhRS2c3bXFTVC03VTMycDhMeFJ6UEh0Y2taOGx1UmFZSjFwVEdBQ2dSdmdzdW9RMGpsMFpXZXJ5ZTcwTjVkdjFoSHVfX1FGeE05VzdQendYQjNtTFZSdHFkSWxDeEEtQ1VTbDQ1alZnRXlnQ0pvNGVLZkFEV1ZVUlpVVmM0TGoxZ1N4X2drNTBZckR6cE1sRUp4TWFEbEhTaVdZNzRFSEdwUm93emFJUXNC?oc=5",

@@ -1,17 +1,125 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/pernod-ricard/",
- "updated": "2026-12-21T04:35:00Z",
+ "updated": "2026-12-21T14:33:00Z",
  "briefing": {
   "date": "2026-12-21",
-  "hook": "Pernod Ricard’s Indian arm moves toward IPO while embracing AI in marketing amid global brand shifts.",
+  "hook": "Pernod Ricard India pushes IPO while embracing AI and challenging new FSSAI whisky rule.",
   "categories": {
-   "🤝 Strategy & M&A": "Pernod Ricard’s Indian subsidiary has confidentially filed for an IPO, signalling a potential market expansion.",
-   "🥃 Spirits & Brands": "No relevant Pernod Ricard brand news reported today.",
-   "📈 Market": "No market data on Pernod Ricard’s performance or pricing reported today.",
-   "💡 Innovation & RTD": "Pernod Ricard’s marketing director says AI should be a collaborator, not a competitor, in brand strategy."
+   "🤝 Strategy & M&A": "Pernod Ricard India has filed confidential IPO papers, with the parent potentially selling a stake in a $1 bn offering.",
+   "🥃 Spirits & Brands": "Cheap Hennessy and Martell listings are putting pressure on cognac dealers in China.",
+   "📈 Market": null,
+   "💡 Innovation & RTD": "Pernod Ricard’s marketing director says AI should be a collaborator, while the company opposes FSSAI’s new Scotch‑percentage disclosure rule for Indian whiskies."
   }
  },
  "articles": [
+  {
+   "title": "Pernod Ricard India files confidential papers for IPO - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNHZTR3hYcnI1TFpVdTd2aUdJVWVQU0tlZTh5ME5seURTZmVmb21SOWNnamc0a2xBLTg0X0owQTBablotaHV6RjlrNUdId1NmeEJYNTJ1ZTNLc2dqUEFFY2wwZmEteHAzYk4zWGU3N2R6WnJldlpRWUE3MUhGdklhVkdUd2JHT1VJb0NNSGVvbzU0WF82cXJBN0Jtd0xGenhSWFV5ZmFIOVN1eGN0bG9sVTNKVGRIZ3dSTUZxOTRFMV9Na1I1RGZwdU5RVEJaWFMtajJaTWNR0gHbAUFVX3lxTE8tOEx5U3JJSnF0aHZYekNkdXN2TTJBdFdBd1VEeTNFVjdZLUZMdlI5MGZ0MjRIVXJjZ0VMeUdDSXd5X2owRE93WE82LVc4Mnc3dUVWX01pOVdJTm42RWNEZFFpZ1FBd3pmZlh4TnpvUFZPdXdWczlrSTNJMXBSdEdSOWRVS3ljcDFiT1V6YmZmRWhlLUYxeFdiQ2I0V2laTDloWkFTSmdVTkh2MU1IUkxDeXBVT1V4b0NfcGZRN1hnU2JaMy1EVGxPaUFFMnI0Q3Ixa0ZHNjd5TFdvcw?oc=5",
+   "source": "Pernod Ricard Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "Pernod Ricard India files confidential papers for IPO",
+   "excerpt": "Pernod Ricard India files confidential papers for IPO The Times of India"
+  },
+  {
+   "title": "Pernod Ricard India confidentially files draft papers for proposed IPO - Indian Television Dot Com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFkzcDhNNVp1YUN1SnF5bnpfcmRjeHZLdXV2c3VXNG0tM2JhMkNCQXlMdkNRQTBzWmlBUEZnd1RqR2d0elMyOWVkYm9seHgtcnRNbVJ4UjNORTRVZWt4ZVpxanZQZ0tmSTRZWW9OdVFWM0hQOVVDNENwWUZkUHVjRVF5QlUxRGFKa2U0MlZEa01QZlhNNmR1OFBCQUQzaG56VFNuTU5LOA?oc=5",
+   "source": "Pernod Ricard Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "Pernod Ricard India confidentially files draft papers for proposed IPO",
+   "excerpt": "Pernod Ricard India confidentially files draft papers for proposed IPO Indian Television Dot Com"
+  },
+  {
+   "title": "Bernice Jameson Belt Obituary - The Providence Journal",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14TXBEMDk4YUhDMXUxLTVsV0RzNkxSN050SEcyNFFFWmJnUk9GeGx5Snc2OTRYd25FUy16TlJObjhmeGpPSEIxNnFpR2d5SkVCZjBGNTdmUk81dGRXQlZmeVpRV185REE?oc=5",
+   "source": "Pernod Ricard Premium Brands (Google News)",
+   "category": "🥃 Spirits & Brands",
+   "date": "2026-12-21",
+   "ai_summary": "",
+   "excerpt": "Bernice Jameson Belt Obituary The Providence Journal"
+  },
+  {
+   "title": "Abhinav Vohra joins Pernod Ricard India as Lead – Brand Marketing - MediaNews4U",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzFpaVJyQUU4dEZiNjFOY0tDV2pNTTRqYmZaM3lMUzhrT2Z3Z1hKYmYyUEIxcHFOMXk4YmQ0dld3WHE3SVRWMm52T0RmTWYyYmdFSnRLdTJtVjZVaEQ2M0JvaE9KcktreE1Ic3REVEtkWDl4TTNuWFZRZ2tDZGdUZUM2aUFEWHN2X3k4Ny1ESjdQQ2dlWVZj?oc=5",
+   "source": "Pernod Ricard Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "",
+   "excerpt": "Abhinav Vohra joins Pernod Ricard India as Lead – Brand Marketing MediaNews4U"
+  },
+  {
+   "title": "Pernod Ricard India confidentially files IPO papers; parent may sell stake in $1 bn offering - Fortune India",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZEF0cG40ZWxYM1FsZVVkY2hWT1BieW1BQ2wwTFMwWUJPZGlxUjd2eTFYUmVLUTRPODFvVWdNNF92c1ZWaC1FbTlUZW5waGJ0VFNVODIyWWxjSHUxOC1qS1hfdy1OdUtPVFFRQ0lObllzUHBmYlVHVTFERWZ6ajkyOTM5UWxiQjBGVFZFV01XLUxiQ1h0a2o1ZTBXbHEwWllsLU5wV2dRZWxXNTYzOHo4NWlQLXZ5c1FQY1lvMm9SMS14ZEJBUGpZVTVLa3ZKNEFjOFA3T9IB4gFBVV95cUxNWEh3a1lScEZNTGRsc3BUSXJCWTg5YVk1ekdGT3pDYkxiaS04STNYTXNXVWZSV051VENqZlpkSDMyOFE5emY1MVpYbDlwQktxS3JBNnN5RjVvbUFaTHMzdzRmeDZUZVpfQk0tYmg4dkNoVXFndWJHaVY2YlhHRy1ZY01kbzRZNkQ3RWVXbFBLUWlvNkRJS2xRY19MN1RHbU9LQUFITW95VDR1bEFxYUJ4MjZNMjNRaGRZOVRsaWFubndPUUw3SV9mUGVIYWVTdXN6QzhrVWxwX3JRMGZtYkJKVWdR?oc=5",
+   "source": "Pernod Ricard Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "Pernod Ricard India confidentially files IPO papers; parent may sell stake in $1 bn offering",
+   "excerpt": "Pernod Ricard India confidentially files IPO papers; parent may sell stake in $1 bn offering Fortune India"
+  },
+  {
+   "title": "Pernod Ricard India Appoints Abhinav Vohra As Lead – Brand Marketing - BW Marketing World",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXh4YVBycGJqS3ZNdlloR2JGNEZuYjhrWEVPU0FTRTVKeHFIWXNhaG9DOEFlZUdpcXdDWF9WS05pUWZkYWtlY3hvMF9mMk0zN3YyVlJHSzdWYWNJSVN0c0htMEY3azNRdW5zaWxBb2hTWWp0bURCbnUzZXNCTS1fWk5tY1JRSmpNUVQ5b2E1cXZEcE1Va3pHT1pZMzh6emt5Qkpmczduc1MxTWRxMkFSdHJsaDQ?oc=5",
+   "source": "Pernod Ricard Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "Pernod Ricard India Appoints Abhinav Vohra As Lead – Brand Marketing",
+   "excerpt": "Pernod Ricard India Appoints Abhinav Vohra As Lead – Brand Marketing BW Marketing World"
+  },
+  {
+   "title": "Jameson Williams Six catches as St. Brown exits early - Fantasy Footballers Podcast",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVk5lR3luNEFPWTVheUVjaDVJY2tVSktnb2pGX3JSWXZGN1Y0RWs3UjVaRlF4N0o2UVJya2lqOEFuenFaV252aExNcXoxcmQ3Yld0aGJUSkYtMWtVUFEwRVZzNDJfcmp2Q2NwSVFxaWNhcnhNMnVkVDVsUmNrQ2p4a3k1c0NrZ2dRWkw1M0d4N1dNQ2dYbldvOF9GSEpRaG8tTUJxeUlB?oc=5",
+   "source": "Pernod Ricard Premium Brands (Google News)",
+   "category": "🥃 Spirits & Brands",
+   "date": "2026-12-21",
+   "ai_summary": "",
+   "excerpt": "Jameson Williams Six catches as St. Brown exits early Fantasy Footballers Podcast"
+  },
+  {
+   "title": "Pernod Ricard India confidentially files draft papers with SEBI for proposed IPO - The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOWhIRHNPa2E2elYxSFJYZ0xLcW1ObjB5YktLekhaQmZtTkI1R0M1YWpzMTkyRHJqakNvcEo0d0k5UVY5Vi1YYVFCVEVZcGYwdGp5UzFvZnJBZ0hHdlhncl8ta3ZKbkVMbVd1YThHN1lReE5HUWF6clNuaGxNaFMtdGtTaTI3NGxXbDJOQ19NRTB5U18yQUl0OHJlMER4dE82bHRWOWtGWi1tRDRnX29UVnUyRVZYV3BSUkRpRzFBVllnRlh5NEZOMVB2Yjd5bmPSAdYBQVVfeXFMT29CRnYwaVRIT0lCellmRC1KZkFkQlJjRHBDQzBiZ3lUVVJMckxMazRrTDAyaXRaRmRsSnFjVGhrOHF0bENQTGt3cjNuRDBrYWdEb0x5cmdsYW1kLTVnUlRidXUxeGtDR3Z6bDdUVkRpX0l2THdFTTdBd2FWbVpMRElLSV9MYTdSS1NxczhVTUxEY3BFcUZvdnc4dmI5MUo0TnBGZkNkeHpxOUswZjg1UDItSzVTelhkTk12TE1pUlNybWd1WmF5dWdMVEJSdHd1TlVUOHZTZw?oc=5",
+   "source": "Pernod Ricard Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "",
+   "excerpt": "Pernod Ricard India confidentially files draft papers with SEBI for proposed IPO The Hindu"
+  },
+  {
+   "title": "Pernod Ricard India confidentially files for IPO amid regulatory scrutiny; $1 billion issue in focus - Storyboard18",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdTEteVFDZHFhZ1lPU2FTdDBpdWtjWDNNdjdYOTM0NVVqSWJOeDV1bUxCeTg4QUxFOWpMRTZCeEgyVDN1T3B4UFdSZ2NHNXVsS0gzY0IwUkZ1Mk8wWmFkaHdiZlgxVTNQR0FJZEVabS05R2t6bXZzNTMxWTg5SkVoMHYxSkZJNTlVT2xwVHJHRDhvOFhKbFAzdzVzekRrenZIVmxBQkZvVzhPODDSAbABQVVfeXFMTnJLOTd6S0U3VUVVenB4YUFaRVZDMndJdDc0bkpXUjg4VW9hb0ExbnAyNmdIRlFaQ29GMGYxUzlERG9Sclg4QUZVRnkyRzEwb3prTnhGRExINjFsUmd1cHF6Sk5LRmlDNkZJbHVyRmhaWjFjRFJuU0xweGl6R0pSSWRQa0YtYWdwX0txSExBMXN5MVVWUDd5TEtNa0kxSld6d1A4NHFmeXVtZFpnYjVsQjY?oc=5",
+   "source": "Pernod Ricard Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "Pernod Ricard India confidentially files for IPO amid regulatory scrutiny; $1 billion issue in focus",
+   "excerpt": "Pernod Ricard India confidentially files for IPO amid regulatory scrutiny; $1 billion issue in focus Storyboard18"
+  },
+  {
+   "title": "Pernod Ricard Indian Subsidiary Files Confidential IPO Plans - India News Network",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWVvdV9VdVhYVEFhQm13c2dLX0MxeDR6bk9RUVBHWDJ2TXlaTC1jQk5jSXo3UFVCM1R2Z2huTDVVb3VHbUk5M3RDVDVheVRGa1g3Snp1S2VnTVZSOUJSNFZVdXl4SHQ1NzhDaXp0ajBETGMyd0Fpc1k0b2hxX2JyRGRFMFhFdV9pb2NUUEhGeXJpYVdic1hjNmhzeDQ4b0dmdEhacWhkekQ?oc=5",
+   "source": "Pernod Ricard Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "Pernod Ricard Indian Subsidiary Files Confidential IPO Plans",
+   "excerpt": "Pernod Ricard Indian Subsidiary Files Confidential IPO Plans India News Network"
+  },
+  {
+   "title": "Jameson Williams locker room interview after win over Vikings - FOX 2 Detroit",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vdGhFcU1jbERrZWVIcUdoUkZuQlp5dXZqZUVLTGVlblBBcHA1OEttZkZteEJReWJNaUJuUDE0azdyUTJEczR5MnlfOFVGQnZZTTAxWHl2YUYyanc3MHVWWGlVYjbSAWpBVV95cUxNa1A2Xy01UGZ6ck9mbGY1cXBtT1piUjNNSFBXcXV1UEJQSHVEcGQxc2VTNk44QlRwZXB6NWxPSzNPM1o4WnI0SThLQ1FQNVJtWml2Z0VaNGxWTzdXRFRPNkFFOGhDeXpDajh3?oc=5",
+   "source": "Pernod Ricard Premium Brands (Google News)",
+   "category": "🥃 Spirits & Brands",
+   "date": "2026-12-21",
+   "ai_summary": "",
+   "excerpt": "Jameson Williams locker room interview after win over Vikings FOX 2 Detroit"
+  },
+  {
+   "title": "Lions' Jameson Williams: Six catches as St. Brown exits early - CBS Sports",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT1dGQnM4V2x1ckJZRlh2ZGJZRzVYUVZULTRZcEtfcmhzR1hINkN1QXdKRHJmcXZKZ2F3WmExekt3R05oQ1B4bkkwR3FDZVdUY0YybTU0MmxJbzQzMUFDLWQyRkVMT2o1N1NzR0NyU0ZBdkFob09DMkZ1RGtnTnBQazVKZDJhM29uLXhHdjZxN2J4bnIwSVltVTZkU3RYcnJxbG1PVlpOOFhFODA?oc=5",
+   "source": "Pernod Ricard Premium Brands (Google News)",
+   "category": "🥃 Spirits & Brands",
+   "date": "2026-12-21",
+   "ai_summary": "",
+   "excerpt": "Lions' Jameson Williams: Six catches as St. Brown exits early CBS Sports"
+  },
   {
    "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO, ad shows - Reuters",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTZtYWcteEVDN1hQNHB5eXVtd0ZORkNLSWQxZEJCLW5RLW9kbW9ObXlfZEk1dE1Fak9NV2gwUkxNdnhWQVBRUTRMazh6NGNRbVNtS29EZTBVV3J4dHNfS293R0dISjUwc2tCUnBUNnhsTlc3TTlwUHFaa0xwMXVrVmRVR3lwXzdkdUFqYzN0WmM5eXFubldB?oc=5",
