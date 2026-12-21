@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-20T23:10:00Z",
+ "updated": "2026-12-21T04:35:00Z",
  "briefing": {
-  "date": "2026-12-20",
-  "hook": "Today’s focus: fintech growth stalls amid cyber concerns, regulators streamline reporting, and banks pursue strategic acquisitions to boost market presence.",
+  "date": "2026-12-21",
+  "hook": "Security breaches and regulatory shifts dominate banking news today.",
   "categories": {
-   "💡 Innovation & Fintech": "Cybersecurity worries halted Sonali Bank’s digital launch while Glia’s AI revenue tops $100 million, and Block’s $964 million settlement underscores AML compliance gaps.",
+   "💡 Innovation & Fintech": "Bank of India and Sonali Bank halt digital services amid security concerns, while Glia’s AI revenue hits $100M and Amex‑Fiserv plan new card services.",
    "📈 Market": null,
-   "💳 Payments & Digital": "Meta faced Senate criticism for inadequate action against scammers using its platform.",
-   "⚖️ Regulation": "The EBA’s December 18 alert invites consultation on simplified reporting, while regulators tighten data protection and cyber resilience measures.",
-   "🤝 Strategy & M&A": "Byline Bank’s acquisitions push it past $10 B in assets, and Goldman Sachs expands with a new credit fund amid a robust 2026 M&A cycle."
+   "💳 Payments & Digital": null,
+   "⚖️ Regulation": "Dutch neobank bunq clears Canadian regulatory hurdles, the EBA simplifies reporting, and the FCA fines Equifax for data breaches.",
+   "🤝 Strategy & M&A": "Byline Bank expands assets with acquisitions, Goldman Sachs launches a credit fund, and JPMorgan targets July for post‑quantum encryption."
   }
  },
  "articles": [
+  {
+   "title": "Bank of India suspends Kenya mobile app, halts local core banking after unauthorised access attempt - Howl.link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE54eUtuTHpaWlBqZmhEdkVxcExaLU52cERIQVNtOGpkMTBHMzE2c0dnbTlEVER4ZFk4VkNn?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-21",
+   "ai_summary": "Bank of India suspended its Kenya mobile app and halted local core banking services following an unauthorized access attempt. The action was taken to address security concerns and protect customer data.",
+   "excerpt": "Bank of India suspends Kenya mobile app, halts local core banking after unauthorised access attempt Howl.link"
+  },
   {
    "title": "Cybersecurity concerns halt Sonali Bank's digital banking - The Financial Express",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2laWjN2eVQ4eTlVbVdqbnUyYWs1WmdqcmhXUXpOT0JHSl9XeDRnbFIzaHh3d2pUak02WlBqaVJGV29TU0NlQ1lpSEdBTUlSdkpCMFF4YV84RFpXX0pvNGc1NkViYUdRQVR6bXNRVHN2enotd0ZCdm5wcVFScnJVbVBReGtMR2FGMlJPWDhCLVF2Sm1WWFhZblVYVGlrRTZZWmc?oc=5",
@@ -4665,15 +4674,6 @@
    "date": "2026-11-23",
    "ai_summary": "Open banking in Canada: Key insights into the proposed regulations",
    "excerpt": "Open banking in Canada: Key insights into the proposed regulations Norton Rose Fulbright"
-  },
-  {
-   "title": "EBA E-mail alert 20 November, 2026",
-   "url": "https://www.eba.europa.eu/node/20221",
-   "source": "European Banking Authority",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-20",
-   "ai_summary": "",
-   "excerpt": "EBA E-mail alert 20 November, 2026 Date 20/11/2026 Anonymous (not verified) Fri, 11/20/2026 - 17:00 News & Press EU/EEA banks continue to display resilience amid sovereign debt pressures, borrower vulnerabilities and ris…"
   }
  ]
 }
