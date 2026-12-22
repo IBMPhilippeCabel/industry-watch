@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-21T22:53:00Z",
+ "updated": "2026-12-22T05:55:00Z",
  "briefing": {
-  "date": "2026-12-21",
-  "hook": "US spirits sales dipped in November while key distribution and acquisition moves signal shifting dynamics.",
+  "date": "2026-12-22",
+  "hook": "Heineken pushes F1 branding while US spirits sales dip and China Resources expands brewing capacity.",
   "categories": {
-   "🤝 Strategy & M&A": null,
-   "📈 Market": "US spirits sales softened in November, DreamBrew secured UK RTD distribution, Berentzen licensed a functional water brand, and Tilray acquired Carlsberg’s Canadian business amid macro headwinds and leadership shifts.",
+   "🤝 Strategy & M&A": "China Resources Beer plans to double capacity at its Heineken brewery in Xiamen.",
+   "📈 Market": "US spirits sales softened in November, DreamBrew coffee RTDs secure UK distribution, Berentzen licenses a functional water brand, and macro headwinds shape 2026 industry analysis.",
    "🍸 Spirits & Premium": null,
-   "🍺 Beer & Brewing": "Tilray Brands acquires Carlsberg’s Canadian business, marking a second North American deal between the two brewers this year.",
-   "💡 Innovation & No-Low": "Heineken promotes its 2027 F1 season ticket and pit wall bar contest, while Kanematsu and ThaiBev expand bulk Scotch sales in Japan and Cobblestone launches an Indian single malt brand, Akasha."
+   "🍺 Beer & Brewing": null,
+   "💡 Innovation & No-Low": "Heineken partners with Christian Horner for F1 Unscripted and offers 2027 season tickets, expanding its brand presence beyond racing."
   }
  },
  "articles": [
+  {
+   "title": "Christian Horner joins DC on F1 Unscripted - Heineken Non-Race Sundays - Formula 1",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOHlUT1gxd2E3Vk1kYkJMdDRXbWtYLVZ1NjhvZUswa24yVGZ6azAzM0VoX2hOQ0E3bEhMMGlESDZqSTlwdWJ4SDc0RHhfXzAwNUl0dktTbS1BYm96ZFRVT0ExejJmUUVqanFCdDR1U1ZpUG05THFlbUE4a1JkOFcxV01jc3Q3ODR2NHVqcUlGNUdXYUxlZkI3Nmk2NVJBTVdKWGM0RS12ejBiMkR5U1FydUdaY1laeHMtdTh2UUZuSjJmMjA?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "💡 Innovation & No-Low",
+   "date": "2026-12-21",
+   "ai_summary": "Christian Horner joins DC on F1 Unscripted - Heineken Non-Race Sundays Formula 1",
+   "excerpt": "Christian Horner joins DC on F1 Unscripted - Heineken Non-Race Sundays Formula 1"
+  },
   {
    "title": "US spirits sales “softened” in November – NABCA",
    "url": "https://www.just-drinks.com/news/us-spirits-sales-softened-in-november-nabca/",
@@ -21,6 +30,15 @@
    "date": "2026-12-21",
    "ai_summary": "US spirits sales “softened” in November – NABCA",
    "excerpt": "US spirits sales in control states declined in November, according to the latest data from The National Alcohol Beverage Control Association."
+  },
+  {
+   "title": "China Resources Beer Plans to Double Capacity at Its Heineken Brewery in Xiamen - Vinetur",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRU1jZkRHa0dwSVA2OHgzX3VQRE5jX1RRalM2MEFYUDZqMGIyQWczaU9OREI3RS10YXJqTkI4M3Z6d1JuenhuT2ZFU2JObnkydnl6em14V0RxTXpVbTNQSmI4bGtDa2Vma0ZKTWlxZC00dDA0UllYN016QnV4V2RaZW91NWQwTXlBekNvUXgxNDFfbHBhM2VfelotSGZyVTFpZjdzeUNJNFRfbGJfdFpob050b3JJa0U1N0FpTmVqWGg5NXNv0gHKAUFVX3lxTFBHQnl2cC03cWVwLW1Uc2YxS1J1RlBnM0dYbWVPM1FsX0FnOGtMVlhZVGNJdXhfS3ZkZ3VwVk1TMmpRdk9hVVZqaWs2S0dWS2xWbFFQb3pVcGlMRnYxLXZtRmlMYjRiVjNjYTg1V1lYZ0U5eUh0RFR3eUtySGZ4SjE3SGRoMXJWelQxNlZsX3l6YmpxejlIdXlKWUprbkRmZGhIeUVRV3BFdXZDWS13dTU5SThCcDVELWREYTJubWwyRklXOXFJUmNzVkE?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "China Resources Beer Plans to Double Capacity at Its Heineken Brewery in Xiamen Vinetur",
+   "excerpt": "China Resources Beer Plans to Double Capacity at Its Heineken Brewery in Xiamen Vinetur"
   },
   {
    "title": "Jameson Williams' Attorney Alleges Detroit Lions Star Was Targeted In $10 Million Extortion Plot By Former Partner - BroBible",
@@ -3720,78 +3738,6 @@
    "date": "2026-11-22",
    "ai_summary": "Arundel man welcomes strangers and neighbors to his home for Thanksgiving to honor son - WGME — Arundel man welcomes strangers and neighbors to his home for Thanksgiving to honor son WGME",
    "excerpt": "Arundel man welcomes strangers and neighbors to his home for Thanksgiving to honor son WGME"
-  },
-  {
-   "title": "FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX IS NOW ACCEPTING DEPOSITS FOR 2027 RACE - Formula 1 Las Vegas Grand Prix",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMGVES2pUVUwzRko3bzNIdFhXUUJ5dXFDT1FLN09HUDRidzNpd2RrZnl1ejVWcXQwbEp0bkV5Z20zWnh6bktnUTd0dnRiSl83N0ZyOXNfYU8wYkZ4Z3ByZEZFeDhMNlBkSkZWbFRELUZGRVIzLVYtTnRmejZTREx0d0FtRnJ6dUp4bXF5MXVWZ0pUTFlsa0hRZzFxYmp1T25EU1VkOVJrYzlQeS04MHBiNzlZbnhRTTIw?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "💡 Innovation & No-Low",
-   "date": "2026-11-21",
-   "ai_summary": "Formula 1 Heineken Las Vegas Grand Prix is now accepting deposits for the 2027 race. The event is highlighted as a key attraction for the upcoming season.",
-   "excerpt": "FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX IS NOW ACCEPTING DEPOSITS FOR 2027 RACE Formula 1 Las Vegas Grand Prix"
-  },
-  {
-   "title": "10 Powerless Marvel Characters Who Show Strong Superhero Potential - Comic Book Resources",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTVMyM1JTMG50Tm4wd1kwWVZMUDdjYXdRT3BlWVZsN1FZX1FoRTFtTjFBZThEdTlGRkJ1Q2xnRkI5RGRtZ3hGSE9Zb3NUYmt2QlJFNGxkeUhkZlRLTnp6bGJQWVRWS1V6VFFoRGQ3Z28yMnIwd3dJdGlaNzhYM2pkQndxSWVrQWc?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-21",
-   "ai_summary": "10 Powerless Marvel Characters Who Show Strong Superhero Potential - Comic Book Resources — 10 Powerless Marvel Characters Who Show Strong Superhero Potential Comic Book Resources",
-   "excerpt": "10 Powerless Marvel Characters Who Show Strong Superhero Potential Comic Book Resources"
-  },
-  {
-   "title": "The Hunt for the Jameson Buck, a 250-Inch Kansas Legend That Lived in an Old Strip Mine - Outdoor Life",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iY05FdU5hekFHUWhiLU9LUzBpU0hVMmJBUkduWFF0UDJBUzBaSTJ4d000LVIwOW8yU1ZTT2JxZE0zcjNSVGdJMnVoaWpGVnNSbG1ZTFdKd2xaNzk4YlpQaGVTazRfM1laOFk1cGJUTkNBMlYwWlE?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-21",
-   "ai_summary": "The hunt for the Jameson Buck, a 250-inch Kansas legend that lived in an old strip mine.",
-   "excerpt": "The Hunt for the Jameson Buck, a 250-Inch Kansas Legend That Lived in an Old Strip Mine Outdoor Life"
-  },
-  {
-   "title": "Jameson Williams Week 11 Outlook for Fantasy Football (2026) - RotoBaller",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcld0a1d5dkM1Z1VFelFhZWRPbnlwOXIwdmJiQlpUNjBFSV9hWHRPbG42WUxmSHV2WWEwU2JjX1VmUlNITlhObVg1NlY3OGpnbEZWVkZOYmRrMUxwZU85SU9jQy01dmNTR3ZxRHM5NzUzcHV5V0V4Z2JDZVVsRXpnWkVDWGRNZkJnSlhqdmg0WkJyX3J0TUFTelo2dEY?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-21",
-   "ai_summary": "Jameson Williams Week 11 Outlook for Fantasy Football (2026) - RotoBaller — Jameson Williams Week 11 Outlook for Fantasy Football (2026) RotoBaller",
-   "excerpt": "Jameson Williams Week 11 Outlook for Fantasy Football (2026) RotoBaller"
-  },
-  {
-   "title": "Fans gather at Las Vegas fan zone ahead of Grand Prix - WBAY",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1ZWN0c5dUpIaFZpa1lZM2VVN1lJOFFYY0FXSlZsMTNrYXV0dGlnemFxZ0RtWmR4VmdhWk5nOHZRSVJwVnViMnZjWFFGZkl2NXl5TEtfSmZpczhsRlpnRUktVkx4c3NTVEM5NlY2eWpHOFNoRUY2ZlpkUmZSUEJad3M2OEN0T0ZBQk1QTThsRQ?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-21",
-   "ai_summary": "Fans gather at Las Vegas fan zone ahead of Grand Prix - WBAY — Fans gather at Las Vegas fan zone ahead of Grand Prix WBAY",
-   "excerpt": "Fans gather at Las Vegas fan zone ahead of Grand Prix WBAY"
-  },
-  {
-   "title": "Fans gather at Las Vegas fan zone ahead of Grand Prix - FOX5 Vegas",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeEdlSUw4RVk1ZDlFS3FUQVByTnM5OXA1Und0ejBGUndaanZEamduSG93blFSODkxN19EVld5eWo5V1BsNFljS3Q0WV9GOE50QXJqbm9CVVBmTlBEbUUxV0dmcU1rSFJjRkNyWFVscUFtZlJMbGo4MV80VFpGYnQ5ekNFTlRIYWtvRDdrNU9n0gGiAUFVX3lxTFBxNlFDZkU4bHBRZkIxd1JtdzVtc19NU3hXVlc3N01WQkhlNGM1aVFDcjFuc0htaGRCTllnc1Ytb3NycGlIcGQ2VXhWZHJVMTFhdmZxb3VqUndfM3JjS3RmcDhHRmhBRmwyUVU1TkQwV181X0xsRGR2M1FnRVhsX1lRbjMxSUdDcWZQc2E0Nm1lUWNCY19TcU9rd29DYVR3RHZjZw?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-21",
-   "ai_summary": "Fans gather at Las Vegas fan zone ahead of Grand Prix FOX5 Vegas",
-   "excerpt": "Fans gather at Las Vegas fan zone ahead of Grand Prix FOX5 Vegas"
-  },
-  {
-   "title": "Pernod Ricard SA (PRNDY) Shareholder/Analyst Call - Slideshow - Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDMyaXhxR2hwSDloV2pvekhxcEM3M1VNd1lxQkJiOTlQSVBaQWQxRVpVWlpVLUw2VDZzZ0RFd01fREthT0xxWlRwOW9TbGJRTVdwUmxrNzA3cDdtTUtJQUhVbW9CUzNPRFV3QzZodG5iRzVyNmxSQ01NZVFERFZJUzZFem5RRS1YSTF5alMzSHpGTTRKdGFCSm5xRHdHMTJraHZlUWs2TFhPRG82cks0T0FGanlLUQ?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-21",
-   "ai_summary": "Pernod Ricard SA (PRNDY) Shareholder/Analyst Call - Slideshow Seeking Alpha",
-   "excerpt": "Pernod Ricard SA (PRNDY) Shareholder/Analyst Call - Slideshow Seeking Alpha"
-  },
-  {
-   "title": "Pernod Ricard (ENXTPA:RI) Stock May Look Reasonable Following Scotch Duty Uncertainty - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVg0Z0ZRS3ZFZnp5N1BVNlk4Rjh0bG1YTmRMV0xCeWJlWmZiak9JV0ZBZ1A3UGZCNHJVYTR6Yjd0VlN5WDVYYjZKS1pyOWw2ZkVCUVFRZm1ZalNlN1VxNFlYVUg1N3FMY0NPQ0FKUXRGaUZQMHYybEoxR0wtTTlWMDFLN2pUZEtYVVp0VzJDcU9UaG5Nb1lxSWNR?oc=5",
-   "source": "Pernod Ricard & Heineken Watch (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-21",
-   "ai_summary": "Pernod Ricard stock may appear reasonable after uncertainty around Scotch duty.",
-   "excerpt": "Pernod Ricard (ENXTPA:RI) Stock May Look Reasonable Following Scotch Duty Uncertainty Yahoo Finance"
   }
  ]
 }

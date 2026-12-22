@@ -1,18 +1,45 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-21T22:53:00Z",
+ "updated": "2026-12-22T05:55:00Z",
  "briefing": {
-  "date": "2026-12-21",
-  "hook": "Banking AI mishaps, stablecoin pilots, and regulatory tightening dominate today’s financial services landscape.",
+  "date": "2026-12-22",
+  "hook": "Digital banking hiccups and regulatory shifts dominate the day as fintech firms pivot to AI while regulators tighten oversight.",
   "categories": {
-   "💡 Innovation & Fintech": "Raiffeisen Bank International completes live stablecoin transactions to Canada and Poland, while Lentra launches a next‑gen banking AI platform for global expansion.",
-   "📈 Market": "Truist’s HR chief departure signals leadership churn amid broader executive exits in the banking sector.",
-   "💳 Payments & Digital": "FIS and PayPal appoint new C‑suite leaders as they prepare strategic objectives for 2027.",
-   "⚖️ Regulation": "The EBA issues an email alert simplifying reporting requirements, and the FCA fines Equifax for data protection breaches.",
-   "🤝 Strategy & M&A": "Capital One acquires Cars.com for $993 million to strengthen its auto‑lending and dealer‑focused offerings."
+   "💡 Innovation & Fintech": "Lentra launches a next‑gen banking AI platform aiming for global expansion amid ongoing digital banking outages and cyber concerns.",
+   "📈 Market": "Capital One’s acquisition of Cars.com signals a push into automotive e‑commerce, while Truist sees executive exits amid broader industry shifts.",
+   "💳 Payments & Digital": "FIS and PayPal appoint new C‑suite leaders to steer strategic goals for 2027.",
+   "⚖️ Regulation": "The EBA introduces a new Pillar 3 disclosure framework as digital banking disruptions hit DSE turnover to a three‑week low.",
+   "🤝 Strategy & M&A": "Crédit Agricole finalises its acquisition of Bank Lviv to boost SME and agricultural lending in Ukraine, while the EU clears IKB’s purchase by Crédit Agricole."
   }
  },
  "articles": [
+  {
+   "title": "BRAC Bank, Sonali and MTB restore digital banking services - bdglobaltimes.com",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZTNZbHpueVk2WGNjdUI1R0tTbmxXaVJ5b0dMNVVtYUt5NUZXWHRxMW5VRHdLMmhmWW43Sm9fVUtCR1JmSFRUTmNnVEcwYjgwV3VMSHJZVVZsNzBlakVhSUZaMTFndW9ZUkI1ZkxUMlJnZVdXVkpieGdWeS1pTXhZa0RocGk?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-22",
+   "ai_summary": "BRAC Bank, Sonali and MTB restore digital banking services bdglobaltimes.com",
+   "excerpt": "BRAC Bank, Sonali and MTB restore digital banking services bdglobaltimes.com"
+  },
+  {
+   "title": "EU Commission clears acquisition of IKB by Crédit Agricole - INSIGHT EU MONITORING",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORm43eXkyRW43RUVSVWJyblN3RDBudDEzc3lEQ0l1WVNTcGFjN2pWZlNVMnN2NnNxM1AyOVlSQUdhUnUwbDVRNGlTb0JFd3ZXbzlGeGNBZFdvNERfOUhMeUJrVVRsWnF0dGIybzZ3MkRtM05Wd01kM2hKR3R1MENRS3doMERkazdoWGVWaU1IQXphNDVFNHFpM0dJWTJiSWdRR3ZTdy0yTjV4NV90RHVQQWNOMmNJSlBfeTFEa1p5NmdwVlk?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-21",
+   "ai_summary": "EU Commission clears acquisition of IKB by Crédit Agricole INSIGHT EU MONITORING",
+   "excerpt": "EU Commission clears acquisition of IKB by Crédit Agricole INSIGHT EU MONITORING"
+  },
+  {
+   "title": "Weekend Digital Banking Outages Draw Legal Scrutiny Ahead Of Christmas - CU Today",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdGh2SVIxNkZxNllMOHFCcjlkVUhnY3FrMWpWS21Kc2QzUndBbHNMSkVucVdGWk81UnhQT0I5bkw5Tjh3UFg3NUNsVUhGblZCWThOVnNBc2dQN1laUEdDdXBGbS1lVk0xRXlqbVpjbmEzWXhDbjZubnd0ZVRodHJqQzF0Njc3al9iRmdoeVd0RTFZZ1JlbDN2YklEd2tIcEhmYXJZbVgxNk92LVZYb0ZOeUFR?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-21",
+   "ai_summary": "Weekend Digital Banking Outages Draw Legal Scrutiny Ahead Of Christmas CU Today",
+   "excerpt": "Weekend Digital Banking Outages Draw Legal Scrutiny Ahead Of Christmas CU Today"
+  },
   {
    "title": "Banking AI Code Failed in Production - App Developer Magazine",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MOVdRQkl4YXNOWV9QQmxybVBRYTE2cldYdml6SWxSMkFYNHAyamdPZm5peXkyZldHYzNmNEQxdEp1Y0I3TWdHX0Y0Z004eWxjeEJPMXlzaHhaM2dST09PSXlEYi04ZEJQUElzNEF5WXhBX2I5eUVXTkR3?oc=5",

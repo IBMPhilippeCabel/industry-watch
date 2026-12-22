@@ -1,17 +1,107 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-21T22:53:00Z",
+ "updated": "2026-12-22T05:55:00Z",
  "briefing": {
-  "date": "2026-12-21",
-  "hook": "Beauty tech and regulatory updates dominate the day, while P&G’s acquisition of DRMTLGY signals a focus on science-backed skincare.",
+  "date": "2026-12-22",
+  "hook": "2026 sees a surge in influencer-driven retail, strategic M&A, and tech‑enhanced beauty launches.",
   "categories": {
-   "📈 Market": "Fragrance startups are turning concepts into scalable brands with outsourcing partners.",
-   "💄 Brands & Retail": "Bala’s partnership with Ulta expands its reach to 1,000 stores and online channels.",
-   "🤝 Strategy & M&A": "P&G’s purchase of dermatologist-backed DRMTLGY highlights a shift toward science-driven skincare brands.",
-   "💡 Innovation & Regulation": "The FDA’s draft guidance clarifies recall provisions under the Modernization of Cosmetics Regulation Act, while beauty tech firms emphasize personalization and AI."
+   "📈 Market": "Creating a distinctive fragrance is only the beginning, and outsourcing partners can help start‑ups turn concepts into commercially viable, scalable brands.",
+   "💄 Brands & Retail": "Ulta’s MUSE Accelerator shows retail success can be achieved without expanding stores or spending, while the 2026 red carpet highlighted iconic beauty moments and influencer impact.",
+   "🤝 Strategy & M&A": "Kindred Brands’ acquisition of Daybird and P&G’s purchase of DRMTLGY illustrate a focus on science‑backed and emerging brands, amid a heightened pace of transactions in the second half of the year.",
+   "💡 Innovation & Regulation": "The 2026 beauty launches at Sephora and Ulta spotlight product reformulations, celebrity‑led launches, and fragrance innovations, underscoring a trend toward high‑ticket, tech‑enhanced offerings."
   }
  },
  "articles": [
+  {
+   "title": "Ulta Beauty’s Latest MUSE Accelerator Graduates Rethink What It Takes To Succeed At Retail",
+   "url": "https://www.beautyindependent.com/ulta-beauty-muse-accelerator-takes-retail/",
+   "source": "Beauty Independent",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-22",
+   "ai_summary": "Ulta Beauty’s MUSE Accelerator graduates learn that retail success doesn’t require more doors, products, or spending, as shown in the fifth edition of the program.",
+   "excerpt": "Ulta Beauty’s most recent MUSE Accelerator graduates are learning that the road to retail success isn’t necessarily paved with more doors, more products or more spending. During the fifth edition of the retailer’s accele…"
+  },
+  {
+   "title": "Kindred Brands Acquires Multifunctional Brand Daybird In Its Second Beauty Deal",
+   "url": "https://www.beautyindependent.com/kindred-brands-acquires-multifunctional-brand-daybird-second-beauty-deal/",
+   "source": "Beauty Independent",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-22",
+   "ai_summary": "Kindred Brands, focused on emerging brands, completed its second deal by acquiring the hybrid skincare and makeup brand Daybird.",
+   "excerpt": "Kindred Brands, a beauty and wellness platform focused on emerging brands, has completed its second deal with the acquisition of hybrid skincare and makeup brand Daybird ... The post Kindred Brands Acquires Multifunction…"
+  },
+  {
+   "title": "The Best Red Carpet Beauty Moments of 2026: Madonna, Chase Infiniti, Lady Gaga and More",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/best-red-carpet-beauty-moments-of-2026-1239498077/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-22",
+   "ai_summary": "The 2026 red carpet showcased iconic beauty moments featuring Madonna, Chase Infiniti, Lady Gaga, Margot Robbie, and Zendaya.",
+   "excerpt": "Plus Margot Robbie's \"Brontë bun\" and Zendaya's goddess-esque bedhead braid."
+  },
+  {
+   "title": "The Beauty Influencers That Ruled 2026",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/top-beauty-influencers-2026-makeup-skin-hair-1239505438/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-22",
+   "ai_summary": "CreatorIQ data highlights the top ten beauty influencers who generated the most earned media value and the ten who grew the most in 2026.",
+   "excerpt": "Data from CreatorIQ shows which 10 influencers drove the most earned media value for beauty, plus the 10 that grew the most by the metric."
+  },
+  {
+   "title": "The 10 Most Impactful Beauty Launches at Sephora and Ulta Beauty in 2026",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/top-beauty-launches-sephora-ulta-rhode-tare-mcrae-1239504670/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-22",
+   "ai_summary": "The 10 Most Impactful Beauty Launches at Sephora and Ulta Beauty in 2026 highlights product reformulations, celebrity-led launches and new fragrances as top sellers in U.S. specialty retailers.",
+   "excerpt": "Product reformulations, celebrity-led launches and new fragrances were among the top-selling newness in the U.S. at beauty's biggest specialty retailers."
+  },
+  {
+   "title": "Jessica Alba, Kelly Rowland and More of Shani Darden’s Celebrity Clients on the Red Carpet",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/shani-darden-celebrity-clients-red-carpet-beauty-1239507219/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-22",
+   "ai_summary": "Jessica Alba, Kelly Rowland and More of Shani Darden’s Celebrity Clients on the Red Carpet reviews standout beauty moments of Darden’s clients after she is named Red Carpet Skin Savior of the Year at WWD’s Style Awards.",
+   "excerpt": "As Darden is named Red Carpet Skin Savior of the Year at WWD’s Style Awards, a look back at her clients’ standout beauty moments."
+  },
+  {
+   "title": "Fashion’s AI shopping agents need a better brief from brands",
+   "url": "https://www.glossy.co/fashion/fashion-brands-ai-shopping-agents-styling/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-22",
+   "ai_summary": "Fashion retailers are introducing AI tools that recommend outfits, interpret occasions and manage shopping tasks, but they need detailed product knowledge, human merchandising, and evidence that customers benefit to be truly useful.",
+   "excerpt": "Fashion retailers are introducing AI tools that recommend outfits, interpret occasions and manage shopping tasks. Making them useful requires detailed product knowledge, human merchandising and evidence that customers be…"
+  },
+  {
+   "title": "Beauty Briefing: What luxury beauty shoppers are buying for the holidays",
+   "url": "https://www.glossy.co/beauty/beauty-briefing-what-luxury-beauty-shoppers-are-buying-for-the-holidays/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-22",
+   "ai_summary": "Luxury beauty shoppers are picking up high-ticket items at Bluemercury ahead of the holidays, and a celebrity beauty act is scheduled before the end of 2026.",
+   "excerpt": "This week, I checked in on the high-ticket items luxury beauty shoppers are picking up at Bluemercury ahead of the holidays. Additionally, celebrity beauty has another act to go before the end of 2026 as Jennifer Lawrenc…"
+  },
+  {
+   "title": "Beauty’s Biggest M&A Deals Announced in 2026",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/beautys-biggest-ma-deals-announced-2026-1239503655/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-22",
+   "ai_summary": "Beauty’s Biggest M&A Deals Announced in 2026 notes that the pace of transactions increased notably in the second half of the year.",
+   "excerpt": "The pace of transactions picked up notably in the second half of the year."
+  },
+  {
+   "title": "The Beauty Launches That Headlined the Year, According to Ulta, Macy’s and other Retail Execs",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/top-beauty-launches-2026-ulta-macys-amazon-1239504086/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-22",
+   "ai_summary": "The Beauty Launches That Headlined the Year, According to Ulta, Macy’s and other Retail Execs reflects on 2026's biggest beauty launches, including K-Beauty trends and fragrance innovations.",
+   "excerpt": "Retailers reflect on 2026's biggest beauty launches, from K-Beauty trends to fragrance innovations."
+  },
   {
    "title": "Beauty Tech Market Growth, Devices and Trends - SNS Insider",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yX0NHVm5YNkdQN3lfcUxabEFqYnB0TXhhdENpeXV0SmFHYV96U01mel9tT1RodzZEUWhNMmVsYXFTLXV1Y0JyZHRmeVgyRnduR0s3X3NFV3B5U2Q0dXliTHBTYw?oc=5",
@@ -110,6 +200,15 @@
    "date": "2026-12-20",
    "ai_summary": "BHV, a 170-year-old Paris department store, is set to enter liquidation after no takeover bid was received. The management confirmed the decision on December 18, marking the end of its long history.",
    "excerpt": "After 170 years in business, BHV, the iconic Parisian department store, is on the verge of liquidation. Management confirmed on Friday, December 18, that the store would be placed into liquidation after no takeover bid m…"
+  },
+  {
+   "title": "The Beauty Tech Group PLC Stock | Price | Dividend | News (A41MEH, GB00BTWSXB68) - extraETF",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4MW5SR0V1ajd6aEhwTGF6OHJiajRCbUZDWU5kbTVMNkp5ZlhjcVFYWlM3ak1TaVF2aFFoMzdSdUx1bnJqWklhVGRaOFJrbTh1WWlGWXJEMC1seXZwZy1r?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-19",
+   "ai_summary": "The Beauty Tech Group PLC Stock | Price | Dividend | News (A41MEH, GB00BTWSXB68) - extraETF – The Beauty Tech Group PLC Stock | Price | Dividend | News (A41MEH, GB00BTWSXB68) extraETF",
+   "excerpt": "The Beauty Tech Group PLC Stock | Price | Dividend | News (A41MEH, GB00BTWSXB68) extraETF"
   },
   {
    "title": "How footwear brand OluKai broke down marketing silos to drive growth",
@@ -1667,6 +1766,15 @@
    "date": "2026-12-08",
    "ai_summary": "Argan Products International expands its ArganWholeSale.com platform to support clean‑beauty brands with custom formulations.",
    "excerpt": "Argan Products International Expands ArganWholeSale.com Support for Clean-Beauty Brands With Custom Formulation The Asheville Citizen Times"
+  },
+  {
+   "title": "Argan Products International Expands ArganWholeSale.com Support for Clean-Beauty Brands With Custom Formulation - Canton Repository",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTFB1ZThBakhfU084VW1fWGdnOEJWeUFVRDB1VjJjS3BsZk1CaWwzcVRmc09pYmV4WWpoZndpY0VWcjNUUnRQZ1g5NjZUbmdYS2w2S2FsMEFDU053ZGJ5SG1TZ3FFTWRFNFZJOE1vcTYya25XMnROSTgyX3I1MFF6anZtTXlXRjV0LUpWc095cExrWDhMOFo4VElrSnlUZG5FT1Y0TWF5UVBhZ1JDSXhBRmo1eDNJZXRHeXZMRksyTTdPa3BGMDdnbnA4ZkpZZHdPZ3VtNC14YmlfWkdZNV9JUE9HcDlxN1YwWm53T0E4bU9leXc4Um41cA?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-08",
+   "ai_summary": "Argan Products International Expands ArganWholeSale.com Support for Clean-Beauty Brands With Custom Formulation – Canton Repository – Argan Products International Expands ArganWholeSale.com Support for Clean-Beauty Brands With Custom Formulation Canton Repository",
+   "excerpt": "Argan Products International Expands ArganWholeSale.com Support for Clean-Beauty Brands With Custom Formulation Canton Repository"
   },
   {
    "title": "The Beauty Tech Group to join FTSE 250 just over a year after IPO - TheIndustry.beauty",
@@ -4682,33 +4790,6 @@
    "date": "2026-11-22",
    "ai_summary": "Small design flaws can lead to big waste, Dhruvi Thakkar, Sleeve Office – Dhruvi Thakkar is the Founder and Lead Packaging Designer at Sleeve Office, a London-based packaging design agency, which was established in November 2025. She was selected for the Future Leaders Class of 2027 by Paris P…",
    "excerpt": "Dhruvi Thakkar is the Founder and Lead Packaging Designer at Sleeve Office, a London-based packaging design agency, which was established in November 2025. She was selected for the Future Leaders Class of 2027 by Paris P…"
-  },
-  {
-   "title": "Cigarettes on silver platters at Bondi ‘clean’ beauty business lip gloss launch referred for investigation - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFJuZ09hQ0ZTNUxEWWR4ODRIZUc5dHhGS3NybkZ4TDVNRDBjYjhBRnM0eUxhVTBJd0JPa1pQZTlQMkQyczgyNUg5X0ZGTWx3ZXhzMVlMSWVObXpKRS1jRnRmRDg4blJvT2s2eC1kSVNWOVpQdVlqTEdhNU1ubThOZ3E1cnpXVmFYTkVTSzh0VmNZRmR6LVlPVC0xMDJDZzl5UWVoYWg3VUIxQ3J0UXItYURR?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-21",
-   "ai_summary": "The Guardian reports that a lip gloss launch by a Bondi ‘clean’ beauty business featuring cigarettes on silver platters has been referred for investigation.",
-   "excerpt": "Cigarettes on silver platters at Bondi ‘clean’ beauty business lip gloss launch referred for investigation The Guardian"
-  },
-  {
-   "title": "Beauty Tech Group And 2 Other British Founder Led Stocks - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDFjUkIzYTc0dTJLcWtoYzJBSE44d0ZTZnp1VUJwSlRpcmFrT1lSejE2bHRJYUJsOGdWVnkyUEh6b3pIdzJnMHN6NjFqN2ZnVm96NUVJa3NJLU0zSngtQmFpQ3BtUHBpZDc2Q0ZOQWZYM3k4OVczQzNFQzJ4US1QaU0xaFE0U2RYNGJrOHY2LXN6dEFV?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-21",
-   "ai_summary": "Beauty Tech Group And 2 Other British Founder Led Stocks - Yahoo Finance — Beauty Tech Group And 2 Other British Founder Led Stocks Yahoo Finance",
-   "excerpt": "Beauty Tech Group And 2 Other British Founder Led Stocks Yahoo Finance"
-  },
-  {
-   "title": "Procter & Gamble to cut staff at its factories and distribution centers",
-   "url": "https://www.premiumbeautynews.com:8443/en/procter-gamble-to-cut-staff-at-its,28572",
-   "source": "Premium Beauty News",
-   "category": "📈 Market",
-   "date": "2026-11-21",
-   "ai_summary": "Procter & Gamble announced plans to reduce its manufacturing and logistics workforce by 2030, potentially affecting up to 30% of the positions concerned.",
-   "excerpt": "US consumer goods giant Procter & Gamble (P&G) announced on Thursday, November 19, plans to reduce its manufacturing and logistics workforce by 2030. The cuts could affect up to 30% of the positions concerned, as part of…"
   }
  ]
 }
