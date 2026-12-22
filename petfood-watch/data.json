@@ -1,17 +1,53 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-22T05:55:00Z",
+ "updated": "2026-12-22T13:40:00Z",
  "briefing": {
-  "date": "2026-12-21",
-  "hook": "Today’s highlights show pet food firms expanding into new markets, regulatory support easing donations, and fresh innovations in plant‑based and specialty treats.",
+  "date": "2026-12-22",
+  "hook": "Today’s highlights show a mix of regulatory wins, market shifts, and innovation in cultivated meat and microbiome science.",
   "categories": {
-   "📈 Market": "Retail launches of Forza10 cultivated‑meat dog food, General Mills’ Q2 sales dip amid cat growth, Visa data on rising pet spending, Thailand’s export growth, new Pet Supplies Plus store, and Finfare’s seafood treats all signal a dynamic market.",
-   "⚖️ Regulation": "The BARK Act’s passage eases pet‑food donations to shelters, a welcomed change for the industry.",
-   "💡 Innovation": "Nutrire’s new automated plant in Brazil, Natoo’s oven‑baked dog biscuits, the rendering symposium, and pet‑friendly tourism initiatives illustrate a surge in product and service innovation.",
-   "🤝 M&A": "Royal Canin and Roquette’s co‑investment in regenerative wheat signals a strategic partnership in the pet‑food supply chain."
+   "📈 Market": "Pet food industry sees regulatory support with the Farm Bill and BARK Act, while General Mills reports Q2 sales pressure and plans to strengthen its dog line.",
+   "⚖️ Regulation": "The BARK Act is welcomed by PFI, easing pet food donations to shelters.",
+   "💡 Innovation": "FORZA10 launches a cultivated meat dog food, and Nutrire expands in Brazil with an automated plant for natural pet food.",
+   "🤝 M&A": "Royal Canin and Roquette co-invest in regenerative wheat, signaling a strategic partnership in sustainable ingredients."
   }
  },
  "articles": [
+  {
+   "title": "Purina Institute Forum explores microbiome science in veterinary practice",
+   "url": "https://www.petfoodprocessing.net/articles/21181-purina-institute-forum-explores-microbiome-science-in-veterinary-practice",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-22",
+   "ai_summary": "Purina Institute Forum explores microbiome science in veterinary practice — The institute’s Microbiome Forum Virtual Event highlighted the latest science on gastrointestinal health and the gut microbiome.",
+   "excerpt": "The institute’s Microbiome Forum Virtual Event highlighted the latest science on gastrointestinal health and the gut microbiome."
+  },
+  {
+   "title": "Petmate names new CEO",
+   "url": "https://www.petfoodprocessing.net/articles/21180-petmate-names-new-ceo",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-22",
+   "ai_summary": "Petmate names new CEO — Michael Jacobs brings more than 30 years of experience across consumer and industrial products.",
+   "excerpt": "Michael Jacobs brings more than 30 years of experience across consumer and industrial products."
+  },
+  {
+   "title": "General Mills appoints new CMO",
+   "url": "https://www.petfoodprocessing.net/articles/21179-general-mills-appoints-new-cmo",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-22",
+   "ai_summary": "General Mills appoints new CMO — Ben Irby will be responsible for the marketing strategy of the company’s entire portfolio.",
+   "excerpt": "Ben Irby will be responsible for the marketing strategy of the company’s entire portfolio."
+  },
+  {
+   "title": "Pet food, rendering industries applaud Farm Bill passage",
+   "url": "https://www.petfoodprocessing.net/articles/21178-pet-food-rendering-industries-applaud-farm-bill-passage",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-22",
+   "ai_summary": "Pet food, rendering industries applaud Farm Bill passage — PFI and NARA welcome measures strengthening animal health, expanding trade opportunities and supporting rendering operations.",
+   "excerpt": "PFI and NARA welcome measures strengthening animal health, expanding trade opportunities and supporting rendering operations."
+  },
   {
    "title": "Nutrire expands in Brazil with new pet food facility",
    "url": "https://www.petfoodindustry.com/regions/latin-america-carribean/article/16582637/nutrire-expands-in-brazil-with-new-pet-food-facility",

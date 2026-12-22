@@ -1,17 +1,53 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/pernod-ricard/",
- "updated": "2026-12-22T05:55:00Z",
+ "updated": "2026-12-22T13:40:00Z",
  "briefing": {
   "date": "2026-12-22",
-  "hook": "Pernod Ricard’s Indian IPO filings and AI‑driven marketing push amid a sharp CAC 40 dip signal a strategic pivot.",
+  "hook": "Pernod Ricard’s Indian unit moves toward an IPO while its shares fall sharply on the CAC 40, and the company embraces AI in marketing.",
   "categories": {
-   "🤝 Strategy & M&A": "Pernod Ricard’s Indian unit filed confidential IPO papers while the group’s shares fell steeply on the CAC 40 during a market rally, signalling a focus on new capital markets.",
+   "🤝 Strategy & M&A": "Pernod Ricard’s Indian unit has filed confidential IPO papers, targeting up to USD 1 billion, as its shares become one of the steepest decliners on the CAC 40 during a market rally.",
    "🥃 Spirits & Brands": null,
    "📈 Market": null,
-   "💡 Innovation & RTD": "The company’s marketing director highlighted AI as a collaborator, underscoring a shift toward tech‑enabled brand promotion."
+   "💡 Innovation & RTD": "Pernod Ricard’s marketing director says AI should be a collaborator, not a competitor, in brand promotion."
   }
  },
  "articles": [
+  {
+   "title": "Pernod Ricard says India IPO not certain yet - The Spirits Business",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZTRZWVRleTRwMkF4azE3bFJoZmhDazltTjVxN2p4N1hXM2owRzI2SVozd1NOZ0U2T3B6LUR0SzVFXzRsYkxUeTUtOHN4QmJVM2FJamNzWFVMSUU3VzhyQ0JCNmpKZFM0MmsydlZPMlgtZV9VVWxYNnd6UTctTUtSZV9JWU5HUl9GeDJHRkx0LXBBQQ?oc=5",
+   "source": "Pernod Ricard Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-22",
+   "ai_summary": "Pernod Ricard says India IPO not certain yet - The Spirits Business",
+   "excerpt": "Pernod Ricard says India IPO not certain yet The Spirits Business"
+  },
+  {
+   "title": "Jameson Williams' Lawyer Says Ex-Girlfriend Demanded $10 Million Before Allegedly Posting Sex Tape - Sportsnaut",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2JuRWRqMkk0WmNQZ09uQTI2QWM3ZXd1dkdLSWJ0TjN4cS1KMHAtMTdwOEdNLWVIaTI4N0poempMSGp5bkN5WWZ0WnRvTlR6ZFU5bDZMenNUdzY1SVUtRjRpd3dURWg0RVJaLU5Ddy1TRTVaRnplT21DVVhlZ01RbVln?oc=5",
+   "source": "Pernod Ricard Premium Brands (Google News)",
+   "category": "🥃 Spirits & Brands",
+   "date": "2026-12-22",
+   "ai_summary": "Jameson Williams' Lawyer Says Ex-Girlfriend Demanded $10 Million Before Allegedly Posting Sex Tape - Sportsnaut",
+   "excerpt": "Jameson Williams' Lawyer Says Ex-Girlfriend Demanded $10 Million Before Allegedly Posting Sex Tape Sportsnaut"
+  },
+  {
+   "title": "Inside the boardroom: the drinks interviews you read most in 2026",
+   "url": "https://www.just-drinks.com/interviews/most-read-drinks-industry-interviews-2026/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-22",
+   "ai_summary": "Inside the boardroom: the drinks interviews you read most in 2026 — Revisit our most-read drinks industry interviews of 2026, featuring executives across beer, spirits, wine, RTDs and functional drinks.",
+   "excerpt": "Revisit our most-read drinks industry interviews of 2026, featuring executives across beer, spirits, wine, RTDs and functional drinks."
+  },
+  {
+   "title": "Pernod Ricard India prepares to file confidential IPO papers, targets up to USD 1 billion - PropNewsTime",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSmtZMzdMdlBoREstYVZLb3VaZzc1WFROS2pmZzRjWGRfX2hicDNrTWVKUXRzTFVOeEQ3YkpDNE00WGhLSlF6OVZPTElXSmtxWkF3alpuU0d5YTZoV0hPMWFkYktnem53TWRtRHpTSEM0S0ppTGJjWURxcWNteml1NWFYazFyT0RoY2kxT01zcjMyNDBKai03VXVOWl90MVBoUWJhMndsZzRJV1B2RmxseWpzbFo5VkdtOW5JZG5mLTlEME9SSkxqdUl3dERqU1hCY01mZ2JhSQ?oc=5",
+   "source": "Pernod Ricard Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-22",
+   "ai_summary": "Pernod Ricard India prepares to file confidential IPO papers, targets up to USD 1 billion - PropNewsTime",
+   "excerpt": "Pernod Ricard India prepares to file confidential IPO papers, targets up to USD 1 billion PropNewsTime"
+  },
   {
    "title": "Pernod Ricard files confidential papers for IPO - The Times of India",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWTMzVDdVX3FjNEI4T21pTXJqYVVlRHA3RUZ3QTJyWlBRWG1lN3dsR0FtOGE4Z01CYXFjMF9iSkptRGtXYjROSlJHeFRxNkxxQ0xXby1CX3VETllvdkdSRkNVb0ZUM251VUJFZ3dzcFgxNEl1NndSaVYyS0MzU0Zod05pdTFvbGVaVFhJWmJhbjFvTXVOSTlsSjFfOV9EVENwV1hQTG1UNTd6VW9iLWF5LW1fa0VKak9JZGNrekp5anZBUndmRkRWMDY1QTJiZ9IB0wFBVV95cUxQSlE2MzVzXzhrMXkwWG1KZDhQbS1VQ1dzZWREOWhOQ1NDQmdhaUVsTTN2TDZkTndmVUtNOGZ1VEFXZ3hSZHFpWW5uUnBQRmw3eGRHSk4xQUVPV18ybzdtV3FIOFM1T2F6UXV2OVN4NF9Rd19pallENnoxYk41dmlLZDk3RDh0RXRkYl9oREptclNxM29Pc0lHb3lzRFFIR1BxczZDMkpLMWpiM09oVVc1VEVNWlo0ZUk1VjdnVWhDLW9ZRVpoSFR2TTFkZnRhN1Z3THQ4?oc=5",

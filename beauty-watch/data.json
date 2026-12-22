@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-22T05:55:00Z",
+ "updated": "2026-12-22T13:40:00Z",
  "briefing": {
   "date": "2026-12-22",
-  "hook": "2026 sees a surge in influencer-driven retail, strategic M&A, and tech‑enhanced beauty launches.",
+  "hook": "AI drives new launches while M&A heats up across beauty, and regulators push stricter controls.",
   "categories": {
-   "📈 Market": "Creating a distinctive fragrance is only the beginning, and outsourcing partners can help start‑ups turn concepts into commercially viable, scalable brands.",
-   "💄 Brands & Retail": "Ulta’s MUSE Accelerator shows retail success can be achieved without expanding stores or spending, while the 2026 red carpet highlighted iconic beauty moments and influencer impact.",
-   "🤝 Strategy & M&A": "Kindred Brands’ acquisition of Daybird and P&G’s purchase of DRMTLGY illustrate a focus on science‑backed and emerging brands, amid a heightened pace of transactions in the second half of the year.",
-   "💡 Innovation & Regulation": "The 2026 beauty launches at Sephora and Ulta spotlight product reformulations, celebrity‑led launches, and fragrance innovations, underscoring a trend toward high‑ticket, tech‑enhanced offerings."
+   "📈 Market": "Start-ups can turn fragrance concepts into scalable brands with outsourcing partners.",
+   "💄 Brands & Retail": "Ulta’s MUSE Accelerator shows retail success without more doors, while fitness brand Bala joins Ulta for 1,000 stores, and red‑carpet moments spotlight celebrity beauty.",
+   "🤝 Strategy & M&A": "Kindred Brands acquires Daybird, P&G buys dermatologist‑backed DRMTLGY, and the Beauty Tech Group enters the FTSE 250, signaling a surge in strategic deals.",
+   "💡 Innovation & Regulation": "L’Oréal’s AI strategy underpins corporate transformation, while EU regulation lacks enforcement, prompting calls for stricter border controls against cheaper imports."
   }
  },
  "articles": [
+  {
+   "title": "What makes up L’Oréal's successful AI adoption strategy? CEO Nicolas Hieronomus reveals the foundation for a corporate makeover - Diginomica",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMk1hZU1BczZ6a09PNUx2RjIzcmVPRXNpdzhWRWlOVFg4aWw3RWhXRl9RVFJtYUdQX19kbGJxYW5zLWtQeVF0T0dvUFN2cHdkRGlKRHJHVl9ZTU9yR1UxbG8yb1B1RkxmTG9ZZkt5N3RlSU5QWmMtbVpGUG80SWJod2RMcGJmaDdxLXJfZktjSVl6RWJ6bkVsWTMtUk9ROENqTDZiaXRvaEFiS0ttaUVpN0o2YTFxZw?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-22",
+   "ai_summary": "L’Oréal’s AI strategy is built on a foundation that CEO Nicolas Hieronymus outlines, highlighting key elements of the company’s corporate transformation.",
+   "excerpt": "What makes up L’Oréal's successful AI adoption strategy? CEO Nicolas Hieronomus reveals the foundation for a corporate makeover Diginomica"
+  },
   {
    "title": "Ulta Beauty’s Latest MUSE Accelerator Graduates Rethink What It Takes To Succeed At Retail",
    "url": "https://www.beautyindependent.com/ulta-beauty-muse-accelerator-takes-retail/",
@@ -101,6 +110,15 @@
    "date": "2026-12-22",
    "ai_summary": "The Beauty Launches That Headlined the Year, According to Ulta, Macy’s and other Retail Execs reflects on 2026's biggest beauty launches, including K-Beauty trends and fragrance innovations.",
    "excerpt": "Retailers reflect on 2026's biggest beauty launches, from K-Beauty trends to fragrance innovations."
+  },
+  {
+   "title": "Chemicals, plastics, cosmetics, textiles: The EU's industry protection gap",
+   "url": "https://www.premiumbeautynews.com/en/chemicals-plastics-cosmetics,28741",
+   "source": "Premium Beauty News",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-22",
+   "ai_summary": "The EU is regulating but lacks enforcement, prompting industries to call for stricter border controls to counter competition from cheaper imported goods.",
+   "excerpt": "The European Union “regulates but lacks the means to enforce its rules”: several industrial sectors are calling for tighter border controls to tackle competition from imported products, which can benefit from lower quali…"
   },
   {
    "title": "Beauty Tech Market Growth, Devices and Trends - SNS Insider",
