@@ -1,18 +1,99 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-22T13:40:00Z",
+ "updated": "2026-12-22T20:16:00Z",
  "briefing": {
   "date": "2026-12-22",
-  "hook": "Scam tactics evolve, banks patch AI, and regulators tighten oversight amid digital banking disruptions.",
+  "hook": "Banking giants pivot on growth models while regulators tighten digital security.",
   "categories": {
-   "💡 Innovation & Fintech": "Banks are urged to patch AI vulnerabilities at machine speed as hacking escalates, while digital banking outages spark legal scrutiny ahead of Christmas.",
-   "📈 Market": "Bank of America stresses client tool use amid evolving scams, while the Senate confirms a new CFPB director to steer staffing and open banking rules.",
-   "💳 Payments & Digital": "FIS and PayPal announce C‑suite hires as they prepare for 2027 strategic goals.",
-   "⚖️ Regulation": "DSE turnover falls 20% amid digital banking disruptions, the EBA rolls out a transparent Pillar 3 framework, and Pirro criticizes JPMorgan and Capital One for debanking Trump.",
-   "🤝 Strategy & M&A": "Commerzbank executives offer resignations amid a potential UniCredit takeover, CrediaBank secures ECB approval to acquire HSBC Malta, the EU clears IKB’s sale to Crédit Agricole, CaixaBank finalizes a €620 m deal with BNP Paribas, and Klarna’s investor buys $128 m of stock."
+   "💡 Innovation & Fintech": "Amazon teams with Instinct to bring Alexa shopping to iMessage and RCS, while JPMorgan rolls out AI agents for wealth advisors.",
+   "📈 Market": "Stripe’s Bridge gains national trust charter approval, and Bank of America warns clients about evolving scam tactics.",
+   "💳 Payments & Digital": "FIS and PayPal appoint new C‑suite leaders to steer strategic goals for 2027.",
+   "⚖️ Regulation": "EBA issues an alert on streamlining prior‑permission processes and enhancing Pillar 3 disclosures amid digital banking security reviews.",
+   "🤝 Strategy & M&A": "Goldman Sachs ends its consumer banking experiment, and CrediaBank secures approval to acquire a majority stake in HSBC Malta."
   }
  },
  "articles": [
+  {
+   "title": "Goldman Sachs (NYSE:GS): The Consumer Banking Experiment Is Over. Can Its Traditional Bread And Butter Deliver A New Era Of Growth? - Stocks Down Under",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81X3JWN3Vxa2pROG1xbmlkY0JCVHViUVJjSjFmUzkwQUc0MjNCLWVqSllIVkZQWWFHRUZ2MjliQ2E2bnJYWGlkVlJLZmtkUXlITmZnRFFtVThzcF9zOTlyQ3VLSVB3QTFycDhHbF9STjFvQQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-22",
+   "ai_summary": "Goldman Sachs ends its consumer banking experiment and questions whether its traditional model can drive new growth.",
+   "excerpt": "Goldman Sachs (NYSE:GS): The Consumer Banking Experiment Is Over. Can Its Traditional Bread And Butter Deliver A New Era Of Growth? Stocks Down Under"
+  },
+  {
+   "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping",
+   "url": "https://www.finextra.com/newsarticle/48922/amazon-has-partnered-with-instinct-to-bring-agentic-commerce-into-shopping?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-22",
+   "ai_summary": "Amazon partners with Instinct to offer shopping assistance via iMessage and RCS from Alexa for Shopping on Instinct to US shoppers.",
+   "excerpt": "US Amazon shoppers will offered shopping assistance via iMessage and RCS from Alexa for Shopping on Instinct."
+  },
+  {
+   "title": "A bank exec who’s also a Super Bowl champion",
+   "url": "https://www.bankingdive.com/news/a-bank-exec-whos-also-a-super-bowl-champion/886590/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-22",
+   "ai_summary": "A bank executive who is also a Super Bowl champion now describes winning commercial business for Columbia Bank as “as good as it gets.”",
+   "excerpt": "Tory Nixon won the National Football League’s biggest game. Now, he calls winning commercial business for Columbia Bank “as good as it gets.”"
+  },
+  {
+   "title": "How secure is the country's digital banking sector? - The Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeDRNcUhfRlZ3YkdsWDR5OEtOWEpVcGV1cmFEUWM4ZGpNMGp1cGQ3ekNzdjAza2xId2pSWlQ1UjRjOEVRM3FNV0V3MWZEcVVYNUtLckRTNlByM1RPczZpLWNDTVp2Mjd6bnQ3Z29RRzI4djZQeWNSY0JxZTY5dmxZTUpNbVkxMEJEbXc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-22",
+   "ai_summary": "An assessment examines the security of the country’s digital banking sector.",
+   "excerpt": "How secure is the country's digital banking sector? The Business Standard"
+  },
+  {
+   "title": "EBA E-mail alert 22 December, 2026",
+   "url": "https://www.eba.europa.eu/node/20394",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-22",
+   "ai_summary": "The EBA issues an email alert on 22 December 2026 about consulting on streamlining the prior permission process for reducing own funds and eligible liabilities.",
+   "excerpt": "EBA E-mail alert 22 December, 2026 Date 22/12/2026 Anonymous (not verified) Tue, 12/22/2026 - 17:00 News & Press ​The EBA consults on streamlining the prior permission process for reducing own funds and eligible liabilit…"
+  },
+  {
+   "title": "Stripe’s Bridge lands bank charter",
+   "url": "https://www.bankingdive.com/news/stripes-bridge-lands-bank-charter/886595/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-22",
+   "ai_summary": "Stripe’s Bridge receives final approval for a national trust charter from the Office of the Comptroller of the Currency.",
+   "excerpt": "The stablecoin infrastructure firm received final approval for a national trust charter from the Office of the Comptroller of the Currency this week."
+  },
+  {
+   "title": "JPMorgan Put 25+ AI Agents Behind One Coordinator for 10,893 Wealth Advisors - AIM Media House",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbkt4TGdNMTFzSklQSkRYamE1MVVKempFZzRUVEk2bUFZNHZWSzhUZ0ViS3lWUl83ZE05aEk3di1saGtrUEhkQ29OU2VUZnlad3lxaS1IRC1OSi1CRjcwdWFYaGVXTDM2bmJ4RmdOZXZJYzdfYjFSckVaOVl4TjYteHpoWGR0TVh2U295dnd3NXExZktudS05V3JmLXMwLWkyTThZOEdxRzNlYUo2?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-22",
+   "ai_summary": "JPMorgan deploys over 25 AI agents coordinated by a single system to support 10,893 wealth advisors.",
+   "excerpt": "JPMorgan Put 25+ AI Agents Behind One Coordinator for 10,893 Wealth Advisors AIM Media House"
+  },
+  {
+   "title": "Bridging Mexico’s digital banking divide - World Finance",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbFZLbHp5dGhnLUFuMVpWMGo1MEV4UTU2RkM3b1hXUEFiT0ZFd2xVNWkzd3I3ZWxnVkNJQnpQLW1nSXI4ZXJ4OXVzX1JRaFctS1VyU3VhS25YMi10eVZyTG5lVk1HTVA2Vk8zdWhha2paX3BKYS0xZUpwWEs0dmdqNWh3?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-22",
+   "ai_summary": "An initiative aims to reduce Mexico’s digital banking gap and improve access for underserved populations.",
+   "excerpt": "Bridging Mexico’s digital banking divide World Finance"
+  },
+  {
+   "title": "Corpay dropped higher Bill bid",
+   "url": "https://www.paymentsdive.com/news/corpay-dropped-higher-bill-bid/886526/",
+   "source": "Payments Dive",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-22",
+   "ai_summary": "Corpay drops its higher Bill bid and later partners with investment firm TPG.",
+   "excerpt": "The payments company had initially planned to swallow Bill on its own, but dropped that offer and later joined forces with investment firm TPG."
+  },
   {
    "title": "BofA sharpens scam-fighting strategy",
    "url": "https://www.bankingdive.com/news/bofa-sharpens-scam-fighting-strategy-fraud-prevention-ai/886491/",
@@ -48,6 +129,15 @@
    "date": "2026-12-22",
    "ai_summary": "Commerzbank executives offer to resign amid a potential takeover by UniCredit, while CrediaBank secures ECB approval for acquiring a majority stake in HSBC Malta.",
    "excerpt": "Commerzbank chiefs offer to step down amid UniCredit takeover; CrediaBank wins ECB approval for HSBC Malta acquisition TheBanker.com"
+  },
+  {
+   "title": "Santander Cuts Proposed Tech Job Reductions to 1,730 in Spain - Global Banking & Finance Review",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNazd0WUVUOU1ubFJZWlNsS1VVYmwyX2FLbXRWa1lVQmJTSllfTUZNNTg2S2x2OVBYZHBaUkhLZkgzd2dOS29haXNhQWo4bG94ZGgxMGtfbTlfUzRBQ0lDOEdSMTRERElWRFZHRy1pN1VZQ2lTVkFPX1hpbHg0clh0YmZHTHBFaWEyY1F6Wjh0LXA3MUtiV0J2ZFdLbE9FYUU?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-22",
+   "ai_summary": "Santander reduces its planned tech job cuts in Spain to 1,730 positions.",
+   "excerpt": "Santander Cuts Proposed Tech Job Reductions to 1,730 in Spain Global Banking & Finance Review"
   },
   {
    "title": "UBS Expects Energy Sector Slowdown in 2027 as Investors Anticipate Lower Oil Prices - صحيفة مال",
@@ -696,6 +786,15 @@
    "date": "2026-12-17",
    "ai_summary": "Tampa Bay Federal Credit Union picks Alkami platform - The Paypers",
    "excerpt": "Tampa Bay Federal Credit Union picks Alkami platform The Paypers"
+  },
+  {
+   "title": "SummitTX Capital deploys FlexTrade FlexOne",
+   "url": "https://www.finextra.com/pressarticle/112001/summittx-capital-deploys-flextrade-flexone?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "SummitTX Capital deploys FlexTrade FlexOne, a multi-asset execution and order management system.",
+   "excerpt": "FlexTrade Systems (@FlexTrade), a global leader in multi-asset execution and order management systems, has announced that SummitTX Capital, a multi-strategy, multi-manager hedge fund based in Fort Worth, Texas, is now li…"
   },
   {
    "title": "Codebase secures $5m Shorooq facility to expand digital banking and AI - Retail Banker International",
