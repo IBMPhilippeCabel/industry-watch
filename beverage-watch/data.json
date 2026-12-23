@@ -1,18 +1,63 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-23T08:40:00Z",
+ "updated": "2026-12-23T17:06:00Z",
  "briefing": {
   "date": "2026-12-23",
-  "hook": "Today’s focus spans uncertain IPOs, capacity expansion, soft US spirits sales, and new tequila entry into the US market.",
+  "hook": "India’s whisky market sees a mix of IPO speculation and strategic exits, while global players adjust debt and investment plans amid shifting consumer trends.",
   "categories": {
-   "🤝 Strategy & M&A": "Pernod Ricard signals India IPO uncertainty while China Resources Beer doubles Heineken Xiamen capacity, reflecting mixed M&A and expansion moves.",
-   "📈 Market": "US spirits sales softened in November, Supreme secured UK RTD distribution, and macro headwinds shape the 2026 drinks landscape.",
-   "🍸 Spirits & Premium": "A potential $1 billion whiskey IPO and Pernod Ricard’s India IPO uncertainty highlight premium market volatility.",
-   "🍺 Beer & Brewing": "China Resources Beer plans to double capacity at its Heineken Xiamen brewery, underscoring brewing expansion.",
-   "💡 Innovation & No-Low": "Neurita Tequila secured a distribution deal with Marussia Beverages ahead of its US launch, marking a new entrant."
+   "🤝 Strategy & M&A": "Pernod Ricard’s India IPO remains uncertain as Varun Beverages pulls out of a Dairibord bid, while Backus commits $425m to Peru.",
+   "📈 Market": "González Byass restructures debt, Oatly exits China, and Diageo’s Kenyan sale to Asahi is delayed, reflecting cautious market moves.",
+   "🍸 Spirits & Premium": "No new premium launches reported, but the potential $1B IPO of a top-selling whisky hints at future market shifts.",
+   "🍺 Beer & Brewing": "Backus’s investment signals growth focus, while Diageo’s delayed Kenyan deal shows strategic realignment in brewing assets.",
+   "💡 Innovation & No-Low": "Neurita Tequila secures U.S. distribution ahead of launch, indicating continued innovation in niche spirits."
   }
  },
  "articles": [
+  {
+   "title": "How Much Scotch Is Really in India’s Best-Selling Whiskies? - The Whiskey Wash",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTlZjSGk4RjJlNmlHczFpNTBkR1d1M3JpWDBEU0xUMHMtc1FwcmhITjAzTVluMDRVLWs3em1hOTV6N2hKbkpSMGwxRHdGSWF0a0laM3FvN2dwOFdqaW13aFRwcmNqVUlwY2tYLVptUnZnVVE0cC15WF9zWUJDeUpVUGZPd00zbHZERUZ1OTdkLXF0QnQ0MHhfT0NxNllSREU?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-23",
+   "ai_summary": "How Much Scotch Is Really in India’s Best-Selling Whiskies? – The Whiskey Wash",
+   "excerpt": "How Much Scotch Is Really in India’s Best-Selling Whiskies? The Whiskey Wash"
+  },
+  {
+   "title": "Exclusive: Jameson Development Facing Receivership On South Granville Properties, Owe $24.7M - The Realist | Howard Chai",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeEpFRFVMa3N0dUU3YktnZnUyVE16cW1kRjJmS0poemU4NmdNX2VyQUtSU0xDMndKbW1UVENUOVp5dnFab2V6WTM1WURsTnFuQzkzSEY5T3Q2V0h2dkRtc1hGY08xcGU3RDdYUVA2eDhCV2tUSjNFUHdzQlJwdEdnQlhMeWdpWjZOVzcyTGIxZXhQUnNnNTVjcFh2enVFTVd4bDNzMnhpUko5V1M5NDNEcWVXemVaLWM?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "💡 Innovation & No-Low",
+   "date": "2026-12-23",
+   "ai_summary": "Exclusive: Jameson Development Facing Receivership On South Granville Properties, Owe $24.7M – The Realist | Howard Chai",
+   "excerpt": "Exclusive: Jameson Development Facing Receivership On South Granville Properties, Owe $24.7M The Realist | Howard Chai"
+  },
+  {
+   "title": "Varun Beverages pulls out of Dairibord deal",
+   "url": "https://www.just-drinks.com/news/varun-beverages-pulls-out-of-dairibord-deal/",
+   "source": "Just Drinks",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-23",
+   "ai_summary": "Varun Beverages pulls out of Dairibord deal – India-based PepsiCo bottler Varun Beverages has abandoned its takeover bid for Zimbabwean dairy and drinks manufacturer Dairibord Holdings.",
+   "excerpt": "India-based PepsiCo bottler Varun Beverages has abandoned its takeover bid for Zimbabwean dairy and drinks manufacturer Dairibord Holdings."
+  },
+  {
+   "title": "González Byass strikes debt deal with banks",
+   "url": "https://www.just-drinks.com/news/gonzalez-byass-strikes-debt-deal-with-banks/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-23",
+   "ai_summary": "González Byass strikes debt deal with banks – González Byass has restructured its debts in a deal with lenders, a move the Spanish company said “marks the beginning of a new chapter” for the business.",
+   "excerpt": "González Byass has restructured its debts in a deal with lenders, a move the Spanish company said “marks the beginning of a new chapter” for the business."
+  },
+  {
+   "title": "Oatly to offload China operations for $30m",
+   "url": "https://www.just-drinks.com/news/oatly-to-offload-greater-china-operations/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-23",
+   "ai_summary": "Oatly to offload China operations for $30m – Sweden-based oat-drinks producer Oatly is to sell its business in China to a management-led consortium for approximately $30m.",
+   "excerpt": "Sweden-based oat-drinks producer Oatly is to sell its business in China to a management-led consortium for approximately $30m."
+  },
   {
    "title": "Jameson Williams, Khalil Shakir, and 6 Other Must-Start Wide Receivers in Week 16 Fantasy Football - Sports Illustrated",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV0NYQkx3NW9oODE4aTIxbi1rTjZyRTAzc0RKS0gtRFBmQUMtdmhvQUkyejhFaklvckZQWjNfSFEyWEcyOWlUYmNVX21iRlJKQk40QzlqRnVQNnp3UVJ6V0trYVpFd3JJTXIycV9FSHZ0TkluT3lZRzJoVHhIZTV4SjJhcndxUUcteGUxT2g3X3FPYl9fcHFBTEM3Z0JycWRMMzNKbnJyR1ZuWjY5RzBEQTR5QUM2T2sxMG50VWhrSDF6VVcwTmtKZQ?oc=5",
@@ -30,6 +75,33 @@
    "date": "2026-12-22",
    "ai_summary": "The World’s Best-Selling Whisky Could Be at the Center of a $1 Billion IPO. The Whiskey Wash",
    "excerpt": "The World’s Best-Selling Whisky Could Be at the Center of a $1 Billion IPO The Whiskey Wash"
+  },
+  {
+   "title": "Backus announces $425m investment in Peru",
+   "url": "https://www.just-drinks.com/news/backus-announces-425m-investment-in-peru/",
+   "source": "Just Drinks",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-22",
+   "ai_summary": "Backus announces $425m investment in Peru – Peruvian brewing major Backus has announced plans to inject $425m across its local business over the next five years.",
+   "excerpt": "Peruvian brewing major Backus has announced plans to inject $425m across its local business over the next five years."
+  },
+  {
+   "title": "Completion of Diageo-Asahi Kenya deal delayed",
+   "url": "https://www.just-drinks.com/news/completion-of-diageo-asahi-kenya-deal-delayed/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-22",
+   "ai_summary": "Completion of Diageo-Asahi Kenya deal delayed — Completion of the sale of Diageo's Kenyan assets to Asahi Group Holdings has been delayed to next year, due to ongoing legal action.",
+   "excerpt": "Completion of the sale of Diageo's Kenyan assets to Asahi Group Holdings has been delayed to next year, due to ongoing legal action."
+  },
+  {
+   "title": "One million Nestlé emails leaked in cyber breach, HIBP claims",
+   "url": "https://www.just-drinks.com/news/one-million-nestle-emails-leaked-in-cyber-breach-hibp-claims/",
+   "source": "Just Drinks",
+   "category": "📈 Market",
+   "date": "2026-12-22",
+   "ai_summary": "One million Nestlé emails leaked in cyber breach, HIBP claims — More than one million unique email addresses were exposed in the recent cybersecurity breach at Nestlé, according to HIBP.",
+   "excerpt": "More than one million unique email addresses were exposed in the recent cybersecurity breach at Nestlé, according to HIBP."
   },
   {
    "title": "Neurita Tequila secures distribution ahead of US launch",

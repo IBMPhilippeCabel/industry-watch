@@ -1,17 +1,71 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-23T08:40:00Z",
+ "updated": "2026-12-23T17:06:00Z",
  "briefing": {
   "date": "2026-12-23",
-  "hook": "Today’s pet‑food news highlights new regenerative wheat investment, a Mars‑backed hospital, and a BARK Act win.",
+  "hook": "Today’s highlights show Royal Canin’s media push, a new Brazilian plant, and regulatory easing for pet food donations.",
   "categories": {
-   "📈 Market": "The market saw a mix of leadership changes, a new regenerative wheat partnership, a cultivated‑meat dog food launch, and a Farm Bill boost, while General Mills reported Q2 headwinds.",
-   "⚖️ Regulation": "The BARK Act passage was welcomed by PFI, easing pet‑food donations to shelters.",
-   "💡 Innovation": "Nutrire opened an automated plant in Brazil and the International Rendering Symposium announced a day‑long event on rendering innovation.",
-   "🤝 M&A": "Mars‑backed pet hospital opened in Ellicott City while Royal Canin and Roquette co‑invested in regenerative wheat."
+   "📈 Market": "Veterinary professionals prepare for VMX 2027 while plant‑based dog food enters Canada.",
+   "⚖️ Regulation": "The BARK Act eases pet‑food donations to shelters, welcomed by the PFI.",
+   "💡 Innovation": "Royal Canin’s TV special and Nutrire’s new Brazilian plant highlight brand and production innovation.",
+   "🤝 M&A": "Mars backs a new pet hospital and Royal Canin partners with Roquette on regenerative wheat."
   }
  },
  "articles": [
+  {
+   "title": "Brand New Standalone Special “America’s Champion Dogs Presented by Royal Canin”, Celebrates the Group Winners of the AKC National Championship - GlobeNewswire",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPZHFVX0hhWlQ1UkRwSnRjTkhoWm5HV3NQN0dsTEI5R1RsT094ZVU1anZIbmJ5WVpyaXh2enQtOEdxVlV5ZEdZajJBWlRxZzlaWmxka0JXeEdMZU1XSFJJbVRXeS1TY19hZk8tZ0ctLWZQYmVneGQ0LUxRekhlOHc5T01QWGYxUHRsNDlqVW9saDlFdXJ1YUZBY3hhOEFFc21WVDNpY2RtLWtYSjIyakw5TTN3aVFwT2ZfT2llSWhlQjlPdUlBTEpWUGh0b2czeGN2RVZReU5nMlJWVGVHSnNuZmJINzZzN0FSMWZMbzlfbEs4WFVXci1vUVQzRFhmR0duQmloalJKNzNGNTdfXy1oQVh3WFVMOW9wRVdfNDQzeG9YMjcxSE9NY2dyc2dyQUxCSnhlV0hn?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-23",
+   "ai_summary": "Brand New Standalone Special “America’s Champion Dogs Presented by Royal Canin”, Celebrates the Group Winners of the AKC National Championship - GlobeNewswire — Brand New Standalone Special “America’s Champion Dogs Presented by Royal Canin”, Celebrates the Group Winners of the AKC National Championship GlobeNewswire",
+   "excerpt": "Brand New Standalone Special “America’s Champion Dogs Presented by Royal Canin”, Celebrates the Group Winners of the AKC National Championship GlobeNewswire"
+  },
+  {
+   "title": "Veterinary industry gears up for VMX 2027",
+   "url": "https://www.petfoodprocessing.net/articles/21185-veterinary-industry-gears-up-for-vmx-2027",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-23",
+   "ai_summary": "Veterinary industry gears up for VMX 2027 — The annual event will attract more than 30,000 veterinary professionals from around the world.",
+   "excerpt": "The annual event will attract more than 30,000 veterinary professionals from around the world."
+  },
+  {
+   "title": "Virtuous Vittles brings plant-based dog food to Canada",
+   "url": "https://www.petfoodprocessing.net/articles/21184-virtuous-vittles-brings-plant-based-dog-food-to-canada",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-23",
+   "ai_summary": "Virtuous Vittles brings plant-based dog food to Canada — Canadian pet parents can now order Bountiful Land through Vecado’s website.",
+   "excerpt": "Canadian pet parents can now order Bountiful Land through Vecado’s website."
+  },
+  {
+   "title": "Nature’s Protection Superior Care now available at Petco",
+   "url": "https://www.petfoodprocessing.net/articles/21183-natures-protection-superior-care-now-available-at-petco",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-23",
+   "ai_summary": "Nature’s Protection Superior Care now available at Petco — The product line is designed to address different coat needs through nutrition.",
+   "excerpt": "The product line is designed to address different coat needs through nutrition."
+  },
+  {
+   "title": "Royal Canin presents ‘America’s Champion Dogs’ TV special",
+   "url": "https://www.petfoodprocessing.net/articles/21182-royal-canin-presents-americas-champion-dogs-tv-special",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-23",
+   "ai_summary": "Royal Canin presents ‘America’s Champion Dogs’ TV special — The special celebrates the Group winners from the 2026 AKC National Championship.",
+   "excerpt": "The special celebrates the Group winners from the 2026 AKC National Championship."
+  },
+  {
+   "title": "Royal Canin presents ‘America’s Champion Dogs’ TV special - Pet Food Processing",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUnlwMjBQT29WbzF0amMwUmFOc2pyRHFHUm9ub203N1NXUUJnSGdtRDZYQXZQVmxwSkFzOW5vUDd0S2doakVZV25sMDNFTkFLNWZDalN2OVA4T3k1dzhSTzVrNnN1d2kxY3dfbmc4amxLdG41RzN5aE00dHpoaUdaR0drY0Q4a2lVNGwyN09KZjJKLU5kcFQwemFpVFdPc0t1Y2dpUjBn?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-23",
+   "ai_summary": "Royal Canin presents ‘America’s Champion Dogs’ TV special - Pet Food Processing — Royal Canin presents ‘America’s Champion Dogs’ TV special Pet Food Processing",
+   "excerpt": "Royal Canin presents ‘America’s Champion Dogs’ TV special Pet Food Processing"
+  },
   {
    "title": "Pet hospital backed by candy giant Mars opens in Ellicott City - The Business Journals",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMlJ0WGhXUlR4X2JOSEF4WFZRemdOWW1rc1JoMEpjQW9zS1owNzVKYXJKZnRYSHNFcjRaZ1V1dGtZeDJnQUNWTzJtVkJvWEFrdjA0WEJHbHoxTkktTmVwSE95RmJxczN2SXdaVUJLcEc0R2lHZTZqb0hibDJWaWFkcU9OWTdQcWNmaFV2RGJuSVgtRVIzLWc1R2lXR0tmT25UdHNwelNCenNOZw?oc=5",

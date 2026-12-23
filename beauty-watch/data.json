@@ -1,17 +1,53 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-23T08:40:00Z",
+ "updated": "2026-12-23T17:06:00Z",
  "briefing": {
   "date": "2026-12-23",
-  "hook": "2026 saw strong launches, AI strategy shifts, and a surge in M&A activity.",
+  "hook": "Today’s focus highlights clean fragrance innovation, retail acceleration, strategic investments, and tech-driven beauty launches.",
   "categories": {
-   "📈 Market": "Creating a distinctive fragrance is only the beginning, and outsourcing partners can help start-ups turn concepts into commercially viable, scalable brands.",
-   "💄 Brands & Retail": "Ulta Beauty’s MUSE Accelerator graduates learn that retail success doesn’t require more doors, products, or spending, as shown in the fifth edition of the program.",
-   "🤝 Strategy & M&A": "Landing a major retail order can push emerging beauty brands into a precarious financial position as they cover manufacturing, freight, and merchandising costs, raising questions about equity distribution for growth.",
-   "💡 Innovation & Regulation": "L’Oréal’s AI strategy is built on a foundation that CEO Nicolas Hieronymus outlines, highlighting key elements of the company’s corporate transformation."
+   "📈 Market": "Outsourcing partners help start‑ups scale distinctive fragrances into commercial brands.",
+   "💄 Brands & Retail": "Lab Atelier’s clean fragrance vision, Gap’s cultural revitalisation, Ulta’s accelerator insights, and celebrity red‑carpet moments all underscore evolving retail dynamics.",
+   "🤝 Strategy & M&A": "Lab Atelier’s high‑profile investment, Kindred Brands’ Daybird acquisition, and the risk of large retail orders illustrate shifting equity and growth strategies.",
+   "💡 Innovation & Regulation": "Beauty tech’s intersection with consumer electronics, eight standout launches, and bold 2027 predictions signal a tech‑driven future for the industry."
   }
  },
  "articles": [
+  {
+   "title": "Taika Waititi and Rita Ora Are Having Fun With ‘Clean’ Fragrances",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/taika-waititi-rita-ora-clean-fragrance-lab-atelier-brands-1239510823/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-23",
+   "ai_summary": "The article discusses the creative cofounders of Lab Atelier Brands and their exploration of clean fragrances. It highlights the potential roles perfume can play in people’s lives.",
+   "excerpt": "The celebrity couple, creative cofounders of the clean fragrance house Lab Atelier Brands, talk about the possibilities that await and the many roles that perfume can play in people’s lives. “Every fragrance has a charac…"
+  },
+  {
+   "title": "Is Beauty Tech The Next Big Opportunity For Consumer Electronics? - CES | Twice",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTHVmNGRZT2RpX1psTTVlMGNpemRMREppRjNtS0RjSDkyNUhpUGRBNjB6anVuUExCeFdoYkJ2Zzc5dU9pTmpIZElXajlnMk15b25xeTlidUd6ZFJWZ3ZhZDJVeGlQb2cxRHFfa1hTNXR1NHpJTC15SnJWWmxzSXAzc0dRTUJxWmNLMmNKMGlLaEh3YWMwUk5YUXVOUl81REhF?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-23",
+   "ai_summary": "The article examines whether beauty tech represents a significant opportunity for consumer electronics. It discusses potential intersections between the two sectors.",
+   "excerpt": "Is Beauty Tech The Next Big Opportunity For Consumer Electronics? CES | Twice"
+  },
+  {
+   "title": "These Are the 8 Beauty Tech Launches That Impressed Us Most in 2026 - Town & Country Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaXhaZjhBVTJGMHJueDdhT1dnN2FqTklMd2lOelpBWFUySE90azJmMWN4REFXOWt0MnNPNC1Eek45YnZTVVZKdF9FZU9yR1c2ZmIxV3ItZFB6Z0F6aDZUM0MwNENmZ1hOWmIyR2ZXdUR2RW1YNlFuSk1YT1prY1V3dGdSTHZMQ0dwYTNpTnJTT21XUWhYQUpsVlBEbDdqNE1tZHIyZEEyTjZZVXpMS1UwenJ5OA?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-23",
+   "ai_summary": "The article highlights eight beauty tech launches that impressed the authors in 2026. It covers innovations in the beauty industry.",
+   "excerpt": "These Are the 8 Beauty Tech Launches That Impressed Us Most in 2026 Town & Country Magazine"
+  },
+  {
+   "title": "These Are the 8 Beauty Tech Launches That Impressed Us Most in 2026 - AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSURWMl9iaTVhWXEtNFdKZmtxTjVvQS1IS1RSVHppVnZ3NjNKeFNyTjVBNWw1TjZ5cEJZNmhGM0V3NDhUYTlESnlYN0xTRVBsNVRKYlRjWVhYZV9CYlFVSUFTUTMwMUpqNFI1dGV3c3Y2NDZVOUdfeUwxSjVQbFE0cTNn?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-23",
+   "ai_summary": "The article highlights eight beauty tech launches that impressed the authors in 2026. It covers innovations in the beauty industry.",
+   "excerpt": "These Are the 8 Beauty Tech Launches That Impressed Us Most in 2026 AOL.com"
+  },
   {
    "title": "27 Bold Predictions For Beauty And Wellness In 2027",
    "url": "https://www.beautyindependent.com/27-bold-predictions-beauty-wellness-2027/",

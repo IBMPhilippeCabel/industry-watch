@@ -1,18 +1,81 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-23T08:40:00Z",
+ "updated": "2026-12-23T17:06:00Z",
  "briefing": {
   "date": "2026-12-23",
-  "hook": "Digital banking mandates, AI cyber threats, and regulatory shifts dominate the banking landscape today.",
+  "hook": "Digital banking and regulatory shifts dominate, with stablecoin moves, AI threats, and strategic hires shaping the sector.",
   "categories": {
-   "💡 Innovation & Fintech": "Sudan's central bank mandates digital banking while AI‑driven cyberattacks in Bangladesh and Mexico push banks to double cybersecurity and expand access.",
-   "📈 Market": "Stripe's Bridge gains national trust charter approval, while Bank of America warns clients of evolving scam tactics and the CFPB director appointment signals regulatory focus.",
-   "💳 Payments & Digital": "FIS and PayPal appoint new C‑suite leaders as they prepare for 2027 strategic goals.",
-   "⚖️ Regulation": "Canada's open banking moves beyond compliance, the EBA pushes for streamlined prior permission, and cyberattack threats drive digital banking security reviews.",
-   "🤝 Strategy & M&A": "Goldman Sachs exits consumer banking, Santander faces legal costs, and Commerzbank faces potential UniCredit takeover amid ECB‑approved acquisitions."
+   "💡 Innovation & Fintech": "Kakao Pay and Coinbase launch a won‑backed stablecoin while AI‑driven cyberattacks target digital banking in Bangladesh.",
+   "📈 Market": "Stripe’s Bridge receives final approval for a national trust charter, expanding its payment services.",
+   "💳 Payments & Digital": "FIS and PayPal make C‑suite hires as they prepare for strategic goals in 2027.",
+   "⚖️ Regulation": "The EBA proposes targeted simplification of the EU credit risk framework to enhance efficiency and risk management.",
+   "🤝 Strategy & M&A": "Lloyds hires HSBC UK lending head to strengthen its business finance push."
   }
  },
  "articles": [
+  {
+   "title": "South Korea’s Kakao Pay explores won-backed stablecoin with Coinbase",
+   "url": "https://www.finextra.com/newsarticle/48923/south-koreas-kakao-pay-explores-won-backed-stablecoin-with-coinbase?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-23",
+   "ai_summary": "South Korea’s Kakao Pay partners with Coinbase to develop a won-backed stablecoin.",
+   "excerpt": "Kakao Pay has partnered with the US cryptocurrency exchange to develop a won-backed stablecoin, Reuters reported."
+  },
+  {
+   "title": "EBA E-mail alert 23 December, 2026",
+   "url": "https://www.eba.europa.eu/node/20397",
+   "source": "European Banking Authority",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-23",
+   "ai_summary": "The EBA proposes targeted simplification of the EU credit risk framework to enhance efficiency and risk management.",
+   "excerpt": "EBA E-mail alert 23 December, 2026 Date 23/12/2026 Anonymous (not verified) Wed, 12/23/2026 - 17:00 News & Press ​The EBA proposes targeted simplification of the EU credit risk framework to enhance efficiency and risk se…"
+  },
+  {
+   "title": "Lloyds hires HSBC UK lending head in business finance push - FinTech Global",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdDZYZXVnRXNDWVhRdEdReTdWUDQtYklxSEFabDAzRV91dEpxdFlnWkdsUTk1eUJpRjJSSVgzYng5S2hWYm1ybDRzbkRhTXVDbXdxeWJmUjVTQWxpOTBqTWZvWGdCdnhoV2s5XzhIcFgza0ZweDJkUUI0Y0JCbUFyaDVzVUdacjBGemx5cFdPdm1nSG8wbmY5Wg?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-23",
+   "ai_summary": "Lloyds hires HSBC UK lending head in business finance push.",
+   "excerpt": "Lloyds hires HSBC UK lending head in business finance push FinTech Global"
+  },
+  {
+   "title": "Stablecoin issuer failure process lacks key details: panelists",
+   "url": "https://www.bankingdive.com/news/stablecoin-issuer-failure-process-lacks-key-details-brookings/886689/",
+   "source": "Banking Dive",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-23",
+   "ai_summary": "Panelists argue that the failure process for stablecoin issuers lacks key details and will be chaotic.",
+   "excerpt": "If an issuer fails, “it’s going to be a mess,” a Bank Policy Institute executive told the Brookings Institution. “I don’t think it’s going to look anything like stablecoin holders instantly getting their money back.”"
+  },
+  {
+   "title": "Santander launches the exchange offer for the outstanding shares of Santander Brasil - Banco Santander",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUdZeEdweC1IU0JiS1NDQUpEZDEteHRKNThhYnl5S3R5dnNmSDVrR0tNN002TDRWSWV1UHRUWHRnMUdCem5IN0FXYzJfR2hiQ3ZVbjFlVzh2dGs0YWVpNkJ4eTdaRXkxOUtsdFBaRGRVMHFzMGlGYURKTkRKdzFGM3lVdTRWaWVuNWlVLUtVLVVkb293THNCUENxY2dpTG1oYkNHUXd5SmdwRTNVZ2c4aG1CV2FaNVlZRTZiNzFmTGdxbUJXY25hSmNCaFpqWm84Y2NMZThLS3BYS2UwMXp3dg?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-23",
+   "ai_summary": "Santander launches an exchange offer for the outstanding shares of Santander Brasil.",
+   "excerpt": "Santander launches the exchange offer for the outstanding shares of Santander Brasil Banco Santander"
+  },
+  {
+   "title": "BNP Is Said to Target More Than 15% Return in Next Strategy - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTVdRa0hpWjR6cmdTZnFiSjVXUjlDWnNENFJPUkxCUEJwOGVMczJBSURxQkEtRzNSbWFORFhOSE5LTVlselhVZC1qbVk2OEN0bmcwX0NQM1VzVGV6U1pOek1OdEs1bV9sZ3B2c2U3TEh0VHJpZ2I5YVBJM1ZtNXNtSUVrWk5TZkdmSnppTEEtZzRlTlNWNzlLNU1GeG8zZEI2SDN1aktYd0VyWVEyZXc?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-23",
+   "ai_summary": "BNP is said to target more than 15% return in its next strategy.",
+   "excerpt": "BNP Is Said to Target More Than 15% Return in Next Strategy Bloomberg.com"
+  },
+  {
+   "title": "Even With Shift Toward Digital Banking, Appointments With FI Reps, Advisers Increased 27% Over 3 Years, New Analysis Finds - Credit Union Daily",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeUFRLV90Wmx0WGMxbVJxZ1BLc1kybUk1c2ZPczRrazBObk9qQjhIY2UxMWxKQ1Q3ZGU1cmhrdVRjQl9MaENScHZPdUswb0czbkVPMkhkbjI5ZmlsSnZGM3ZWeGU0Q0NBVlY0cDFQQWpyQTA0OTZyd2JpWkJoMVVVSGRIMGZVVTZWbHFSLXpjQlRrTmpEenQzdDlza3RIRVBGRkVsRnkzb3RXMXdzUGNmdVNzcFFwcnlod1M2M0xzbkJwUUtjU3picnRtdnVZSU9JU2VqRjNRWVVXdw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-23",
+   "ai_summary": "Even With Shift Toward Digital Banking, Appointments With FI Reps, Advisers Increased 27% Over 3 Years, New Analysis Finds.",
+   "excerpt": "Even With Shift Toward Digital Banking, Appointments With FI Reps, Advisers Increased 27% Over 3 Years, New Analysis Finds Credit Union Daily"
+  },
   {
    "title": "Central Bank governor declares digital banking mandatory - Sudans Post",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXZzZGdPTVZEZlZIUnNlLS1fS2RJSWo5a3V5Q0ptQ29XUFNLLU95NDJTa0pMSDM4UGhJeXJPSUQ4RDBaQzZ6TEI4UV9HTHNzay1GOUQ0VS1ZYkZmR01YUzk4RjR0YzNWenRCdTRJTmJ6eXNVZlZrNkJpQnhHS0UyZ0ZYTEYzZEpSeFNuNw?oc=5",
@@ -21,6 +84,24 @@
    "date": "2026-12-23",
    "ai_summary": "Central Bank governor declares digital banking mandatory - Sudans Post — Central Bank governor declares digital banking mandatory Sudans Post",
    "excerpt": "Central Bank governor declares digital banking mandatory Sudans Post"
+  },
+  {
+   "title": "Intertek stock rating cut to Neutral by UBS on EQT acquisition progress - Investing.com Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMjBXb3pwZUk3dktGcTl3TlNzcWNfS0pvUE5iQUZWVlAxWEdKaFRTY05zV3V2Y3lxV2dRbzRlbzk3RXA5RGU0VmRPRklCTUdtZmF4RWQxQmRRczM0MElNZUs3bHNoRjZDbzJKb1laWEdQTHA4Qmw3UXU0ZmdyZEQzTFpaNTNON0VRTUczTUtyTEVoT0ZTcThlS0R1RzVLcWYzSGxDbzJCbU9weVVteU9MTkJHUjNkMEFfOG0tVWtPVnBPOHNZR1ljSktZQk0?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-23",
+   "ai_summary": "Intertek stock rating cut to Neutral by UBS on EQT acquisition progress.",
+   "excerpt": "Intertek stock rating cut to Neutral by UBS on EQT acquisition progress Investing.com Nigeria"
+  },
+  {
+   "title": "7 features that make digital banking more convenient - The Coast News Group",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWdrVU5BT2VwbEJ5REh2d2ZhMWhOQVZzOXJFVVllU0w5UEx1QXctOUxWSVQ2cFNLS01KYzR3QzdqcWp3XzlzaUF3bHlYVVk1THZFZE5XRG5rMGVOcG5fWVlsNUU4dG10UGE2VnN3V0tZekZQdlpmNWtoWlFHMlFWU3VFQVU?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-23",
+   "ai_summary": "7 features that make digital banking more convenient.",
+   "excerpt": "7 features that make digital banking more convenient The Coast News Group"
   },
   {
    "title": "AI-driven cyberattacks pound digital banking in Bangladesh - Asia News Network",
@@ -147,6 +228,15 @@
    "date": "2026-12-22",
    "ai_summary": "Bank of America emphasizes the importance of reminding clients to use available tools as scam tactics evolve, according to its head of consumer client protection.",
    "excerpt": "“What we’ve learned is that we have to keep reminding clients to take advantage of the tools that are available” as scam tactics become more sophisticated, said Jenn Ehresman, BofA’s head of consumer client protection."
+  },
+  {
+   "title": "Bank Frick upgrades core banking to ERI's OLYMPIC - The Paypers",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcGEydG8tYmFXWUZMQTFTR0xKd19EVmhuMkxTS2V3UlRNWGVFNW5neEF1UWlKSTdaRnNERVl3TVI4VENKdDVMU3FQVnVNZlk5bmJ5ZUxta2FudnVKN25vM3pxSnVaWXV1T1FERGJsejFkTkd2cFVMSmxFbWk5LWwtekNXLWhFNGU0NE9IS1d3RkNQYl9MUUItbXpXMA?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-22",
+   "ai_summary": "",
+   "excerpt": "Bank Frick upgrades core banking to ERI's OLYMPIC The Paypers"
   },
   {
    "title": "As AI makes hacking faster and easier, experts urge banks to patch vulnerabilities at machine speed - DW.com",
@@ -626,6 +716,15 @@
    "excerpt": "This year’s 'Payments Modernisation Survey 2026’, offering a 2026 snapshot of the banking industry's payments modernisation agenda, is now available to download."
   },
   {
+   "title": "HSBC Bank Review 2027: Checking, Savings and CDs - NerdWallet",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1EU0FZQ21vRnprNmE0blFOVkwzajljeXBJZG0wN3c3bEI5RG1GZ2NEc0dFTUkyaXVYWVc5dlVlb3lXUUR2ZjF2U0VmZ1ZYU2RlX0dQNEdudk9wQUlmOVNpNy1R?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-18",
+   "ai_summary": "HSBC Bank Review 2027: Checking, Savings and CDs.",
+   "excerpt": "HSBC Bank Review 2027: Checking, Savings and CDs NerdWallet"
+  },
+  {
    "title": "Lumin Digital launches banking platform at 8 financial institutions - IBS Intelligence",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlJqQ2gwbFFGSVUyUVlFQWNhZzhrVG44WjY1NUNMcTFCWUJZQ3h3akhqUUd6WHlkTTd4YVNzekUxbnFpcGQ1VGJ1eHp6VkZBazdGSk11YU0xZjc3UVYxdkc0YTZ5bk1rd3ZPdGdnRTdrRzhRQVNVLWZpeE9Sd2ptTUREU3pEOW01MC1vOVFROExzQjQ5MVY1bkowRUFEamwyVGJ6MDNVTjdydw?oc=5",
    "source": "Banking Tech & AI (Google News)",
@@ -705,6 +804,15 @@
    "date": "2026-12-17",
    "ai_summary": "Mayer Brown Advises Banco Santander SA in the acquisition finance for the acquisition of Banmedicas Chilean and Colombian Operations | News - Mayer Brown — Mayer Brown Advises Banco Santander SA in the acquisition finance for the acquisition of Banmedicas Chilean and Colombian Operations | News Mayer Brown",
    "excerpt": "Mayer Brown Advises Banco Santander SA in the acquisition finance for the acquisition of Banmedicas Chilean and Colombian Operations | News Mayer Brown"
+  },
+  {
+   "title": "US Bank completes first stablecoin-enabled fund subscription",
+   "url": "https://www.finextra.com/pressarticle/112003/us-bank-completes-first-stablecoin-enabled-fund-subscription?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-17",
+   "ai_summary": "US Bank completes its first live stablecoin-enabled fund subscription for an institutional investor.",
+   "excerpt": "US Bank today announced it has completed its first live stablecoin-enabled fund subscription for an institutional investor. The transaction demonstrates a new way for investors to use digital assets to access traditional…"
   },
   {
    "title": "HDB Financial, CSB Bank Flag Digital Banking Risks - TradingView",
@@ -831,6 +939,15 @@
    "date": "2026-12-17",
    "ai_summary": "Tampa Bay Federal Credit Union picks Alkami platform - The Paypers",
    "excerpt": "Tampa Bay Federal Credit Union picks Alkami platform The Paypers"
+  },
+  {
+   "title": "Peru's Yape picks Temenos for retail lending expansion",
+   "url": "https://www.finextra.com/pressarticle/112002/perus-yape-picks-temenos-for-retail-lending-expansion?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-17",
+   "ai_summary": "Peru’s Yape selects Temenos SaaS to modernize its retail lending operations.",
+   "excerpt": "Temenos (SIX: TEMN), a global leader in banking technology, today announced that Yape, Peru’s leading digital financial platform, has selected Temenos SaaS to modernize Yape’s retail lending operations and support the st…"
   },
   {
    "title": "SummitTX Capital deploys FlexTrade FlexOne",
