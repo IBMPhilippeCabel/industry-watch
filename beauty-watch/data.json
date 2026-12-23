@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-22T20:16:00Z",
+ "updated": "2026-12-23T02:00:00Z",
  "briefing": {
-  "date": "2026-12-22",
-  "hook": "Today’s highlights show AI‑driven innovation, strategic acquisitions, and a focus on K‑Beauty and fragrance across the market.",
+  "date": "2026-12-23",
+  "hook": "Emerging brands juggle big orders while P&G expands its skincare portfolio and new K‑Beauty tech hits the market.",
   "categories": {
-   "📈 Market": "Start‑ups can turn fragrance concepts into scalable brands with outsourcing partners, highlighting the importance of external expertise in the market.",
-   "💄 Brands & Retail": "Ulta’s MUSE Accelerator shows success without expanding stores, while the new partnership with fitness brand Bala expands its product range to 1,000 outlets.",
-   "🤝 Strategy & M&A": "Kindred Brands and P&G continue to acquire science‑backed brands, with Daybird and DRMTLGY added to their portfolios, while Beauty Tech Group joins the FTSE 250.",
-   "💡 Innovation & Regulation": "K‑Beauty technology launches, L’Oréal’s AI transformation, and 2026’s top launches at Sephora and Ulta spotlight product reformulation and fragrance innovation."
+   "📈 Market": "Fragrance start‑ups can turn concepts into scalable brands by outsourcing partners.",
+   "💄 Brands & Retail": "Ulta’s MUSE Accelerator shows success without more doors, and Bala will launch its fitness accessories in 1,000 stores and online.",
+   "🤝 Strategy & M&A": "P&G’s acquisition of dermatologist‑backed DRMTLGY and Kindred Brands’ purchase of Daybird illustrate the focus on science‑backed and emerging brands.",
+   "💡 Innovation & Regulation": "REJURAN introduces K‑Beauty technology with REFLORA, while L’Oréal’s AI strategy underpins its corporate transformation."
   }
  },
  "articles": [
+  {
+   "title": "Are Beauty Founders Giving Away Too Much Equity To Fund Growth?",
+   "url": "https://www.beautyindependent.com/are-beauty-founders-giving-away-too-much-equity-fund-growth/",
+   "source": "Beauty Independent",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-23",
+   "ai_summary": "Landing a major retail order can push emerging beauty brands into a precarious financial position as they cover manufacturing, freight, and merchandising costs, raising questions about equity distribution for growth.",
+   "excerpt": "Landing a major retail order is a milestone many emerging beauty brands spend years working toward, but it can put them in a precarious financial position. They must cover the costs of manufacturing, freight, merchandisi…"
+  },
   {
    "title": "REJURAN® COSMETICS Brings K-Beauty Tech to Face and Body With REFLORA, Launching at REVOLVE - PR Newswire",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdjd2QnhaZU03ekZBcGdqR1ZxMFJNTDhnQmFhblBkaWpYUGEwQk9kRUZwY2QyOVRZdENVNjJzMEhhZVJrYXFKd3VnTnRPM1hVLTV4cnlubzNCc0VsNHR5YzZWN2d5clVTT2xyZUhYaUptcFJ0NDlQTW54SjA0YWhCUlhXUDMtMC1IbU9RNFowQTJkYzBqVUMxLUxYUGJidzBLTnJQRnRxRzJ1OWYwb3oxUUFzdjNLdGx5ZGE3Y0ZmcFpwbDU1ZkQ0dGU2dGNLRXNlUUZjdGxRNVM0VFBSRFE?oc=5",
@@ -20,6 +29,15 @@
    "date": "2026-12-22",
    "ai_summary": "REJURAN® COSMETICS introduces K-Beauty technology for face and body with REFLORA. The product launches at REVOLVE.",
    "excerpt": "REJURAN® COSMETICS Brings K-Beauty Tech to Face and Body With REFLORA, Launching at REVOLVE PR Newswire"
+  },
+  {
+   "title": "REJURAN® COSMETICS Brings K-Beauty Tech to Face and Body With REFLORA, Launching at REVOLVE - Barchart.com",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZXB2MEFyOTlZY1p0M19PenhHZ0dhbmU3bGhicm9NOVdKcXJId3E1T0hJREFCVndlRVBTd19yaHV6V19kcVhtZWxxVlczdzhLb1VPSElkLTdwbkt1akhXX25TNmp1RHpheENXdGJFZWdMelhxX3prbW5aUWlJMFJiSHpDOGFpcWM0OW5rSnRQcXJrSmJsWVZJTUtaQ3ktZlpRWnlBbkxBQ1dFci1VYVNKRDZKV09zQVJRSVlSU01sREtXVFl6N0w3NXFRbUtFZUgtZ2lV?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-22",
+   "ai_summary": "REJURAN® COSMETICS introduces K-Beauty technology to face and body products with REFLORA, launching the line at REVOLVE.",
+   "excerpt": "REJURAN® COSMETICS Brings K-Beauty Tech to Face and Body With REFLORA, Launching at REVOLVE Barchart.com"
   },
   {
    "title": "What makes up L’Oréal's successful AI adoption strategy? CEO Nicolas Hieronomus reveals the foundation for a corporate makeover - Diginomica",
@@ -4781,42 +4799,6 @@
    "date": "2026-11-23",
    "ai_summary": "ACT Beauty created a sculpting Gua Sha with a built-in massage ball for Nuxe, offered alongside two concentrates in the Super Serum range.",
    "excerpt": "ACT Beauty has designed and manufactured for Nuxe a sculpting Gua Sha combined with a roller ball. It is offered with the purchase of the two concentrates in the Super Serum [10] range, and all three are presented togeth…"
-  },
-  {
-   "title": "Weightless Conditioning from Scalp to Strand",
-   "url": "https://www.cosmeticsbusiness.com/weightless-conditioning-from-scalp-to-strand",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-22",
-   "ai_summary": "Inolex launches ProCondition™ Satin, a conditioning active that delivers a luxurious, silky feel, softer tresses, enhanced curl definition, and long‑lasting frizz control across hair textures.",
-   "excerpt": "Inolex launches ProCondition™ Satin, a conditioning active that delivers a luxurious, silky feel, softer tresses, enhanced curl definition, and long-lasting frizz control across hair textures"
-  },
-  {
-   "title": "Dermaself brings AI skin analysis into grocery retail: Italy’s biggest beauty counter now has its own AI Beauty Agent",
-   "url": "https://www.cosmeticsbusiness.com/dermaself-brings-ai-skin-analysis-into-grocery-retail",
-   "source": "Cosmetics Business",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-22",
-   "ai_summary": "Dermaself and Coop Alleanza 3.0 bring an AI skin analysis smart mirror to the parapharmacy area of Ipercoop Baragalla in Reggio Emilia, allowing shoppers to take a selfie and receive analysis.",
-   "excerpt": "Dermaself and Coop Alleanza 3.0, the Italian cooperative operating in large-scale retail, bring an AI skin analysis smart mirror to the parapharmacy area of Ipercoop Baragalla in Reggio Emilia. Shoppers take a selfie and…"
-  },
-  {
-   "title": "L'Oréal to invest nearly EUR 300 million to boost French operations by 2029",
-   "url": "https://www.premiumbeautynews.com:8443/en/l-oreal-to-invest-nearly-eur-300,28574",
-   "source": "Premium Beauty News",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-22",
-   "ai_summary": "L'Oréal plans to invest nearly EUR 300 million in France between 2027 and 2029 to support environmental and R&D initiatives.",
-   "excerpt": "L'Oréal plans to invest nearly EUR 300 million in France between 2027 and 2029, the French cosmetics giant announced on Friday, November 20. Environment and R&D The investments are intended to \"support the environmental …"
-  },
-  {
-   "title": "“Small design flaws can lead to big waste,” Dhruvi Thakkar, Sleeve Office",
-   "url": "https://www.premiumbeautynews.com:8443/en/small-design-flaws-can-lead-to-big,28576",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-22",
-   "ai_summary": "Small design flaws can lead to big waste, Dhruvi Thakkar, Sleeve Office – Dhruvi Thakkar is the Founder and Lead Packaging Designer at Sleeve Office, a London-based packaging design agency, which was established in November 2025. She was selected for the Future Leaders Class of 2027 by Paris P…",
-   "excerpt": "Dhruvi Thakkar is the Founder and Lead Packaging Designer at Sleeve Office, a London-based packaging design agency, which was established in November 2025. She was selected for the Future Leaders Class of 2027 by Paris P…"
   }
  ]
 }

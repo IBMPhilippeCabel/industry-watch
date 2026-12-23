@@ -1,18 +1,45 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-22T20:16:00Z",
+ "updated": "2026-12-23T02:00:00Z",
  "briefing": {
-  "date": "2026-12-22",
-  "hook": "Banking giants pivot on growth models while regulators tighten digital security.",
+  "date": "2026-12-23",
+  "hook": "AI‑driven cyber threats and regulatory shifts dominate banking news today.",
   "categories": {
-   "💡 Innovation & Fintech": "Amazon teams with Instinct to bring Alexa shopping to iMessage and RCS, while JPMorgan rolls out AI agents for wealth advisors.",
-   "📈 Market": "Stripe’s Bridge gains national trust charter approval, and Bank of America warns clients about evolving scam tactics.",
-   "💳 Payments & Digital": "FIS and PayPal appoint new C‑suite leaders to steer strategic goals for 2027.",
-   "⚖️ Regulation": "EBA issues an alert on streamlining prior‑permission processes and enhancing Pillar 3 disclosures amid digital banking security reviews.",
-   "🤝 Strategy & M&A": "Goldman Sachs ends its consumer banking experiment, and CrediaBank secures approval to acquire a majority stake in HSBC Malta."
+   "💡 Innovation & Fintech": "AI‑driven cyberattacks force banks to double cybersecurity while JPMorgan deploys AI agents to support wealth advisors.",
+   "📈 Market": "Stripe’s Bridge gains national trust charter approval, and Bank of America urges clients to use tools as scams evolve amid new CFPB leadership.",
+   "💳 Payments & Digital": "FIS and PayPal make C‑suite hires to steer strategic goals for 2027.",
+   "⚖️ Regulation": "Canada’s open banking pushes beyond compliance, while the EBA streamlines prior‑permission rules and DSE turnover drops amid cyber threats.",
+   "🤝 Strategy & M&A": "Goldman Sachs exits its consumer banking experiment, Santander faces a court‑ordered payment, and Commerzbank faces a potential UniCredit takeover."
   }
  },
  "articles": [
+  {
+   "title": "AI-driven cyberattacks pound digital banking in Bangladesh - Asia News Network",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWI2UE9pNkhjLVViM211SnBqNnpCNWxlUDN0NmV2ZV9IdzV1bTJhN0VncGFma09wVVFqM2ZMYXlWVkh6YlBVWnZKYjRnSnlxdDZkUzRqa1E0WUdxWXRSek05d00wT1hwQUZBMFB1QmtBcTltR1k3ck9xT2c4d0FyOW1XcVdkNnFwV0ZrXw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-23",
+   "ai_summary": "AI-driven cyberattacks pound digital banking in Bangladesh",
+   "excerpt": "AI-driven cyberattacks pound digital banking in Bangladesh Asia News Network"
+  },
+  {
+   "title": "Open banking in Canada: the strategic imperative beyond compliance - EY",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUVHSXZfbk5JSHM2UjY4YXU0aWJZbFJseDVsWk8wSWRRWUtvdXd1ME82cmo4S3F5SnBFY09DcWFlZDR5SlY0UjdUMFV4VWhicVhBa3dYdU9lZGtyWGVVTGYweHFweDZMR0d4dmU1UG9WYzFkQU1pN1VRZ3BlZUpqdjdoakpyV2w4U0NocDM5U0hvaElfWlNpRG1YQi1aVWc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-22",
+   "ai_summary": "Open banking in Canada: the strategic imperative beyond compliance",
+   "excerpt": "Open banking in Canada: the strategic imperative beyond compliance EY"
+  },
+  {
+   "title": "Advanced AI hacking is forcing online banking and cryptocurrencies to double cybersecurity efforts - dw.com",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjJINjBpUk9rb2JFYkVoaFlOaGVzQ2RyS2lkdjFIUURZU0RlVGlCZzNKWEFicVlGLTBycTd5V2E0T043VmF5T2hMQWNDOUo5REFSZVFVQTA0SU93UHhKRjVkSlNHRzBlczNMQnE3X3NoS3JUTjNEckxDMnR2QmxpdmphZG1UUU3SAYcBQVVfeXFMTTJFZHRQSTl0d3N0d09jT1RsMnUzZkdOZS12T2ZHUGZNeEUwRXdvQ3U1clZ0VENYSm4xZHhfaDlQb20wU3ZhLU96eGhLYnYzRVhZMHdaU1VoeWpMUDNvZFFtZGtHb1VyLXNpMkZrUTczWkFKRDAyeG8tRnVYRkxDUXJLeFhaMlp3?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-22",
+   "ai_summary": "Advanced AI hacking is forcing online banking and cryptocurrencies to double cybersecurity efforts",
+   "excerpt": "Advanced AI hacking is forcing online banking and cryptocurrencies to double cybersecurity efforts dw.com"
+  },
   {
    "title": "Goldman Sachs (NYSE:GS): The Consumer Banking Experiment Is Over. Can Its Traditional Bread And Butter Deliver A New Era Of Growth? - Stocks Down Under",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81X3JWN3Vxa2pROG1xbmlkY0JCVHViUVJjSjFmUzkwQUc0MjNCLWVqSllIVkZQWWFHRUZ2MjliQ2E2bnJYWGlkVlJLZmtkUXlITmZnRFFtVThzcF9zOTlyQ3VLSVB3QTFycDhHbF9STjFvQQ?oc=5",
@@ -30,6 +57,15 @@
    "date": "2026-12-22",
    "ai_summary": "Amazon partners with Instinct to offer shopping assistance via iMessage and RCS from Alexa for Shopping on Instinct to US shoppers.",
    "excerpt": "US Amazon shoppers will offered shopping assistance via iMessage and RCS from Alexa for Shopping on Instinct."
+  },
+  {
+   "title": "Spain's top court orders Santander to pay Orcel $44 million for breaching contract - Global Banking & Finance Review",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVBxbnZSWmtaVm9CSlZ6MDJFa0Ztd3hJWnBaM2x1YUhUWjEtM3FhX3I5TURFVmZKQXpjanZlb1NVV1BTTUVfM1BkRFBLWUgyUVN5UE9DbW1pOHB1TUU4c2RIWWhoTi1FQnVlNGlVcjY2MkVEalBHNWFSM1lzWGp5U0IyZFBscXZORllpQkY0aTJ0ZHpHbklqQlJJOA?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-22",
+   "ai_summary": "Spain's top court orders Santander to pay Orcel $44 million for breaching contract",
+   "excerpt": "Spain's top court orders Santander to pay Orcel $44 million for breaching contract Global Banking & Finance Review"
   },
   {
    "title": "A bank exec who’s also a Super Bowl champion",

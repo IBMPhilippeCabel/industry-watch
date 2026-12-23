@@ -1,18 +1,36 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-22T20:16:00Z",
+ "updated": "2026-12-23T02:00:00Z",
  "briefing": {
-  "date": "2026-12-22",
-  "hook": "Mars Corp’s day highlights new snack launches, a regenerative wheat partnership, and a creative review for Kellanova brands.",
+  "date": "2026-12-23",
+  "hook": "Mars Corp’s snack division pushes flavor innovation while expanding retail reach, and its corporate arm deepens regenerative agriculture ties.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Royal Canin and Roquette co-invest in regenerative wheat, while Mars Snacking initiates a creative review for Kellanova brands across Canada and Asia.",
-   "🐾 Petcare & Royal Canin": null,
-   "🍫 Snacking & FMCG Market": "M&M’s launches a crunchy flavor selling out at Walmart, releases a 1996 Christmas commercial sequel, and expands festive offerings in Colombo, while Pringles boosts Christmas sales with mystery flavors and personalized tubes.",
-   "⚡ Tech & Operations": null,
-   "🌱 Sustainability & Sourcing": null
+   "🤝 Mars Corporate & M&A": "Royal Canin and Roquette co‑invest in regenerative wheat, signaling Mars’ commitment to sustainable sourcing.",
+   "🐾 Petcare & Royal Canin": "null",
+   "🍫 Snacking & FMCG Market": "Pringles introduces light and dark side flavors and a seasonal range for independent retailers, while M&M’s launches a new crunchy flavor that is selling out at Walmart.",
+   "⚡ Tech & Operations": "null",
+   "🌱 Sustainability & Sourcing": "null"
   }
  },
  "articles": [
+  {
+   "title": "13 M&M's Flavors, Ranked Worst To Best - The Takeout",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lQVh1c3FiYlhyVnJoVVJhYUp6MzBYcm5Cc011d2hxMnlLWlA1djJHc0pyR1BfXzNCdFpqZjBtVHBkM2oxU0Q4NkxBUnJ3WkxKalh4Z2xkUi1nMklNUGxmdHVrWFRPZkVmdWNsamVkbGZqaVU?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-23",
+   "ai_summary": "13 M&M's Flavors, Ranked Worst To Best – The Takeout presents a ranking of M&M's flavors from least to most favorable.",
+   "excerpt": "13 M&M's Flavors, Ranked Worst To Best The Takeout"
+  },
+  {
+   "title": "“Once you pop, you can’t stop”: Pringles to offer light side and dark side flavours - Fantha Tracks",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbFBLSHgzVFV2bmV3bXBxZnZpM1p3ZFBsZ1lfbDNad0g1Mi1LS0NGVFBidE9yczV3MVZIb2RrbmF2cjREWmwzOHZDVmZSemd0WHVuX0RZZ2VJSkxRaUFwNUthWl9hRVdFZXZDc1VxRzNtR3h3b3ZmbktiSzk0akJJMnd2M1dJcGx6U04wbG1DYWx0SDQwQjV4c3ZkSXVrYVA5dW5KNkQwRF93MmRhc0tqZDY3ZHhTVkFGVlotand2Z3FjQQ?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-23",
+   "ai_summary": "Fantha Tracks reports that Pringles will introduce light side and dark side flavors, emphasizing the addictive nature of the snack.",
+   "excerpt": "“Once you pop, you can’t stop”: Pringles to offer light side and dark side flavours Fantha Tracks"
+  },
   {
    "title": "M&M’s Just Released a Crunchy New Flavor, and It’s Already Selling Out at Walmart - Simply Recipes",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05Nld4QmNiMEpJWUVzbDFSMU9uaGpSTWkzQ19aWGM0NlFUdHFXNWdiNDdVbmQ1SUZWZlpNVkhFbXFfblE1ZEhBbW1IYVFWZmhhckpKWE9YVXZTTTEwclVPRGQ0QVRsczN6cG4zVnU4ejBTcG40ZFIwWnVRMzI2U1k?oc=5",
@@ -1182,24 +1200,6 @@
    "date": "2026-11-23",
    "ai_summary": "Kellanova India reported an 11% increase in FY26 revenue, indicating growth in sales. However, the company experienced a 5% decline in profit, suggesting challenges in cost management or margin pressures.",
    "excerpt": "Kellanova India FY26 Revenue Up 11%, Profit Down 5% Rediff MoneyWiz"
-  },
-  {
-   "title": "M&M’s Shuts Down 1997 Las Vegas Strip Flagship for Full Overhaul - https://travelhost.com/",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWEZtRmNmelFwZXpJYm9xaU8xVmwyaE5zLW1RaFZmMjJSVmlEZmtIMzVtRTVrVDRINy01SlNEa3hmMldhRUx4Nmk1UTB1QndTMExMRWo0SnAwdjJYbExPalFhNC16clExNGh0eGFPRVFFY01oY09NYnNJRDEydHBRRzVnQU5zakRWWnVrYzFWVEU2eXI5R0JIR1JUaDZoQnFH?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-22",
-   "ai_summary": "M&M’s has closed its 1997 Las Vegas Strip flagship. The closure is for a full overhaul.",
-   "excerpt": "M&M’s Shuts Down 1997 Las Vegas Strip Flagship for Full Overhaul https://travelhost.com/"
-  },
-  {
-   "title": "M&M's Shuts Down 1997 Las Vegas Strip Flagship for Full Overhaul - Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xbVJENDR4bWY0VzRBRVM5elI4ejR1bklUdExPZHlMWFlVR3JrYmNiQTQyWVRPb2Njb2Zidjc5cTdnWW5oSHJtZkx4dll3UTJBWnhTMGUxcjJta1RIN2FENTNmRW5faHZoVi1uTlFCS0NwLVctaVBBNXN1dVdWZG8?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-22",
-   "ai_summary": "M&M's Shuts Down 1997 Las Vegas Strip Flagship for Full Overhaul - Yahoo reports that M&M's is closing its 1997 Las Vegas Strip flagship. The closure is intended for a complete overhaul of the location.",
-   "excerpt": "M&M's Shuts Down 1997 Las Vegas Strip Flagship for Full Overhaul Yahoo"
   }
  ]
 }

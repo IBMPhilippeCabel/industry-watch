@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-22T20:16:00Z",
+ "updated": "2026-12-23T02:00:00Z",
  "briefing": {
-  "date": "2026-12-22",
-  "hook": "Today’s highlights show a mix of regulatory wins, market shifts, and innovation in cultivated meat and microbiome science.",
+  "date": "2026-12-23",
+  "hook": "Today’s pet‑food news highlights new regenerative wheat investment, a Mars‑backed hospital, and a BARK Act win.",
   "categories": {
-   "📈 Market": "Pet food industry sees regulatory support with the Farm Bill and BARK Act, while General Mills reports Q2 sales pressure and plans to strengthen its dog line.",
-   "⚖️ Regulation": "The BARK Act is welcomed by PFI, easing pet food donations to shelters.",
-   "💡 Innovation": "FORZA10 launches a cultivated meat dog food, and Nutrire expands in Brazil with an automated plant for natural pet food.",
-   "🤝 M&A": "Royal Canin and Roquette co-invest in regenerative wheat, signaling a strategic partnership in sustainable ingredients."
+   "📈 Market": "The market saw a mix of leadership changes, a new regenerative wheat partnership, a cultivated‑meat dog food launch, and a Farm Bill boost, while General Mills reported Q2 headwinds.",
+   "⚖️ Regulation": "The BARK Act passage was welcomed by PFI, easing pet‑food donations to shelters.",
+   "💡 Innovation": "Nutrire opened an automated plant in Brazil and the International Rendering Symposium announced a day‑long event on rendering innovation.",
+   "🤝 M&A": "Mars‑backed pet hospital opened in Ellicott City while Royal Canin and Roquette co‑invested in regenerative wheat."
   }
  },
  "articles": [
+  {
+   "title": "Pet hospital backed by candy giant Mars opens in Ellicott City - The Business Journals",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMlJ0WGhXUlR4X2JOSEF4WFZRemdOWW1rc1JoMEpjQW9zS1owNzVKYXJKZnRYSHNFcjRaZ1V1dGtZeDJnQUNWTzJtVkJvWEFrdjA0WEJHbHoxTkktTmVwSE95RmJxczN2SXdaVUJLcEc0R2lHZTZqb0hibDJWaWFkcU9OWTdQcWNmaFV2RGJuSVgtRVIzLWc1R2lXR0tmT25UdHNwelNCenNOZw?oc=5",
+   "source": "Mars Petcare (Google News)",
+   "category": "🤝 M&A",
+   "date": "2026-12-22",
+   "ai_summary": "",
+   "excerpt": "Pet hospital backed by candy giant Mars opens in Ellicott City The Business Journals"
+  },
   {
    "title": "Purina Institute Forum explores microbiome science in veterinary practice",
    "url": "https://www.petfoodprocessing.net/articles/21181-purina-institute-forum-explores-microbiome-science-in-veterinary-practice",
