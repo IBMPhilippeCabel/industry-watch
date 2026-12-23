@@ -1,17 +1,53 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-23T02:00:00Z",
+ "updated": "2026-12-23T08:40:00Z",
  "briefing": {
   "date": "2026-12-23",
-  "hook": "Emerging brands juggle big orders while P&G expands its skincare portfolio and new K‑Beauty tech hits the market.",
+  "hook": "2026 saw strong launches, AI strategy shifts, and a surge in M&A activity.",
   "categories": {
-   "📈 Market": "Fragrance start‑ups can turn concepts into scalable brands by outsourcing partners.",
-   "💄 Brands & Retail": "Ulta’s MUSE Accelerator shows success without more doors, and Bala will launch its fitness accessories in 1,000 stores and online.",
-   "🤝 Strategy & M&A": "P&G’s acquisition of dermatologist‑backed DRMTLGY and Kindred Brands’ purchase of Daybird illustrate the focus on science‑backed and emerging brands.",
-   "💡 Innovation & Regulation": "REJURAN introduces K‑Beauty technology with REFLORA, while L’Oréal’s AI strategy underpins its corporate transformation."
+   "📈 Market": "Creating a distinctive fragrance is only the beginning, and outsourcing partners can help start-ups turn concepts into commercially viable, scalable brands.",
+   "💄 Brands & Retail": "Ulta Beauty’s MUSE Accelerator graduates learn that retail success doesn’t require more doors, products, or spending, as shown in the fifth edition of the program.",
+   "🤝 Strategy & M&A": "Landing a major retail order can push emerging beauty brands into a precarious financial position as they cover manufacturing, freight, and merchandising costs, raising questions about equity distribution for growth.",
+   "💡 Innovation & Regulation": "L’Oréal’s AI strategy is built on a foundation that CEO Nicolas Hieronymus outlines, highlighting key elements of the company’s corporate transformation."
   }
  },
  "articles": [
+  {
+   "title": "27 Bold Predictions For Beauty And Wellness In 2027",
+   "url": "https://www.beautyindependent.com/27-bold-predictions-beauty-wellness-2027/",
+   "source": "Beauty Independent",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-23",
+   "ai_summary": "It presents 27 bold predictions for beauty and wellness in 2027, noting a strong 2026 year but mixed feelings among entrepreneurs.",
+   "excerpt": "By the numbers, beauty had a strong year in 2026. For many beauty entrepreneurs, though, it didn’t feel like one. In the first nine months of the year, prestige beauty sales in the United States rose 5% and mass beauty s…"
+  },
+  {
+   "title": "EXCLUSIVE: Taika Waititi, Rita Ora Reveal Investment, Creative Input in Lab Atelier Brands, a Clean Fragrance House",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/taika-waititi-rita-ora-invest-fragrance-lab-atelier-brands-1239509493/",
+   "source": "WWD Beauty",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-23",
+   "ai_summary": "The piece highlights Taika Waititi and Rita Ora’s investment and creative involvement in Lab Atelier Brands, a clean fragrance company.",
+   "excerpt": "The celebrity couple were early investors in Lab Atelier Brands and have lately been working on the creative side of the wellness-focused fragrance business with cofounders Joshua Máno Gilbertson and Tess Richards."
+  },
+  {
+   "title": "Wellness Briefing: The categories set to drive wellness investor interest in 2027, plus news",
+   "url": "https://www.glossy.co/beauty/wellness/wellness-briefing-the-categories-set-to-drive-wellness-investor-interest-in-2027-plus-news/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-23",
+   "ai_summary": "Wellness Briefing explores investor interest in 2027 wellness categories and trends, featuring interviews with Jenny Liu and Rachel Hirsch about emerging wellness sectors.",
+   "excerpt": "Glossy interviewed Jenny Liu, founder and general partner of Crush It Ventures, and Rachel Hirsch, founder and managing partner of Wellness Growth Ventures, to learn about the wellness categories and trends piquing their…"
+  },
+  {
+   "title": "‘We’re getting our Gap back’: How CEO Richard Dickson is making Gap cool again",
+   "url": "https://www.glossy.co/fashion/were-getting-our-gap-back-how-ceo-richard-dickson-is-making-gap-cool-again/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-23",
+   "ai_summary": "The article discusses CEO Richard Dickson’s efforts to revitalize Gap Inc., focusing on cultural relevance and business stabilization.",
+   "excerpt": "Over the last three years, president and CEO Richard Dickson has worked to right-track Gap Inc., with impressive results. He revived its cultural relevance and restored its DNA, stabilizing a business that struggled for …"
+  },
   {
    "title": "Are Beauty Founders Giving Away Too Much Equity To Fund Growth?",
    "url": "https://www.beautyindependent.com/are-beauty-founders-giving-away-too-much-equity-fund-growth/",

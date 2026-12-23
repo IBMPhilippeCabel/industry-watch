@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-23T02:00:00Z",
+ "updated": "2026-12-23T08:40:00Z",
  "briefing": {
   "date": "2026-12-23",
-  "hook": "AI‑driven cyber threats and regulatory shifts dominate banking news today.",
+  "hook": "Digital banking mandates, AI cyber threats, and regulatory shifts dominate the banking landscape today.",
   "categories": {
-   "💡 Innovation & Fintech": "AI‑driven cyberattacks force banks to double cybersecurity while JPMorgan deploys AI agents to support wealth advisors.",
-   "📈 Market": "Stripe’s Bridge gains national trust charter approval, and Bank of America urges clients to use tools as scams evolve amid new CFPB leadership.",
-   "💳 Payments & Digital": "FIS and PayPal make C‑suite hires to steer strategic goals for 2027.",
-   "⚖️ Regulation": "Canada’s open banking pushes beyond compliance, while the EBA streamlines prior‑permission rules and DSE turnover drops amid cyber threats.",
-   "🤝 Strategy & M&A": "Goldman Sachs exits its consumer banking experiment, Santander faces a court‑ordered payment, and Commerzbank faces a potential UniCredit takeover."
+   "💡 Innovation & Fintech": "Sudan's central bank mandates digital banking while AI‑driven cyberattacks in Bangladesh and Mexico push banks to double cybersecurity and expand access.",
+   "📈 Market": "Stripe's Bridge gains national trust charter approval, while Bank of America warns clients of evolving scam tactics and the CFPB director appointment signals regulatory focus.",
+   "💳 Payments & Digital": "FIS and PayPal appoint new C‑suite leaders as they prepare for 2027 strategic goals.",
+   "⚖️ Regulation": "Canada's open banking moves beyond compliance, the EBA pushes for streamlined prior permission, and cyberattack threats drive digital banking security reviews.",
+   "🤝 Strategy & M&A": "Goldman Sachs exits consumer banking, Santander faces legal costs, and Commerzbank faces potential UniCredit takeover amid ECB‑approved acquisitions."
   }
  },
  "articles": [
+  {
+   "title": "Central Bank governor declares digital banking mandatory - Sudans Post",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXZzZGdPTVZEZlZIUnNlLS1fS2RJSWo5a3V5Q0ptQ29XUFNLLU95NDJTa0pMSDM4UGhJeXJPSUQ4RDBaQzZ6TEI4UV9HTHNzay1GOUQ0VS1ZYkZmR01YUzk4RjR0YzNWenRCdTRJTmJ6eXNVZlZrNkJpQnhHS0UyZ0ZYTEYzZEpSeFNuNw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-23",
+   "ai_summary": "Central Bank governor declares digital banking mandatory - Sudans Post — Central Bank governor declares digital banking mandatory Sudans Post",
+   "excerpt": "Central Bank governor declares digital banking mandatory Sudans Post"
+  },
   {
    "title": "AI-driven cyberattacks pound digital banking in Bangladesh - Asia News Network",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWI2UE9pNkhjLVViM211SnBqNnpCNWxlUDN0NmV2ZV9IdzV1bTJhN0VncGFma09wVVFqM2ZMYXlWVkh6YlBVWnZKYjRnSnlxdDZkUzRqa1E0WUdxWXRSek05d00wT1hwQUZBMFB1QmtBcTltR1k3ck9xT2c4d0FyOW1XcVdkNnFwV0ZrXw?oc=5",
@@ -1542,6 +1551,15 @@
    "date": "2026-12-15",
    "ai_summary": "Lloyds Banking Group and Ordnance Survey are developing an AI-powered property address matching system to streamline mortgage applications and onboarding.",
    "excerpt": "Lloyds Banking Group has teamed up with UK mapping agency Ordnance Survey to develop an AI-powered property address matching system designed to smooth mortgage applications and customer onboarding."
+  },
+  {
+   "title": "Strategic plan: find out more! - Groupe BNP Paribas",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qQjNIVzlldEVhZzgzUXJXNTZWNXFpMjRKX05EQ1ZtYUU2emFlb0ZBLXlNSFZCZTVsa0NBNGFVQzU4ZFhreFJ3V3pyTF84b1NPSmlWOW05U0JDT3IyRlJFei13?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Strategic plan: find out more! - Groupe BNP Paribas — Strategic plan: find out more! Groupe BNP Paribas",
+   "excerpt": "Strategic plan: find out more! Groupe BNP Paribas"
   },
   {
    "title": "Innovating with our ecosystem - Groupe BNP Paribas",
