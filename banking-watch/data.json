@@ -1,18 +1,36 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-24T13:28:00Z",
+ "updated": "2026-12-24T19:50:00Z",
  "briefing": {
   "date": "2026-12-24",
-  "hook": "Digital banking security, AI integration, and regulatory tightening dominate today's banking landscape.",
+  "hook": "Post‑quantum encryption rises, cyber threats grow, and banks shuffle execs amid regulatory tightening.",
   "categories": {
-   "💡 Innovation & Fintech": "AI GPUs and cyberattack resilience drive digital banking evolution, as Bangladesh Bank, Ooredoo Kuwait, and Belize Bank highlight security and AI integration.",
-   "📈 Market": "Executive reshuffles and regulatory approvals shape market dynamics, with FIS, PayPal, Stripe, and Bank of America steering 2027 strategies.",
-   "💳 Payments & Digital": "MoneyGram faces a fine for a cyberattack, while FIS and PayPal continue leadership changes amid digital payment growth.",
-   "⚖️ Regulation": "Regulators stress cybersecurity clearance for digital banking, simplify EU credit risk rules, and warn of chaotic stablecoin failure processes.",
-   "🤝 Strategy & M&A": "Lloyds and Goldman Sachs expand leadership and ETF portfolios, signaling continued consolidation and strategic growth."
+   "💡 Innovation & Fintech": "Cloudflare’s post‑quantum encrypted connections climbed to 73% in 2026, while banks face rising AI‑driven cyberattacks.",
+   "📈 Market": "FIS and PayPal appoint new CEOs as they set 2027 goals, and Stripe’s Bridge gains national trust charter approval.",
+   "💳 Payments & Digital": "MoneyGram fined $5 million by New York for a cyberattack that exposed nonpublic data.",
+   "⚖️ Regulation": "Bangladesh Bank insists digital banking needs security clearance, while the EBA proposes simplifying the EU credit‑risk framework.",
+   "🤝 Strategy & M&A": "Goldman Sachs expands its ETF arm with new acquisitions, and Lloyds names a former HSBC executive as global banking chief."
   }
  },
  "articles": [
+  {
+   "title": "Majority of Cloudflare connections are now post-quantum encrypted",
+   "url": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-24",
+   "ai_summary": "Majority of Cloudflare connections are now post-quantum encrypted — The cloud computing giant reported that since the first half of 2026, its post-quantum cryptography protected connections rose from roughly 50% to 73%.",
+   "excerpt": "The cloud computing giant reported that since the first half of 2026, its post-quantum cryptography protected connections rose from roughly 50% to 73%."
+  },
+  {
+   "title": "Bank of India suspends digital banking services amid cyberattack attempts - PSU Watch",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdnY0OEpNeEQwdHptaWRUMUhESjlCanltVnBrbXpidTJxM2s0a09fbHBYS2JHSG50TmlGaWtfSWQxZUpHYjNkX3NKMi1JS0NSa2VoVnNzXzdaczhKY0xTN0QtcWR4T1NIVGd1dVlEOU16cmdlWWVJZkxpaHRlbl85N0hEbVV3dk45RXI4NUpNZ0htWEd1MTZHMjd0ZFB5bmFpR2RHbE1WaWJZd9IBtwFBVV95cUxOdXNfNEJIb0dMa2FmbUZRUFBidzVWU2IwTEpfQlJ0OFRjc0U1U0VFVUFNT0N2emd4RUY1RTFIUEt6TUZaQWtOVV9KSXVPaGFxWjItZldSWTEyNHo1VU5KazZhRFRQaDJ6QTVjdkFFTDN4V3E5R0JMUTBXNmRZZ1Zzam9KakRIbjg4RmhVbHFfUXlrZjhJNVloVWtDeXdtcmNBejZHTWNxV2dhYjhUeG1MTW5ZNEZSOUk?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-24",
+   "ai_summary": "Bank of India suspends digital banking services amid cyberattack attempts - PSU Watch — Bank of India suspends digital banking services amid cyberattack attempts PSU Watch",
+   "excerpt": "Bank of India suspends digital banking services amid cyberattack attempts PSU Watch"
+  },
   {
    "title": "No full-scale digital banking without security clearance: Bangladesh Bank - The Business Standard",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOekd4UFY3UzJxa2J2VjFTRnIyMUlMci04T1JsSjFsYnN1ZU9WLTFQMmxWU2hUZE1KbGZvTTQtYnNGbzNlOGxrTlBWaHdEMUxpVnhBS0o0QXZQMl8wdElmdkNIZkRHbHZLTTBwbE1pdWg0cS1tem91YklGVW0xekM5alNTdGk4U2pNc3JPcjdJUVlRR1A1RzZJX1pwYlF3ZDBFTjBVWkc3ckFXYjVGT0tHRV9Bd09ibklwRXVmSw?oc=5",
@@ -21,6 +39,15 @@
    "date": "2026-12-24",
    "ai_summary": "Bangladesh Bank reiterates that full‑scale digital banking cannot proceed without security clearance, as reported by The Business Standard.",
    "excerpt": "No full-scale digital banking without security clearance: Bangladesh Bank The Business Standard"
+  },
+  {
+   "title": "BNP Paribas: suspicious operations force the group to shut down a financial portal - FrenchBreaches",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNE9CUDBmNTc0aTgwV3o2RXZJanBLM1VvSm1WbjQ2RjNGSUExQ2lJdm5CUEpOdkxUU0phQ19BNXJCcVFjQ1VCbGhQcjctMWpaTzBoUlItYTF2VFU3WElCSTE1U3RfcE1oOW44Vm9OaU9KTzhlNkJzb1JfLVVTYkJaQkRVY2w2QjI4RFlIbkFFbV9PUFBuZ2lr?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-24",
+   "ai_summary": "BNP Paribas: suspicious operations force the group to shut down a financial portal - FrenchBreaches — BNP Paribas: suspicious operations force the group to shut down a financial portal FrenchBreaches",
+   "excerpt": "BNP Paribas: suspicious operations force the group to shut down a financial portal FrenchBreaches"
   },
   {
    "title": "No full-scale digital banking without cybersecurity clearance, says BB - New Age BD",
