@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-24T05:19:00Z",
+ "updated": "2026-12-24T13:28:00Z",
  "briefing": {
   "date": "2026-12-24",
-  "hook": "Beauty market buzzes with new launches, strategic moves, and tech‑driven innovation.",
+  "hook": "Beauty tech shifts focus to skin diagnostics, while brands expand retail reach and M&A activity reshapes the market.",
   "categories": {
-   "📈 Market": "Creating a distinctive fragrance is only the beginning, and outsourcing partners can help start‑ups turn concepts into commercially viable, scalable brands.",
-   "💄 Brands & Retail": "The week after Christmas has become a sales period rivaling Black Friday, with brands and retailers maintaining holiday momentum between Christmas and New Year's Eve.",
-   "🤝 Strategy & M&A": "Kindred Brands completed its second deal by acquiring the hybrid skincare and makeup brand Daybird.",
-   "💡 Innovation & Regulation": "Saltyface’s bestselling Face Set launches nationwide at Ulta Beauty, while eight beauty tech launches impressed authors in 2026 and 27 bold predictions for 2027 are set."
+   "📈 Market": "Shilla Duty Free extends its perfume concession at Changi Airport, and outsourcing partners help startups scale fragrance brands.",
+   "💄 Brands & Retail": "Post‑Christmas sales now rival Black Friday, Ulta’s MUSE Accelerator shows success without more stores, and Lab Atelier’s clean fragrance focus gains attention.",
+   "🤝 Strategy & M&A": "Cohere Beauty and Kindred Brands grow manufacturing and brand portfolios, while Lab Atelier attracts celebrity investment and retailers face financial risks from large orders.",
+   "💡 Innovation & Regulation": "CES highlights skin‑diagnosis tech over gadgets, eight new beauty tech launches impress, and Saltyface’s nationwide launch signals a shift toward curated, Gen‑Z‑focused retail."
   }
  },
  "articles": [
+  {
+   "title": "At CES, beauty tech shifts from gadgets to skin diagnosis - K-EnterTech Hub",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44NUdyVEppNVVDTGVCV0p0ZFdicGZ6OU9XcEtNeFlFVEFfZXRDRmRlWjY2cnR4bTNydzhjTEJ2M1UzS0t4YjFFN0pCc2JsZ28zZGJQY1Jtb3YzZnlUam9fNU1pY0pSUEpObUxmMQ?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-24",
+   "ai_summary": "At CES, beauty technology is moving away from gadgets toward skin diagnosis, as highlighted by the K-EnterTech Hub.",
+   "excerpt": "At CES, beauty tech shifts from gadgets to skin diagnosis K-EnterTech Hub"
+  },
   {
    "title": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
    "url": "https://wwd.com/beauty-industry-news/skin-care/saltyface-enters-ulta-beauty-nationwide-1239502880/",
@@ -38,6 +47,24 @@
    "date": "2026-12-24",
    "ai_summary": "The year beauty won the mall through white labeling, co-branding and Gen Z-focused third-party curation describes a surge in mall presence with white labeling at Express and Gap, co-rebranding at Victoria's Secret, and Gen-Z-coded curation for newcomer Happy Beauty.",
    "excerpt": "There was a beauty bumrush to the mall in 2026 that included white labeling at Express and Gap, co-rebranding at Victoria's Secret, and Gen-Z-coded curation for standalone newcomer Happy Beauty. Here’s what it means for …"
+  },
+  {
+   "title": "The Shilla Duty Free extends Changi Airport beauty concession to 2030",
+   "url": "https://www.premiumbeautynews.com/en/the-shilla-duty-free-extends,28744",
+   "source": "Premium Beauty News",
+   "category": "📈 Market",
+   "date": "2026-12-24",
+   "ai_summary": "The Shilla Duty Free has secured a two-year extension of its Perfumes and Cosmetics concession at Singapore's Changi Airport, extending the contract from April 1, 2028, to March 31, 2030.",
+   "excerpt": "The Shilla Duty Free has secured a two-year extension of its Perfumes and Cosmetics concession at Singapore's Changi Airport, the country's main aviation hub. The renewed contract will run from April 1, 2028, to March 31…"
+  },
+  {
+   "title": "Cohere Beauty acquires Arizona-based contract manufacturer Velocity",
+   "url": "https://www.premiumbeautynews.com/en/cohere-beauty-acquires-arizona,28742",
+   "source": "Premium Beauty News",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-24",
+   "ai_summary": "Cohere Beauty has acquired Velocity Production and Packaging, a contract manufacturer based in Tempe, Arizona, expanding its manufacturing capabilities.",
+   "excerpt": "Cohere Beauty, a US-based custom development and manufacturing partner for beauty and personal care brands, has acquired Velocity Production and Packaging, a contract manufacturer headquartered in Tempe, Arizona. The tra…"
   },
   {
    "title": "How the week after Christmas became a sales period that rivals Black Friday",
