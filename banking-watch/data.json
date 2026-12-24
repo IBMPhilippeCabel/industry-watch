@@ -1,18 +1,63 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-23T22:40:00Z",
+ "updated": "2026-12-24T05:19:00Z",
  "briefing": {
-  "date": "2026-12-23",
-  "hook": "Digital banking resilience and regulatory streamlining dominate today’s banking landscape.",
+  "date": "2026-12-24",
+  "hook": "Digital banking resilience and regulatory focus dominate the day.",
   "categories": {
-   "💡 Innovation & Fintech": "Customers demand uninterrupted digital banking, while Kakao Pay partners with Coinbase on a won‑backed stablecoin and Sudan’s central bank declares digital banking mandatory.",
-   "📈 Market": "Executive reshuffles at FIS, PayPal, and Truist signal a focus on 2027 strategy, while a Wisconsin bank outlines a four‑year succession plan.",
-   "💳 Payments & Digital": "MoneyGram faces a $5 million fine for a cyberattack, and FIS and PayPal continue to adjust leadership as they close the year.",
-   "⚖️ Regulation": "The EBA pushes credit‑risk simplification and a prior‑permission email, while regulators warn of chaotic stablecoin failure processes and digital‑banking outage risks.",
-   "🤝 Strategy & M&A": "Goldman Sachs expands its ETF arm with multiple acquisitions, Lloyds hires HSBC executives for global banking, and BNP Paribas sets higher 2030 profitability targets."
+   "💡 Innovation & Fintech": "Digital banking services are expanding and being restored after cyber incidents, with new platforms like BOC Flex and high transaction volumes in Colombia highlighting resilience.",
+   "📈 Market": "Executive reshuffles and regulatory approvals, such as Stripe’s Bridge charter and Bank of America’s consumer protection emphasis, signal a focus on leadership and compliance.",
+   "💳 Payments & Digital": "MoneyGram faces a fine for a cyberattack while FIS and PayPal continue to adjust top leadership to support strategic goals.",
+   "⚖️ Regulation": "Regulators are tightening oversight of digital banking outages, simplifying credit risk frameworks, and scrutinizing stablecoin failure processes.",
+   "🤝 Strategy & M&A": "Major banks are expanding their ETF and leadership portfolios, with Goldman Sachs acquiring multiple ETF platforms and Lloyds hiring HSBC executives to drive growth."
   }
  },
  "articles": [
+  {
+   "title": "Bank of Ceylon’s BOC Flex enables digital banking anytime, anywhere across Sri Lanka - The Digital Banker",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vdHdCcDMwSDdQMGtFNkJ1ZWhuWjMyTUgxbXRxY1NvU3FtZVhsRlRWaTNzRGhTQlVpSDc3RWhtT0QzLXQ5TThjVHRDZzJCTEhja3VEcEkxLThPa2xGZFAxajRqeEFHNUxKbXlSYnhxTGhqei1NTk16eGNPTzc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-24",
+   "ai_summary": "Bank of Ceylon’s BOC Flex enables digital banking anytime, anywhere across Sri Lanka - The Digital Banker — Bank of Ceylon’s BOC Flex enables digital banking anytime, anywhere across Sri Lanka The Digital Banker",
+   "excerpt": "Bank of Ceylon’s BOC Flex enables digital banking anytime, anywhere across Sri Lanka The Digital Banker"
+  },
+  {
+   "title": "Belize Bank Restores Digital Banking Services Following Cyberattack - Love FM Belize",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZXJyZVBjQmtwV3ZLWjFxd0ZueGxyRmpkZXRPQWRTcWp1bTBpQU82bUlJVWZfcEloektwSUhfNGtwMnlyTzZMa1pMekQtakYxbkEwZ3RqOEpKbmdZbU9lcUI2MVlST1A2N2xCeGVwNC1BU3A5M2xwcE1HWTU4MDhHUTZpZW5lWEdVeWFqVjBDWjk?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-24",
+   "ai_summary": "Belize Bank Restores Digital Banking Services Following Cyberattack - Love FM Belize — Belize Bank Restores Digital Banking Services Following Cyberattack Love FM Belize",
+   "excerpt": "Belize Bank Restores Digital Banking Services Following Cyberattack Love FM Belize"
+  },
+  {
+   "title": "Finextra's year in review",
+   "url": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-24",
+   "ai_summary": "Finextra's year in review — With 2026 drawing to a close, we take a look back at our most popular news items, videos and community engagement activities over the course of the past year.",
+   "excerpt": "With 2026 drawing to a close, we take a look back at our most popular news items, videos and community engagement activities over the course of the past year."
+  },
+  {
+   "title": "2027 Startup Outlook: Bae HQ x HSBC Innovation Banking x CMS equIP - Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd3ppMEpaTDBtNVJEb1Z5a25FQWk0dG1leVg2Wk5MaFh3U3JVaFh3cUxDeHVXTUVPTm9LcDhCUDYzYlZjUUNzVzREcHpKcHZ0a0Q5a3JOMF9IWHdQb0laa1ZlclRZeWQ1djZZM1psYVVaUkR3eXM4aWdyVEhQVmNydmN6QU5CZUd0cENYZ2dLTDFmU0kxaVR3bVk5a3VaSk9iNUd5NU9MRjRjUDN0c0o1YmtjdXRQcEFUSEZEM2NfMFNXcDV5TjlwZjhXMF9aeVZodkZz?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-23",
+   "ai_summary": "2027 Startup Outlook: Bae HQ x HSBC Innovation Banking x CMS equIP - Superpower Daily — 2027 Startup Outlook: Bae HQ x HSBC Innovation Banking x CMS equIP Superpower Daily",
+   "excerpt": "2027 Startup Outlook: Bae HQ x HSBC Innovation Banking x CMS equIP Superpower Daily"
+  },
+  {
+   "title": "Colombia Ranks Seventh Worldwide in Digital Banking Transactions - ColombiaOne.com",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY0hXM3VZdFdVeWZxbUJxcnlSVHU5ZHFvZFZjbm9MNXo1QVZSSTRPcVAzdGVtUFVPZk1yTXlGeC1hd0w4UkFWeDVwSGVKQnJzSUJqSXZCSEJQVGp2X2loTFZPZGlGcGh2aFR5N1UtQkROblhWNTlyaHdROGl4ZFJKUnY1QmsxWm1EOWpTQg?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-23",
+   "ai_summary": "Colombia Ranks Seventh Worldwide in Digital Banking Transactions - ColombiaOne.com — Colombia Ranks Seventh Worldwide in Digital Banking Transactions ColombiaOne.com",
+   "excerpt": "Colombia Ranks Seventh Worldwide in Digital Banking Transactions ColombiaOne.com"
+  },
   {
    "title": "When digital banking goes dark - The Business Standard",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LRjlyTDgxV0hDS0FFd0ttaGtudjlNTlRDQS14UHp4d2FGOTU5ZWQtMU5WYURzMXJLQ2lpQm84TmVFSXpoemdQSFFrTHpCZnVmcDJQV0hHbGpNTXRyTjFhRFViYXhNM0Zsb296U2VVUmZhY1NTS2piNTdxUQ?oc=5",
@@ -5340,15 +5385,6 @@
    "date": "2026-11-25",
    "ai_summary": "",
    "excerpt": "EBA E-mail alert 25 November, 2026 Date 25/11/2026 Anonymous (not verified) Wed, 11/25/2026 - 17:00 News & Press The EBA examines the use of stablecoins, including EMTs, in decentralised finance ​EBA publishes hotfix for…"
-  },
-  {
-   "title": "Open banking in Canada: Key insights into the proposed regulations - Norton Rose Fulbright",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNblMybnRKcFBDUVpnTmtib2RDalR1SmFDMU1GeDRhaEJqRE1TV0puRW1IaEx2bVhicHo4bFJVa2FkRjZZQnB5Y2RnQ3FFYWZPeWl2Mzl2aGFxN0NlT19zTXk2cS1YbE1NaXZYZ0NUcWlNSTVoT2hNcU1iamZ2TDZESWZVVUY5SXJQRTR5Y0lyc0tMSlI5ZE5tbkYtVVM4dHJCcjdsVjBndFdCeUJFb3VGcVdvX2ZmSVdRUDBxQUo2MWFjOEVxNk8wWFhrQVA4LXM?oc=5",
-   "source": "Banking Tech & AI (Google News)",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-23",
-   "ai_summary": "Open banking in Canada: Key insights into the proposed regulations",
-   "excerpt": "Open banking in Canada: Key insights into the proposed regulations Norton Rose Fulbright"
   }
  ]
 }
