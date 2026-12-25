@@ -1,15 +1,15 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-24T23:59:00Z",
+ "updated": "2026-12-25T05:43:00Z",
  "briefing": {
-  "date": "2026-12-24",
-  "hook": "Post‑quantum encryption rises, cyber threats grow, and banks shuffle execs amid regulatory tightening.",
+  "date": "2026-12-25",
+  "hook": "Cybersecurity and regulatory tightening dominate banking news as firms pivot to post‑quantum tech and AI while tightening digital banking controls.",
   "categories": {
-   "💡 Innovation & Fintech": "Cloudflare’s post‑quantum encrypted connections climbed to 73% in 2026, while banks face rising AI‑driven cyberattacks.",
-   "📈 Market": "FIS and PayPal appoint new CEOs as they set 2027 goals, and Stripe’s Bridge gains national trust charter approval.",
-   "💳 Payments & Digital": "MoneyGram fined $5 million by New York for a cyberattack that exposed nonpublic data.",
-   "⚖️ Regulation": "Bangladesh Bank insists digital banking needs security clearance, while the EBA proposes simplifying the EU credit‑risk framework.",
-   "🤝 Strategy & M&A": "Goldman Sachs expands its ETF arm with new acquisitions, and Lloyds names a former HSBC executive as global banking chief."
+   "💡 Innovation & Fintech": "Post‑quantum encryption climbs to 73% of Cloudflare traffic, while banks face rising cyberattacks and push AI GPUs, amid calls for stronger digital‑banking security.",
+   "📈 Market": "FIS and PayPal name new CEOs, Stripe secures a national trust charter, and MoneyGram pays a $5 million fine for a cyberattack, as the market watches regulatory moves.",
+   "💳 Payments & Digital": "MoneyGram faces a $5 million fine for a cyberattack that exposed nonpublic information.",
+   "⚖️ Regulation": "Bangladesh Bank insists digital banking needs security clearance, the EBA proposes credit‑risk simplification, and Canada’s open‑banking debate highlights compliance beyond regulation.",
+   "🤝 Strategy & M&A": "Goldman Sachs expands its ETF arm with multiple acquisitions, Lloyds hires an HSBC executive as global banking chief, and BNP Paribas shuts a portal after suspicious activity."
   }
  },
  "articles": [
@@ -185,6 +185,15 @@
    "excerpt": "Belize bank reports “unauthorised activity” on its digital banking platform NOW Grenada"
   },
   {
+   "title": "Robinhood, Kraken parent inch toward charters as boom enters new year",
+   "url": "https://www.bankingdive.com/news/robinhood-payward-kraken-occ-charter-application-conditional-approval-boom/886752/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-23",
+   "ai_summary": "Robinhood and Kraken parent are moving toward charters as the OCC receives many applications, but the competition for licenses continues.",
+   "excerpt": "The OCC has received 59 charter applications since January 2025 and approved 30, but the land grab for licenses is by no means over."
+  },
+  {
    "title": "Wisconsin bank lays out 4-year succession plan",
    "url": "https://www.bankingdive.com/news/wisconsin-first-bank-lays-out-4-year-succession-plan/886750/",
    "source": "Banking Dive",
@@ -200,6 +209,15 @@
    "category": "💳 Payments & Digital",
    "date": "2026-12-23",
    "ai_summary": "MoneyGram faces a $5 million fine from New York authorities for a cyberattack that exposed nonpublic information.",
+   "excerpt": "The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information."
+  },
+  {
+   "title": "MoneyGram fined $5M over cyberattack",
+   "url": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
+   "source": "Banking Dive",
+   "category": "📈 Market",
+   "date": "2026-12-23",
+   "ai_summary": "MoneyGram will pay a $5 million penalty to New York authorities for a cyberattack that exposed nonpublic information.",
    "excerpt": "The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information."
   },
   {
