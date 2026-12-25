@@ -1,18 +1,63 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-25T05:43:00Z",
+ "updated": "2026-12-25T13:16:00Z",
  "briefing": {
   "date": "2026-12-25",
-  "hook": "Cybersecurity and regulatory tightening dominate banking news as firms pivot to post‑quantum tech and AI while tightening digital banking controls.",
+  "hook": "Banking faces cyber threats while fintech funding surges and JPMorgan deepens strategy stakes.",
   "categories": {
-   "💡 Innovation & Fintech": "Post‑quantum encryption climbs to 73% of Cloudflare traffic, while banks face rising cyberattacks and push AI GPUs, amid calls for stronger digital‑banking security.",
-   "📈 Market": "FIS and PayPal name new CEOs, Stripe secures a national trust charter, and MoneyGram pays a $5 million fine for a cyberattack, as the market watches regulatory moves.",
+   "💡 Innovation & Fintech": "Bank of India shut down digital banking and QR payments after a cyberattack threat, while Bangladesh Bank stresses cybersecurity clearance for full‑scale digital banking.",
+   "📈 Market": "FIS and PayPal appointed new C‑suite executives to set 2027 objectives, and Stripe’s Bridge received national trust charter approval.",
    "💳 Payments & Digital": "MoneyGram faces a $5 million fine for a cyberattack that exposed nonpublic information.",
-   "⚖️ Regulation": "Bangladesh Bank insists digital banking needs security clearance, the EBA proposes credit‑risk simplification, and Canada’s open‑banking debate highlights compliance beyond regulation.",
-   "🤝 Strategy & M&A": "Goldman Sachs expands its ETF arm with multiple acquisitions, Lloyds hires an HSBC executive as global banking chief, and BNP Paribas shuts a portal after suspicious activity."
+   "⚖️ Regulation": "The EBA proposes simplifying the EU credit risk framework to improve efficiency and risk management.",
+   "🤝 Strategy & M&A": "JPMorgan increased its stake in a strategy by more than 70% over nine months, and French FinTech funding grew 3.4× YoY in Q3 driven by larger deals."
   }
  },
  "articles": [
+  {
+   "title": "French FinTech funding surged 3.4x YoY in Q3 driven by investors prioritising larger deals - FinTech Global",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSlFsOU5RTl9mVTRCRU9pT2VOcUFMUllRajJ2Y2hQdG42blpyZ2lzTFd0Qms1NVRocEhaRnEwVUtqbjdIVGtxSDlSVXo3cGJCU3RUWjVUTEtOSWt1M0IwSWdETVZqQUowTHVOMWVtbTRCYVFZVmZ4RW16cTlzaEFIeVdnRUVaRUlrZEF4Nm8wRkJQWDZVM0FXYU5VVGdRVzloS2NmWk5RRUFCMXpuRC1LeTNQZGtDSG9iS1dFaDYyUmI4ZE0?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-25",
+   "ai_summary": "French FinTech funding surged 3.4x YoY in Q3 driven by investors prioritising larger deals — The article highlights that French FinTech funding grew 3.4 times year-over-year in Q3, driven by investors focusing on larger deals.",
+   "excerpt": "French FinTech funding surged 3.4x YoY in Q3 driven by investors prioritising larger deals FinTech Global"
+  },
+  {
+   "title": "Key facts: Strategy sold shares; JPMorgan stake fell; 855,000 bitcoin about $22B below cost - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUzdySXdlYTdWRVVEbGtULWhaUHJKbHE3X0VfcHIwbS1aWG81aFNOMzQzTS1WNk8tN2Ywb1hhSWhIRjJidGtoOE84d3NNa2VrR1lfUE9SUi01bnBVY1hYdU12RGdlaVkwUmxEZ0c0QlMtSmE5c2pXMDhZRlp3MHlNeWVoNkdpc3dIbHZFd1dPMXI1blBNOVRUUWhGd1U4bU1WaHN6c3ZaMGEtc1lZSDUwd3J5RVBSZ0x1bHA4eWUyampOVVpNUFlXTU9XenBjQUZfd1U1LW1EaEhqSW1scThXYTdiNA?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-25",
+   "ai_summary": "Key facts: Strategy sold shares; JPMorgan stake fell; 855,000 bitcoin about $22B below cost — The article reports that the strategy sold shares and JPMorgan’s stake decreased, while 855,000 bitcoin are valued $22B below cost.",
+   "excerpt": "Key facts: Strategy sold shares; JPMorgan stake fell; 855,000 bitcoin about $22B below cost TradingView"
+  },
+  {
+   "title": "JPMorgan Increases its Stake in Strategy by 70% in Nine Months - Cointribune",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSGFhSG56OWZWTHJmYUZ2M2tXRERLNVB0NWdBa0E3X1M0T2lZQWFPUFBDVWdVcnlhbks3UmVPVEZaWk8xMVBaaHA4eWFuMEJpLVZ4MDFXY1dKT3pHMTMtNkZoZm9Kd0lHXzZ5cEdWdHNIWDBHdkIwajdXSlU5T0VxVkVYdW5ZckgwNzd2N1ZYTVVERmk5NUJXMQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-25",
+   "ai_summary": "JPMorgan Increases its Stake in Strategy by 70% in Nine Months — The article states that JPMorgan increased its stake in the strategy by 70% over nine months.",
+   "excerpt": "JPMorgan Increases its Stake in Strategy by 70% in Nine Months Cointribune"
+  },
+  {
+   "title": "Cyberattack Threat Rocks Bank of India, Digital Banking and QR Payments Shut Down - Gujarat Samachar",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeU10M2JxVlJqRjhCSWdjekhUQVN6YmlfOERuUlppU2tfcmdyanJGbE0tX0FFazlBbURUQldvX2JTOUZNNDVLVzFfVXFObm5ta21QU1pHZ094Sjc5N3pwTHFsVmpsNDhscFVFMDRSV056ZnRpMkRBaTFKN0hlUmVGMlVlN1NqSkMtTnJycGdzZ2ZrZktNbmhpQVlWU0NyMVhkeGtvcDQtOE1iRnpFWXFsYjFjQ3VBWnJSUWJBUk9qRWdHbXp2bWNQZE5pdzBQLTZmUWtRQ0pnWC1rZw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-25",
+   "ai_summary": "Cyberattack Threat Rocks Bank of India, Digital Banking and QR Payments Shut Down — The article describes a cyberattack threat that caused the Bank of India to shut down digital banking and QR payments.",
+   "excerpt": "Cyberattack Threat Rocks Bank of India, Digital Banking and QR Payments Shut Down Gujarat Samachar"
+  },
+  {
+   "title": "Bank of India suspends digital banking services amid cyberattack attempts - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcWxnWFpTVXFEZFdfZmF2TC1yM0pzVGtWTTU2a3YyZUhxWTN1bWpoMFVHX00tdmk2bXFfQnVENlh1Tmx5N2JHYnRzRkJYQ3pQNV9wOFdRWGIyZWFnTThqRWJkaVR6WTFlQzM3RkhUSHQzcWdmWF9ieFNLdzN4alhtMFRiRHVWaGNlSkJDeTZxLUhqYno2UkZmZlFVeG1lMmF4NDF0ei02WFg1RHNKUEFZaWtkUjFSRDE2dFhwLXJ2Rkdjcmd1UmlOYzVR?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-25",
+   "ai_summary": "Bank of India suspends digital banking services amid cyberattack attempts — The article reports that the Bank of India suspended its digital banking services due to cyberattack attempts.",
+   "excerpt": "Bank of India suspends digital banking services amid cyberattack attempts TradingView"
+  },
   {
    "title": "Majority of Cloudflare connections are now post-quantum encrypted",
    "url": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -30,6 +75,15 @@
    "date": "2026-12-24",
    "ai_summary": "Bank of India suspends digital banking services amid cyberattack attempts - PSU Watch — Bank of India suspends digital banking services amid cyberattack attempts PSU Watch",
    "excerpt": "Bank of India suspends digital banking services amid cyberattack attempts PSU Watch"
+  },
+  {
+   "title": "JPMorgan Raised Its Reported Strategy Stake by More Than 70% in Nine Months - PrimeXBT",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ3ZLVFpRQldrUlQ0cDQwdHdIbzVuOGZsVnRsR1F0WGNTeVJYR2xabktteDdoeWFpUUVIWWJyN09GNHRMMnBOdlMySHM2M3NHdHo2ZDl4bFRWeFJCZXRpeXBjLVJyalp3QjBwajdaTHo1OE5wdTVGQ2kzRHlGb3lrWC1aTkY1SjdISEVMRmJOVUl6WlR3QzdYME9GZ2tVeHg3TTM0?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-24",
+   "ai_summary": "JPMorgan Raised Its Reported Strategy Stake by More Than 70% in Nine Months — The article indicates that JPMorgan raised its reported stake in the strategy by more than 70% within nine months.",
+   "excerpt": "JPMorgan Raised Its Reported Strategy Stake by More Than 70% in Nine Months PrimeXBT"
   },
   {
    "title": "No full-scale digital banking without security clearance: Bangladesh Bank - The Business Standard",
