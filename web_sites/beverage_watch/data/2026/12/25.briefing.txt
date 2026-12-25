@@ -1,1 +1,1 @@
-{"hook": "No beverage market news today.", "categories": {"🤝 Strategy & M&A": null, "📈 Market": null, "🍸 Spirits & Premium": null, "🍺 Beer & Brewing": null, "💡 Innovation & No-Low": null}}
+{"hook": "No relevant market moves today.", "categories": {"🤝 Strategy & M&A": null, "📈 Market": null, "🍸 Spirits & Premium": null, "🍺 Beer & Brewing": null, "💡 Innovation & No-Low": null}}
