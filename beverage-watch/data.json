@@ -1,10 +1,16 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beverage-watch/",
- "updated": "2026-12-26T04:59:00Z",
+ "updated": "2026-12-26T12:38:00Z",
  "briefing": {
   "date": "2026-12-26",
-  "hook": "1 new articles today — 1 🤝 Strategy & M&A.",
-  "categories": {}
+  "hook": "No relevant beverage market news today.",
+  "categories": {
+   "🤝 Strategy & M&A": null,
+   "📈 Market": null,
+   "🍸 Spirits & Premium": null,
+   "🍺 Beer & Brewing": null,
+   "💡 Innovation & No-Low": null
+  }
  },
  "articles": [
   {
@@ -15,6 +21,15 @@
    "date": "2026-12-26",
    "ai_summary": "Pink and her ex, Carey Hart, spent Christmas with their children while going through a divorce. The family gathered together during the holiday season.",
    "excerpt": "Pink and Ex Carey Hart Spend Christmas Together with Their Kids amid Divorce People.com"
+  },
+  {
+   "title": "Detroit Lions Jameson Williams and Jahmyr Gibbs SPEAK with Media! - BVM Sports",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0VUNGxpQ2lsbkhFUHlqMkQyaDJLM3hXQ2UteWZkTGlFMHZVNjg4cWNzMGlTN1R3aU5LekFqNWxNTU9HQUJmNE9RVW9TdE1YaXQ0RWZUVktudXEyd01ISi1tcnVqcTgteTU3cXBIRENCaXAxRTlZM3BpaURVWXYzNGF2YXNEaEFlTy05TjJqTnNXcXEyQnRUVkpUcGFJRkk?oc=5",
+   "source": "Pernod Ricard & Heineken Watch (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-25",
+   "ai_summary": "Detroit Lions Jameson Williams and Jahmyr Gibbs speak with media. BVM Sports covers the event.",
+   "excerpt": "Detroit Lions Jameson Williams and Jahmyr Gibbs SPEAK with Media! BVM Sports"
   },
   {
    "title": "Jameson Williams needs to continue his hot streak in critical Giants game - SideLion Report",

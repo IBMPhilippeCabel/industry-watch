@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-26T04:59:00Z",
+ "updated": "2026-12-26T12:38:00Z",
  "briefing": {
-  "date": "2026-12-25",
-  "hook": "Red carpet buzz, Q5 sales surge, and tech-driven innovation shape the beauty landscape today.",
+  "date": "2026-12-26",
+  "hook": "Beauty tech and retail momentum surge as K‑Beauty tech enters U.S. channels and post‑holiday sales drive Q5 growth.",
   "categories": {
-   "📈 Market": "Shilla Duty Free extends its perfume and cosmetics concession at Changi Airport through 2030.",
-   "💄 Brands & Retail": "Celebrity red‑carpet hair showcases Mara Roszak’s work, while the post‑Christmas Q5 period keeps brands in high‑volume sales, and Ulta’s MUSE Accelerator shows that retail success can thrive without expanding physical stores.",
-   "🤝 Strategy & M&A": "Cohere Beauty and Kindred Brands expand manufacturing and brand portfolios, Lab Atelier attracts high‑profile investors, while luxury shifts and retail order pressures highlight the fragility of rapid growth.",
-   "💡 Innovation & Regulation": "Beauty tech moves from gadgets to skin diagnostics at CES, Saltyface launches nationwide, and malls embrace white‑labeling and Gen‑Z curation, underscoring a surge in tech‑driven product innovation."
+   "📈 Market": "Shilla Duty Free extends its perfume and cosmetics concession at Changi Airport for two more years.",
+   "💄 Brands & Retail": "Post‑holiday sales period rivals Black Friday, keeping brands and retailers in a Q5 sales push.",
+   "🤝 Strategy & M&A": "Cohere Beauty expands manufacturing by acquiring Velocity Production and Packaging in Tempe.",
+   "💡 Innovation & Regulation": "Rejuran Cosmetics brings K‑Beauty tech to Revolve, while CES highlights skin‑diagnosis tech over gadgets."
   }
  },
  "articles": [
+  {
+   "title": "Rejuran Cosmetics Brings K-Beauty Tech to Revolve - Happi | Household And Personal Products Industry",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXB4d3BUcU5QZlJGSkwzeHpFcFhVbkt0SmF3dzN3VnlMTVVhd2FBeVFIVkpIbDB4dEk1Z2JyN3RLcDRRSXAwYUFxd2k2emtvUy1fd1FlM2pIYWxYWkFQVjVHa01wNUdhZWdhLVlxbVpZc2RKd1hVaGtZTjRkS2dzY2xRUXRMSlBsRGpoZl83WQ?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-26",
+   "ai_summary": "Rejuran Cosmetics introduces K‑Beauty technology to Revolve through its new product line.",
+   "excerpt": "Rejuran Cosmetics Brings K-Beauty Tech to Revolve Happi | Household And Personal Products Industry"
+  },
   {
    "title": "Emma Stone, Zoe Saldaña and More of Mara Roszak’s Celebrity Clients on the Red Carpet",
    "url": "https://wwd.com/beauty-industry-news/hair/mara-roszak-emma-stone-zoe-saldana-red-carpet-hair-1239507404/",
@@ -182,6 +191,15 @@
    "date": "2026-12-22",
    "ai_summary": "REJURAN® COSMETICS introduces K-Beauty technology to face and body products with REFLORA, launching the line at REVOLVE.",
    "excerpt": "REJURAN® COSMETICS Brings K-Beauty Tech to Face and Body With REFLORA, Launching at REVOLVE Barchart.com"
+  },
+  {
+   "title": "REJURAN® COSMETICS Brings K-Beauty Tech to Face and Body With REFLORA, Launching at REVOLVE - 巴士的報",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQREFnVTBXV3ZiZkw1alZWQ0ZmQW1HZEhiSEVjWHozX2pHaVU5elNpYmdmcG1ybDR0ZEhTbjF6cmxGU3FKazlZSEFCWDIzT29Ld2RMQ2ZNNEw5bzhZdGlEdUVLZXJZbm16d3BLNk5acHl0aDZ4YjFBb3ZIMDhOdXBuVzlrV1h5NFVDa0xIY2FsN1hMVW1EaGV3bmd6NFBGV0VuUFI0LXc2RkFWUUpKdzVyRWl0Wm5KcERyTnl2Q1pvNGVnVU9aMHItZDZrWVpOTS1nWk5GZ3Bxamo?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-22",
+   "ai_summary": "REJURAN® COSMETICS launches REFLORA for face and body at Revolve, highlighting K‑Beauty tech.",
+   "excerpt": "REJURAN® COSMETICS Brings K-Beauty Tech to Face and Body With REFLORA, Launching at REVOLVE 巴士的報"
   },
   {
    "title": "What makes up L’Oréal's successful AI adoption strategy? CEO Nicolas Hieronomus reveals the foundation for a corporate makeover - Diginomica",
