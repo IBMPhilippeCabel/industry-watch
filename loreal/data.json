@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/loreal/",
- "updated": "2026-12-26T18:40:00Z",
+ "updated": "2026-12-26T23:27:00Z",
  "briefing": {
-  "date": "2026-12-24",
-  "hook": "L’Oréal moves into Armani stake, launches festive showcase, and expands tech focus amid industry M&A.",
+  "date": "2026-12-26",
+  "hook": "L’Oréal’s day highlights a strategic stake in Armani, a cyberattack on a supplier, and a festive showcase at Zayed Airport.",
   "categories": {
-   "🤝 Strategy & M&A": "L’Oréal acquires a 10% stake in Armani, extending the deal to 2042, amid a wave of fashion and beauty M&A.",
-   "💄 Brands & Launches": "Lancôme and CDFG launch a longevity science campaign in Hainan.",
-   "💡 Beauty Tech & ESG": null,
-   "📈 Market": null
+   "🤝 Strategy & M&A": "L’Oréal agreed to buy a 10% stake in Armani, extending the deal to 2042.",
+   "💄 Brands & Launches": "The Garden of Endless Wonder event brought a multi‑brand festive showcase to Zayed Airport.",
+   "💡 Beauty Tech & ESG": "A cyberattack targeted Infflux, an IT supplier to L’Oréal, exposing vulnerabilities in the company’s supply chain.",
+   "📈 Market": "No market‑specific signal reported for the day."
   }
  },
  "articles": [
+  {
+   "title": "Cyberattack at Infflux, an IT supplier to Carrefour, L'Oréal and Chronopost targeted by hackers - French Breaches",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3JYaE1MZS1hLWFnUmVWLUp0cDE4RkE5bVZsRzgtV0wwSEhOeEpzSTNINXRhcXBnbUwwTUlQd0hXZlhkdlBHcFUyVjFVVVNQcXB3YjJGeGZvVlJaRnBvcDhCUURWQlB1OEg4R2VVMEFQaTV2LWo2T1JhaVdhOE1yWUdCVG10VThhZUp5cXl0VG9CV0tWTDg3MzNkN2UxLUROMlNaZlJ0dmNVdVhTVXRMOEFYSQ?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-26",
+   "ai_summary": "Cyberattack at Infflux, an IT supplier to Carrefour, L'Oréal and Chronopost targeted by hackers. French Breaches.",
+   "excerpt": "Cyberattack at Infflux, an IT supplier to Carrefour, L'Oréal and Chronopost targeted by hackers French Breaches"
+  },
   {
    "title": "2026 Fashion and Beauty M&A Roundup: Key Acquisitions and Sales From LVMH, Chanel, L’Oréal, Puig and More - Oui Speak Fashion",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XZUE4MWN4QTFhajY3S0hxRklxWEJ2eS0wRlRLY09hUUExSktSRnVDVmxwMHZROUN3OHB5c3MxcGtoTXI1ck1sd1ZMZUVfTXBTNlFDZnFTQTNzbnQwQ1RHWW9n?oc=5",
