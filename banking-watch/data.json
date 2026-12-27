@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-27T12:49:00Z",
+ "updated": "2026-12-27T18:45:00Z",
  "briefing": {
   "date": "2026-12-27",
-  "hook": "Digital banking faces heightened cyber scrutiny amid outages and regulatory delays, while fintech funding surges and strategic stakes shift in Europe.",
+  "hook": "Cyber incidents keep digital banking in limbo while fintech firms push for 2027 upgrades.",
   "categories": {
-   "💡 Innovation & Fintech": "Digital banking services are on hold or being upgraded as banks strengthen cyber defenses and seek clearance, with some institutions pausing online operations after incidents.",
-   "📈 Market": "French FinTech funding surged 3.4x YoY in Q3, driven by investors prioritising larger deals.",
+   "💡 Innovation & Fintech": "Saraswat Bank has halted digital services after a cyber incident, while Bawjiase Community Bank plans to boost its digital banking by 2027.",
+   "📈 Market": null,
    "💳 Payments & Digital": null,
    "⚖️ Regulation": "Cyber incidents at Indian banks raise concerns over digital banking safety, and Bangladesh Bank says full‑scale digital banking cannot proceed without security clearance.",
-   "🤝 Strategy & M&A": "JPMorgan increased its stake in a strategy by 70% over nine months, while UBS remains too big for Switzerland but suitable for Europe."
+   "🤝 Strategy & M&A": null
   }
  },
  "articles": [
+  {
+   "title": "Saraswat Bank Halts Digital Banking After Cyber Incident, Says No Customer Accounts Affected - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nOXcwZld6Nml5MFlpRngzNXFtZWFTcWwxbXhLbG5zUGhFUmY0VnhINThzUVpnRmxlRDB2dFhCLW1Qb3diZmdhTUJpWllsUWF3eWpBaTk3Rjd0UElmRUJlcjB1WjhSVEpDc3Z0ZnlsTnFXaGZib3c?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-27",
+   "ai_summary": "Saraswat Bank has stopped its digital banking services following a cyber incident. The bank states that no customer accounts were affected.",
+   "excerpt": "Saraswat Bank Halts Digital Banking After Cyber Incident, Says No Customer Accounts Affected BigGo Finance"
+  },
   {
    "title": "More digital banking outages loom as lenders bolster cyber defences - The Financial Express",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQzhiVE5VWUxwUE51ZEZvbzZ5VmlzSDhadGJUdGlZVTRUeUxTbzJnNkpVUWxZYjA5RUU0Y0tHTW13Q1VWdW5PZkJHekxBNjlzbFRkNzF4LXlNd0xZZmZvUmNnUDBYbVU4MmdqdEV3V09CMzBYZjJsVkRkWVNDMlNPZjFDTjEwTFB6a25TRldzazI2bGFLTUU4TXpJemVuT1dQRmJmeGFEcDJWdG9yakFPRTBJUE9EcVFlcGNaQU1pNkNqU1h4cnhiU1YtdUV1SFHSAdYBQVVfeXFMTUoxY2gzX0xvcndYcFo2UVlDamVxNUpXaGZlWm5pbzItZVBZVHMtVXFWdnktVDhlN3A3QnBVNVJXajJEaGx3Q3BveHBBdHNMSGpHQVZPaGU3cDlPWXVHUHoxYUd5dlE1bS1Nd0NYQXlSamRmUkpUZ0F2aWo3eE80cjZ1Z0pfdUxtY3ZKUTFpOVBueW1SSjhxV1BSR0F1ZTYyX0ZEMUNzbGZidkxidUh3bmMzemZ5QzRBSlVfN3ZBVVYwMzc5NGZZN3h4MnVQdFVYZFlqMjFCZw?oc=5",

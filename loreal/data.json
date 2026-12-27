@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/loreal/",
- "updated": "2026-12-27T12:49:00Z",
+ "updated": "2026-12-27T18:45:00Z",
  "briefing": {
-  "date": "2026-12-26",
-  "hook": "L’Oréal’s day highlights a strategic stake in Armani, a cyberattack on a supplier, and a festive showcase at Zayed Airport.",
+  "date": "2026-12-27",
+  "hook": "L'Oréal Canada expands with SalonCentric acquisition while a cyberattack hits its IT supplier.",
   "categories": {
-   "🤝 Strategy & M&A": "L’Oréal agreed to buy a 10% stake in Armani, extending the deal to 2042.",
-   "💄 Brands & Launches": "The Garden of Endless Wonder event brought a multi‑brand festive showcase to Zayed Airport.",
-   "💡 Beauty Tech & ESG": "A cyberattack targeted Infflux, an IT supplier to L’Oréal, exposing vulnerabilities in the company’s supply chain.",
-   "📈 Market": "No market‑specific signal reported for the day."
+   "🤝 Strategy & M&A": "SalonCentric, a L'Oréal Canada unit, expands in Canada by acquiring Maritime Beauty Supply, while a cyberattack targeted its IT supplier Infflux.",
+   "💄 Brands & Launches": null,
+   "💡 Beauty Tech & ESG": null,
+   "📈 Market": null
   }
  },
  "articles": [
+  {
+   "title": "SalonCentric expands in Canada with the acquisition of Maritime Beauty Supply",
+   "url": "https://www.premiumbeautynews.com/en/saloncentric-expands-in-canada,28748",
+   "source": "Premium Beauty News",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-27",
+   "ai_summary": "SalonCentric, a subsidiary of L'Oréal Canada, expands its presence in Canada by acquiring Maritime Beauty Supply. The acquisition involves taking over Maritime Beauty Supply's assets from Founders East.",
+   "excerpt": "L'Oréal Canada's subsidiary dedicated to distributing products for beauty professionals has acquired the assets of Maritime Beauty Supply from its current owner, Founders East. Founded in 1966 by Maurice Doucet, Maritime…"
+  },
   {
    "title": "Cyberattack at Infflux, an IT supplier to Carrefour, L'Oréal and Chronopost targeted by hackers - French Breaches",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3JYaE1MZS1hLWFnUmVWLUp0cDE4RkE5bVZsRzgtV0wwSEhOeEpzSTNINXRhcXBnbUwwTUlQd0hXZlhkdlBHcFUyVjFVVVNQcXB3YjJGeGZvVlJaRnBvcDhCUURWQlB1OEg4R2VVMEFQaTV2LWo2T1JhaVdhOE1yWUdCVG10VThhZUp5cXl0VG9CV0tWTDg3MzNkN2UxLUROMlNaZlJ0dmNVdVhTVXRMOEFYSQ?oc=5",

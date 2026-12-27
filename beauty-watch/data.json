@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-27T12:49:00Z",
+ "updated": "2026-12-27T18:45:00Z",
  "briefing": {
-  "date": "2026-12-26",
-  "hook": "Beauty tech and retail momentum surge as K‑Beauty tech enters U.S. channels and post‑holiday sales drive Q5 growth.",
+  "date": "2026-12-27",
+  "hook": "Today’s highlights show strategic expansion and tech-driven innovation reshaping the beauty landscape.",
   "categories": {
-   "📈 Market": "Shilla Duty Free extends its perfume and cosmetics concession at Changi Airport for two more years.",
-   "💄 Brands & Retail": "Post‑holiday sales period rivals Black Friday, keeping brands and retailers in a Q5 sales push.",
-   "🤝 Strategy & M&A": "Cohere Beauty expands manufacturing by acquiring Velocity Production and Packaging in Tempe.",
-   "💡 Innovation & Regulation": "Rejuran Cosmetics brings K‑Beauty tech to Revolve, while CES highlights skin‑diagnosis tech over gadgets."
+   "📈 Market": "Shilla Duty Free extends its Singapore Changi Airport perfume and cosmetics concession through 2030.",
+   "💄 Brands & Retail": "Celebrity hair moments spotlight Mara Roszak’s work, earning her Red Carpet Hair Stylist of the Year title.",
+   "🤝 Strategy & M&A": "SalonCentric acquires Maritime Beauty Supply in Canada, while Cohere Beauty expands manufacturing by buying Velocity Production and Packaging.",
+   "💡 Innovation & Regulation": "Rejuran Cosmetics launches K‑Beauty tech line with Revolve, and CES showcases skin‑diagnosis tech over gadgets."
   }
  },
  "articles": [
+  {
+   "title": "SalonCentric expands in Canada with the acquisition of Maritime Beauty Supply",
+   "url": "https://www.premiumbeautynews.com/en/saloncentric-expands-in-canada,28748",
+   "source": "Premium Beauty News",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-27",
+   "ai_summary": "SalonCentric expands in Canada with the acquisition of Maritime Beauty Supply — L'Oréal Canada's subsidiary dedicated to distributing products for beauty professionals has acquired the assets of Maritime Beauty Supply from its current owner, Founders East. Founded in 1966 by Maurice Doucet, Maritime…",
+   "excerpt": "L'Oréal Canada's subsidiary dedicated to distributing products for beauty professionals has acquired the assets of Maritime Beauty Supply from its current owner, Founders East. Founded in 1966 by Maurice Doucet, Maritime…"
+  },
   {
    "title": "Rejuran Cosmetics Brings K-Beauty Tech to Revolve - Happi | Household And Personal Products Industry",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTXB4d3BUcU5QZlJGSkwzeHpFcFhVbkt0SmF3dzN3VnlMTVVhd2FBeVFIVkpIbDB4dEk1Z2JyN3RLcDRRSXAwYUFxd2k2emtvUy1fd1FlM2pIYWxYWkFQVjVHa01wNUdhZWdhLVlxbVpZc2RKd1hVaGtZTjRkS2dzY2xRUXRMSlBsRGpoZl83WQ?oc=5",
@@ -29,6 +38,15 @@
    "date": "2026-12-25",
    "ai_summary": "Emma Stone, Zoe Saldaña and other celebrities are highlighted for their standout hair moments on the red carpet, showcasing the work of Mara Roszak, who has been named Red Carpet Hair Stylist of the Year at WWD’s Style Awards.",
    "excerpt": "As Roszak is named Red Carpet Hair Stylist of the Year at WWD’s Style Awards, a look back at her clients’ standout hair moments."
+  },
+  {
+   "title": "The Beauty Tech Group plc (TBTGL.XC) recent insider transactions - Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFWUQ1TEdlYlNYRGU4amJQMmlRS3hrc0xsRnJfTUlVMnlfUnplZTh1RmRPNEwwalkxVENaX25MZy1oNTJjS1VmYWptaXczbngzUG5HYmV3UFRsUzhRUjRINjRnbnlkcHI0Tm5RWUFZbGpDaHc?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-24",
+   "ai_summary": "The Beauty Tech Group plc (TBTGL.XC) recent insider transactions - Yahoo Finance UK — The Beauty Tech Group plc (TBTGL.XC) recent insider transactions Yahoo Finance UK",
+   "excerpt": "The Beauty Tech Group plc (TBTGL.XC) recent insider transactions Yahoo Finance UK"
   },
   {
    "title": "At CES, beauty tech shifts from gadgets to skin diagnosis - K-EnterTech Hub",
