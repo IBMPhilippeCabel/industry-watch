@@ -1,0 +1,1 @@
+{"hook": "L'Oréal Canada expands with SalonCentric acquisition while a cyberattack hits its IT supplier.", "categories": {"🤝 Strategy & M&A": "SalonCentric, a L'Oréal Canada unit, expands in Canada by acquiring Maritime Beauty Supply, while a cyberattack targeted its IT supplier Infflux.", "💄 Brands & Launches": null, "💡 Beauty Tech & ESG": null, "📈 Market": null}}
