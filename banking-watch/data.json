@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-26T23:27:00Z",
+ "updated": "2026-12-27T04:48:00Z",
  "briefing": {
-  "date": "2026-12-26",
-  "hook": "Cyber threats keep digital banking in India on hold while global firms shuffle leadership and regulators tighten rules.",
+  "date": "2026-12-27",
+  "hook": "Digital banking services face cyber‑security setbacks while fintech funding surges in Europe.",
   "categories": {
-   "💡 Innovation & Fintech": "Digital banking services in India remain suspended amid cyberattack threats, while Cloudflare sees a rise in post‑quantum encrypted connections.",
-   "📈 Market": "FIS and PayPal appoint new executives to set 2027 objectives as the market watches leadership changes.",
-   "💳 Payments & Digital": "MoneyGram faces a $5 million fine for a cyberattack that exposed nonpublic information.",
-   "⚖️ Regulation": "Regulators in India and the EU push for full security clearance before digital banking can resume and simplify credit risk frameworks.",
-   "🤝 Strategy & M&A": "JPMorgan boosts its stake in a strategy by 70% over nine months while French FinTech funding surges 3.4× YoY in Q3."
+   "💡 Innovation & Fintech": "Bank of India has halted digital banking services amid cyberattack attempts, underscoring ongoing security concerns.",
+   "📈 Market": null,
+   "💳 Payments & Digital": null,
+   "⚖️ Regulation": "Cyber incidents at Indian banks raise concerns over digital banking safety, prompting calls for stricter security clearance.",
+   "🤝 Strategy & M&A": "French FinTech funding surged 3.4x year‑over‑year in Q3, driven by investors prioritising larger deals."
   }
  },
  "articles": [
+  {
+   "title": "Bawjiase Community Bank pledges stronger digital banking services in 2027 - Modern Ghana",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTi1MZ1YyWEdvZ0xlbXlGMjkzNG82NHYwQ241cThNMFNtUFBJZmhYbENkNGUxREY2WTR5RFFNNERDQnFtdXBQdERoeUJYYVR2alQ4SmpsTVJDLWpPWUoyM29iRzJDZjVJcjNVbGdWZUVVM2VZVlNnenIxNVUzVTRlVnZxU2YzODhham9xaEZCTHd0blBnSENaMmVR0gGYAUFVX3lxTE1QeGJTSFBLejRKQXRYck1YVHNySTZOZ1RkWTZycjhxUlRZZGx6Rm5wek5udHV0UTBxZXJhR3BsTTdOdU1UNjlkN3RHSmlXZ0N3aVR3dGpvUWZXaUt2SjlhSDJrVnVrMVFlSDllcGFGNTh4X3hjVGRHR2c1ZW05a1lPaEM4U21QQy1zd1lFQTFvYXN5SWhZQldH?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-27",
+   "ai_summary": "Bawjiase Community Bank announces plans to enhance its digital banking services by 2027. The announcement highlights a commitment to improving customer access and technology integration.",
+   "excerpt": "Bawjiase Community Bank pledges stronger digital banking services in 2027 Modern Ghana"
+  },
   {
    "title": "Digital banking restrictions still on until full cyber security clearance - Dhaka Tribune",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjUweTI4QUlXTWlVVkdvVHBwdHg0YTdybDNPd0NvSXZ0cmE2UmttbnFuR1Y5a2Zxd3ZWOFdzbmNXQ29vS1pkcUxQUW1hZ0xCME5uUUJOb2FfX1MxaEZ3YkxydG1MR0loLWEwMzJaX1hOdFZGRElFaW55UXZFSEhWMlN0WkNJZkxqbms3cTlKdy1Cc2RzazBZcEtaekttYzVQ0gGmAUFVX3lxTE5ObDVmdXVyS0pmU0swWkZjVWliNmp5ZTREdjlObkdCS2E1aUZaZjcyYWlhcmFJLUkzR29BVGRheHFoN0l1YXVIZFlHU0U5MVpFX0dFXzRlNXVqcnFlSEJ0OWxoaURfd3Y3ZzljbW9kUlJIZnFKY045X2ZtSFYxTzFyUjJSYWp5eG4wZVdyTlRKVDNJenp1TTVIMnRCbmtDWkN1bUV3ZkE?oc=5",
@@ -5574,33 +5583,6 @@
    "date": "2026-11-27",
    "ai_summary": "",
    "excerpt": "The European Union is home to many innovative founders, but EU barriers make it relatively harder for them to scale, prompting many to move their businesses to the United States. Several EU initiatives aim to address thi…"
-  },
-  {
-   "title": "EBA E-mail alert 26 November, 2026",
-   "url": "https://www.eba.europa.eu/node/20304",
-   "source": "European Banking Authority",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-26",
-   "ai_summary": "",
-   "excerpt": "EBA E-mail alert 26 November, 2026 Date 26/11/2026 Anonymous (not verified) Thu, 11/26/2026 - 17:00 News & Press The EBA follow-up review confirms high level of supervisory convergence in applying default rules across th…"
-  },
-  {
-   "title": "Why Banks Are Teaming Up With Their Private-Credit Rivals",
-   "url": "https://internationalbanker.com/banking/why-banks-are-teaming-up-with-their-private-credit-rivals/",
-   "source": "International Banker",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-26",
-   "ai_summary": "",
-   "excerpt": "Banks and private-credit firms are setting aside rivalry to partner. In exchange for fees and interest, banks provide customer access, identify investment opportunities and may arrange financing. Private-credit managers …"
-  },
-  {
-   "title": "Do Investors Need to Rethink Their Assessments of Emerging-Market Risk?",
-   "url": "https://internationalbanker.com/brokerage/do-investors-need-to-rethink-their-assessments-of-emerging-market-risk/",
-   "source": "International Banker",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-26",
-   "ai_summary": "",
-   "excerpt": "Investors are revisiting emerging markets, especially local-currency bonds, after recent strong returns. The EM label may no longer accurately reflect risk. Exploring factors such as fiscal responsibility, monetary credi…"
   }
  ]
 }
