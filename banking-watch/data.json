@@ -1,18 +1,63 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-27T23:33:00Z",
+ "updated": "2026-12-28T05:15:00Z",
  "briefing": {
-  "date": "2026-12-27",
-  "hook": "Cyber incidents keep digital banking in limbo while fintech firms push for 2027 upgrades.",
+  "date": "2026-12-28",
+  "hook": "Cyber incidents dominate the day, prompting digital banking suspensions across India.",
   "categories": {
-   "💡 Innovation & Fintech": "Saraswat Bank has halted digital services after a cyber incident, while Bawjiase Community Bank plans to boost its digital banking by 2027.",
+   "💡 Innovation & Fintech": "Digital banking services were halted by several Indian banks after cyber incidents, with concerns rising over the safety of online banking.",
    "📈 Market": null,
    "💳 Payments & Digital": null,
-   "⚖️ Regulation": "Cyber incidents at Indian banks raise concerns over digital banking safety, and Bangladesh Bank says full‑scale digital banking cannot proceed without security clearance.",
+   "⚖️ Regulation": null,
    "🤝 Strategy & M&A": null
   }
  },
  "articles": [
+  {
+   "title": "Bank of India shares fall 5% after cybersecurity incident, PSU lender suspends digital banking services - MSN",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNV3h5Si1HejRoODBjOXgzNnVuMzVjNWpJM1RPWkhhbThLM0RrS1hGcmlRX2dwSFNFOXRHLXRnNlpTYXFBbEdCemVSVXMyRGUwSkFUVHdpWGhyU21tRVZYN0ZLRGE1QzB1VThCaVVoTGViQ2RfVkZDVHd1ZVJrUGhBandnZExBdjFoR2ZaNDhXbWF6MHhYRHRpSl9pd25IenU3NmU4bF9tWDVDc1had0JDTEtFUzZvbU5LRWVxcEN1YkNmamxCeWRfeHJRREd2SzB5X0NaakVTdFZmZk1BSzN0N3BKaWZ5S05relVhdklGSThONDdXcEJFQUYyYlRIZGtjQm5ubmpqaE03NXc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-28",
+   "ai_summary": "Bank of India shares fell 5% after a cybersecurity incident, leading the PSU lender to suspend digital banking services.",
+   "excerpt": "Bank of India shares fall 5% after cybersecurity incident, PSU lender suspends digital banking services MSN"
+  },
+  {
+   "title": "Axis Bank Flags Cyberattack, Says Digital Banking Unaffected - Cryptonews.net",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uYUppSW82R1lzUmV2RmREYUc1Z08yd2JjaUg2cksxWFQ5dUJ3T1dCZV9oUkVTbnpiU2NsTlZfcGxnWWdfdG1oU1lRX3NvVXBla1BwcUc1Mnhodw?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-28",
+   "ai_summary": "Axis Bank flagged a cyberattack and said digital banking was unaffected.",
+   "excerpt": "Axis Bank Flags Cyberattack, Says Digital Banking Unaffected Cryptonews.net"
+  },
+  {
+   "title": "Bank of India shares fall 5% after cybersecurity incident, PSU lender suspends digital banking services - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ3p6ZDFWZlRZdkNNY0kzRlVxSV9PTTBuXzlQcDFWZnlpLUZUMEp3NVE2c3RBT0J5QmRvVUEtSUxRRkItSW1QZ3dsOWVTWEp4YW1XdFY1LTREZVRZbm92RXRTUFpZTFUwZE5vY1B0SVRNcnhZMVdkNWtkdlBOODU0SV92LWpTUU1uWWFBR0tIQVQtVHF5R0V5R1BuRkFlb3dVNktJM1QzM1R5elVjLWpOeGZ1ejFxUnFabEdMWTF2Y3R2Z2I3ekVTOW5aSkpRalg4SDJpdzhLSGtvTWl4am0xaG1BWGMzSE5vdG9qSW43a1NNX3RHcUVn?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-28",
+   "ai_summary": "Bank of India shares fell 5% after a cybersecurity incident, leading the PSU lender to suspend digital banking services.",
+   "excerpt": "Bank of India shares fall 5% after cybersecurity incident, PSU lender suspends digital banking services TradingView"
+  },
+  {
+   "title": "Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected - CyberSecurityNews",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CM01HMXUzSEZjVWM2SlJMMXkzVUFlMnhqenBzU1VtYXdoOTBVbTU1RGpRUkVTZ1U3cWt1cV9UV0VsV1JLTmVJdHVwOHhyclVxUVNGaTA4UjVNcjd4NWZMRGZMaE9iWkZfckpyZGtYNUPSAXZBVV95cUxNUWtzRGFjWk44aVU0ZWtwMUVZN1k5MWNiWmx6OC12TzF6UlItZndWbm9RemhmVHVJZ0JZMWU1bDhkZXRWSzYycWFyNnJ2MUNUZFdjNHRkd0VaQ3ZjNVFaSWFPMkV0VGNKYXdPSWZudjRvVVI4SzJn?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-28",
+   "ai_summary": "Axis Bank confirmed a cybersecurity incident but stated that digital banking and payments were unaffected.",
+   "excerpt": "Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected CyberSecurityNews"
+  },
+  {
+   "title": "Samsung Biologics to outline strategy at JPMorgan Healthcare Conference - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTU5zTGRIcUtDY05Rek1wS0hhUnZqTUhHdV9BS01FeGpJTWd5NDhXZkEzU19CMTluNXMySTc5a0ZTNnZYMzE2c0NpdXhSZTh2bHhQVTBZakZLNkd6RnE2dFIyZzg0OC1vMXlRM2Y1Wk1SbzFocGxUTWRxaWpSaE9XVtIBlAFBVV95cUxQeHp4c2JmMmhvU1dtUU9wZUJqMl9NSzdCMHB3LXgxS0RmYldZQmw0a1Y0YXNTWUY0QzFkTGtCUW9ZaUFvYjRTM1BTVFZyVmlWeWhlWWpzdndyS2NjUTBVcDh6SVREWXRiRFlGbDdnUkxRd3lBaTFTNmlXTlNGVEtZWE1TXzNiaVB0QlVLTE5Fd0M2dXZF?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-28",
+   "ai_summary": "Samsung Biologics will outline its strategy at the JPMorgan Healthcare Conference.",
+   "excerpt": "Samsung Biologics to outline strategy at JPMorgan Healthcare Conference Chosunbiz"
+  },
   {
    "title": "Saraswat Bank Halts Digital Banking After Cyber Incident, Says No Customer Accounts Affected - BigGo Finance",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nOXcwZld6Nml5MFlpRngzNXFtZWFTcWwxbXhLbG5zUGhFUmY0VnhINThzUVpnRmxlRDB2dFhCLW1Qb3diZmdhTUJpWllsUWF3eWpBaTk3Rjd0UElmRUJlcjB1WjhSVEpDc3Z0ZnlsTnFXaGZib3c?oc=5",
@@ -5592,24 +5637,6 @@
    "date": "2026-11-30",
    "ai_summary": "",
    "excerpt": "BBVA to roll out Finastra's Essence core banking system across CIB unit FinTech Futures"
-  },
-  {
-   "title": "EBA E-mail alert 27 November, 2026",
-   "url": "https://www.eba.europa.eu/node/20308",
-   "source": "European Banking Authority",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-27",
-   "ai_summary": "",
-   "excerpt": "EBA E-mail alert 27 November, 2026 Date 27/11/2026 Anonymous (not verified) Fri, 11/27/2026 - 17:00 Procurement Call for expression of interest – Donation of IT equipment"
-  },
-  {
-   "title": "Scaling Up European Innovation: The EU’s Capital-Market Reform to Empower Deep-Tech Startups",
-   "url": "https://internationalbanker.com/finance/scaling-up-european-innovation-the-eus-capital-market-reform-to-empower-deep-tech-startups/",
-   "source": "International Banker",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-27",
-   "ai_summary": "",
-   "excerpt": "The European Union is home to many innovative founders, but EU barriers make it relatively harder for them to scale, prompting many to move their businesses to the United States. Several EU initiatives aim to address thi…"
   }
  ]
 }

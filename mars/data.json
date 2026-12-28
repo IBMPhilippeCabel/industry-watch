@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-27T23:33:00Z",
+ "updated": "2026-12-28T05:15:00Z",
  "briefing": {
-  "date": "2026-12-27",
-  "hook": "M&M’s launches a new flavor and hosts a festive drop in Hackettstown, while Mars celebrates champion dogs with a special event.",
+  "date": "2026-12-28",
+  "hook": "Mars Corp’s day highlights a new M&M’s flavor launch and a local celebration, while Royal Canin sponsors a national dog show.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Mars highlights its champion dogs with a special event celebrating the AKC National Championship winners.",
-   "🐾 Petcare & Royal Canin": null,
-   "🍫 Snacking & FMCG Market": "M&M’s introduces a new flavor that becomes the author’s favorite movie candy and hosts a New Year’s Eve drop in Hackettstown to energise the community.",
-   "⚡ Tech & Operations": null,
-   "🌱 Sustainability & Sourcing": null
+   "🤝 Mars Corporate & M&A": "Royal Canin sponsors the 2026 AKC National Championship Dog Show, showcasing top canine competitors.",
+   "🐾 Petcare & Royal Canin": "null",
+   "🍫 Snacking & FMCG Market": "A new M&M’s flavor has become the author’s preferred movie candy, and a local M&M’s drop event in Hackettstown celebrates the brand on New Year’s Eve.",
+   "⚡ Tech & Operations": "null",
+   "🌱 Sustainability & Sourcing": "null"
   }
  },
  "articles": [
+  {
+   "title": "We Tried and Ranked Every M&M’s Flavor, and the “Delicious” Winner Was by Far the Favorite - AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JQUQyVjlvWWJGZ3VldFVyRHN3X3UtRmcxV3IzSjZpX1FQWVBwQkxWcHJXNlRhRFBqMTQ0dU9HT1g5VEhZYkVJcEJYQ1BPYW91dGdWclFJczN1dDVBSDIyZ0l2eU1LUV9XNmtLNndJOFVGeUpj?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-27",
+   "ai_summary": "We Tried and Ranked Every M&M’s Flavor, and the “Delicious” Winner Was by Far the Favorite - AOL.com reviews all M&M’s flavors and ranks them, concluding that the “Delicious” flavor is the clear favorite among the tested options. The article provides a comparative taste analysis and a final recommendation.",
+   "excerpt": "We Tried and Ranked Every M&M’s Flavor, and the “Delicious” Winner Was by Far the Favorite AOL.com"
+  },
   {
    "title": "M&M’s Just Dropped a Delicious New Flavor, and It's Dethroned My Go-To Movie Candy - Yahoo",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXNHTllwNGdMRmtSeV82a0ZISXA0Ny15dHpoWExRMmZ6c0w2S296M2ZnRUVuRlJKZVJCbG5ybDBGUGxyZnQ0NU5aRF9YcEhWZnFqbTF0alBkRGItTXAwZWNfTmc5REM3YVJFTEhVX0N0bWhKLU04VS1qdkw4N1VnMjNXN2YyMVJ5eHZFUWZwbFRjQURVaUpMcQ?oc=5",
@@ -21,6 +30,15 @@
    "date": "2026-12-27",
    "ai_summary": "M&M’s has introduced a new flavor that has become the author’s preferred movie candy. The new flavor has replaced the author’s previous go‑to choice.",
    "excerpt": "M&M’s Just Dropped a Delicious New Flavor, and It's Dethroned My Go-To Movie Candy Yahoo"
+  },
+  {
+   "title": "2026 AKC National Championship Dog Show Presented by Royal Canin - ESPN",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16UkZud2VBQ0M1TDMxYjJ3VmhEZFJrLUNQZE1FMkt2RXlEN3dGUDZESzRWNEFKaXNCcGpTMmwwNHZUUmEwUUVEaDdSOFMzVFRkNGlxWmJOaw?oc=5",
+   "source": "Mars & Brands Watch (Google News)",
+   "category": "🤝 Mars Corporate & M&A",
+   "date": "2026-12-27",
+   "ai_summary": "2026 AKC National Championship Dog Show Presented by Royal Canin - ESPN showcases the top canine competitors in a national event sponsored by Royal Canin and broadcast on ESPN. The show highlights the best dogs and their handlers in a competitive showcase of talent and training.",
+   "excerpt": "2026 AKC National Championship Dog Show Presented by Royal Canin ESPN"
   },
   {
    "title": "Still Looking for NYE Plans? Hackettstown’s M&M’S® Drop Brings the Party Home - TAPinto",
@@ -1065,60 +1083,6 @@
    "date": "2026-11-29",
    "ai_summary": "A British scientist turned peanut butter into diamonds in 2014, and a decade later Mars baked M&M's peanut butter at 5,432°F and applied 50 times Mariana Trench pressure to create 14K rings hiding miniature football stadiums.",
    "excerpt": "In 2014, a brilliant British scientist stunned the world by turning peanut butter into diamonds, 10 years later Mars baked M&M's peanut butter at 5,432°F, and 50 times Mariana Trench pressure to create 14K rings hiding m…"
-  },
-  {
-   "title": "Kellanova Lobbying Profile, 2019 - OpenSecrets",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdzdIdkU0WkllVTgzaGNuOTNtYld0ZVBaQUVsdE9vZWk0a0puTHYwTS1TbW5FUERPOU5Sckdmd21LSWl3Q3dlbW94eFdmbzZubHJnS0F4bm5GREYydkhwUWx5TG41YndVQVFWV3JCdnVVcDEtWnhPRXlWNnBoVGVIT3F4dm55TFdQaUQtLUt6TXBUV1ly?oc=5",
-   "source": "Mars & Brands Watch (Google News)",
-   "category": "🤝 Mars Corporate & M&A",
-   "date": "2026-11-27",
-   "ai_summary": "Kellanova Lobbying Profile, 2019 - OpenSecrets — Kellanova Lobbying Profile, 2019 OpenSecrets",
-   "excerpt": "Kellanova Lobbying Profile, 2019 OpenSecrets"
-  },
-  {
-   "title": "Royal Canin India Partners With PPAM And Brihad Veterinary Academy To Launch Milestone Animal Care Assistant Training Program - Outlook Business",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRFpxRkx3NTNNSjBrV1VDMlNHZWExTVliaVRwYUtMR19fUTl6MVdvTzU1YjNoaWo2bU5kaE9qeFlPbHRzbFFmamxwdXByZnY4dzQ4UmJRTkg3SHpwNzVlWFpMSWVhSm15cVRhT3RxaGhHZ3pyWlVUcEhtY3Fab3pmcmNPanZaekhYeTNJME5SRHQ1ZjNDN3pwSkpjSjQ3QmczZHplMGYyUzM3MEVIZnVqYVlveUhFOTdwQkpLa2NudmptSi0xMG14eHZaczJEUjdnWW9Ocy1PN05LRXhEWHZFQVJ4N1lNdXN2UVhjQzZuWllhNXIzWGtUWnV5dk8tNV9idmpQU1Bn0gGTAkFVX3lxTE95Q0x1MFdUanY4cTVmZ21Bd0U3dmFkVnR4OTVEbUFNLTVHSkpmSG5zSDIwR1ZEM3hXOU9NcUhkUUJ1T01EU3dJczJtZks5M015d2l2YnpmSlpVaHlfUnJQcnZ6bGxBejRJcWJ1R0Z5ZmxzRXBSTjg4WjVJSUtsWmNjNzJkcUt6NnNzeGE0V0JLdmdpUFpmWUJIZzhmb1VYZ3pNMHNqam5VNmdYbE1QS1hscVNRQ0kzajRLbnlDM2liaWFRQkQyREE0YTBPTURuaFBNemZqR2hwRlNDM1RMb3pNMjdIU1o5UGtPUU9pWXA3TE1ORVFmOFE1dzhWZEktZy1YSThnVlRDWUNuSThzTkdBby1F?oc=5",
-   "source": "Mars & Brands Watch (Google News)",
-   "category": "🤝 Mars Corporate & M&A",
-   "date": "2026-11-27",
-   "ai_summary": "Royal Canin India partners with PPAM and Brihad Veterinary Academy to launch a Milestone Animal Care Assistant Training Program, emphasizing the development of specialized animal care expertise. The program seeks to equip participants with advanced training in animal care assistance.",
-   "excerpt": "Royal Canin India Partners With PPAM And Brihad Veterinary Academy To Launch Milestone Animal Care Assistant Training Program Outlook Business"
-  },
-  {
-   "title": "Jamie Overton skittles Australia with five as England surge to series lead - Cricinfo",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOVNJMGFOZmdLajZTRGNMRlVlSFE3OXJRd25Ga252ckVUQzk3alhPRnZFSHVoVTlGTjdVdGNseVlWendlY3ZKckhtcDdLZ3RzeGxETjFsYTJDY1o0LTY5eEZLMXF6bl96WWVDcEVDUnJnei1mNW9rZ3NtaUYtZlJEdWRhT2oxY1k0ZElUcWMwV1FoMzZrYlV4V1ZVNHBJOEU4WG1JRWVZa0tYdlVheHZzOC1CTXBDMkRQYVNj?oc=5",
-   "source": "Mars Snacking & Brands (Google News)",
-   "category": "🍫 Snacking & FMCG Market",
-   "date": "2026-11-27",
-   "ai_summary": "Jamie Overton skittles Australia with five as England surge to series lead",
-   "excerpt": "Jamie Overton skittles Australia with five as England surge to series lead Cricinfo"
-  },
-  {
-   "title": "Royal Canin India Partners with PPAM and Brihad Veterinary Academy to Launch Milestone Animal Care Assistant Training Program - TheWire.in",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRmdxRnhLc3U3Z0VDWGNYRmN1M2RzN1pXYUxDOEhJWUlKa0ZqeWNIMHZrUE5DMXpYQ2Q4a0tBTkpjUkZHa1lZc3RFc0tVTnQ4MUJ5MktnaFhIN1Rmdlhna0RfT3Q4bVBKd2YyQjRhbWlVWXRkNC03U3BoS3dBMlhIQm1SVGtvcXVvMUpiVGxneGgtVXdjZ2lzUVc1dTBSYmFaZVlvTTNjMURVME1VM2R3NG9tSXJnazVmZklvN2plLV9TQ3lkdFM0eXlTZWxHaFY1WGRHT0ZyblJlemd0ckJtbURYb0NGWGpSbnlwWnVUeGYzYURQUjU40gH8AUFVX3lxTE44YzhnR3l5THFSOTctRDJONUU3aDVjeTlxUjF1a2FCRkNmU2JZckpSU0FsYTNPc3N1UDlrRXpYTmtGLXJCeERFSjF4Wkd1WHZUTjB3OE9RcmFZdXM4MFV2dWFFNnZsSkliOG1LZWh0ZzNXMVFORnB5b2wzMEx2a0NUcUFPZTRJSy1HcnR3T3FEWjhHbWIwR2FDQXo4bm9helFtSHN5X29CVmlQNUhUQk9XdGxDX2VJTW9xRDFQOFV1WmhaNGdtSG5BWFBtUE9jSzA3YXVReko2cUFma0lTQ1JlazFjV3hER3FFdmoyN29vVjdoTzk0TzZmUE5RTw?oc=5",
-   "source": "Mars & Brands Watch (Google News)",
-   "category": "🤝 Mars Corporate & M&A",
-   "date": "2026-11-27",
-   "ai_summary": "Royal Canin India partners with PPAM and Brihad Veterinary Academy to launch a Milestone Animal Care Assistant Training Program, aiming to enhance animal care skills.",
-   "excerpt": "Royal Canin India Partners with PPAM and Brihad Veterinary Academy to Launch Milestone Animal Care Assistant Training Program TheWire.in"
-  },
-  {
-   "title": "Royal Canin India Partners with PPAM and Brihad Veterinary Academy to Launch Milestone Animal Care Assistant Training Program - ThePrint",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSFdDSVlfSXhtX1dFdmtTbXluMkZtS2E1S3pjOVFHNUd5NmtrcF9fZ1RicU1GSWltSl9WWHlJbkpGSktsQWNKRnowclk5VkZZRFk1b2d4UFJ0OTgtMzN6dXRwM1lfU1lwb0VJTjhfRW5OOVpGY1lCMVBHcDFrQW11RnBSYXNNd2xaT3FyS2JYWk1oX2pHS2lTR1pYOHhLVnNqdDBXV0xQWVJ1TW9mMTNnYTZnVkwtc0Z0djhZNTVRbzhqTTdrODZPR3RNT1hlZGk3eVZwNzA5bXU0LW0xUXdRTDQ3TDd4TXVaXzFUcUZZQVdOTmg2UjVwTkVhRFlCTllLQV9V0gGIAkFVX3lxTFAyN0w5YU5XZk9ybjNwMzgycTAxUFUtTHYxY3luQ3lSQ2FhOFcweU82bVk0UUtlS3pOY3BzQXlkdEEtSTY1YWRTZUh3TjR5ak04Y2xzVTk5N2VhNGVIUzJ5NGw2c0FWbDVQUmtqNTRVSk9QUEdQMTZZcW41V1RLQTI0LXF6dHJtalRVdXlXVzN0M201X082VnNiakRVSFdKQ3dWMjFUdkl6WUJ1bUxNd1lYRjdtWVBjek5kT0NSVFBRcWl1VUR4Tzh0OWp0OVJEeVozQUZfalVZYV9XWU5KUTMwVFB1YVFWeXhZVmFZeUZ4dmFrbzNTNV9QQXphbWJQVlF5cG5ZRDFraQ?oc=5",
-   "source": "Mars & Brands Watch (Google News)",
-   "category": "🤝 Mars Corporate & M&A",
-   "date": "2026-11-27",
-   "ai_summary": "Royal Canin India partners with PPAM and Brihad Veterinary Academy to launch a Milestone Animal Care Assistant Training Program, aiming to enhance animal care skills. The initiative focuses on providing comprehensive training for animal care assistants.",
-   "excerpt": "Royal Canin India Partners with PPAM and Brihad Veterinary Academy to Launch Milestone Animal Care Assistant Training Program ThePrint"
-  },
-  {
-   "title": "Carlos Andres-Luna To Redefine Mars Petcare - Supermarket News",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGxaaEVmTEhCUVlVR3RKS1hBUkVjUDdYNk01bU1yeHoyUWZNSVdKWUlFVXF1QlFnUHAwVUNtSk9NcERyUFhpdHpFQ3pIdWJZZDhFWVVvRE5jb0VpSEJpeFg2dndjeFptYUpsWDFlZVJvcnBEZE5nZnZRODRzeTA3d1ROM3NVSl95?oc=5",
-   "source": "Mars & Brands Watch (Google News)",
-   "category": "🤝 Mars Corporate & M&A",
-   "date": "2026-11-27",
-   "ai_summary": "Carlos Andres-Luna will lead a new direction for Mars Petcare. The announcement was reported by Supermarket News.",
-   "excerpt": "Carlos Andres-Luna To Redefine Mars Petcare Supermarket News"
   }
  ]
 }
