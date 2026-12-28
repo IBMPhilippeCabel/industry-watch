@@ -1,0 +1,1 @@
+{"hook": "Cyber incidents dominate the day, prompting digital banking suspensions across India.", "categories": {"💡 Innovation & Fintech": "Digital banking services were halted by several Indian banks after cyber incidents, with concerns rising over the safety of online banking.", "📈 Market": null, "💳 Payments & Digital": null, "⚖️ Regulation": null, "🤝 Strategy & M&A": null}}
