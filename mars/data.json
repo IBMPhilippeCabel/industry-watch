@@ -1,18 +1,54 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/mars/",
- "updated": "2026-12-28T05:15:00Z",
+ "updated": "2026-12-28T15:51:00Z",
  "briefing": {
   "date": "2026-12-28",
-  "hook": "Mars Corp’s day highlights a new M&M’s flavor launch and a local celebration, while Royal Canin sponsors a national dog show.",
+  "hook": "Mars Corp’s day highlighted Royal Canin’s AKC event and fresh snack launches, from Pringles defense boosts to M&M’s new flavors.",
   "categories": {
-   "🤝 Mars Corporate & M&A": "Royal Canin sponsors the 2026 AKC National Championship Dog Show, showcasing top canine competitors.",
-   "🐾 Petcare & Royal Canin": "null",
-   "🍫 Snacking & FMCG Market": "A new M&M’s flavor has become the author’s preferred movie candy, and a local M&M’s drop event in Hackettstown celebrates the brand on New Year’s Eve.",
-   "⚡ Tech & Operations": "null",
-   "🌱 Sustainability & Sourcing": "null"
+   "🤝 Mars Corporate & M&A": "Royal Canin’s sponsorship of the 26th AKC National Championship showcased its brand presence in the canine market.",
+   "🐾 Petcare & Royal Canin": null,
+   "🍫 Snacking & FMCG Market": "Pringles support Europe’s defense tech, Snickers announces 2027 Super Bowl tie‑in, and M&M’s rolls out Dark Chocolate Pretzel and POP’d Brownie Crunch flavors.",
+   "⚡ Tech & Operations": null,
+   "🌱 Sustainability & Sourcing": null
   }
  },
  "articles": [
+  {
+   "title": "The Champ is Here! Australian Shepherd \"Wright” Wins Best in Show at 26th AKC® National Championship Presented by Royal Canin® - The Manila Times",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQNHVXeW5leVljNTBVZ2NmSlNBYXdJOEJHZDFoQUgxVExqbXBFQXRJbHpQSlZhNmU2TnlndTVxT180a0tJVW93Q1JjWkVuRmt6dEZBWGZKNzZiZ0NaMHo2bnFONVZJZDRRWEQ5cjV1ZTlFXzRIR2s4OGp5MkFwVjRHWE1lc1RIRVg2UU8ya3AwcjRIS0JsaTlRTldMWXQteWI5M0hwOWMxS3BIUUVBVVFGeVJkY0xTWFh1dFowdkMzUEQ4N2VCc3Z6NHBRc3Nsa1dGNU01TnpVUVFEeUtkYTdsSmpYcS1NU0tvYjdxX3hJalBpRW1jSTJlNjl1Ym14SHRidEdnTVktX2k2b2d0eGc1a1ZreVZ6c0N1ZUZRUWIzTULSAaYCQVVfeXFMUHFQS244SUs3R193bFY1eVZTQmZwSld4TTNib1ZrMXZfLURtYWtSVlVWWi11RFF2NWlxRWlPS3RURFdGalUyMmtRd2E4MFA3eEJUMldYRXFlY2Q3M1lzbVhkM19EdjVGTkxyV3BFTm9XQ3RySk5qbEhaVEVNQ1BuSzJTLUEzMVRwZDNGeHNHZjNaQWFyQUtKZ09CdFNHamNWekh1dTg1enBoZVh4NmdNaUQxUXpIV0FFWXVCUW0tTWFaZGJHazFVR2VKcUctLUw1SjFueVp2cnFiM0xSN3E3akZDelE4UlR3U254bllveXlLMlk4UUd6bzJrcnBtRWU4ZGhGaEp0NGhEanhBY1JqMUdfckFmX09zNW8yMkJHZDZYLUZjVFJR?oc=5",
+   "source": "Mars & Brands Watch (Google News)",
+   "category": "🤝 Mars Corporate & M&A",
+   "date": "2026-12-28",
+   "ai_summary": "The Australian Shepherd \"Wright\" won Best in Show at the 26th AKC National Championship presented by Royal Canin, as reported by The Manila Times.",
+   "excerpt": "The Champ is Here! Australian Shepherd \"Wright” Wins Best in Show at 26th AKC® National Championship Presented by Royal Canin® The Manila Times"
+  },
+  {
+   "title": "Inside the Pringles-fueled weekend sprints feeding Europe’s defense tech - Defense News",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRGhmMlRwRnNzTGhnZnI4RTNOVldBMTBGRmhTV0o1d3E0MTNzYUNoWHNDVllOenBJektYWjVmbHE4Wmp1V3NaYTJoNkt2RkpmQkl3YkVaVXZsa2hHMWtTNVZkc184azE0Sk9LRTJRQXFkNjIwY19RaGd4OVZkdFRXc3NFR2JiZkhoaWlvZjlrUG05QUhySG95QVFOWDRYck1RQUxFY2VSV3FFcU5SeUNSRFZMdFlHQlFyTGo3eU5pbG90UUk?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-28",
+   "ai_summary": "Defense News reports on weekend sprints fueled by Pringles that support Europe’s defense technology initiatives.",
+   "excerpt": "Inside the Pringles-fueled weekend sprints feeding Europe’s defense tech Defense News"
+  },
+  {
+   "title": "Snickers confirms its big game Super Bowl engagement for 2027 - Confectionery Production",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTTBQb0dLc0Z3RVVualk0cVZSbGVlQ2VtazVoU3lWV0tHdElkcVNJMjV0Vlp5WjBPQm9TYmVFYV9zS2VXaTN6UnZTaG5WSmY4REJCU3E4TFFWUVctVWh6YVM2SFJQdUJzS1Z1bGlIdmNOa1BoNVpRa2gzWU9xMDhBUmZ2am9OVXdXeWtQYzJKWUxMRmQyOFF6YTlWN3lLeFRHbWs4cG9WU25jZkFMempROGotdw?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-28",
+   "ai_summary": "Snickers confirms its major Super Bowl engagement for 2027, according to Confectionery Production.",
+   "excerpt": "Snickers confirms its big game Super Bowl engagement for 2027 Confectionery Production"
+  },
+  {
+   "title": "M&M'S brings two new twists to the candy aisle with Dark Chocolate Pretzel and POP'd Brownie Crunch - Comunicaffe International",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ2lySXlCUHF1QW9JMnpBWkVIbnl3UTlHdndDSnhoZHlLNjRBSWZfUTZUWXpCdWZrUVMzUk9PazNRelRncFEyYldidFlobXEydTk5VFQ3Y2txbEcwTloxc1duVzNoRWxRc1FwR0NxQ2F6cGo1LWM0dzlyMFNLeEZ1WVp3cnVTWlVXMnRoS1lFc0lGTHZkRExQLTBGVERHQTlGdjNYd2o3MW42eDRodTdhODdqWGdDaDI4M2hzUGpUX1FlV28?oc=5",
+   "source": "Mars Snacking & Brands (Google News)",
+   "category": "🍫 Snacking & FMCG Market",
+   "date": "2026-12-27",
+   "ai_summary": "M&M'S introduces Dark Chocolate Pretzel and POP'd Brownie Crunch as new candy aisle twists, as announced by Comunicaffe International.",
+   "excerpt": "M&M'S brings two new twists to the candy aisle with Dark Chocolate Pretzel and POP'd Brownie Crunch Comunicaffe International"
+  },
   {
    "title": "We Tried and Ranked Every M&M’s Flavor, and the “Delicious” Winner Was by Far the Favorite - AOL.com",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JQUQyVjlvWWJGZ3VldFVyRHN3X3UtRmcxV3IzSjZpX1FQWVBwQkxWcHJXNlRhRFBqMTQ0dU9HT1g5VEhZYkVJcEJYQ1BPYW91dGdWclFJczN1dDVBSDIyZ0l2eU1LUV9XNmtLNndJOFVGeUpj?oc=5",

@@ -1,18 +1,81 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-28T05:15:00Z",
+ "updated": "2026-12-28T15:51:00Z",
  "briefing": {
   "date": "2026-12-28",
-  "hook": "Cyber incidents dominate the day, prompting digital banking suspensions across India.",
+  "hook": "Digital banking disruptions and cyber concerns dominate the day, while luxury travel trends and fintech funding gains shape market sentiment.",
   "categories": {
-   "💡 Innovation & Fintech": "Digital banking services were halted by several Indian banks after cyber incidents, with concerns rising over the safety of online banking.",
-   "📈 Market": null,
+   "💡 Innovation & Fintech": "Multiple cyber incidents at Indian banks highlight the need for cash backup plans and expose vulnerabilities in digital banking services.",
+   "📈 Market": "Luxury Alpine retreats continue to attract elite travelers, underscoring the enduring appeal of high-end winter destinations.",
    "💳 Payments & Digital": null,
-   "⚖️ Regulation": null,
-   "🤝 Strategy & M&A": null
+   "⚖️ Regulation": "RBI notes branch and digital unit growth amid a shrinking ATM network, while cyber attacks raise safety concerns for digital banking in India.",
+   "🤝 Strategy & M&A": "French fintech funding surged 3.4x YoY in Q3, reflecting investor focus on larger deals, while JPMorgan reports strong Q4FY25 results."
   }
  },
  "articles": [
+  {
+   "title": "Bank branches, digital banking units expand as ATM network shrinks: RBI - Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeE95MFVmaTF0ZWY1LXZFanBoUG9KT1RoeUxEaGQ4NkU2WTZWYkNQUjctZDNOc0k0OXRqcEtfc1I3RHlNU3ROZGxscHFuNFUwaGVfMTZyZk1tZXRfaHR5TVJyQzdzOXhsY0FTUWR2dTVlT2t4SkJ5amFDeWxHX1VNZ3pxQ2VIbGhJVG5mU1BRTTY5ZERhandVRGVjZkRxMXNuUndUcHJRVFU2VFNFc1VXQjJVQ2wta1dIbW5Ra2VEaG5vcUZOQkRXcng3cXRNYTc2SHVhSGlZb9IB3AFBVV95cUxOc2U5US1ldHVtbXpMYzcwMDR1SWJocTFFWmhhd1VLVnNxcWpwTC1ucl80MzJ2dzAzT2l1bmFabTJocFJpUEFPQjZrTjdaNmtIdlpab05tQXNQWWc1UTNDemhxSFlaYkxNazlmSzBsQzFfbjVueGZaSjdjcm9VZWZrZTZoOUF6a3hsbzltUHJkLVpXV1NCT2lpV0VUWmJCS0pXUThxVks4ZXVMdjdYdG5VNHdiNF8xX3N6UU91cW1leGpJZENBRDlMRFZxci1hQjhZWU5JNUtxaFdSZE9t?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-28",
+   "ai_summary": "RBI reports that bank branches and digital banking units are expanding while the ATM network is shrinking.",
+   "excerpt": "Bank branches, digital banking units expand as ATM network shrinks: RBI Business Standard"
+  },
+  {
+   "title": "Above the Snowline: Winter’s Grandest Alpine Escapes",
+   "url": "https://internationalbanker.com/life-arts-travel/above-the-snowline-winters-grandest-alpine-escapes/",
+   "source": "International Banker",
+   "category": "📈 Market",
+   "date": "2026-12-28",
+   "ai_summary": "Above the Snowline: Winter’s Grandest Alpine Escapes — The article discusses how the Alps have long been a refuge for the elite, highlighting luxury aspects beyond the traditional appeal.",
+   "excerpt": "By Diana Fletcher, International Banker he Alps have long been a refuge for the elite, but beyond the luxury… The post Above the Snowline: Winter’s Grandest Alpine Escapes appeared first on International Banker ."
+  },
+  {
+   "title": "Digital Banking Disruptions: Why Every Household Needs A Cash Backup Plan - NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYmdzSnl2N2ZOZ1hyWUFZa2toLW84ZjF3SWFRSThBQW83VWlVQTRxS1czQXJrR015OTNNU1RRSUlvR0ZCU0NkVHRKSUZHeG5vY2VDYXFEX1RpWTg1dHN3QzFpNDkzd1RwUVUxeW1fVlJFQ3JmXzRGMGNIbzN6SVBXcVRfY01jdmFwdXZyOFA0dTIzQzk0Z0drdzV2MTY3UmxrTnhaS19iWW80TjZYWklDbU9FNVZZZjI1Wk5PVmtuMlQxTlXSAcsBQVVfeXFMUDRfTUNfRmNyWUJqTFBEMVJTR0I0anJWZjhkU28tTjRyc1FvaVhJak9PM19vR0M4Q0lmMmhMUjdWS3gzTGJNT1B0S3AwVlpwSTZXUUZfYW5vRDhaQVJiWlg4OVFRYW9ZOXJ4T1hrTkJiRC0xNjlSMWI4bWJxTUhILXYwMXMyM1RMa3Z4UFVXLXpSanlzSXVvTzVwQTJtanpuLWJyOXB2ZlJTZTYtTTUtOXRxaXc3ZWJUSU9mOVFhMG9CalhNWnpxenUyR0U?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-28",
+   "ai_summary": "Digital Banking Disruptions: Why Every Household Needs A Cash Backup Plan - NDTV Profit — The article explains the importance of having a cash backup plan due to digital banking disruptions.",
+   "excerpt": "Digital Banking Disruptions: Why Every Household Needs A Cash Backup Plan NDTV Profit"
+  },
+  {
+   "title": "JPMorgan Chase Q4FY25 Results: EPS seen at $5.81, revenue at $50.96 billion - scanx.trade",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHpYRjBKaVpsOTk1ZGpaeG9OamJockxnQXRpMEpEczhtSm40dE0wYXE1RzZtb0stT244Ry0tYndBQVBzVXRBNjNEeUIyTXhVeHI1OEZraS1XcHNCZ2c3ZUE2UGlZNzQ5Si1sVjJ3bUxHVDI3Y0t3LWtSN0JEQUZsaVl6SmZ2cFI1ckxiR0tHbkpRVzQwb2pLSGhXMlZHc2ZnRDRJVlZmd21oTVR1MHA2LTNYbmpBeWFnc1pCaExNSQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-28",
+   "ai_summary": "JPMorgan Chase Q4FY25 Results: EPS seen at $5.81, revenue at $50.96 billion - scanx.trade — The post reports JPMorgan Chase’s Q4FY25 financial results, including earnings per share and revenue figures.",
+   "excerpt": "JPMorgan Chase Q4FY25 Results: EPS seen at $5.81, revenue at $50.96 billion scanx.trade"
+  },
+  {
+   "title": "EXPLAINED | Axis Bank Reports Cyberattack. Why Are Indian Banks Shutting Down Digital Banking Services? - Open Magazine",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUFhUTEkxZ0Izemg1S2t3ZlZidDhTRHotWTlNWWkycmFuZWlkZlFua19fc1lMNExKOW1UeFAtUU1kUWU2d2lqU3plREI2a2NaczVFWlp1cU1mTERpQVZQSEw2Y29yVTJDVDVDZGR6bnhoVFV1VVBvU2djU2x4RmlwRUR0MDViR2g4LURUUDFwcHZKeThGbkZpODVmY3llLUg5dFBCaXV5dkhWUEl2OG5HcmZsR0Ffb3E5NkJTckc3dVV6djY2LVFmMnR4Z3Rpbmw2Wmc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-28",
+   "ai_summary": "EXPLAINED | Axis Bank Reports Cyberattack. Why Are Indian Banks Shutting Down Digital Banking Services? - Open Magazine — The post explains Axis Bank’s cyberattack and the resulting shutdown of digital banking services in Indian banks.",
+   "excerpt": "EXPLAINED | Axis Bank Reports Cyberattack. Why Are Indian Banks Shutting Down Digital Banking Services? Open Magazine"
+  },
+  {
+   "title": "2026: Top five banking technology stories of the year - FinTech Futures",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNODZkZmQzaS0wM2FMOE92eEVQLXB3STkwLUV3a0t1eTkyRVJsSTN0SUs3VzA0dWZwbG5GZkUzaU00ZmpzZ0Z4Z2ZiTC1SY3BvRTVHM2hYTXpRMkdleTlZUVlmV1R1c0xyOWowdDl4WEJCbVdiczZ5ZEUtVGl2NFUwcF9YaF9mZTVzZmdtUjlfa0JTQTRCSVVtSEl6Rl9oZXl3WmZzNEJTb3llWTA?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-28",
+   "ai_summary": "2026: Top five banking technology stories of the year - FinTech Futures — The piece outlines the five most significant banking technology stories expected in 2026.",
+   "excerpt": "2026: Top five banking technology stories of the year FinTech Futures"
+  },
+  {
+   "title": "Bank of India Cyber Attack Triggers Temporary Digital Banking Shutdown; Retail and Corporate Online Services Suspended - Kotak Neo",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRExzR1F3SERoTklBLUk1VGptM2dyT1ZXdlowMUNqQTJ6OWVsZjZyMGhObUhyU3J2VmktbjV2YW1NcTE5bFVIU3J6cTF3M2FIanlvSFhEUWRtZmN3Q2xzbzhVcEdBa0ZfNFdqM2txejM5dkN5VURoaU8teVlzdHpzeGxqMHdPSzB4SHpPYkgzR3dqbHQ3b0xiSG14Vm5uLVRweWFDRDVKNzN3VWs3YUI3cXdyUmx2NzV4M3lXZ25GdTV4U2tQemN4VEpMeDZGUHYybW4yekNhckRjZ1Nsd2dmZm4tNk5hOVFuR0p5RV9DNF9qWFJZdFE?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-28",
+   "ai_summary": "Bank of India experienced a cyber attack that led to a temporary shutdown of digital banking services, suspending both retail and corporate online operations.",
+   "excerpt": "Bank of India Cyber Attack Triggers Temporary Digital Banking Shutdown; Retail and Corporate Online Services Suspended Kotak Neo"
+  },
   {
    "title": "Bank of India shares fall 5% after cybersecurity incident, PSU lender suspends digital banking services - MSN",
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNV3h5Si1HejRoODBjOXgzNnVuMzVjNWpJM1RPWkhhbThLM0RrS1hGcmlRX2dwSFNFOXRHLXRnNlpTYXFBbEdCemVSVXMyRGUwSkFUVHdpWGhyU21tRVZYN0ZLRGE1QzB1VThCaVVoTGViQ2RfVkZDVHd1ZVJrUGhBandnZExBdjFoR2ZaNDhXbWF6MHhYRHRpSl9pd25IenU3NmU4bF9tWDVDc1had0JDTEtFUzZvbU5LRWVxcEN1YkNmamxCeWRfeHJRREd2SzB5X0NaakVTdFZmZk1BSzN0N3BKaWZ5S05relVhdklGSThONDdXcEJFQUYyYlRIZGtjQm5ubmpqaE03NXc?oc=5",

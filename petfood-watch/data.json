@@ -1,17 +1,71 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-28T05:15:00Z",
+ "updated": "2026-12-28T15:51:00Z",
  "briefing": {
   "date": "2026-12-28",
-  "hook": "Today highlights Korea’s export challenges and Mars’ new CMO.",
+  "hook": "Today’s highlights span a championship win, a new pet‑wellness partnership, Texas pest‑control legislation, a fresh store opening, a new regional manager, and mixed inflation trends.",
   "categories": {
-   "📈 Market": null,
-   "⚖️ Regulation": null,
-   "💡 Innovation": "Korea’s pet food export ambitions face hurdles as growth stalls.",
-   "🤝 M&A": "Mindy Barry becomes North America CMO for Mars Pet Nutrition."
+   "📈 Market": "Pet Supplies Plus opens a new San Antonio location, RAWZ appoints a seasoned Midwest territory manager, and inflation data shows pet food prices fell in most markets except India.",
+   "⚖️ Regulation": "Texas lawmakers urge swift action to contain the New World screwworm outbreak, calling for an “Operation Warp Speed” approach.",
+   "💡 Innovation": "Dog & Whistle will launch its upcycled wellness line at Only Natural Pet in 2027, while the 2026 AKC National Championship showcases Royal Canin‑presented champions and offers free ABC viewing.",
+   "🤝 M&A": null
   }
  },
  "articles": [
+  {
+   "title": "The Champ Is Here! Australian Shepherd “Wright” Wins Best In Show At 26th AKC National Championship Presented By Royal Canin - Canine Chronicle |",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTzctZGZFY2pFeUFiWkRSNVJ0UXpHamdnT2t4NGJOZlZOQ2JRM3VnR3dVN1htQUFtRDR2V1NlaldlcUVRVk5HY051blRFenFsSFJ4ZVNoUUtLN2I2UWNrVG11TF9zcWZBZE1iTnhLckY4cjFpelpkMVlHdnAyTXJQQTkwQjdfeGs5ZEhHV3pyU2FVN0JlN1JkZ2NxS01VMkF3OVpXNzZfay1la3Q4YmFtU1hKZ1JKQS1rbmNrUGlnWnVDSWwzMkJ5RGoybUNyUjUxNXo3bWdySDRHdm1fS3pwYTBGd2p4YlpiaU8xOXZGM2haWUF6d3BjS1V3cw?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-28",
+   "ai_summary": "",
+   "excerpt": "The Champ Is Here! Australian Shepherd “Wright” Wins Best In Show At 26th AKC National Championship Presented By Royal Canin Canine Chronicle |"
+  },
+  {
+   "title": "Meet the 2026 AKC National Championship Group Winners - American Kennel Club",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDlNdE03MWgtREtUb1Fib1R0blB0aEs2ZHVhU0NyTjMxREpScmZ5aDZYZEhXakJfaXI1MDJKd1dEc1hObDJ6ZDhhdDU3Y0JGV2d3Q1pxN2pXZnZRMGU3eGJaSU95Q3k4NHozcTY2REtsZHVSZHpCdGJzaG42MG1PdkVZMGdheDg?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-28",
+   "ai_summary": "Meet the 2026 AKC National Championship Group Winners - American Kennel Club — Meet the 2026 AKC National Championship Group Winners American Kennel Club",
+   "excerpt": "Meet the 2026 AKC National Championship Group Winners American Kennel Club"
+  },
+  {
+   "title": "Texas lawmakers push for urgent action against New World screwworm",
+   "url": "https://www.petfoodprocessing.net/articles/21193-texas-lawmakers-push-for-urgent-action-against-new-world-screwworm",
+   "source": "Pet Food Processing",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-28",
+   "ai_summary": "Texas lawmakers push for urgent action against New World screwworm — Legislators are calling for an “Operation Warp Speed” approach to contain the growing outbreak and accelerate eradication efforts.",
+   "excerpt": "Legislators are calling for an “Operation Warp Speed” approach to contain the growing outbreak and accelerate eradication efforts."
+  },
+  {
+   "title": "Dog & Whistle to launch at Only Natural Pet in 2027",
+   "url": "https://www.petfoodprocessing.net/articles/21192-dog-and-whistle-to-launch-at-only-natural-pet-in-2027",
+   "source": "Pet Food Processing",
+   "category": "💡 Innovation",
+   "date": "2026-12-28",
+   "ai_summary": "Dog & Whistle to launch at Only Natural Pet in 2027 — The partnership will bring the upcycled pet wellness brand’s products to sustainability-minded pet parents.",
+   "excerpt": "The partnership will bring the upcycled pet wellness brand’s products to sustainability-minded pet parents."
+  },
+  {
+   "title": "Pet Supplies Plus opens new location in San Antonio",
+   "url": "https://www.petfoodprocessing.net/articles/21191-pet-supplies-plus-opens-new-location-in-san-antonio",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-28",
+   "ai_summary": "Pet Supplies Plus opens new location in San Antonio — The new store is locally owned by Tail N Tails LLC, led by Sanrose Ali.",
+   "excerpt": "The new store is locally owned by Tail N Tails LLC, led by Sanrose Ali."
+  },
+  {
+   "title": "Inflation snapshot: From pet food to grooming, what became more expensive in November",
+   "url": "https://globalpetindustry.com/news/inflation-snapshot-from-pet-food-to-grooming-what-became-more-expensive-in-november/",
+   "source": "Global Pet Industry",
+   "category": "📈 Market",
+   "date": "2026-12-28",
+   "ai_summary": "Inflation snapshot: From pet food to grooming, what became more expensive in November — Official figures from six markets analyzed by GlobalPETS show that pet food or supplies got cheaper in the European Union, the UK, the US, Canada and Brazil in November. India was the exception, with a 3.3% monthly jump …",
+   "excerpt": "Official figures from six markets analyzed by GlobalPETS show that pet food or supplies got cheaper in the European Union, the UK, the US, Canada and Brazil in November. India was the exception, with a 3.3% monthly jump …"
+  },
   {
    "title": "2026 AKC National Championship Dog Show Presented by Royal Canin - ESPN",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZVM0REFhaFVNeEpsNHZkQ29XNFhYSWFoZ1FTNWxhU1NvcVdrUURTNTRzVFhXMW1Wd0xnOUtCV3k1bHRGRlVHaHNmalQtaDVJWG1yX0tuN29sVVdNcEpYSjQ1MG40OFVBQWRaRldsTlRUQ2hFOTY4MHJHSlRnQWZ0TXV5SlBWWDNmS0RCbzRKQ213VXYwUXhZSWJhTFFja21VakR2dXpubVY?oc=5",
