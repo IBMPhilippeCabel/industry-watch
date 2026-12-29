@@ -1,17 +1,80 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-29T00:30:00Z",
+ "updated": "2026-12-29T09:15:00Z",
  "briefing": {
   "date": "2026-12-29",
-  "hook": "Today’s highlights show a surge in tech‑driven beauty innovation, strategic acquisitions, and a shift toward premium retail offerings.",
+  "hook": "Today’s buzz shows M&A activity, creator‑driven retail growth, and a trend toward milky textures and anti‑aging launches.",
   "categories": {
    "📈 Market": null,
-   "💄 Brands & Retail": "Fashion retailers cut markdowns in 2026 while targeting tweens, and holiday fragrance sets from brands like Givenchy and Jo Monroe offer scented winter gifts.",
-   "🤝 Strategy & M&A": "Innovafonds and BNP Paribas Développement bought a minority stake in Anaïk, and SalonCentric expanded into Canada by acquiring Maritime Beauty Supply.",
-   "💡 Innovation & Regulation": "Intercos received a €1.48 million Italian grant for MAIN COSMETIC R&D, while Dr. Idriss entered the retinol market, and Walmart launched over 100 new beauty brands, as BHV closed its historic Paris store."
+   "💄 Brands & Retail": "TikTok Shop’s creator economy fuels social commerce, while Uniqlo’s 35% North American lift and fashion retailers’ disciplined discounting keep price‑sensitive shoppers engaged, and holiday fragrance sets add seasonal appeal.",
+   "🤝 Strategy & M&A": "SalonCentric’s Canadian expansion via Maritime Beauty Supply, Innovafonds’ minority stake in Anaïk, and Beauty Blitz’s $15 million live‑selling raise illustrate ongoing consolidation and investment in niche beauty platforms.",
+   "💡 Innovation & Regulation": "Haus Labs and E.l.f. launch lactose‑inspired milky products, and Dr. Idriss Skincare enters the retinol market with new anti‑aging items at Sephora."
   }
  },
  "articles": [
+  {
+   "title": "Beauty Blitz Parent, GBI Holdings, Raises $15 Million as Live-Selling Business Soars on WhatNot",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-blitz-live-sales-investment-tiktok-whatnot-gbi-1239509225/",
+   "source": "WWD Beauty",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-29",
+   "ai_summary": "Beauty Blitz Parent, GBI Holdings, raised $15 million as its live-selling business on WhatNot continues to soar, with investment from KarpReilly.",
+   "excerpt": "The growth investment was made by KarpReilly, the Connecticut-based private equity firm that was previously an early investor in BoxyCharm."
+  },
+  {
+   "title": "Meet the Super-Sellers Driving TikTok Shop’s Creator Economy",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/top-tiktok-shop-affiliate-creators-beauty-fashion-1239511046/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-29",
+   "ai_summary": "TikTok Shop’s creator economy is driven by a powerful cohort of affiliates focused on selling, as social commerce grows stateside.",
+   "excerpt": "As social commerce continues to grow Stateside, an increasingly powerful cohort of TikTok Shop affiliates has one objective: sell."
+  },
+  {
+   "title": "How mini beauty became big business",
+   "url": "https://www.glossy.co/beauty/how-mini-beauty-became-big-business/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-29",
+   "ai_summary": "Mini beauty became big business through sample sizes and gifts with purchase, using complimentary blister packs and tester vials as a customer acquisition tool.",
+   "excerpt": "Sample sizes and gifts with purchase have been a mainstay in beauty for decades, with complimentary blister packs of eye creams or tester vials of fragrances tossed into shopping bags as a customer acquisition tool. But …"
+  },
+  {
+   "title": "The 6 biggest fashion and luxury controversies of 2026",
+   "url": "https://www.glossy.co/fashion/biggest-fashion-luxury-controversies-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-29",
+   "ai_summary": "The 6 biggest fashion and luxury controversies of 2026 highlighted issues such as Shein’s acquisition of Everlane, a $300 million fashion-tech fraud, and renewed scrutiny of luxury craftsmanship.",
+   "excerpt": "From Shein’s acquisition of Everlane and a $300 million fashion-tech fraud to renewed scrutiny of luxury craftsmanship, the fashion industry faced questions over its business practices in 2026."
+  },
+  {
+   "title": "How Uniqlo grew its North American business by 35% in 2026",
+   "url": "https://www.glossy.co/fashion/how-uniqlo-grew-its-north-american-business-by-35-in-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-29",
+   "ai_summary": "Uniqlo grew its North American business by 35% in 2026 by appealing to budget-conscious millennials with a strong price-to-value ratio.",
+   "excerpt": "Uniqlo, the Japanese purveyor of affordable, high-quality apparel, has become a household name for many in the U.S. Budget-conscious millennials have found its price-to-value ratio appealing, and for many consumers, its …"
+  },
+  {
+   "title": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-29",
+   "ai_summary": "Beauty’s Got Milk showcases lactose-inspired launches by Haus Labs, E.l.f. Skin, and others, incorporating milky texture and tone into new products.",
+   "excerpt": "After the “OG” milky boom of 2025, brands are back on the beverage, incorporating its texture and tone into their latest launches."
+  },
+  {
+   "title": "EXCLUSIVE: Drake’s Better World Fragrance House Partners with Candlelight Concerts",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/drake-better-world-fragrance-partnership-1239508971/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-29",
+   "ai_summary": "EXCLUSIVE: Drake’s Better World Fragrance House Partners with Candlelight Concerts — Launched in 2021, the scent label will come to life in a limited concert series run, reimainging a slate of the artist's hit songs.",
+   "excerpt": "Launched in 2021, the scent label will come to life in a limited concert series run, reimainging a slate of the artist's hit songs."
+  },
   {
    "title": "Intercos secures Italian government backing for sustainable materials research",
    "url": "https://www.premiumbeautynews.com/en/intercos-secures-italian,28753",
