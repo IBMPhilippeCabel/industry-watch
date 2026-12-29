@@ -1,17 +1,89 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-29T09:15:00Z",
+ "updated": "2026-12-29T17:47:00Z",
  "briefing": {
   "date": "2026-12-29",
-  "hook": "New pet wellness brand Dog & Whistle set to launch at Only Natural Pet in 2027 amid growing focus on sustainability.",
+  "hook": "Pet food trends shift toward sustainable ingredients and new retail expansions amid regulatory focus on animal health.",
   "categories": {
-   "📈 Market": "Pet Supplies Plus opens a new store in San Antonio, expanding its retail footprint.",
-   "⚖️ Regulation": "Texas lawmakers urge swift action to contain the New World screwworm outbreak.",
-   "💡 Innovation": "Dog & Whistle will debut at Only Natural Pet in 2027, bringing upcycled pet wellness products to eco‑conscious owners.",
-   "🤝 M&A": null
+   "📈 Market": "New Pet Supplies Plus stores open in Texas and San Antonio while BrightPet appoints a new COO, signaling continued retail growth.",
+   "⚖️ Regulation": "Hill’s regulatory director becomes PFAC board president and Texas lawmakers push urgent action against New World screwworm.",
+   "💡 Innovation": "Studies show plant, algae, and black soldier fly ingredients are viable for dog and cat food, offering new functional options.",
+   "🤝 M&A": "Strategic buyers in 2026 acquire brands and capacity, with major health deals like Covetrus-MWI and Chewy expanding veterinary services."
   }
  },
  "articles": [
+  {
+   "title": "13 plant and algae functional ingredients studied in dog and cat food",
+   "url": "https://www.petfoodindustry.com/nutrition/pet-food-ingredients/article/16614425/13-plant-and-algae-functional-ingredients-studied-in-dog-and-cat-food",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-29",
+   "ai_summary": "13 plant and algae functional ingredients studied in dog and cat food — Research reviewed in the journal Animals identified potential applications for botanical extracts, polyphenols and algae in pet...",
+   "excerpt": "Research reviewed in the journal Animals identified potential applications for botanical extracts, polyphenols and algae in pet..."
+  },
+  {
+   "title": "100% black soldier fly swap for poultry meal is possible, but changes kibble",
+   "url": "https://www.petfoodindustry.com/insect-based-cat-and-dog-food/article/16614421/100-black-soldier-fly-swap-for-poultry-meal-is-possible-but-changes-kibble",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-29",
+   "ai_summary": "100% black soldier fly swap for poultry meal is possible, but changes kibble — Higher insect meal inclusion levels produced harder, darker kibble. Nevertheless, laboratory-measured protein and dry matter digestibility...",
+   "excerpt": "Higher insect meal inclusion levels produced harder, darker kibble. Nevertheless, laboratory-measured protein and dry matter digestibility..."
+  },
+  {
+   "title": "Animal disease threats challenge US livestock and poultry industries in 2026",
+   "url": "https://www.petfoodprocessing.net/articles/21197-animal-disease-threats-challenge-us-livestock-and-poultry-industries-in-2026",
+   "source": "Pet Food Processing",
+   "category": "💡 Innovation",
+   "date": "2026-12-29",
+   "ai_summary": "Animal disease threats challenge US livestock and poultry industries in 2026 — From ongoing HPAI outbreaks to the spread of New World screwworm, producers faced mounting challenges as animal health officials strengthened prevention and response efforts.",
+   "excerpt": "From ongoing HPAI outbreaks to the spread of New World screwworm, producers faced mounting challenges as animal health officials strengthened prevention and response efforts."
+  },
+  {
+   "title": "Pet Supplies Plus announces new store in Texas",
+   "url": "https://www.petfoodprocessing.net/articles/21196-pet-supplies-plus-announces-new-store-in-texas",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-29",
+   "ai_summary": "Pet Supplies Plus announces new store in Texas — The new store is owned by local entrepreneurs Nate and Tannie Jenkins.",
+   "excerpt": "The new store is owned by local entrepreneurs Nate and Tannie Jenkins."
+  },
+  {
+   "title": "Hill’s regulatory director named board president of PFAC",
+   "url": "https://www.petfoodprocessing.net/articles/21195-hills-regulatory-director-named-board-president-of-pfac",
+   "source": "Pet Food Processing",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-29",
+   "ai_summary": "Hill’s regulatory director named board president of PFAC — Amy Tryon will help guide the association’s strategy, member services, regulatory and trade advocacy, and industry growth in Canada.",
+   "excerpt": "Amy Tryon will help guide the association’s strategy, member services, regulatory and trade advocacy, and industry growth in Canada."
+  },
+  {
+   "title": "BrightPet names new COO",
+   "url": "https://www.petfoodprocessing.net/articles/21194-brightpet-names-new-coo",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-29",
+   "ai_summary": "BrightPet names new COO — Bobby Harris takes on the role after more than 7 years at Instinct Pet Food.",
+   "excerpt": "Bobby Harris takes on the role after more than 7 years at Instinct Pet Food."
+  },
+  {
+   "title": "M&A and investments in 2026: Pet food bets on scale",
+   "url": "https://globalpetindustry.com/news/ma-and-investments-in-2026-pet-food-bets-on-scale/",
+   "source": "Global Pet Industry",
+   "category": "🤝 M&A",
+   "date": "2026-12-29",
+   "ai_summary": "",
+   "excerpt": "Strategic buyers from Asia, Europe and North America acquired brands and production capacity, while the largest manufacturers committed hundreds of millions to new and upgraded factories. Investors, meanwhile, continued …"
+  },
+  {
+   "title": "M&A and investments in 2026: Health deals soar, proteins split",
+   "url": "https://globalpetindustry.com/news/ma-and-investments-in-2026-health-deals-soar-proteins-split/",
+   "source": "Global Pet Industry",
+   "category": "🤝 M&A",
+   "date": "2026-12-29",
+   "ai_summary": "",
+   "excerpt": "Veterinary care was one of the busiest areas for dealmaking in 2026. Covetrus agreed to a $3.5 billion (€3.2B) merger with MWI Animal Health, Chewy and Tractor Supply moved deeper into vet services, and investors backed …"
+  },
   {
    "title": "The Champ Is Here! Australian Shepherd “Wright” Wins Best In Show At 26th AKC National Championship Presented By Royal Canin - Canine Chronicle |",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTzctZGZFY2pFeUFiWkRSNVJ0UXpHamdnT2t4NGJOZlZOQ2JRM3VnR3dVN1htQUFtRDR2V1NlaldlcUVRVk5HY051blRFenFsSFJ4ZVNoUUtLN2I2UWNrVG11TF9zcWZBZE1iTnhLckY4cjFpelpkMVlHdnAyTXJQQTkwQjdfeGs5ZEhHV3pyU2FVN0JlN1JkZ2NxS01VMkF3OVpXNzZfay1la3Q4YmFtU1hKZ1JKQS1rbmNrUGlnWnVDSWwzMkJ5RGoybUNyUjUxNXo3bWdySDRHdm1fS3pwYTBGd2p4YlpiaU8xOXZGM2haWUF6d3BjS1V3cw?oc=5",
