@@ -1,18 +1,63 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-28T15:51:00Z",
+ "updated": "2026-12-29T00:30:00Z",
  "briefing": {
-  "date": "2026-12-28",
-  "hook": "Digital banking disruptions and cyber concerns dominate the day, while luxury travel trends and fintech funding gains shape market sentiment.",
+  "date": "2026-12-29",
+  "hook": "Digital banking outages dominate headlines while fintech innovations and regulatory shifts shape the sector.",
   "categories": {
-   "💡 Innovation & Fintech": "Multiple cyber incidents at Indian banks highlight the need for cash backup plans and expose vulnerabilities in digital banking services.",
-   "📈 Market": "Luxury Alpine retreats continue to attract elite travelers, underscoring the enduring appeal of high-end winter destinations.",
+   "💡 Innovation & Fintech": "Japan certifies regional lenders to share core banking systems, while fintechs like ChatGPT Finance and Axis Bank’s cyberattack highlight the push for digital innovation and resilience.",
+   "📈 Market": null,
    "💳 Payments & Digital": null,
-   "⚖️ Regulation": "RBI notes branch and digital unit growth amid a shrinking ATM network, while cyber attacks raise safety concerns for digital banking in India.",
-   "🤝 Strategy & M&A": "French fintech funding surged 3.4x YoY in Q3, reflecting investor focus on larger deals, while JPMorgan reports strong Q4FY25 results."
+   "⚖️ Regulation": "Standard Chartered faces repeated digital banking outages across Asia, while RBI notes branch expansion and ATM shrinkage amid rising cyber incidents that threaten digital banking safety.",
+   "🤝 Strategy & M&A": "JPMorgan Chase reports strong Q4FY25 earnings, Samsung Biologics outlines strategy at JPMorgan Healthcare Conference, and UBS remains a major player in Europe."
   }
  },
  "articles": [
+  {
+   "title": "Standard Chartered Faces Second Digital Banking Outage This Month - Finimize",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOTE3R1ByMEcyWUc3SkJkTjU1b0pTc1U3OWRLMnBIbzBYSFpKTnhJdm0zY3RGdjVTdGVJOE1KVlJPdHlXaE1vTHBLX0FFaWNHZmpDZnBneUlzWTdzajh0SXBXcEdPa0VVWjFjakFOOU5EOFB3QU51aEdTc3dvRXhCbG5fU3p3RG5XemlLeHJ4YTVydDhXVHlqY3F3?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-29",
+   "ai_summary": "Standard Chartered Faces Second Digital Banking Outage This Month Finimize",
+   "excerpt": "Standard Chartered Faces Second Digital Banking Outage This Month Finimize"
+  },
+  {
+   "title": "Standard Chartered Online Banking Hit by Outages Across Asia - Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMXM3bXdUVWw2N0xISUZ2RG13dFVna3B0TmN0RUFvX1VnZDFzU2Fmck5MOE1WV0pOd1RQdTRyT2taZDkyTVZ6MXVTS3JoQjFoSUdEbTl3V3czX2lMcUJmdWlXcG9GMEpLSXlEQUlUMnQ3RHU3MGItX1dqOVlWTGNNeHQ4b19LSExoOVVWYkNlc3Y2dlA5VU9LZHRZdFFhS2ctcEdDcC1aZ3RRZjRDbmJ5Yg?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-28",
+   "ai_summary": "Standard Chartered Online Banking Hit by Outages Across Asia Bloomberg.com",
+   "excerpt": "Standard Chartered Online Banking Hit by Outages Across Asia Bloomberg.com"
+  },
+  {
+   "title": "Japan certifies nine regional lenders' plans to share core banking systems - Tokyo Brief",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlo3bHAzUjhsS1RTMGZSRDBaTzRNOXNKM2o4bG9sMUZ3eEczYk5EdUtZb19fMEZ6ZnZYdjJRSkpyWHpiMl9ta1FPVVhrbE13SFJLZHV3Y2dWTkJKamI0Z0dBcDlROGFZbkViR1R3RVJqYVVwUDVhaDRxVDdrbk5wQVNLbm5MRzltUlcyY215d1MyTFNlZ1RJ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-28",
+   "ai_summary": "Japan certifies nine regional lenders' plans to share core banking systems Tokyo Brief",
+   "excerpt": "Japan certifies nine regional lenders' plans to share core banking systems Tokyo Brief"
+  },
+  {
+   "title": "ChatGPT Finance Is Here. Can Your Digital Banking Compete? - The Financial Brand",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSXZSMW1sajZpRXREZV9ja2VLU0cxQk5XSmVfdmF1NXJCU0J4R0JUbFVKZEpiWWZtMFBvLUpnSUJTSVJzN1RqYmhMLUlKTnRoTEtvRkxrWUdnTWx6SG53VlBTNElWRWVLY0xCSHJ2b1NqOFFpZGI0STZRTmhNWnBBZ3JRRDQwUkZWWm1MVEpzcnBXNjJBb3hFZVJfVGdQcDRfSW0wY25B?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-28",
+   "ai_summary": "ChatGPT Finance Is Here. Can Your Digital Banking Compete? The Financial Brand",
+   "excerpt": "ChatGPT Finance Is Here. Can Your Digital Banking Compete? The Financial Brand"
+  },
+  {
+   "title": "Standard Chartered Suffers Digital Banking Outage in Asia - PYMNTS.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjNLNS0wU0FmMklNeE9PSEJHMldXX0tIMHE0SUg2aUo0ZlhWMlNYVUM0V25zRnNVZThXU3ljNV9xcFBXY1h0WTJOR2xNNzg3NVF1Zzh6a25ZclQ0VlVwQl9pX2h5TlhYZFlTZHo2anBVc2JOZ3c1TC0tY1ZBZFdIMFZwZVlkY0tNcWJLcU5GcEdBalBRVEt4Nll0RXU?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-28",
+   "ai_summary": "Standard Chartered Suffers Digital Banking Outage in Asia PYMNTS.com",
+   "excerpt": "Standard Chartered Suffers Digital Banking Outage in Asia PYMNTS.com"
+  },
   {
    "title": "Bank branches, digital banking units expand as ATM network shrinks: RBI - Business Standard",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeE95MFVmaTF0ZWY1LXZFanBoUG9KT1RoeUxEaGQ4NkU2WTZWYkNQUjctZDNOc0k0OXRqcEtfc1I3RHlNU3ROZGxscHFuNFUwaGVfMTZyZk1tZXRfaHR5TVJyQzdzOXhsY0FTUWR2dTVlT2t4SkJ5amFDeWxHX1VNZ3pxQ2VIbGhJVG5mU1BRTTY5ZERhandVRGVjZkRxMXNuUndUcHJRVFU2VFNFc1VXQjJVQ2wta1dIbW5Ra2VEaG5vcUZOQkRXcng3cXRNYTc2SHVhSGlZb9IB3AFBVV95cUxOc2U5US1ldHVtbXpMYzcwMDR1SWJocTFFWmhhd1VLVnNxcWpwTC1ucl80MzJ2dzAzT2l1bmFabTJocFJpUEFPQjZrTjdaNmtIdlpab05tQXNQWWc1UTNDemhxSFlaYkxNazlmSzBsQzFfbjVueGZaSjdjcm9VZWZrZTZoOUF6a3hsbzltUHJkLVpXV1NCT2lpV0VUWmJCS0pXUThxVks4ZXVMdjdYdG5VNHdiNF8xX3N6UU91cW1leGpJZENBRDlMRFZxci1hQjhZWU5JNUtxaFdSZE9t?oc=5",
@@ -21,6 +66,15 @@
    "date": "2026-12-28",
    "ai_summary": "RBI reports that bank branches and digital banking units are expanding while the ATM network is shrinking.",
    "excerpt": "Bank branches, digital banking units expand as ATM network shrinks: RBI Business Standard"
+  },
+  {
+   "title": "PNC Bank bets on physical branches in Colorado while digital banking surges - The Business Journals",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY2ttNXp5RFBRWkNwUTJHYzNNRDJqRkFMTFIyZDhEVG9PbHhnVWtYb1VJNlp3VzJQYmkyelNuVG4ySk5TcDJiN3BIZ2s1MDA0QjJlS0pZb3E2SHc4cHNHclpKa1JTejhyRUZPZ2F1Njl5d25BQWpCejFZTE9mYm4ycklBa2o0ZkIyWUdkOVFFM0RTVGlrWDg3UkZOWQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-28",
+   "ai_summary": "PNC Bank bets on physical branches in Colorado while digital banking surges The Business Journals",
+   "excerpt": "PNC Bank bets on physical branches in Colorado while digital banking surges The Business Journals"
   },
   {
    "title": "Above the Snowline: Winter’s Grandest Alpine Escapes",
