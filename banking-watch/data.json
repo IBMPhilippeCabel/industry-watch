@@ -1,18 +1,36 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-29T23:13:00Z",
+ "updated": "2026-12-30T05:28:00Z",
  "briefing": {
-  "date": "2026-12-29",
-  "hook": "Today’s focus is on digital banking resilience, regulatory tightening, and AI-driven banking innovation amid ongoing M&A activity.",
+  "date": "2026-12-30",
+  "hook": "Today’s focus spans fintech funding, regulatory updates, and digital banking disruptions across global banks.",
   "categories": {
-   "💡 Innovation & Fintech": "AI integration gains traction as banks partner with tech firms and address skill gaps, while data-driven insights promise new deposit strategies.",
-   "📈 Market": "Luxury travel remains a niche market, with the Alps attracting elite clientele seeking exclusive experiences.",
-   "💳 Payments & Digital": "No significant payment or digital category signal identified today.",
-   "⚖️ Regulation": "RBI expands digital banking rules to include four technology risk frameworks, while cyber incidents raise safety concerns for Indian banks.",
-   "🤝 Strategy & M&A": "HSBC’s Caribbean exits and JPMorgan’s $747M payment to Syria highlight strategic moves in regional banking and financial reconnection."
+   "💡 Innovation & Fintech": "British banks restore services after a second disruption, while AI integration partners like ITS and Sea.dev push core banking forward.",
+   "📈 Market": "No significant market signal reported today.",
+   "💳 Payments & Digital": "No payment or digital signal reported today.",
+   "⚖️ Regulation": "RBI expands digital banking rules to include four technology risk frameworks, and Standard Chartered faces multiple outages in Asia.",
+   "🤝 Strategy & M&A": "HSBC’s global expansion and JPMorgan’s $747M payment to Syria highlight strategic moves, while Fintual secures $50M funding in Chile."
   }
  },
  "articles": [
+  {
+   "title": "HSBC Premier: Banking without borders - Manila Bulletin",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90ZjgzZmxjR3BNT0hiS1p5WDVaZDJ2eGV2UHI1UVdMSkktMF9WOTlMLUFhX2Q0QmJ3OWh1R2RTWnZyTjF6dmt3YnBPcFljSGNPaEpJYlZKbnZFdU5ZMk8tSUlSUEQwNkRFMUZVMGFKZFNDYmc?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-30",
+   "ai_summary": "HSBC Premier: Banking without borders Manila Bulletin",
+   "excerpt": "HSBC Premier: Banking without borders Manila Bulletin"
+  },
+  {
+   "title": "Fintual lands $50M, 89% of Chile's confirmed fintech funding - Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR3c0UjBMQ2lNeVpiTlNfVHBsVGZWT092d3hqaDRrTWJ4LVV2X0Z4UVgwSFV0MWZKcDVUUWllVnVvVUtPcDZ0NUJqQ284ZU41ZEhxajJjZ3c5TkZnTEEzRG4xaHp1cmxpSVdORHNKYVpBVG9OSlNwNmdJZlVBbzlicjJydGprS1EtME9iOUpwT1Z1c2V3MXc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-29",
+   "ai_summary": "Fintual lands $50M, 89% of Chile's confirmed fintech funding Dealroom",
+   "excerpt": "Fintual lands $50M, 89% of Chile's confirmed fintech funding Dealroom"
+  },
   {
    "title": "Shockya Investigates HSBC: Its Bahamas Closure, Cayman and Bermuda Sales to Butterfield, and the Caribbean's Separate Loss of Correspondent Banking - Shockya",
    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOMXpTVEF2VkZvQWlqMHZCUHNjZ1hSUVZNdS16WTdqSEZURVNGajNtWFJVUi02b2lHRDg4R1d2WmREMXZSUXZDajNPckN0Q3Y3c2lsTU83aTBnbzJaaTVQOURZMzJOdmtDRFBWMndLYlNrLVpfNjJNN0xHMV8zcDFuY3Ezck1IRTRNOG9fVUN5bGpWbVVLWlVlWmEwNTRkaHNDdEVoT0hIT0JjRl9RX0lvdXBBMkVPcG5nWXh0dlg2RElMUmJaR3hRTjdCOXZ3SHZaWU9pWTFOaXNfV1YtZm0xQ2IxczBGVGxZSFdXWWp3Q0RTRUZlZXBRYlBsNFRzUWZzQnM4dzhFNDl5dUpFdzJ2MTRn?oc=5",

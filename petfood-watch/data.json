@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-29T23:13:00Z",
+ "updated": "2026-12-30T05:28:00Z",
  "briefing": {
-  "date": "2026-12-29",
-  "hook": "Pet food trends shift toward sustainable ingredients and new retail expansions amid regulatory focus on animal health.",
+  "date": "2026-12-30",
+  "hook": "Today’s highlights show Mars ramping up production in Korea, Pet Supplies Plus expanding retail, Hill’s director stepping up at PFAC, and global buyers scaling pet‑food brands.",
   "categories": {
-   "📈 Market": "New Pet Supplies Plus stores open in Texas and San Antonio while BrightPet appoints a new COO, signaling continued retail growth.",
-   "⚖️ Regulation": "Hill’s regulatory director becomes PFAC board president and Texas lawmakers push urgent action against New World screwworm.",
-   "💡 Innovation": "Studies show plant, algae, and black soldier fly ingredients are viable for dog and cat food, offering new functional options.",
-   "🤝 M&A": "Strategic buyers in 2026 acquire brands and capacity, with major health deals like Covetrus-MWI and Chewy expanding veterinary services."
+   "📈 Market": "Pet Supplies Plus opens new stores in Texas and San Antonio, while a global inflation snapshot shows pet food prices falling in most markets except India.",
+   "⚖️ Regulation": "Hill’s regulatory director has been named board president of PFAC, positioning the association to strengthen industry advocacy.",
+   "💡 Innovation": "Mars plans to double production at Royal Canin’s South Korean export hub to meet growing demand, while research explores plant, algae, and insect ingredients for pet food.",
+   "🤝 M&A": "Strategic buyers across Asia, Europe and North America are acquiring brands and production capacity, with major manufacturers investing hundreds of millions in new and upgraded factories."
   }
  },
  "articles": [
+  {
+   "title": "Mars to double output at Royal Canin’s South Korean pet food export hub - Undercurrent News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZndwY1RpWjYwUmxaVjB3ZVRBQlpoRE5oazFTQ0lrWmtubTdSeTRIY251V29YU1BBT1EwSG5XLTEwUVVjT2pQYy1KUjlUYmpWSS02MW01NnNIWS1pZ1NQdnNkNzdlX2Rzc2s0bi1aZDdGLXJMd1lnWXZCaU1WY0doNUxDMmstZm9TN2h0c1pFUk5kTXRORFNjRmxWSURyLU9IdlI0MlBZXzZZbWJfdHdVQklsRGRSUQ?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-29",
+   "ai_summary": "Mars plans to double production at Royal Canin’s South Korean export hub, expanding its pet food output. The move aims to meet growing demand in the region.",
+   "excerpt": "Mars to double output at Royal Canin’s South Korean pet food export hub Undercurrent News"
+  },
   {
    "title": "13 plant and algae functional ingredients studied in dog and cat food",
    "url": "https://www.petfoodindustry.com/nutrition/pet-food-ingredients/article/16614425/13-plant-and-algae-functional-ingredients-studied-in-dog-and-cat-food",
@@ -1676,15 +1685,6 @@
    "date": "2026-11-30",
    "ai_summary": "Pet players stand out in retail, innovation and sustainability rankings — Recent awards and rankings recognize retailers, manufacturers and service providers for achievements in areas such as product innovation, sustainability and customer experience. Mollie Retailer of the Year Belgium Tom&Co…",
    "excerpt": "Recent awards and rankings recognize retailers, manufacturers and service providers for achievements in areas such as product innovation, sustainability and customer experience. Mollie Retailer of the Year Belgium Tom&Co…"
-  },
-  {
-   "title": "'We are the ones who live here': Pushback on Durie Hill upgrade project - NZ Herald",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMU5SV2FQbHMxNHZjN2NNc19zeFljNlJ1bWFtT0ZHSTlfY2FwdElETzc3S0k1bk1XNWJPWDZZVDBEX2xPSmM4SWxQbVdtcVRsQjhFSmNjcWFvU1VVRzdpcHFoSnpfUGRLOHFJWmZkbU9WcFNnR01GOHJtNDdSLUhjYUNQSDR0OEFVZTBCcExHTVlwOWt2UlRtUl8xdjlVOFFvaFVzM2Nuel94VjRhWVB0Q2FMXzdwd1dSVmdEc3A5cWZFNUxnV2ZIc3pPSl8wV3JJSmZIdDdpeFJaREZDTTMwRUxSOGFPbFBqQjU5bEZaVEdhaWhDRVVF?oc=5",
-   "source": "Mars Petcare (Google News)",
-   "category": "🤝 M&A",
-   "date": "2026-11-29",
-   "ai_summary": "The article discusses local opposition to the Durie Hill upgrade project, with residents expressing concerns about the impact on their community. It highlights the community’s sentiment that they are the primary stakeholders affected by the proposed changes.",
-   "excerpt": "'We are the ones who live here': Pushback on Durie Hill upgrade project NZ Herald"
   }
  ]
 }

@@ -1,17 +1,35 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/loreal/",
- "updated": "2026-12-29T23:13:00Z",
+ "updated": "2026-12-30T05:28:00Z",
  "briefing": {
-  "date": "2026-12-29",
-  "hook": "L'Oréal shares dip as the group announces a new award, a Bangkok launch, and a Canadian acquisition amid broader market softness.",
+  "date": "2026-12-30",
+  "hook": "L’Oréal Paris expands retail reach while its shares dip amid broader luxury market slide.",
   "categories": {
-   "🤝 Strategy & M&A": "L'Oréal shares fell 1.2% while announcing a Women for Worth award, a Bangkok launch, and a Canadian acquisition amid broader market softness.",
-   "💄 Brands & Launches": "No new brand launches reported today.",
+   "🤝 Strategy & M&A": "L’Oréal Paris brings six hair products to DAISO, expanding its retail footprint.",
+   "💄 Brands & Launches": null,
    "💡 Beauty Tech & ESG": null,
-   "📈 Market": null
+   "📈 Market": "L’Oréal shares fall 1.2% alongside Kering and EssilorLuxottica, reflecting a lag in the CAC 40 luxury sector."
   }
  },
  "articles": [
+  {
+   "title": "L’Oréal Paris brings 6 hair products to DAISO — NBNTV Global - 내외경제TV",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tOE1qUV8tVGFPaWVYWDlwdGJqNURpUnhKTVhjTUllVERjMS13VHhudkdQZFQ4LUMzVFY2T1Y2am80S2thNTNDNTBidmhHa1pPazNkdUZKdDJpYjBxWlpieXpRamI5SGZOckZVYUtSTQ?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-30",
+   "ai_summary": "L’Oréal Paris brings six hair products to DAISO, as reported by NBNTV Global.",
+   "excerpt": "L’Oréal Paris brings 6 hair products to DAISO — NBNTV Global 내외경제TV"
+  },
+  {
+   "title": "L'Oréal Paris: Women of Worth (2022) - IMDb",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLMGxEVTFTcWtmQW1LbzlhZldtb21waUZCZ3h3UFdqdlBXODVPVDdsRVBkWHRZeS13d1BCa0daY0F1azBTanBEa3lFZkowNU82TTVmYUptd3pWN2dmblpMVDQwRDlZQjBBYllWUzI5SVNMRTd1?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-29",
+   "ai_summary": "L'Oréal Paris: Women of Worth (2022) is a film listed on IMDb.",
+   "excerpt": "L'Oréal Paris: Women of Worth (2022) IMDb"
+  },
   {
    "title": "L'Oréal shares fall 1.2% alongside Kering and EssilorLuxottica, luxury lagging in the CAC 40 - Idéal Investisseur",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT3R3ZkIzUVVxazRBbXl4X3ZiSnRoRldHbG5CNzd3a09vTTBaWFVTXzZ4N0owRHljVzBsRWZwclBrRXBaYlNFdWpJR0VKcks3MWFEOHo1N1lwTm9Ianc1aXkyZG1SdnpfZVNPaGlKYXhnYTN6X2Z6ZVMyVGV6TGVxMmNvQTAtbkYybFQ4SEtCdU9GcXc0TGxhd0pIRFVlWkNKRkQ1andBTVU0NS1xNzFzd2hsX2pkamFDX2RPcG1qaTlzNTZZUzZlMzVjNkVrbzBwM1hFdW5NSHNiOEZkVmJrT2Y4UQ?oc=5",
@@ -1928,15 +1946,6 @@
    "date": "2026-11-30",
    "ai_summary": "Sony LIV and L’Oréal Paris record eightfold rise in women’s registrations for Shark Tank India 6",
    "excerpt": "Sony LIV and L’Oréal Paris record eightfold rise in women’s registrations for Shark Tank India 6 MediaNews4U"
-  },
-  {
-   "title": "Eric Derouin takes the helm of Faber-Castell Cosmetics as Managing Director",
-   "url": "https://www.premiumbeautynews.com/en/eric-derouin-takes-the-helm-of,28610",
-   "source": "Premium Beauty News",
-   "category": "📈 Market",
-   "date": "2026-11-29",
-   "ai_summary": "Eric Derouin takes the helm of Faber-Castell Cosmetics as Managing Director",
-   "excerpt": "Faber-Castell Cosmetics has appointed Eric Derouin as Managing Director, effective November 1, 2026. With over 30 years of international experience across the beauty, cosmetics, packaging and manufacturing industries, Er…"
   }
  ]
 }

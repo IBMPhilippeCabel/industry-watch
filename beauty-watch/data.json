@@ -1,17 +1,53 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-29T23:13:00Z",
+ "updated": "2026-12-30T05:28:00Z",
  "briefing": {
-  "date": "2026-12-29",
-  "hook": "New clean‑beauty focus, tech‑driven retail shifts, and strategic moves shape the day.",
+  "date": "2026-12-30",
+  "hook": "Creative shifts, TikTok commerce, and strategic acquisitions shape the beauty retail landscape today.",
   "categories": {
    "📈 Market": null,
-   "💄 Brands & Retail": "TikTok Shop’s creator economy drives social commerce growth, while fashion retailers curb discounting and target tweens to navigate price sensitivity.",
-   "🤝 Strategy & M&A": "SalonCentric’s Canadian expansion and Innovafonds’ stake in Anaïk illustrate continued consolidation and growth funding in the beauty sector.",
-   "💡 Innovation & Regulation": "Mary&May leads honest skincare, Intercos secures a grant for R&D, and Cosmopolitan spotlights LED masks and high‑tech hair tools as the latest tech trends."
+   "💄 Brands & Retail": "Fashion brands are reshuffling creative leaders, TikTok Shop fuels affiliate sales, Uniqlo’s North American growth hits 35%, discounting tightens, tweens become a target, and holiday fragrance sets add seasonal appeal.",
+   "🤝 Strategy & M&A": "GBI Holdings raises $15 million for live‑selling, Mini beauty scales with sample packs, controversies spotlight Shein’s Everlane deal, Innovafonds backs Anaïk, and SalonCentric expands in Canada via Maritime Beauty Supply acquisition.",
+   "💡 Innovation & Regulation": "Creator‑brand partnerships grow through sponsored posts, Urban Outfitters must differentiate its beauty section, Henry Jacques opens a Milan store, Mary&May pioneers clean skincare, lactose‑inspired launches trend, and Drake’s fragrance house partners with concert events."
   }
  },
  "articles": [
+  {
+   "title": "Why fashion and beauty executives jumped to other categories in 2026",
+   "url": "https://www.glossy.co/fashion/why-fashion-and-beauty-executives-jumped-to-other-categories-in-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-30",
+   "ai_summary": "In 2025, fashion brands shuffled creative directors to energize their brands, and in 2026, a similar shift occurred with executive leadership.",
+   "excerpt": "In 2025, fashion brands notably shuffled around their creative directors, hoping new creative leadership would help energize their brands. In 2026, the same happened with executive leadership."
+  },
+  {
+   "title": "Glossy+ Research: How content formats shape creator campaign performance",
+   "url": "https://www.glossy.co/research/glossy-research-how-content-formats-shape-creator-campaign-performance/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-30",
+   "ai_summary": "Creator-brand partnerships have expanded, with brands mainly working with creators through sponsored posts and gifted products to build out their marketing strategies.",
+   "excerpt": "Creator-brand partnerships have expanded over the past year as brands continue to build out their creator marketing strategies. The most common ways brands work with creators are through sponsored posts and gifted produc…"
+  },
+  {
+   "title": "How Urban Outfitters is transforming its beauty floor",
+   "url": "https://www.glossy.co/beauty/how-urban-outfitters-is-transforming-its-beauty-floor/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-30",
+   "ai_summary": "Urban Outfitters’ beauty section must stand out amid its apparel, music, and home goods, competing with other retailers for attention.",
+   "excerpt": "The beauty section at Urban Outfitters has to do a lot to stand out — not only is the section sharing space with the youth-oriented retailer’s ample selection of apparel, music and home goods, but it also has to compete …"
+  },
+  {
+   "title": "Step Into Perfumer Henry Jacques’ New Store in Milan",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/henry-jacques-artisanal-perfumer-fragrance-milan-store-ceo-1239514453/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-30",
+   "ai_summary": "Henry Jacques’ new Milan store opens as part of a larger rollout that will include a seven‑story unit in New York next year.",
+   "excerpt": "The opening is part of a bigger retail rollout that will see the fragrance house unveil a seven-story unit in New York next year."
+  },
   {
    "title": "Meet Mary&May, the K-clean beauty innovator leading the new era of honest and effective skincare - Retail Times",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaHBzTXdtTV81Yzk5MkVkSmFiTUxKU0JqUU5EMS1VSjFZd1pQMm9oN3V4NlE2QU90MXRraEdOYVNPekhyNDFrT1NuTlQ4SkpRWWpOSkdoY2JrUjNnQzZTb2ctcngtVXU2eGlnTDgtS3ZFOTc1YWRIbnhnQUg2MlJlclhtUFl1NGVsUnpGdnZJTDVGTTJSWTZTMV96X29BcHh6aG52UjVMdUNtVWRWUkt2MmRqSlZhVWFlVGN6SU1R?oc=5",
@@ -3998,60 +4034,6 @@
    "date": "2026-11-30",
    "ai_summary": "Fragrances: Mane steps up AI push with new digital hub in Barcelona — Mane is stepping up its artificial intelligence drive. The French group has inaugurated the Mane Digital House in Barcelona, Spain, a new digital innovation hub designed to accelerate the development and deployment of AI…",
    "excerpt": "Mane is stepping up its artificial intelligence drive. The French group has inaugurated the Mane Digital House in Barcelona, Spain, a new digital innovation hub designed to accelerate the development and deployment of AI…"
-  },
-  {
-   "title": "Long Lasting Solid Perfume Market To 2035: Travel Retail and Clean Beauty Fuel Growth - News and Statistics - IndexBox",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbE9FT2JPYjZfaVo0ekZ2ZGZsMk9RbGZHbmdMbFJZdktFbWF1R09ZbENwTGlQN2NqVWZSblFQZTZ6RGtETnBpV2JrQS1Bc3NkenlUNG1qazYtQm9BVkJwS3ZERGNtWXFGSlBRTURMY1VWaTFEQTlGbUtUanMyZ19vbU5HemJZX2xDdjNuaEpJM2s5Z1dCb3R1OXEzZ1ZNZ3JiYXFEaF9YZTg3ZG43LTJ3OVVwb2RwYU8wTXRvVDlrUDRuUmtLYXAw?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-29",
-   "ai_summary": "Long lasting solid perfume market projected to 2035. Growth driven by travel retail and clean beauty.",
-   "excerpt": "Long Lasting Solid Perfume Market To 2035: Travel Retail and Clean Beauty Fuel Growth - News and Statistics IndexBox"
-  },
-  {
-   "title": "The 2026 Beauty Tech Worth The Splurge This Holiday Season - Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUGNneFVhV1NwSVZnMXYzMnZLSEZ0OGtxdXk2LWV0RDBzelgzNXV5LXVfWi1TWGdHcmdHUGNNVGVtTi11YmU4TWlsYWV2eGppOFlQXzQwR1ZoWXBKRkJ6UndDVFJSSThYMHV1SHNDQ0l4cTA4cllncENycWJjbUpzVzFWSzZPRGkyOWpHZjhnTUNOZ2JOdS13eg?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-29",
-   "ai_summary": "The article highlights beauty tech products deemed worth splurging on during the 2026 holiday season, as featured by Yahoo.",
-   "excerpt": "The 2026 Beauty Tech Worth The Splurge This Holiday Season Yahoo"
-  },
-  {
-   "title": "The 2026 Beauty Tech Worth The Splurge This Holiday Season - Forbes",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3p5blZzQzNxZ3NhUzVIc2lFejZhY0tRRnlaYnJmZWJvSVZWRE16eDc1bEgzRjd1WlZ1c0ktS1pqMGEzNFFLLXZiLWRyTkkza0hSbXg4TVZGTC1oUzh6OVpPdU81R1RVbVNrYlpoeEhyUE1ZNy1IX0hKbk91azZ1M3pFTm8tTDJKbGhnVXRjQlNTQjhINFB4ZEZsM21BTjZ2ellPWXZ3bkk5ZG5IdlZmbHB3?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-29",
-   "ai_summary": "The 2026 Beauty Tech Worth The Splurge This Holiday Season",
-   "excerpt": "The 2026 Beauty Tech Worth The Splurge This Holiday Season Forbes"
-  },
-  {
-   "title": "From Dyson to Levi’s, Shop the Cyber Weekend Deals ELLE Editors Are Eyeing - ELLE",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS29OdGFva3ZLMVBLdGFmWUNMZ3Z4OWhIX1owQ0xaNjcxa21McVhTOVpBNUpITmtKYWxxdXAtd3FENVFuNDV6cmROcDBmakl0aVFET1p2LXN5WVdDVjZIcHV6M3FvRGUwcmdwZnBIeTBOSVdhbmNycUZ4ek42VGpKZzlseUNSanNXYjllQUhWU0VzbDdrNjVnbHkwa1lQakx6RHk4Q09Qdw?oc=5",
-   "source": "Beauty Innovation & Tech (Google News)",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-29",
-   "ai_summary": "From Dyson to Levi’s, Shop the Cyber Weekend Deals ELLE Editors Are Eyeing - ELLE — From Dyson to Levi’s, Shop the Cyber Weekend Deals ELLE Editors Are Eyeing ELLE",
-   "excerpt": "From Dyson to Levi’s, Shop the Cyber Weekend Deals ELLE Editors Are Eyeing ELLE"
-  },
-  {
-   "title": "Eurofragance boosts China operations with new regional hub and manager",
-   "url": "https://www.premiumbeautynews.com/en/eurofragance-boosts-china,28608",
-   "source": "Premium Beauty News",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-29",
-   "ai_summary": "Eurofragance expands its presence in China by opening a new China Center in Shanghai and appointing a new regional manager.",
-   "excerpt": "The Spanish fragrance house is stepping up its investment in China with the opening of its new China Center in Shanghai's Minhang District and the appointment of Carol Li Lin to lead its local operations. Present in Chin…"
-  },
-  {
-   "title": "Eric Derouin takes the helm of Faber-Castell Cosmetics as Managing Director",
-   "url": "https://www.premiumbeautynews.com/en/eric-derouin-takes-the-helm-of,28610",
-   "source": "Premium Beauty News",
-   "category": "💡 Innovation & Regulation",
-   "date": "2026-11-29",
-   "ai_summary": "Eric Derouin has been appointed Managing Director of Faber-Castell Cosmetics, starting November 1, 2026, bringing extensive international experience in beauty, cosmetics, packaging, and manufacturing.",
-   "excerpt": "Faber-Castell Cosmetics has appointed Eric Derouin as Managing Director, effective November 1, 2026. With over 30 years of international experience across the beauty, cosmetics, packaging and manufacturing industries, Er…"
   }
  ]
 }
