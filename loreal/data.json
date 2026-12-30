@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/loreal/",
- "updated": "2026-12-30T05:28:00Z",
+ "updated": "2026-12-30T13:50:00Z",
  "briefing": {
   "date": "2026-12-30",
-  "hook": "L’Oréal Paris expands retail reach while its shares dip amid broader luxury market slide.",
+  "hook": "Today L'Oréal saw a modest share dip amid a neutral rating, while CeraVe’s new campaign gained media attention.",
   "categories": {
-   "🤝 Strategy & M&A": "L’Oréal Paris brings six hair products to DAISO, expanding its retail footprint.",
-   "💄 Brands & Launches": null,
+   "🤝 Strategy & M&A": "L'Oréal shares fell 1.2% as luxury stocks lagged in the CAC 40, while a neutral rating was assigned by Bernstein.",
+   "💄 Brands & Launches": "CeraVe’s Dune 3 campaign was highlighted on IMDb.",
    "💡 Beauty Tech & ESG": null,
-   "📈 Market": "L’Oréal shares fall 1.2% alongside Kering and EssilorLuxottica, reflecting a lag in the CAC 40 luxury sector."
+   "📈 Market": null
   }
  },
  "articles": [
+  {
+   "title": "L'Oréal : Bernstein gives a Neutral rating - www.marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTS11X211enJZQWtwR2FWaUZQVDhaSWJYVlFYUEE0SFNidk5fbTdNUU83c1N5amJ1OEdjbVZnYWt3VGJRNEJlbXQxR2d2UE9QSkhQTFNSbnExcDBOVkwwWWFPdW11U2Y3UGQyU200bHN0YVVTVGN6UDZ6UUdOSUJyelZ0UFhfVVB5RkxBQ1FuVjBFU1huTnFUb2VpYmJodjI3a1dkVUJPV25ISnE1am9wNXYxRC0tRTBmOTZhT0p0bUpmTEJkengzcVE3UkstSnFGTmd4ZEVjei1qNmgweWNnTl9XM3hsa2JpSjZGUUxmRDBwUklFakZFZTJXRktQZw?oc=5",
+   "source": "L'Oréal Corporate & M&A (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-30",
+   "ai_summary": "Bernstein has assigned a Neutral rating to L'Oréal. This assessment is reported by Marketscreener.",
+   "excerpt": "L'Oréal : Bernstein gives a Neutral rating www.marketscreener.com"
+  },
   {
    "title": "L’Oréal Paris brings 6 hair products to DAISO — NBNTV Global - 내외경제TV",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tOE1qUV8tVGFPaWVYWDlwdGJqNURpUnhKTVhjTUllVERjMS13VHhudkdQZFQ4LUMzVFY2T1Y2am80S2thNTNDNTBidmhHa1pPazNkdUZKdDJpYjBxWlpieXpRamI5SGZOckZVYUtSTQ?oc=5",

@@ -1,18 +1,54 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-30T05:28:00Z",
+ "updated": "2026-12-30T13:50:00Z",
  "briefing": {
   "date": "2026-12-30",
-  "hook": "Today’s focus spans fintech funding, regulatory updates, and digital banking disruptions across global banks.",
+  "hook": "Cyber‑risk alerts and AI skill gaps dominate today’s banking landscape.",
   "categories": {
-   "💡 Innovation & Fintech": "British banks restore services after a second disruption, while AI integration partners like ITS and Sea.dev push core banking forward.",
+   "💡 Innovation & Fintech": "Pakistan’s central bank warns firms may suspend online services amid rising cyber‑risk, while fintech trends point to payments sovereignty, agentic AI and stronger digital support.",
    "📈 Market": "No significant market signal reported today.",
-   "💳 Payments & Digital": "No payment or digital signal reported today.",
-   "⚖️ Regulation": "RBI expands digital banking rules to include four technology risk frameworks, and Standard Chartered faces multiple outages in Asia.",
-   "🤝 Strategy & M&A": "HSBC’s global expansion and JPMorgan’s $747M payment to Syria highlight strategic moves, while Fintual secures $50M funding in Chile."
+   "💳 Payments & Digital": "No specific payments or digital transformation signal reported today.",
+   "⚖️ Regulation": "RBI updates digital banking rules to include four technology risk frameworks, expanding branch and digital units while shrinking ATM network.",
+   "🤝 Strategy & M&A": "HSBC’s money‑laundering scandal exposed systemic failures, prompting scrutiny of global banking practices."
   }
  },
  "articles": [
+  {
+   "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQME84dXg4Z0kweEhFSEFNUmpJbDJwY3I3Q1VYR2dSMjFWWDJNVHE4Sy1nNmJwSEhWSnFYbWxJeG9QWHNmc0FCSzZaVmZDUEt0cHY3Uzg1VGwwblBpMEF6ZEtocGJXMlJZOVR2NGZuZi00b1FQdVdVbEZWSXQ3bUpJWFNxT05PUXByX1llWWRxaXdKeC1CNDA0clY2VFhJeU45M0laNHBTSUl6QnUzdjltNjN5UVQtYUJaUklHZGdDMjVhNEhMV1JYUXNJdDZNM1dz?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-30",
+   "ai_summary": "It reports that Pakistan’s central bank warned financial firms could suspend online services amid rising cyber‑risk concerns.",
+   "excerpt": "Pakistan central bank says financial firms may suspend online services due to cyber risks Reuters"
+  },
+  {
+   "title": "How HSBC's $1.9 billion money laundering scandal exposed major failures in global banking - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaV9RSjh2dXpnQlg4OElxQlNSZzh3WF9GdjFJVk5QZm1GdjNVVTBTTGR1bHpDNWg2TWV5Z2lZUFRJNGo0NWxBNy0wVFdOMWNKUTN4UzhvdmM4Z2pXTzNob2ltSjdoNV83cHZES3pPc1ZkdjBJaUFvN3M0S3V5M2wtNzZTeTBvUGZrRjJrdzNlaWVxTC03SDlSVF9TdGtwV3JRUDMxMEs5US05bi04OWpNQzRWbWozUkNkZnfSAb8BQVVfeXFMT0Z6dW1Hbmxuc2puMWx4N24wS1JVWmJscFpubmVwcktwSHB6a1F5TVdXQkpwZXAxbUs2ZGtYWm45cjFiNm5sWGNKa1dlU2syV2ZwdGJ6QlMxMDJWQUhUR1B0bDNJbmR0S0NQaENOU242LUNVRDNmUEdCOU9TcF9QajFoN0haelBoMnRPbms0R09aaG0tbzVSNzRkeVlqSVRnUkxnZDVLajJVTk5lUU5icW5hd01YeTFpbzlMcFZoZ2c?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-30",
+   "ai_summary": "It discusses how HSBC’s $1.9 billion money‑laundering scandal revealed significant systemic failures in global banking.",
+   "excerpt": "How HSBC's $1.9 billion money laundering scandal exposed major failures in global banking The Economic Times"
+  },
+  {
+   "title": "The biggest fintech trends of 2026",
+   "url": "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-30",
+   "ai_summary": "The article reviews 2026 fintech developments, highlighting payments sovereignty, agentic AI, and increased support for digital services as key trends.",
+   "excerpt": "There were a plethora of developments in the fintech and banking landscape this year. However, looking back, the biggest standouts are the strive towards payments sovereignty, advancement of agentic AI, and rise in suppo…"
+  },
+  {
+   "title": "JPMorgan’s Simmons Expects Dealmaking to Broaden Out - Börsen-Zeitung",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV2lhd014X2tocVA0cFdKM044Rm9SbFloRTdKbHZJc0xCdkI3cmp1QXlNb3RHbE8xT3A1cktGY2huV3Uyd2p0azFWVmFhMEtUazYzWGM0RGx0ajk4NW1ieGpKV1N4T0JWRjdNRzF3bUVYLWpLQ1I3eUU1b19LUEhXelhPNDhzTnd1clRKYmxTYU1fQUJVeDJFcnkwUVpyLXM?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-30",
+   "ai_summary": "The piece reports on JPMorgan’s Simmons predicting a broader scope for dealmaking activities.",
+   "excerpt": "JPMorgan’s Simmons Expects Dealmaking to Broaden Out Börsen-Zeitung"
+  },
   {
    "title": "HSBC Premier: Banking without borders - Manila Bulletin",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90ZjgzZmxjR3BNT0hiS1p5WDVaZDJ2eGV2UHI1UVdMSkktMF9WOTlMLUFhX2Q0QmJ3OWh1R2RTWnZyTjF6dmt3YnBPcFljSGNPaEpJYlZKbnZFdU5ZMk8tSUlSUEQwNkRFMUZVMGFKZFNDYmc?oc=5",
