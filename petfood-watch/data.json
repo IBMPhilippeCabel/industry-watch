@@ -1,17 +1,44 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-30T13:50:00Z",
+ "updated": "2026-12-30T20:36:00Z",
  "briefing": {
   "date": "2026-12-30",
-  "hook": "Today’s pet food news highlights new facility sites, regulatory recalls, and a surge in M&A activity across the globe.",
+  "hook": "Today’s pet‑food landscape shows a mix of leadership shifts, regulatory recalls, and a surge in innovation and M&A activity.",
   "categories": {
-   "📈 Market": "New facility sites in Arizona and Texas, fresh store openings, and a new COO at BrightPet signal continued expansion.",
-   "⚖️ Regulation": "RAWR voluntarily recalls raw cat food amid Salmonella concerns while Texas lawmakers push urgent action against New World screwworm.",
-   "💡 Innovation": "Women leaders shine, Mars doubles Royal Canin output in Korea, plant and algae ingredients are studied, insect meal changes kibble texture, and disease threats prompt stronger prevention.",
-   "🤝 M&A": "Strategic buyers worldwide acquire brands and capacity while major manufacturers invest hundreds of millions in new factories, and veterinary care deals surge."
+   "📈 Market": "Leadership changes and digital expansion dominate the market, with new CEOs and retailers boosting online presence.",
+   "⚖️ Regulation": "A raw‑cat‑food recall and new regulatory leadership highlight ongoing safety and governance concerns.",
+   "💡 Innovation": "Innovation trends point to a preference for natural ingredients and U.S. manufacturing, while Mars expands production and new functional ingredients are explored.",
+   "🤝 M&A": "Strategic buyers are scaling up through acquisitions and new factories, while veterinary care deals surge with large mergers and investments."
   }
  },
  "articles": [
+  {
+   "title": "Infographic: Dog food purchases diverge from owners’ stated preferences",
+   "url": "https://www.petfoodindustry.com/nutrition/research-notes/article/16614482/infographic-dog-food-purchases-diverge-from-owners-stated-preferences",
+   "source": "Petfood Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-30",
+   "ai_summary": "Infographic shows that higher-priced dog foods and treats are less likely to align with buyers’ stated priorities, while natural ingredients and U.S. manufacturing are more commonly valued.",
+   "excerpt": "Higher-priced dog foods and treats were less likely to match buyers’ stated priorities, while natural ingredients and U.S. manufacturing..."
+  },
+  {
+   "title": "2026 in review (II): Leadership changes in North America and beyond",
+   "url": "https://globalpetindustry.com/news/2026-in-review-ii-leadership-changes-in-north-america-and-beyond/",
+   "source": "Global Pet Industry",
+   "category": "📈 Market",
+   "date": "2026-12-30",
+   "ai_summary": "The 2026 review highlights leadership changes in North America, with major pet food and animal health companies appointing new CEOs and U.S. retailers strengthening their digital presence.",
+   "excerpt": "Some of the largest players in pet food and animal health named new CEOs in 2026, including General Mills, Post Holdings and IDEXX Laboratories. US retailers, led by Tractor Supply and Chewy, strengthened their digital, …"
+  },
+  {
+   "title": "2026 in review (I): Europe’s pet industry leadership changes",
+   "url": "https://globalpetindustry.com/news/2026-in-review-i-europes-pet-industry-leadership-changes/",
+   "source": "Global Pet Industry",
+   "category": "💡 Innovation",
+   "date": "2026-12-30",
+   "ai_summary": "The 2026 review notes a busy year for European pet industry boardrooms, tracking leadership changes across retailers, manufacturers, animal health groups, ingredient suppliers and other sectors.",
+   "excerpt": "It was a busy year in the boardrooms of Europe’s pet industry. Across 18 HR alerts published in 2026, GlobalPETS tracked leadership changes at retailers, manufacturers, animal health groups, ingredient suppliers and indu…"
+  },
   {
    "title": "Site selected for New World screwworm facility in Arizona",
    "url": "https://www.petfoodprocessing.net/articles/21201-site-selected-for-new-world-screwworm-facility-in-arizona",

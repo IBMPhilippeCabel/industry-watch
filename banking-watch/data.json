@@ -1,18 +1,36 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-30T13:50:00Z",
+ "updated": "2026-12-30T20:36:00Z",
  "briefing": {
   "date": "2026-12-30",
-  "hook": "Cyber‑risk alerts and AI skill gaps dominate today’s banking landscape.",
+  "hook": "Digital banking disruptions and regulatory tightening dominate the day, while fintech trends point to AI and sovereignty.",
   "categories": {
-   "💡 Innovation & Fintech": "Pakistan’s central bank warns firms may suspend online services amid rising cyber‑risk, while fintech trends point to payments sovereignty, agentic AI and stronger digital support.",
-   "📈 Market": "No significant market signal reported today.",
-   "💳 Payments & Digital": "No specific payments or digital transformation signal reported today.",
-   "⚖️ Regulation": "RBI updates digital banking rules to include four technology risk frameworks, expanding branch and digital units while shrinking ATM network.",
-   "🤝 Strategy & M&A": "HSBC’s money‑laundering scandal exposed systemic failures, prompting scrutiny of global banking practices."
+   "💡 Innovation & Fintech": "Fintech trends in 2026 highlight payments sovereignty, agentic AI, and stronger digital service support, while Egypt expands digital banking access for expats and Pakistan’s central bank warns of cyber‑risk.",
+   "📈 Market": "No market signal reported today.",
+   "💳 Payments & Digital": "British banking giant restored services across Africa and Asia after a second digital banking disruption in one month.",
+   "⚖️ Regulation": "RBI updates digital banking rules to include four technology risk frameworks, and Standard Chartered faces multiple outages across Asia.",
+   "🤝 Strategy & M&A": "HSBC’s $1.9 billion money‑laundering scandal exposed systemic failures in global banking."
   }
  },
  "articles": [
+  {
+   "title": "Nu Holdings vs. Chime: Which Fintech Stock Is the Better Bet for 2027? - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1IwWWU2Z1E4bkhpellPWEpKbzVVbk9lbklzbHFPZkluRnhSa0k2LXhGMndKU2Yxc0p0OG9DNzg1WnBhbHl3OFFDWlFrRmZxVTd3UGRfcFhfdDhkREJCR19XMGZrTGdiSk5mYmdaUWdNa3czUW8tcXRSSVNTVTBzbUIwZEVYbWdPY0NtWF9XX1o4d19Fc0E1cFozMWk4T19rV0lrYkNFc1o1YzVTbmF4bkFuSk8wRFZZUFdTNGp2T1I?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-30",
+   "ai_summary": "Nu Holdings vs. Chime: Which Fintech Stock Is the Better Bet for 2027? compares the prospects of two fintech companies for investors looking ahead to 2027.",
+   "excerpt": "Nu Holdings vs. Chime: Which Fintech Stock Is the Better Bet for 2027? TradingView"
+  },
+  {
+   "title": "Egypt facilitates overseas citizens’ access to digital banking services - Egyptian Gazette",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZnVZaXN1LUtlYXhROHhuSk5zS1Jxa0lRMTAwVzdFYVAwMmt1S2ZBcFhaYnZmT1NjWk9OWGJ5MTBlWjZLemwxUU1idGtBZkFPVC1sU1hMejRoc0t4T0FlTGJZSXFOelBobnVPTG1MS3dBT2ZJRDFJM3ZfX3hkWmhyczQ0WmYyRERya1lLQXVJZlFZN0E0ZVU5TmdqMGhVcnh3SDc4bVNpZlZ2YVlqRlVjYQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-30",
+   "ai_summary": "Egypt facilitates overseas citizens’ access to digital banking services by allowing them to use digital banking platforms from abroad.",
+   "excerpt": "Egypt facilitates overseas citizens’ access to digital banking services Egyptian Gazette"
+  },
   {
    "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks - Reuters",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQME84dXg4Z0kweEhFSEFNUmpJbDJwY3I3Q1VYR2dSMjFWWDJNVHE4Sy1nNmJwSEhWSnFYbWxJeG9QWHNmc0FCSzZaVmZDUEt0cHY3Uzg1VGwwblBpMEF6ZEtocGJXMlJZOVR2NGZuZi00b1FQdVdVbEZWSXQ3bUpJWFNxT05PUXByX1llWWRxaXdKeC1CNDA0clY2VFhJeU45M0laNHBTSUl6QnUzdjltNjN5UVQtYUJaUklHZGdDMjVhNEhMV1JYUXNJdDZNM1dz?oc=5",
@@ -57,6 +75,15 @@
    "date": "2026-12-30",
    "ai_summary": "HSBC Premier: Banking without borders Manila Bulletin",
    "excerpt": "HSBC Premier: Banking without borders Manila Bulletin"
+  },
+  {
+   "title": "Egypt to enable expats to obtain eSIMs remotely amid digital banking restrictions - Egypt Today",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXBZb0pwTElQSm9fR0NjQ05LRTRBbG9XOVNiWnI4ZWhLdmJiWGRibjAtcm5tVndkdUpRbkVlendIcDhOMWwwY1RCU0Y4ZVlrOXhrRFlOQmZ5Z2VSaE1JT3BidzhYOEQwak5LNzd0OUxuUUhZSktLaEhQTEJCX2puSVRQVXZyTUEteEUyYmVDbFNOY3ZBY0VpNGtqQmdlRXVvVGNpc3JZTQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-30",
+   "ai_summary": "Egypt to enable expats to obtain eSIMs remotely amid digital banking restrictions, providing a new way for expatriates to access mobile services.",
+   "excerpt": "Egypt to enable expats to obtain eSIMs remotely amid digital banking restrictions Egypt Today"
   },
   {
    "title": "Fintual lands $50M, 89% of Chile's confirmed fintech funding - Dealroom",
