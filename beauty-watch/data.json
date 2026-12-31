@@ -1,17 +1,26 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-31T11:59:00Z",
+ "updated": "2026-12-31T19:45:00Z",
  "briefing": {
   "date": "2026-12-31",
-  "hook": "2026 sees beauty tech expansion, creator collaborations, and strategic shifts across brands and retailers.",
+  "hook": "Today’s highlights span regulatory updates, tech launches, and strategic shifts across the beauty landscape.",
   "categories": {
-   "📈 Market": null,
-   "💄 Brands & Retail": "Creator‑driven marketing and TikTok Shop’s affiliate focus drive retail growth, while Gen Z favours Garage and brands shift leadership to energize their image.",
-   "🤝 Strategy & M&A": "Coty restructures and embraces AI, while GBI Holdings raises capital for live‑selling, and Puig acquires Artessence to broaden its portfolio.",
-   "💡 Innovation & Regulation": "APR launches its first energy‑based medical aesthetic device, and Mary&May pioneers honest K‑clean skincare, marking a new era of clean innovation."
+   "📈 Market": "The Arnault family strengthened its LVMH control through a simplified ownership structure approved on December 30.",
+   "💄 Brands & Retail": "TikTok Shop’s creator economy fuels social commerce growth, while Gen Z favors Garage and fashion brands shuffle leadership to energize their image.",
+   "🤝 Strategy & M&A": "Coty’s 2026 review focuses on restructuring and AI-driven transformation, and Innovafonds and BNP Paribas Développement acquire a minority stake in Anaïk to support its international growth.",
+   "💡 Innovation & Regulation": "Chemical Omnibus VI amends the Cosmetics Regulation, APR launches medicube MAXTRI, BASF unveils Lincare for skin recovery, and Dove releases limited‑edition Capsule Collections for 2027."
   }
  },
  "articles": [
+  {
+   "title": "Chemical Omnibus VI amends Cosmetics Regulation - COSlaw.eu",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2J6MjdPeng5UmgtcUlBZFhQblpJZkJEdWZ1LVlhNTVNWXNmc1ZCME5FNFpYMnVpSkZON1MzSG1vMVVra3FyZ3J3Mm44RE1fMDZESlk4ZWIwYTdEcFNobE0ydkZOSHVkYVZGMm5aR3RBOGJpOXFHQTNiNGwxY2pEM3pqU3ZJbzBHUzhhSWhzU3lpQW9TOWZpdHNmNE91ZDNBQk5Cag?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-31",
+   "ai_summary": "Chemical Omnibus VI amends the Cosmetics Regulation, as reported by COSlaw.eu.",
+   "excerpt": "Chemical Omnibus VI amends Cosmetics Regulation COSlaw.eu"
+  },
   {
    "title": "APR Expands Beauty Tech Ecosystem with the Launch of medicube MAXTRI, Its First Energy-Based Medical Aesthetic Device - PR Newswire",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWTBRTk84c0pjSFlSaS1DS1VPODlOazM4S1RiMG1hSkRQTjg4YWpUZXRYTHNfOVRnOTFLc1l3OGdKRl96NjBDeEZHckpWWGZDT25YN1VlbjlPTWgzZjFxNlZuUDVXMVFLSlJodlhVQzFCZl9pLUo3aUpGbE9jaHhPZUF3ZFBWcWJOMDdNOEdlUGUwb0h3YUx2eXc0Zk4yWkZwZ1VESkdPR2NHZ21nSHh5V1FDdTRGSGppUVJ3aGlHTzVzOFhWYUdXR3p4cG83Z01DT2taWmYxZUJRMXJvS1hHcVdyTzdZNzNYbVRPX0hPQkZCakVLX3VGRzFsR1E5cFNIVUE?oc=5",
@@ -56,6 +65,51 @@
    "date": "2026-12-31",
    "ai_summary": "The Canadian fashion company Groupe Dynamite’s brand Garage grew in popularity in the U.S., becoming a favorite among Gen Z shoppers.",
    "excerpt": "The Canadian fashion company Groupe Dynamite has been on a growth streak, led by the booming U.S. popularity of its Gen Z-focused brand Garage."
+  },
+  {
+   "title": "BASF unveils Lincare to support post-laser skin recovery and rejuvenation",
+   "url": "https://www.premiumbeautynews.com/en/basf-unveils-lincare-to-support,28765",
+   "source": "Premium Beauty News",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-31",
+   "ai_summary": "BASF introduces Lincare, a naturally derived active ingredient to support skin recovery and enhance visible rejuvenation after laser procedures, unveiled at in-cosmetics Asia 2026 in Bangkok.",
+   "excerpt": "BASF has introduced Lincare, a naturally derived active ingredient designed to support skin recovery and enhance visible rejuvenation following laser procedures. The launch took place at in-cosmetics Asia 2026 in Bangkok…"
+  },
+  {
+   "title": "Amcor develops pocket-sized dispenser for Slovakian hand care brand Pocki",
+   "url": "https://www.premiumbeautynews.com/en/amcor-develops-pocket-sized,28763",
+   "source": "Premium Beauty News",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-31",
+   "ai_summary": "Amcor develops a pocket-sized spray dispenser for Slovakian hand care brand Pocki, offering a compact and easy-to-use solution for moisturising hand sanitizers.",
+   "excerpt": "The manufacturer of packaging solutions has developed a compact, easy-to-use spray dispenser for Pocki, a Slovakian start-up specialising in moisturising hand sanitisers. The innovation combines portability and controlle…"
+  },
+  {
+   "title": "The Arnault family takes another step to tighten its grip on LVMH",
+   "url": "https://www.premiumbeautynews.com/en/the-arnault-family-takes-another,28762",
+   "source": "Premium Beauty News",
+   "category": "📈 Market",
+   "date": "2026-12-31",
+   "ai_summary": "The Arnault family consolidates its control of LVMH through a simplified ownership and governance structure, approved on December 30 at a general meeting.",
+   "excerpt": "The Arnault family has taken another step toward consolidating its control of LVMH through a simplified ownership and governance structure. The project was approved on Wednesday, December 30, at a combined general meetin…"
+  },
+  {
+   "title": "Dove launches limited-edition scent collections spanning hair and body care",
+   "url": "https://www.premiumbeautynews.com/en/dove-launches-limited-edition,28759",
+   "source": "Premium Beauty News",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-31",
+   "ai_summary": "Dove launches limited-edition Capsule Collections featuring four distinct scents for hair and body care, inspired by emerging fashion and lifestyle trends for 2027.",
+   "excerpt": "The Unilever-owned brand is expanding its fragrance offering with a new Capsule Collections, a limited-edition range built around four distinct scents inspired by emerging fashion and lifestyle trends for 2027. The initi…"
+  },
+  {
+   "title": "EU moves to ban products linked to deforestation as new law takes effect",
+   "url": "https://www.premiumbeautynews.com/en/eu-moves-to-ban-products-linked-to,28758",
+   "source": "Premium Beauty News",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-31",
+   "ai_summary": "The European Union enforces a new anti‑deforestation law on December 30, sparking widespread concern over its implications.",
+   "excerpt": "The European Union's landmark anti-deforestation law, billed as a major step by environmental activists, came into force on Wednesday, December 30, after years of delay. However, the text has sparked widespread concern a…"
   },
   {
    "title": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation - Global Cosmetics News",

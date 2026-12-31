@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-31T11:59:00Z",
+ "updated": "2026-12-31T19:45:00Z",
  "briefing": {
   "date": "2026-12-31",
-  "hook": "Cyber‑attack spikes and digital banking hiccups dominate the day’s banking headlines.",
+  "hook": "Digital banking glitches and regulatory tightening dominate the day, while fintech funding stalls and cyber incidents hit record highs.",
   "categories": {
-   "💡 Innovation & Fintech": "SBI customers face digital banking disruptions while UK cyber incidents hit a record high, prompting renewed interest in cash amid AI attacks.",
-   "📈 Market": null,
-   "💳 Payments & Digital": null,
-   "⚖️ Regulation": "RBI expands digital banking rules to include four technology risk frameworks as branches grow and ATM networks shrink.",
-   "🤝 Strategy & M&A": null
+   "💡 Innovation & Fintech": "ICICI Bank and SBI face digital banking outages, UK cyber incidents hit a record 241 reports, and AI attacks spark renewed interest in cash, while Egypt opens digital banking to overseas citizens.",
+   "📈 Market": "No market signal relevant to banking and financial services today.",
+   "💳 Payments & Digital": "No payments or digital signal relevant to banking and financial services today.",
+   "⚖️ Regulation": "RBI updates digital banking rules to include four technology risk frameworks, and Standard Chartered experiences multiple digital banking outages across Asia.",
+   "🤝 Strategy & M&A": "Fintech funding remains flat at $2.2 bn with fewer deals, and five investment rounds across the fintech industry are detailed for 2026."
   }
  },
  "articles": [
+  {
+   "title": "ICICI Bank confirms digital banking outage due to technical glitch, rules out cyber breach - The Tribune",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekl1YWZFQ3NaZEt5NnVpeFhyZTBVTUlOamtVOWdSN1lHMmM0RUFodnVCMWdSelU0eFludTRZU0FLUVI5TEFlNDc2cGNZQjMxTjdMSmxoeF9SR3R5ZmQ1dEduVFNLV0Y1U05xY2RPb3N0WG9ON3JSVXlBb3p5bWdlSTBkX1hFUzFNM2xybzh6bk1XcHUwbG4tMnM4OVlaZmhzaDJPYzRmRVNFV0RpeWVzQ1RaNFFOaGxZY1VWRGJTYi1fR2tvemxpUU1XbTFrUdIB0gFBVV95cUxQbjJLOWJpZHZUSUdoYjI0N0JrMmpSZjlnM3RrT1NzeXhnLS0yQkdCUXZlMWI1NTBnSzNqRGdrMGR5WlhOTnlUN2U2dGg0TGxjVm5ybTZETTA5UFhWVUdsZlJmT0QtNS1NUnZQRk9ieGtHME9ScndObDEtX29lQ0FTSHgyUWdTYmMydHM1MHpRZmI1aHdKZjY1NmZCMWQxZkV4cWJ0X3JhdTdTaFNUUzRJbGJHLXhiUU5xRExLX3J2XzZjb3RFaUxnVlRySFZoQkxOOHc?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-31",
+   "ai_summary": "ICICI Bank confirms a digital banking outage caused by a technical glitch and denies any cyber breach. The outage was reported by The Tribune.",
+   "excerpt": "ICICI Bank confirms digital banking outage due to technical glitch, rules out cyber breach The Tribune"
+  },
   {
    "title": "SBI Customers Report Digital Banking Disruptions, Fund Tran… - Gujarat Samachar",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS3A4ZVUwblRzc0xVaFplWk1aUEtOUEpuZVctLU9rSHBzYmI0VG95ZV9MbVVyWmI0QlFIdWNKWENvSHpObmV3LW9sYXJ3N0ZUMmd3VjJQN3lSaHJaZHFFMHhmT2FuMmFHSnFEVGQwRThTWjJ5NzVPNmsyOW96RzVjRkJCVml5eG1SckNwdWdXb3BsRW11WnAzSHR4bkhNTF82eXFjR3lLMXZyQkptcExYODJoTUhnSzZlUmFRTGhVWm00clVXRURBMUctaGoyb3ZJVWtQaGQzeS02cVVBbUF3?oc=5",

@@ -1,17 +1,44 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2026-12-31T11:59:00Z",
+ "updated": "2026-12-31T19:45:00Z",
  "briefing": {
-  "date": "2026-12-30",
-  "hook": "Today’s pet‑food landscape shows a mix of leadership shifts, regulatory recalls, and a surge in innovation and M&A activity.",
+  "date": "2026-12-31",
+  "hook": "Today’s highlights show leadership shifts, a raw food recall, new ingredient research, and global scaling deals reshaping the pet food landscape.",
   "categories": {
-   "📈 Market": "Leadership changes and digital expansion dominate the market, with new CEOs and retailers boosting online presence.",
-   "⚖️ Regulation": "A raw‑cat‑food recall and new regulatory leadership highlight ongoing safety and governance concerns.",
-   "💡 Innovation": "Innovation trends point to a preference for natural ingredients and U.S. manufacturing, while Mars expands production and new functional ingredients are explored.",
-   "🤝 M&A": "Strategic buyers are scaling up through acquisitions and new factories, while veterinary care deals surge with large mergers and investments."
+   "📈 Market": "North American pet food leaders appoint new CEOs while retailers strengthen digital presence amid a year of marketing accolades.",
+   "⚖️ Regulation": "The FDA recalls RAWR raw cat food after detecting Salmonella, prompting heightened scrutiny of raw pet food safety.",
+   "💡 Innovation": "Research into plant, algae, and insect meal ingredients shows promising applications for pet food, though higher insect inclusion alters kibble texture.",
+   "🤝 M&A": "Strategic buyers worldwide acquire brands and capacity, and major manufacturers invest heavily in new and upgraded factories to scale production."
   }
  },
  "articles": [
+  {
+   "title": "Pet brands secure Consumer Marketing Awards",
+   "url": "https://www.petfoodprocessing.net/articles/21204-pet-brands-secure-consumer-marketing-awards",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-31",
+   "ai_summary": "Four pet brands were recognized for their compelling marketing efforts.",
+   "excerpt": "Four pet brands were recognized for their compelling marketing efforts."
+  },
+  {
+   "title": "Sustainability, food safety among topics to be explored at IPPE",
+   "url": "https://www.petfoodprocessing.net/articles/21203-sustainability-food-safety-among-topics-to-be-explored-at-ippe",
+   "source": "Pet Food Processing",
+   "category": "⚖️ Regulation",
+   "date": "2026-12-31",
+   "ai_summary": "The trade show will feature more than 80 hours of educational programs.",
+   "excerpt": "The trade show will feature more than 80 hours of educational programs."
+  },
+  {
+   "title": "Tracking pet industry events in 2027",
+   "url": "https://www.petfoodprocessing.net/articles/21202-tracking-pet-industry-events-in-2027",
+   "source": "Pet Food Processing",
+   "category": "📈 Market",
+   "date": "2026-12-31",
+   "ai_summary": "See the pet food and treat industry events for the year.",
+   "excerpt": "See the pet food and treat industry events for the year."
+  },
   {
    "title": "Infographic: Dog food purchases diverge from owners’ stated preferences",
    "url": "https://www.petfoodindustry.com/nutrition/research-notes/article/16614482/infographic-dog-food-purchases-diverge-from-owners-stated-preferences",
@@ -209,6 +236,15 @@
    "date": "2026-12-28",
    "ai_summary": "Inflation snapshot: From pet food to grooming, what became more expensive in November — Official figures from six markets analyzed by GlobalPETS show that pet food or supplies got cheaper in the European Union, the UK, the US, Canada and Brazil in November. India was the exception, with a 3.3% monthly jump …",
    "excerpt": "Official figures from six markets analyzed by GlobalPETS show that pet food or supplies got cheaper in the European Union, the UK, the US, Canada and Brazil in November. India was the exception, with a 3.3% monthly jump …"
+  },
+  {
+   "title": "America's Champion Dogs Presented by Royal Canin - ESPN",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYV9rN1YySThOVEJjMjZ0cVE0ZXN1TTY0emphcUxYZFNlSWJvZDViVU13ZWxiTlBvd21PMFRwV0VvRnpDMmJGVWdfZy1RdTk1dWtYa1VtZjA1dV9LclRSV19JYUo2TU5yNXhLMmN5LV9JRVRiOEtIWDNMaWNRaVd0ekx4dHhvUEtrSDRLX201c2FGMjlSWURxZ3lTLW5mblk?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2026-12-28",
+   "ai_summary": "America's Champion Dogs Presented by Royal Canin ESPN",
+   "excerpt": "America's Champion Dogs Presented by Royal Canin ESPN"
   },
   {
    "title": "America's Champion Dogs Presented by Royal Canin (27/12/26) - Stream en vivo - ESPN Deportes",
