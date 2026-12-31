@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-30T20:36:00Z",
+ "updated": "2026-12-31T02:16:00Z",
  "briefing": {
-  "date": "2026-12-30",
-  "hook": "Digital banking disruptions and regulatory tightening dominate the day, while fintech trends point to AI and sovereignty.",
+  "date": "2026-12-31",
+  "hook": "Global banking sees fintech growth, regulatory tightening, and strategic shifts amid service disruptions and cyber‑risk warnings.",
   "categories": {
-   "💡 Innovation & Fintech": "Fintech trends in 2026 highlight payments sovereignty, agentic AI, and stronger digital service support, while Egypt expands digital banking access for expats and Pakistan’s central bank warns of cyber‑risk.",
-   "📈 Market": "No market signal reported today.",
-   "💳 Payments & Digital": "British banking giant restored services across Africa and Asia after a second digital banking disruption in one month.",
-   "⚖️ Regulation": "RBI updates digital banking rules to include four technology risk frameworks, and Standard Chartered faces multiple outages across Asia.",
-   "🤝 Strategy & M&A": "HSBC’s $1.9 billion money‑laundering scandal exposed systemic failures in global banking."
+   "💡 Innovation & Fintech": "Egypt expands digital banking access for overseas citizens and expats while Pakistan’s central bank warns of potential online service suspensions due to cyber‑risk concerns.",
+   "📈 Market": "No significant market signal reported today.",
+   "💳 Payments & Digital": "No relevant payment or digital signal reported today.",
+   "⚖️ Regulation": "RBI updates digital banking rules to include four technology risk frameworks, and Standard Chartered faces multiple digital banking outages across Asia.",
+   "🤝 Strategy & M&A": "No strategic M&A signal reported today."
   }
  },
  "articles": [
+  {
+   "title": "TSB hit by mobile and internet banking outage - TheBanker.com",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kbTlySmx4U1R2Uk1rak8tdUl6REpIYnI2SVJ0Qk9mRWd6cDM4WC1DcU4tcVlYcTl5N1VJVy1iQWZSekMxbTlBWDhDM2I0aVZWUy1qOWQ5bk1vZm91Z0ZYM2VsYUVScHZSM1Z3VDV4NDNydUJ4UldYYTFn?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-30",
+   "ai_summary": "TSB experienced a disruption in its mobile and internet banking services.",
+   "excerpt": "TSB hit by mobile and internet banking outage TheBanker.com"
+  },
   {
    "title": "Nu Holdings vs. Chime: Which Fintech Stock Is the Better Bet for 2027? - TradingView",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd1IwWWU2Z1E4bkhpellPWEpKbzVVbk9lbklzbHFPZkluRnhSa0k2LXhGMndKU2Yxc0p0OG9DNzg1WnBhbHl3OFFDWlFrRmZxVTd3UGRfcFhfdDhkREJCR19XMGZrTGdiSk5mYmdaUWdNa3czUW8tcXRSSVNTVTBzbUIwZEVYbWdPY0NtWF9XX1o4d19Fc0E1cFozMWk4T19rV0lrYkNFc1o1YzVTbmF4bkFuSk8wRFZZUFdTNGp2T1I?oc=5",
@@ -5826,105 +5835,6 @@
    "date": "2026-12-01",
    "ai_summary": "",
    "excerpt": "Has the window for a U.S. stock rebound opened? JPMorgan technical strategy: Initial bullish signals emerge after oversold conditions and \"capitulation selling,\" with the rebound potentially extending into early 2027. Mo…"
-  },
-  {
-   "title": "The Good, The Bad, And The Ugly Of Banking AI - Legal 500",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYnZyUVNzaGV5WTNqZk85cEhILVI0M2pDVGVwY0pNQzdYX1BtZjRpV05UNGttTHBVUEtwYUtrZjQya3pNQWpHakY2cDdNWHRILWgwejZXSjdrOFhPalE4LVlxNUZHbWhYaWpQMkVGQl9HZ0ZLVnlsei1xQTR0QTRFRk9BMHFVSzdvMTJqaFVmdEFoSl94NzhHbFR3OWI4bVd3b09tSXVJWVpIQmxQc0hRMkFKOWpRQQ?oc=5",
-   "source": "Banking Tech & AI (Google News)",
-   "category": "💡 Innovation & Fintech",
-   "date": "2026-11-30",
-   "ai_summary": "The Good, The Bad, And The Ugly Of Banking AI examines the benefits, challenges, and risks of banking AI.",
-   "excerpt": "The Good, The Bad, And The Ugly Of Banking AI Legal 500"
-  },
-  {
-   "title": "This JPMorgan ETF Delivers High Income but Keeps Its Cool in Turbulent Markets - Morningstar",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLWxoM1Jqemwxc0VqTHJuVkhXSGg5OEtMUWZkUmNQdXhiLXZyaldmVWxtQm9FUmxSaTdrSU5oajg1OGRMbG1LZHVzS0JEUzZtMVp5bGxIRmFXQUtuMDBSV2F0aFNvNjJ1akhDZG5xOElSeWg5OWl3WUYzSWtGazI3azg0U0J4d3kxZ0JaZnlnbXdYd0gxdWI3ME5WUlU0QXZPUDlZX2xUS3V6MkRMd1VtbVFzNA?oc=5",
-   "source": "Banking M&A & Strategy (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-11-30",
-   "ai_summary": "",
-   "excerpt": "This JPMorgan ETF Delivers High Income but Keeps Its Cool in Turbulent Markets Morningstar"
-  },
-  {
-   "title": "Q2 Holdings (QTWO) Embeds Anthropic’s Claude Code to Accelerate Digital Banking Integrations - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmViSHBzMHYta0NqOFhXTnBSay1LZ3hlZUJkcWRQQnBkc2VmMDd0aVhhNF9oWUVYZ3ZjTHZ1MFk3S2dEUkZRQ2ZELXBOQVoxREczYVg5ZU92aGVlOUJkQ0RfVlBqaE9MbEdkRkcxMFNjN1oxd01VYnd0YUlVUUU2TEFIckNvOVJjSGkwSTN0QzhxTmVMMktzSHdB?oc=5",
-   "source": "Banking Tech & AI (Google News)",
-   "category": "💡 Innovation & Fintech",
-   "date": "2026-11-30",
-   "ai_summary": "Q2 Holdings embeds Anthropic’s Claude Code to accelerate digital banking integrations.",
-   "excerpt": "Q2 Holdings (QTWO) Embeds Anthropic’s Claude Code to Accelerate Digital Banking Integrations Yahoo Finance"
-  },
-  {
-   "title": "EBA E-mail alert 30 November, 2026",
-   "url": "https://www.eba.europa.eu/node/20311",
-   "source": "European Banking Authority",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-30",
-   "ai_summary": "",
-   "excerpt": "EBA E-mail alert 30 November, 2026 Date 30/11/2026 Anonymous (not verified) Mon, 11/30/2026 - 17:00 News & Press ​Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents"
-  },
-  {
-   "title": "Trump, Democrats target credit cards",
-   "url": "https://www.paymentsdive.com/news/trump-democrats-target-credit-cards-interest-rates-cap-consumer-spending/875695/",
-   "source": "Payments Dive",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-30",
-   "ai_summary": "",
-   "excerpt": "The president and Congress could agree on measures that affect interest rates and swipe fees, but which legislation has a chance of passage?"
-  },
-  {
-   "title": "Trade groups to set standards",
-   "url": "https://www.paymentsdive.com/news/trade-groups-to-set-standards/875847/",
-   "source": "Payments Dive",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-30",
-   "ai_summary": "",
-   "excerpt": "Several payments industry groups are convening fintech firms and banks to simplify the process of vetting and accessing third parties."
-  },
-  {
-   "title": "BMO and IBM Use Quantum Computing to Boost Banking AI Models - AI Magazine",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVS0tWlZfZHgxNW96SlY1VWhydHJ5eXNzSnM1NUk4WWJyVC1zeTJwMENaYlA4RWJ6dV9FNGVHdzFCTXdCRGtzY2VaVjNaamg5U2dqanA2TW1ZY3VqYVY2MkdwNXZvcjQ1bVJ6V3RleW9MNldQZWtzZWxtbFpmR25SVXllM3pxeDByZzNfTnR5eUh3dw?oc=5",
-   "source": "Banking Tech & AI (Google News)",
-   "category": "💡 Innovation & Fintech",
-   "date": "2026-11-30",
-   "ai_summary": "",
-   "excerpt": "BMO and IBM Use Quantum Computing to Boost Banking AI Models AI Magazine"
-  },
-  {
-   "title": "Card-not-present fraud is evolving. Is payment security keeping up?",
-   "url": "https://www.paymentsdive.com/spons/card-not-present-fraud-is-evolving-is-payment-security-keeping-up/875011/",
-   "source": "Payments Dive",
-   "category": "💡 Innovation & Fintech",
-   "date": "2026-11-30",
-   "ai_summary": "",
-   "excerpt": "As AI gives old fraud tactics new power, can your payment security keep pace with the threat?"
-  },
-  {
-   "title": "When AI agents shop, the payment moment still belongs to the customer",
-   "url": "https://www.paymentsdive.com/spons/when-ai-agents-shop-the-payment-moment-still-belongs-to-the-customer/875283/",
-   "source": "Payments Dive",
-   "category": "💡 Innovation & Fintech",
-   "date": "2026-11-30",
-   "ai_summary": "",
-   "excerpt": "Shoppers use AI to shop, but who pays? Discover why the payment moment still belongs to the customer."
-  },
-  {
-   "title": "Europe’s Banking Future: A Competitive Banking Sector for a More Competitive Europe",
-   "url": "https://internationalbanker.com/banking/europes-banking-future-a-competitive-banking-sector-for-a-more-competitive-europe/",
-   "source": "International Banker",
-   "category": "⚖️ Regulation",
-   "date": "2026-11-30",
-   "ai_summary": "",
-   "excerpt": "The European Commission identifies three challenges the EU banking sector faces: fragmentation that limits scale, an incomplete Banking Union and a complex regulatory framework. Its response rests on three pillars: integ…"
-  },
-  {
-   "title": "BBVA to roll out Finastra's Essence core banking system across CIB unit - FinTech Futures",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVm5zZlJPNzJTRlRvRFdoY0xFajhUV3lnUEY4NEl4T0t4Zlk4aXljNTN6R3NMZnJxaWdZeHQtS2FMelp4dEROWlRWblI4aVdUOUgwV29ybTdnOWNEVWRocEx1SEpsbXg5RFdyZ2RuZk9rUy13UWU1ZkZyRVRiNVZXSTgwMEtTNHFFbEtjRDktZ1l6OHdlVDZuSmItYkFLZTFIUHNYQU5MaFdyRDFCdEpJVzE0WENFVURqaHFmZkRlMHZSWlBq?oc=5",
-   "source": "Banking Tech & AI (Google News)",
-   "category": "💡 Innovation & Fintech",
-   "date": "2026-11-30",
-   "ai_summary": "",
-   "excerpt": "BBVA to roll out Finastra's Essence core banking system across CIB unit FinTech Futures"
   }
  ]
 }
