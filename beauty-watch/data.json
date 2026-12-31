@@ -1,17 +1,62 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2026-12-31T02:16:00Z",
+ "updated": "2026-12-31T11:59:00Z",
  "briefing": {
-  "date": "2026-12-30",
-  "hook": "2026 sees cosmetic brands pivoting to AI, live‑selling, and creator partnerships amid strategic acquisitions.",
+  "date": "2026-12-31",
+  "hook": "2026 sees beauty tech expansion, creator collaborations, and strategic shifts across brands and retailers.",
   "categories": {
    "📈 Market": null,
-   "💄 Brands & Retail": "TikTok Shop’s creator economy fuels social commerce growth, while Uniqlo’s 35% North American rise and fashion brands’ leadership shifts highlight a focus on price‑sensitive, millennial‑centric markets.",
-   "🤝 Strategy & M&A": "Coty restructures for AI‑driven fragrance, GBI Holdings raises $15 m for live‑selling, Innovafonds backs Anaïk, and SalonCentric expands in Canada with Maritime Beauty Supply.",
-   "💡 Innovation & Regulation": "Creator‑brand collaborations deepen, Urban Outfitters sharpens its beauty section, Henry Jacques opens a Milan store, Mary&May pioneers clean skincare, and lactose‑infused products launch alongside Drake’s fragrance concerts."
+   "💄 Brands & Retail": "Creator‑driven marketing and TikTok Shop’s affiliate focus drive retail growth, while Gen Z favours Garage and brands shift leadership to energize their image.",
+   "🤝 Strategy & M&A": "Coty restructures and embraces AI, while GBI Holdings raises capital for live‑selling, and Puig acquires Artessence to broaden its portfolio.",
+   "💡 Innovation & Regulation": "APR launches its first energy‑based medical aesthetic device, and Mary&May pioneers honest K‑clean skincare, marking a new era of clean innovation."
   }
  },
  "articles": [
+  {
+   "title": "APR Expands Beauty Tech Ecosystem with the Launch of medicube MAXTRI, Its First Energy-Based Medical Aesthetic Device - PR Newswire",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWTBRTk84c0pjSFlSaS1DS1VPODlOazM4S1RiMG1hSkRQTjg4YWpUZXRYTHNfOVRnOTFLc1l3OGdKRl96NjBDeEZHckpWWGZDT25YN1VlbjlPTWgzZjFxNlZuUDVXMVFLSlJodlhVQzFCZl9pLUo3aUpGbE9jaHhPZUF3ZFBWcWJOMDdNOEdlUGUwb0h3YUx2eXc0Zk4yWkZwZ1VESkdPR2NHZ21nSHh5V1FDdTRGSGppUVJ3aGlHTzVzOFhWYUdXR3p4cG83Z01DT2taWmYxZUJRMXJvS1hHcVdyTzdZNzNYbVRPX0hPQkZCakVLX3VGRzFsR1E5cFNIVUE?oc=5",
+   "source": "Beauty Innovation & Tech (Google News)",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-31",
+   "ai_summary": "APR launched medicube MAXTRI, its first energy‑based medical aesthetic device, expanding its beauty tech ecosystem, according to PR Newswire.",
+   "excerpt": "APR Expands Beauty Tech Ecosystem with the Launch of medicube MAXTRI, Its First Energy-Based Medical Aesthetic Device PR Newswire"
+  },
+  {
+   "title": "The Most Memorable ’90s Golden Globes Beauty: Drew Barrymore, Angelina Jolie and More",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/golden-globes-90s-best-beauty-hair-makeup-looks-1239503151/",
+   "source": "WWD Beauty",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-31",
+   "ai_summary": "The 1990s Golden Globes showcased iconic beauty trends like skinny brows, brown lip liner and intricate updos on the red carpet.",
+   "excerpt": "A look back at the beauty trends that defined a decade of red carpet glamour, including skinny brows, brown lip liner and intricate updos."
+  },
+  {
+   "title": "‘Let’s Dance’: Why brands from NikeSkims to Nordstrom embraced dance in 2026",
+   "url": "https://www.glossy.co/fashion/lets-dance-why-brands-from-nikeskims-to-nordstrom-embraced-dance-in-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💡 Innovation & Regulation",
+   "date": "2026-12-31",
+   "ai_summary": "Dance, dancers and choreographers became hot commodities for fashion brands in 2026, with brands such as Gap, Garage, Nordstrom, Bottega Veneta, NikeSkims and Urban Outfitters recruiting top choreographers for market initiatives.",
+   "excerpt": "Dance, dancers and choreographers became hot commodities for fashion brands in 2026. Brands as diverse as Gap, Garage, Nordstrom, Bottega Veneta, NikeSkims and Urban Outfitters all recruited top choreographers for market…"
+  },
+  {
+   "title": "The year nicotine entered the wellness chat",
+   "url": "https://www.glossy.co/beauty/wellness/the-year-nicotine-entered-the-wellness-chat/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-31",
+   "ai_summary": "Nicotine pouches entered the wellness category in 2026, driven by biohacking podcasts, influencers seeking a cigarette off‑ramps and a surge of better‑for‑you nicotine pouch makers.",
+   "excerpt": "For better or worse, nicotine pouches became a wellness category in 2026 thanks to biohacking podcast bros, influencers looking for a cigarette off ramp and a rush of better-for-you nicotine pouch makers."
+  },
+  {
+   "title": "How Garage became Gen Z’s favorite mall brand",
+   "url": "https://www.glossy.co/fashion/how-garage-became-gen-zs-favorite-mall-brand/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💄 Brands & Retail",
+   "date": "2026-12-31",
+   "ai_summary": "The Canadian fashion company Groupe Dynamite’s brand Garage grew in popularity in the U.S., becoming a favorite among Gen Z shoppers.",
+   "excerpt": "The Canadian fashion company Groupe Dynamite has been on a growth streak, led by the booming U.S. popularity of its Gen Z-focused brand Garage."
+  },
   {
    "title": "2026 in Review | Coty: Corporate Restructuring, Prestige Fragrance and AI-Driven Transformation - Global Cosmetics News",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON0NKeFBTWXl3SWlRLVhkN1JQelZRLWxKa2pNS0F4c2Y4MTJKYmZjUWk4R2paQW5RTFBpcFhRaEd6ZlVYZ3ZLTmY2ZjJ1QWxkaUVCNGRKdi1RR2o4MEVnYkF1R2hLNHZ3ZGxjdl9iTVRYaElhckhMVE93d3MxTl9XcWdMQy1jS3ZOOV94T1VST2stcFlwU1g5a3p6endQLUZ6bTByRS1DVXUtVzN4UW5XWFdJMTIwVXF3QWU3X3ZOTUNxUnFxd2xj?oc=5",
@@ -1379,6 +1424,15 @@
    "date": "2026-12-15",
    "ai_summary": "",
    "excerpt": "Across Reddit, beauty product posts received 1.1 billion organic views from people in the UK in 2026, with communities asking about fragrance etiquette and how to update their make-up routines, developing their own taste…"
+  },
+  {
+   "title": "Puig to approve acquisition of 100% of Artessence at shareholders’ meeting in January - FashionNetwork - The World's Fashion Business News",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS29YTUhUVnVsdnFweGNfMnFvUlJnMnVTcEYtZjN6QXUxTVp5d2NXcDd6MW1KT3g0ak9zaHFuUWJoUEdHc3o4VjhER21mSTljbkxPcm1yU3J0U2pFQ0ZGT21YRUZxSDk2VUZXTGFoVEFzM0xGemJJb1hYeWxyUjllbmlSNGFlXzNuYXdRcV9QajFhMUk5MlM1WEE2cWNldy1UbW0yTnJZUUNaWkNPQzlyTTF2YTQzcUVVR3hJTDd5SExON041cjNrc1VmVQ?oc=5",
+   "source": "Beauty M&A & Corporate (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-15",
+   "ai_summary": "Puig approved the acquisition of 100% of Artessence at its shareholders’ meeting in January, as reported by FashionNetwork.",
+   "excerpt": "Puig to approve acquisition of 100% of Artessence at shareholders’ meeting in January FashionNetwork - The World's Fashion Business News"
   },
   {
    "title": "Dior Beauty Tops November Engagement — Who’s Next?",

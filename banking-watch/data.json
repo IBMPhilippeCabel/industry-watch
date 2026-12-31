@@ -1,18 +1,90 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-31T02:16:00Z",
+ "updated": "2026-12-31T11:59:00Z",
  "briefing": {
   "date": "2026-12-31",
-  "hook": "Global banking sees fintech growth, regulatory tightening, and strategic shifts amid service disruptions and cyber‑risk warnings.",
+  "hook": "Cyber‑attack spikes and digital banking hiccups dominate the day’s banking headlines.",
   "categories": {
-   "💡 Innovation & Fintech": "Egypt expands digital banking access for overseas citizens and expats while Pakistan’s central bank warns of potential online service suspensions due to cyber‑risk concerns.",
-   "📈 Market": "No significant market signal reported today.",
-   "💳 Payments & Digital": "No relevant payment or digital signal reported today.",
-   "⚖️ Regulation": "RBI updates digital banking rules to include four technology risk frameworks, and Standard Chartered faces multiple digital banking outages across Asia.",
-   "🤝 Strategy & M&A": "No strategic M&A signal reported today."
+   "💡 Innovation & Fintech": "SBI customers face digital banking disruptions while UK cyber incidents hit a record high, prompting renewed interest in cash amid AI attacks.",
+   "📈 Market": null,
+   "💳 Payments & Digital": null,
+   "⚖️ Regulation": "RBI expands digital banking rules to include four technology risk frameworks as branches grow and ATM networks shrink.",
+   "🤝 Strategy & M&A": null
   }
  },
  "articles": [
+  {
+   "title": "SBI Customers Report Digital Banking Disruptions, Fund Tran… - Gujarat Samachar",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS3A4ZVUwblRzc0xVaFplWk1aUEtOUEpuZVctLU9rSHBzYmI0VG95ZV9MbVVyWmI0QlFIdWNKWENvSHpObmV3LW9sYXJ3N0ZUMmd3VjJQN3lSaHJaZHFFMHhmT2FuMmFHSnFEVGQwRThTWjJ5NzVPNmsyOW96RzVjRkJCVml5eG1SckNwdWdXb3BsRW11WnAzSHR4bkhNTF82eXFjR3lLMXZyQkptcExYODJoTUhnSzZlUmFRTGhVWm00clVXRURBMUctaGoyb3ZJVWtQaGQzeS02cVVBbUF3?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-31",
+   "ai_summary": "SBI customers report digital banking disruptions and fund transfer issues.",
+   "excerpt": "SBI Customers Report Digital Banking Disruptions, Fund Tran… Gujarat Samachar"
+  },
+  {
+   "title": "FinTech funding 2026: Five investment rounds across the industry - IBS Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU3pTeC1tOXlEdVpzajV4R2pEWGdzenlWUGRHZFBuMGxSak9iVDNQQWNMODRlS3dMZEpWSVViNXNHanRxSVktRHdON3NOWUoxajBkNXNCMWpESnY1QS0xWXNmRzNtOWQ3VkNiYmFrWHpQTkwyUkVzdXI4NWp1Zi13WUZ6VEZtU0c0TzVNYWlPRVVfenZFUUR0Z3ZjWEVCVG00RkFNMg?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-31",
+   "ai_summary": "Five investment rounds across the fintech industry in 2026 are detailed by IBS Intelligence.",
+   "excerpt": "FinTech funding 2026: Five investment rounds across the industry IBS Intelligence"
+  },
+  {
+   "title": "UK cyberattacks hit record high in 2026 – FT",
+   "url": "https://www.finextra.com/newsarticle/48925/uk-cyberattacks-hit-record-high-in-2026--ft?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-31",
+   "ai_summary": "Financial Times research found 241 material cyber incident reports to the FCA in the first 11 months of 2026, indicating a record high of UK cyberattacks.",
+   "excerpt": "Financial Times research found that there were 241 material cyber incident reports to the FCA in the first 11 months of 2026."
+  },
+  {
+   "title": "2026: Top five fintech funding stories of the year - FinTech Futures",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN3JpN2gwempaTUFfVzNPX1ZERC1heHdaQVVmak05X3FtR084ODBLWl9XeG1tcDY4X1hQRkpXamVfQVRCUmltUEpWLU5obUpodmp1T2ZUa0p3SmY1VUR6b0lBQnp2LTIyVDRNVGI4dGFMUl9GanpxdHhOdnZsdkROOE4zNGlHdkNBRHE3dkgxUVVUbUVuSEdneTJQSFVXWjU4YlhiN0R0VQ?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-31",
+   "ai_summary": "The top five fintech funding stories of 2026 are highlighted by FinTech Futures.",
+   "excerpt": "2026: Top five fintech funding stories of the year FinTech Futures"
+  },
+  {
+   "title": "BNP Paribas' 2026 highlights in under 3 minutes - Groupe BNP Paribas",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVzVYVW40akR5Rk5UWDlEdHY2a0NrN2huWkg5aEE2a2hnRzA0bTZsUlE3SHR4Q0kweTIxT3NhMTBna1VFZWNMZjdSdV9xYlU4c21mTXR2TmtIT0w2Skt6dS1ibzRmOG5wakcyaG5SNl80enY1UjNETHRyalhJV2Z1aXNVakxLdmM2YkZ4TTlUeXZ4dw?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-31",
+   "ai_summary": "BNP Paribas' 2026 highlights are presented in a concise under-3-minute format by Groupe BNP Paribas.",
+   "excerpt": "BNP Paribas' 2026 highlights in under 3 minutes Groupe BNP Paribas"
+  },
+  {
+   "title": "Iochpe-Maxion stock rated Overweight by JPMorgan after India acquisition - Investing.com India",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUGJWdEpibEVNa2VGWW9tcDNvVDdWWVp3dTdNX1pMTUtaUlRHSi0wT2N3b0pQeWpEbFpXUHdrYi1FR1ZVejhrTXpQdzdPMmFRbWhwY2VjVXkwRWlsSVFZVk5XWW52UEtqa1BmR1hmQ3FEMFhxTVpJWXhsbXFkOXV1S19zV2ZrYTgwTEtpNGE2djJodDI5WF9hOW5FNVRzSE0yeE5RalRtRVMtYUhsTnZ4d190ckUxT3ZnN3ktZVJDZVBIWHFVX29LZFdxNEg?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-31",
+   "ai_summary": "JPMorgan rated Iochpe-Maxion stock Overweight following its acquisition in India, as reported by Investing.com India.",
+   "excerpt": "Iochpe-Maxion stock rated Overweight by JPMorgan after India acquisition Investing.com India"
+  },
+  {
+   "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks - Inc42",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUlyTlBZeTJ5c1BiMlB0Zll6NGhlbndsNzE4SEs0eGlITlBrakhnUHA5V0dzVVB4aWpYbHVvYnBlWXhNOWI0VEJGaGNvSW82RUdsTEFqX0VuaUZGWVFEbVgxX2ZVR2x4NWlCbjhXX0pLNmFZTktFeENBMy02dnhQajkyTVF6WW8?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-31",
+   "ai_summary": "Fintech funding remains flat at $2.2 bn while the number of deals declines.",
+   "excerpt": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks Inc42"
+  },
+  {
+   "title": "Cash is king again? AI cyberattacks give physical money a new lease of life - South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3RlLXFSLVVmYnhnRWlaZDZJS0pPTWhsUGhaalQwWmlzX29LMC0zQV85NFZ5cnlzcGVkUzFuQzJoZHBMb2F4aHZXaEpVQmxHaWtmamVyaW9xNTJuY3lJeWNUcmMtOGMtZVhsd1ZfaFk5WkJYZHF2dzd6WHZTVkZPVnF1SVJzY0p3WjVsbkNxeTA5Q3hGbE9WQTlPN2JGRy1KcjRmc2psekF1cnBmT05NZjJ0QUUzc1R5dVHSAboBQVVfeXFMTkRvalBVdnZNRWJJU3F1WlNVZ2RzTDloY193dnpIbEJjLVpvQlNJaXVTY3NLTnBrS3pLb1hNMXdBUkVuOUZfalBVQXlEWHRTZmxBaFBJX3pGVWVZTEk1UjBVems2Y3U3OEJCVEZDVWtYOWFEd0JndXlCUVgzcGx5bzcxWV80NFhQWVE4Z0NfYVQxemoydjdqenZ3dnRIY1FSMnZ3anlaZmg2S0FyZXFTNVpRQi1yY2pCRWJB?oc=5",
+   "source": "Banking Tech & AI (Google News)",
+   "category": "💡 Innovation & Fintech",
+   "date": "2026-12-31",
+   "ai_summary": "AI cyberattacks have renewed interest in physical money, suggesting cash may regain prominence, according to the South China Morning Post.",
+   "excerpt": "Cash is king again? AI cyberattacks give physical money a new lease of life South China Morning Post"
+  },
   {
    "title": "TSB hit by mobile and internet banking outage - TheBanker.com",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kbTlySmx4U1R2Uk1rak8tdUl6REpIYnI2SVJ0Qk9mRWd6cDM4WC1DcU4tcVlYcTl5N1VJVy1iQWZSekMxbTlBWDhDM2I0aVZWUy1qOWQ5bk1vZm91Z0ZYM2VsYUVScHZSM1Z3VDV4NDNydUJ4UldYYTFn?oc=5",
