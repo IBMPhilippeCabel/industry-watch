@@ -1,18 +1,27 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/banking-watch/",
- "updated": "2026-12-31T19:45:00Z",
+ "updated": "2027-01-01T01:15:00Z",
  "briefing": {
-  "date": "2026-12-31",
-  "hook": "Digital banking glitches and regulatory tightening dominate the day, while fintech funding stalls and cyber incidents hit record highs.",
+  "date": "2027-01-01",
+  "hook": "Banking sector sees branch closures, fintech funding flatness, and regulatory tightening amid cyber‑attack surge.",
   "categories": {
-   "💡 Innovation & Fintech": "ICICI Bank and SBI face digital banking outages, UK cyber incidents hit a record 241 reports, and AI attacks spark renewed interest in cash, while Egypt opens digital banking to overseas citizens.",
-   "📈 Market": "No market signal relevant to banking and financial services today.",
-   "💳 Payments & Digital": "No payments or digital signal relevant to banking and financial services today.",
-   "⚖️ Regulation": "RBI updates digital banking rules to include four technology risk frameworks, and Standard Chartered experiences multiple digital banking outages across Asia.",
-   "🤝 Strategy & M&A": "Fintech funding remains flat at $2.2 bn with fewer deals, and five investment rounds across the fintech industry are detailed for 2026."
+   "💡 Innovation & Fintech": "Digital banking outages at ICICI and SBI, coupled with a record 241 cyber incidents reported to the FCA, highlight growing operational and security challenges.",
+   "📈 Market": "Fintech funding remains flat at $2.2 bn in 2026 while the number of deals falls, reflecting a cautious market.",
+   "💳 Payments & Digital": null,
+   "⚖️ Regulation": "RBI expands digital banking rules to include four technology risk frameworks, tightening compliance for fintechs.",
+   "🤝 Strategy & M&A": "UK banks will close 15 branches in 2027, while fintech investment rounds remain flat, underscoring consolidation pressures."
   }
  },
  "articles": [
+  {
+   "title": "15 UK bank branches confirmed to close in January 2027: Barclays, Lloyds Bank, and Santander among affected banks - El Cronista",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa2lmcHcxWFpjdG1LNXp2TEJpS3hOS2VRTFdHR2JuaTc1QTNMQlNLN3RNN2tIUEprUFRQN3R5MDJhMUFoMC14dFhWdHIzT2dJeVFheDNHWVVIbHFlZ2F6ODZuNS1SZC1yS09XSkZTOXJGNi1wamMyZE9wZ0N4amJTZmdPYTBERXRsRWxmRzkzeHVxdGxtZVdvWms1cGRMazFMQVFRYk5hS3dDaW1SLVZrMWNGZmpqY0dZMDR4QVBHcjVld2gydlUwNnIyZkEyNGZVaTZ6akJDRmxmUQ?oc=5",
+   "source": "Banking M&A & Strategy (Google News)",
+   "category": "🤝 Strategy & M&A",
+   "date": "2026-12-31",
+   "ai_summary": "15 UK bank branches are confirmed to close in January 2027, affecting Barclays, Lloyds Bank, and Santander among others. The closures are reported by El Cronista.",
+   "excerpt": "15 UK bank branches confirmed to close in January 2027: Barclays, Lloyds Bank, and Santander among affected banks El Cronista"
+  },
   {
    "title": "ICICI Bank confirms digital banking outage due to technical glitch, rules out cyber breach - The Tribune",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekl1YWZFQ3NaZEt5NnVpeFhyZTBVTUlOamtVOWdSN1lHMmM0RUFodnVCMWdSelU0eFludTRZU0FLUVI5TEFlNDc2cGNZQjMxTjdMSmxoeF9SR3R5ZmQ1dEduVFNLV0Y1U05xY2RPb3N0WG9ON3JSVXlBb3p5bWdlSTBkX1hFUzFNM2xybzh6bk1XcHUwbG4tMnM4OVlaZmhzaDJPYzRmRVNFV0RpeWVzQ1RaNFFOaGxZY1VWRGJTYi1fR2tvemxpUU1XbTFrUdIB0gFBVV95cUxQbjJLOWJpZHZUSUdoYjI0N0JrMmpSZjlnM3RrT1NzeXhnLS0yQkdCUXZlMWI1NTBnSzNqRGdrMGR5WlhOTnlUN2U2dGg0TGxjVm5ybTZETTA5UFhWVUdsZlJmT0QtNS1NUnZQRk9ieGtHME9ScndObDEtX29lQ0FTSHgyUWdTYmMydHM1MHpRZmI1aHdKZjY1NmZCMWQxZkV4cWJ0X3JhdTdTaFNUUzRJbGJHLXhiUU5xRExLX3J2XzZjb3RFaUxnVlRySFZoQkxOOHc?oc=5",
@@ -5781,141 +5790,6 @@
    "date": "2026-12-02",
    "ai_summary": "",
    "excerpt": "Mastercard is working with Thai lender Krungthai to bring bank account payments into agentic commerce."
-  },
-  {
-   "title": "Cisco at UBS technology conference: ai demand reshapes optics strategy - Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdF9SLU1PRDBTdHNUdHkzNDZPV2VaenlwaGpNODlqQ0pNVk9TYzYzV0R0bE5IUE1JX3BPdGlMcWZ3SDE0TmZfZnVTSkU2a3FvbDRibkhrNWFSU19DYlZzTDJaTE1fQWxhOWdnT3VEZzFMTllZS3dYTThBb2w4S1pLYnNmUHB1WXFkNmM1ejBnVW9tZHZGcjY0UTVlaWxCb0RNTjJSaW5xcjJ2ZndkWkNsUDFnY3VnNHV5eHV4ckFJOHU3bzQ?oc=5",
-   "source": "Banking M&A & Strategy (Google News)",
-   "category": "💡 Innovation & Fintech",
-   "date": "2026-12-01",
-   "ai_summary": "Cisco at UBS technology conference: ai demand reshapes optics strategy",
-   "excerpt": "Cisco at UBS technology conference: ai demand reshapes optics strategy Investing.com"
-  },
-  {
-   "title": "Veridox raises $6.5m to help insurers take on AI fraud",
-   "url": "https://www.finextra.com/newsarticle/48842/veridox-raises-65m-to-help-insurers-take-on-ai-fraud?utm_medium=rssfinextra&utm_source=finextrafeed",
-   "source": "Finextra",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-12-01",
-   "ai_summary": "",
-   "excerpt": "UK startup Veridox has raised $6.5 million in seed funding for its AI platform that helps organisations such as banks and insurers detect fraud and investigate suspicious evidence."
-  },
-  {
-   "title": "UK regulator tells Visa and Mastercard to provide detailed financial reports",
-   "url": "https://www.finextra.com/newsarticle/48840/uk-regulator-tells-visa-and-mastercard-to-provide-detailed-financial-reports?utm_medium=rssfinextra&utm_source=finextrafeed",
-   "source": "Finextra",
-   "category": "⚖️ Regulation",
-   "date": "2026-12-01",
-   "ai_summary": "",
-   "excerpt": "Following a review into processing fees, the Payment Systems Regulator has told Visa and Mastercard that they will be required to provide detailed financial reporting on their UK card operations."
-  },
-  {
-   "title": "UBS CEO Sergio Ermotti Wants Limits on Swiss Regulators’ Power to Intervene - Observer",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWVFTTThfRlpMMXBTVGNTdC0zX1Y0RlpONXB4YW9hX3pJbHYtWGl1NkxBUmF4dlZ3UG16bjVmNjR4bkVmOEszMi0tTU95TkhHSzNwY3hrSnB6U0c3RzBOQXd2U2d6WWdCLVJ1eGluSnNkRjdBb1M2UnlHVl83bVdsVEdHYw?oc=5",
-   "source": "Banking M&A & Strategy (Google News)",
-   "category": "⚖️ Regulation",
-   "date": "2026-12-01",
-   "ai_summary": "",
-   "excerpt": "UBS CEO Sergio Ermotti Wants Limits on Swiss Regulators’ Power to Intervene Observer"
-  },
-  {
-   "title": "Citi has a new MD in its most important banking team, courtesy of JPMorgan, obviously - eFinancialCareers",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRNmxIWGxIN2F0amRPVUdFUFVYUnE5Y0QtMUItbDBrcktKRzRyUkhVYzBvbkM5S3l0M3VQZjYtZGRQQkItY3VJdEJRZnotU1h3YmtGV0MwVUpNLVlPYUN5cVU1bVc2d1k?oc=5",
-   "source": "Banking M&A & Strategy (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-12-01",
-   "ai_summary": "Citi has a new Managing Director in its most important banking team, courtesy of JPMorgan, obviously.",
-   "excerpt": "Citi has a new MD in its most important banking team, courtesy of JPMorgan, obviously eFinancialCareers"
-  },
-  {
-   "title": "EBA E-mail alert 1 December, 2026",
-   "url": "https://www.eba.europa.eu/node/20314",
-   "source": "European Banking Authority",
-   "category": "⚖️ Regulation",
-   "date": "2026-12-01",
-   "ai_summary": "",
-   "excerpt": "EBA E-mail alert 1 December, 2026 Date 01/12/2026 Anonymous (not verified) Tue, 12/01/2026 - 17:00 News & Press ​The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scruti…"
-  },
-  {
-   "title": "Agentic fraud creeps into holidays",
-   "url": "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/",
-   "source": "Payments Dive",
-   "category": "💳 Payments & Digital",
-   "date": "2026-12-01",
-   "ai_summary": "",
-   "excerpt": "For consumers eager to try agentic payments, and retailers seeking to cash in on them, fraudsters are lurking."
-  },
-  {
-   "title": "Barclays tops UBS banking picks as lending growth strengthens across Britain - Proactive financial news",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNW9KOEZscWkxQmxRM1VsZDQyVHdraFhtWnVLemxLVXlpV29TYjlSVEtuSnJIQWsyaURlWG5KNFF4cHpKNWhDTUwtUDJqME53S3M2Y0J4cmNBWS1kWXFTemFnMjI0Q3JVZHlIeHNWQ1N0cFNzcXJ4d2NxdkpHVG81U1I2MTRUWlF4WEJSMlJEakpXY0swdzdYWnJ1aGtHN2dRcWx3WHBWSTdMZWVkX3NPS3dzR0RrTFlCWmtCMW1tTFJhWGRhVWpHMFlvaGV4QVhpNnBIQzNjdWpFZWhpcFQ2WA?oc=5",
-   "source": "Banking M&A & Strategy (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-12-01",
-   "ai_summary": "",
-   "excerpt": "Barclays tops UBS banking picks as lending growth strengthens across Britain Proactive financial news"
-  },
-  {
-   "title": "Barclays tops UBS banking picks as lending growth strengthens across Britain - Yahoo Finance UK",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQU5VVzRQMHZEMDVNUXYzT1RyRF9FNUF2ZF81U05kcWZ5ZnhLMnpIZTUwVXB4dGp4bzVkcWZCV1NIdVNEVU1GRWJfcEo1UFVnT18yWkg3SFJGNE01SEhIYS1HVVJwVzlZN19ZU0RlbFFlZ3ZRUHI3cWZoQk4tNlNtMVN3eWpvLTQ?oc=5",
-   "source": "Banking M&A & Strategy (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-12-01",
-   "ai_summary": "Barclays tops UBS banking picks as lending growth strengthens across Britain Yahoo Finance UK",
-   "excerpt": "Barclays tops UBS banking picks as lending growth strengthens across Britain Yahoo Finance UK"
-  },
-  {
-   "title": "Airwallex creates chief AI post",
-   "url": "https://www.paymentsdive.com/news/airwallex-creates-chief-ai-post/875978/",
-   "source": "Payments Dive",
-   "category": "💡 Innovation & Fintech",
-   "date": "2026-12-01",
-   "ai_summary": "",
-   "excerpt": "The business payments and finance firm is tasking Lance Co Ting Keh with expanding artificial intelligence capabilities across its software products."
-  },
-  {
-   "title": "Banco Santander, BBVA and CaixaBank launch FrauDfense Check to strengthen the fight against financial crime across the sector - Banco Santander",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQTG5HQm5ZSGdJcHJJWVZTdkxFc1RTbUxZeXVlbXNFNTRXT3dzZ1E0VHoxZDFxbldsOVF3Y3dfVEJwLU9VdnB6TlEtWjZ1NnhhVDJkckJxS3JZNkJVaW05Z0hTWUE5MG1qZzRGYU84eHlYaWhJcVhNa1RJd2NZelc4bFlhWngySWNHenM1UmRUWl9peGt3OW9yclM1d1NZT0RVNGVFVVlnSkJkM3RPQ2NpU0JWRFhlSUdpZEg3MG00M1prR2dUZ1VfZVkxd0UzNTJFeURMeFFBWmZHYmFGU0pZaDE0Zk1MLWo4SGVfQzgyaUgwSzFmY2tOQWFzS2xxdWQ0MWMxdkR6ZTdEeTFjaFAxaGZ3?oc=5",
-   "source": "Banking M&A & Strategy (Google News)",
-   "category": "💡 Innovation & Fintech",
-   "date": "2026-12-01",
-   "ai_summary": "",
-   "excerpt": "Banco Santander, BBVA and CaixaBank launch FrauDfense Check to strengthen the fight against financial crime across the sector Banco Santander"
-  },
-  {
-   "title": "The Economics of Resilience",
-   "url": "https://internationalbanker.com/brokerage/the-economics-of-resilience/",
-   "source": "International Banker",
-   "category": "📈 Market",
-   "date": "2026-12-01",
-   "ai_summary": "",
-   "excerpt": "As economic and technological conditions evolve rapidly, achieving resilience is crucial, but it comes at a cost. Investors must weigh the costs and benefits of resilience—the economics of resilience—when building portfo…"
-  },
-  {
-   "title": "To Improve Financial Inclusion, AI-Powered Credit Models Must Be Transparent and Contestable",
-   "url": "https://internationalbanker.com/banking/to-improve-financial-inclusion-ai-powered-credit-models-must-be-transparent-and-contestable/",
-   "source": "International Banker",
-   "category": "📈 Market",
-   "date": "2026-12-01",
-   "ai_summary": "",
-   "excerpt": "Lenders often label prospective borrowers as \"thin file\" when their credit histories are too sparse to assess their creditworthiness accurately. Ideally, AI-driven credit models draw on alternative data to better reflect…"
-  },
-  {
-   "title": "Open Banking Expo Canada 2027 - FinTech Magazine",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nM3NWaGhBR1daMUV3VEl1NjdPajhmLVd3UHI4cEFZTzA5WlViMHozNUYyT3ZWNnoyQkFCZUMtSFhDVEMtbzc1a1F1THJ0ZXlUV1lBZF9fUlFiY0prRXFsYmZqd1JpQzJUSjVaVExjcWhRQQ?oc=5",
-   "source": "Banking Tech & AI (Google News)",
-   "category": "💡 Innovation & Fintech",
-   "date": "2026-12-01",
-   "ai_summary": "",
-   "excerpt": "Open Banking Expo Canada 2027 FinTech Magazine"
-  },
-  {
-   "title": "Has the window for a U.S. stock rebound opened? JPMorgan technical strategy: Initial bullish signals emerge after oversold conditions and \"capitulation selling,\" with the rebound potentially extending into early 2027. - Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU1F6N29SUHQxb29WRUgxQVdEOHdnd21EOVJMVWdPUnRNM1RRN3BiWjVFSHQ0S1NsRTBPaDNSTDIwUGFtaDBuQ0ZaXzE5WTU3Y3BnZnRCQ0ZRRGg2LWlYNDVBSHEyX1RUU0o1aFdBd2czbThnM2FzWVdJeXVUcTR1QWx2NExCNVBSamJUNVFyTVp5a05oRGlIdEF0R1Npdw?oc=5",
-   "source": "Banking M&A & Strategy (Google News)",
-   "category": "🤝 Strategy & M&A",
-   "date": "2026-12-01",
-   "ai_summary": "",
-   "excerpt": "Has the window for a U.S. stock rebound opened? JPMorgan technical strategy: Initial bullish signals emerge after oversold conditions and \"capitulation selling,\" with the rebound potentially extending into early 2027. Mo…"
   }
  ]
 }
