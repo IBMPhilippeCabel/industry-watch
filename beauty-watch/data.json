@@ -1,17 +1,35 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/beauty-watch/",
- "updated": "2027-01-01T01:15:00Z",
+ "updated": "2027-01-01T09:27:00Z",
  "briefing": {
   "date": "2027-01-01",
-  "hook": "Today’s focus spans botanical innovation, regulatory updates, and strategic shifts across beauty brands and markets.",
+  "hook": "Today’s focus spans AI‑driven beauty tech, shifting brand leadership, LVMH consolidation, and Coty’s restructuring.",
   "categories": {
-   "📈 Market": "The Arnault family strengthened LVMH control through a simplified ownership structure.",
-   "💄 Brands & Retail": "TikTok Shop’s creator economy fuels social commerce growth, while Gen Z favors Garage’s style.",
-   "🤝 Strategy & M&A": "Coty’s 2026 review highlights corporate restructuring and AI-driven transformation efforts.",
-   "💡 Innovation & Regulation": "Bamboo extracts and BASF’s Lincare boost multifunctional botanical actives, while the Chemical Omnibus VI amends cosmetics regulation."
+   "📈 Market": "LVMH’s Arnault family tightened control through a simplified ownership structure approved at the December 30 meeting.",
+   "💄 Brands & Retail": "TikTok Shop’s creator economy fuels social commerce growth, while brands like Garage gain Gen Z traction in the U.S.",
+   "🤝 Strategy & M&A": "Coty’s 2026 review highlights corporate restructuring, prestige fragrance focus, and AI‑driven transformation.",
+   "💡 Innovation & Regulation": "GloRilla’s booking platform, APR’s medicube MAXTRI, and the Chemical Omnibus VI amendment signal a surge in tech‑enabled services and regulatory updates."
   }
  },
  "articles": [
+  {
+   "title": "GloRilla’s Plan to Make GloVerse the ‘DoorDash’ of Beauty Service Bookings",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/glorilla-beauty-brand-launch-gloverse-bookings-1239517147/",
+   "source": "WWD Beauty",
+   "category": "💡 Innovation & Regulation",
+   "date": "2027-01-01",
+   "ai_summary": "GloRilla’s new platform launches to streamline booking of beauty services, positioning itself as a ‘DoorDash’ for beauty appointments.",
+   "excerpt": "The Tennessee-born rapper's new platform officially launches Friday with an aim to streamline how clients find and book beauty providers."
+  },
+  {
+   "title": "Glossy Podcast: From AI agents to live shopping, here’s how fashion shopping is set to change in 2027",
+   "url": "https://www.glossy.co/podcasts/glossy-podcast-from-ai-agents-to-live-shopping-heres-how-fashion-shopping-is-set-to-change-in-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+   "source": "Glossy",
+   "category": "💡 Innovation & Regulation",
+   "date": "2027-01-01",
+   "ai_summary": "Glossy Podcast discusses how AI agents, live shopping, and resale are reshaping fashion shopping, noting record-breaking live shopping and mainstream resale in 2026.",
+   "excerpt": "2026 saw several disruptions to how people shopped. Live shopping broke records, new consumer-facing AI tools launched, and resale hit a tipping point, becoming a fully mainstream channel for apparel. On the Glossy Podca…"
+  },
   {
    "title": "Bamboo Extracts For Skin Market Forecast Points Higher by 2035 on Demand for Multifunctional Botanical Actives - News and Statistics - IndexBox",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcDB5NXRJSHg1QTJtZkhrdXJWSU1YdHJwSXJtUzBOQi1QOGdIN3hTQ1dER0dqTW81R1R1OVc0MmhSMGltOGotQkdoX2JBMUxEQmZuVmRBSFdtRWJzRzlrOWFlT016OXdlU1FnSTEyQWw3cjNhYUxBN2tpNDE3RWpGcWlkbVdhdG1oRTdrbEVmSmNSamtVanVsckJfUzYzLXVTQmw0TEdlTG1tSmdMQ0g3UnNRQkM4ZG5zNnJHeGRUaWNmQWFtRGlVZXUycjFZMnhJRXpRZ3BoSzRqMUg1d0E?oc=5",
