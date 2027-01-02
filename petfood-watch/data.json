@@ -1,17 +1,35 @@
 {
  "site": "https://ibmphilippecabel.github.io/industry-watch/petfood-watch/",
- "updated": "2027-01-02T05:18:00Z",
+ "updated": "2027-01-02T13:15:00Z",
  "briefing": {
-  "date": "2026-12-31",
-  "hook": "Today’s highlights show leadership shifts, a raw food recall, new ingredient research, and global scaling deals reshaping the pet food landscape.",
+  "date": "2027-01-02",
+  "hook": "Today’s highlights show a mix of celebrity-driven campaigns, leadership shifts, and a raw food recall.",
   "categories": {
-   "📈 Market": "North American pet food leaders appoint new CEOs while retailers strengthen digital presence amid a year of marketing accolades.",
-   "⚖️ Regulation": "The FDA recalls RAWR raw cat food after detecting Salmonella, prompting heightened scrutiny of raw pet food safety.",
-   "💡 Innovation": "Research into plant, algae, and insect meal ingredients shows promising applications for pet food, though higher insect inclusion alters kibble texture.",
-   "🤝 M&A": "Strategic buyers worldwide acquire brands and capacity, and major manufacturers invest heavily in new and upgraded factories to scale production."
+   "📈 Market": "Leadership changes dominate, with new CEOs in North America and retailers boosting digital presence, while a new facility opens in Arizona.",
+   "⚖️ Regulation": "A raw cat food recall follows a Salmonella finding, and a trade show will offer extensive educational programming.",
+   "💡 Innovation": "Celebrity pet parents are fronted in a nutrition campaign, and an infographic reveals that higher‑priced foods are less aligned with buyer priorities while natural ingredients and U.S. manufacturing are valued.",
+   "🤝 M&A": null
   }
  },
  "articles": [
+  {
+   "title": "Royal Canin taps five celebrity pet parents for nutrition campaign - Campaign India",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWWI0OHNnMElvYUZQSzFFdjAyM01Ndk5sOHpPMXBpcl85dWwya1BZMmFBbjNVUlhEZ2pSWU5UUnBOQ18xMlB1UGt3UmNkQjR3YUI0RXJubnZuRi1tTzQxcDdSZmVINW1pXzh6cW9JSlN4MjZsS1NfUm54Q09pRmxfQzlpWVFKdUcwN1Y4S2lUZzc2bXdfOGFTT1Nyb0ljSE5qcFNXY3JXVHZkdVoyYUtFWnhTeVNwcGFPZ01xa08wYWtDSlBsa2hDNzNn?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2027-01-02",
+   "ai_summary": "Royal Canin taps five celebrity pet parents for a nutrition campaign.",
+   "excerpt": "Royal Canin taps five celebrity pet parents for nutrition campaign Campaign India"
+  },
+  {
+   "title": "Royal Canin Partners with Five Celebrity Pet Parents to Promote Pet Health and Nutrition Awareness - MediaNews4U",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONEVaRDB5X1VwbG9yVVc3OFo1QnRscWRjZzJmR2VJTjAwT05oR2VlZVc4X3B3TXl6M0ExaGlRNTgwNG5HeFZvLVZSQnVhcUVvLWt4aWFFQ1lacnNCNE42YjJSRHpqOGQ2V1dYbFAyeWVnWVNBQ0hQR1hwQnBvaWlZLWU4M2lUTlNtNmd0OXlocG5PVGR0XzRoUkVkT3MyZWpIMTlzeWlyc3JuNW41UU1YUU9VeWFmLWUzdkR6TXQxZHZ2OVUtY3c?oc=5",
+   "source": "Royal Canin (Google News)",
+   "category": "💡 Innovation",
+   "date": "2027-01-02",
+   "ai_summary": "Royal Canin partners with five celebrity pet parents to promote pet health and nutrition awareness.",
+   "excerpt": "Royal Canin Partners with Five Celebrity Pet Parents to Promote Pet Health and Nutrition Awareness MediaNews4U"
+  },
   {
    "title": "Pet brands secure Consumer Marketing Awards",
    "url": "https://www.petfoodprocessing.net/articles/21204-pet-brands-secure-consumer-marketing-awards",
